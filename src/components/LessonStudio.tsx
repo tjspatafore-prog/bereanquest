@@ -1,0 +1,526 @@
+"use client";
+
+import React, { useState } from "react";
+import Link from "next/link";
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookOpen,
+  CheckCircle2,
+  Clock,
+  Compass,
+  Landmark,
+  Languages,
+  MapPin,
+  NotebookPen,
+  Ruler,
+  Sparkles,
+  XCircle,
+} from "lucide-react";
+import type { Lesson } from "@/data/tracks";
+import type { BsbVerse, InterlinearToken, LexiconEntry } from "@/lib/bsb";
+import { useProgress } from "./Providers";
+import { WordStudyDrawer } from "./WordStudyDrawer";
+
+export interface LoadedPassageBlock {
+  label: string;
+  bookCode: string;
+  bookName: string;
+  chapter: number;
+  verses: BsbVerse[];
+  interlinearTokens: Record<string, InterlinearToken[]>;
+}
+
+export function LessonStudio({
+  lesson,
+  trackColor,
+  trackName,
+  passages,
+  lexicon,
+  nextLessonSlug,
+  nextLessonTitle,
+}: {
+  lesson: Lesson;
+  trackColor: string;
+  trackName: string;
+  passages: LoadedPassageBlock[];
+  lexicon: Record<string, LexiconEntry>;
+  nextLessonSlug: string | null;
+  nextLessonTitle: string | null;
+}) {
+  const { state, completeLesson, saveNote } = useProgress();
+  const [interlinearOn, setInterlinearOn] = useState(lesson.track === "scholar");
+  const [selectedStrongs, setSelectedStrongs] = useState<string | null>(null);
+  const [activeChip, setActiveChip] = useState<number>(0);
+
+  // Quiz state
+  const [answers, setAnswers] = useState<Record<number, number>>({});
+  const [submitted, setSubmitted] = useState(false);
+
+  // Journal reflection
+  const [reflection, setReflection] = useState("");
+  const [savedReflection, setSavedReflection] = useState(false);
+
+  const alreadyCompleted = state.completedLessons[lesson.id];
+  const allAnswered = lesson.quiz.every((_, idx) => answers[idx] !== undefined);
+  const score = lesson.quiz.reduce(
+    (acc, q, idx) => acc + (answers[idx] === q.correctIndex ? 1 : 0),
+    0
+  );
+
+  const handleSubmitQuiz = async () => {
+    setSubmitted(true);
+    await completeLesson(lesson.id, score, lesson.quiz.length);
+  };
+
+  const handleSaveReflection = async () => {
+    if (!reflection.trim()) return;
+    await saveNote(`lesson:${lesson.id}`, `Reflection: ${lesson.title}`, reflection.trim());
+    setSavedReflection(true);
+  };
+
+  const chipIcon = (kind: string) => {
+    if (kind === "measure") return <Ruler className="h-3.5 w-3.5" />;
+    if (kind === "geography") return <MapPin className="h-3.5 w-3.5" />;
+    if (kind === "archaeology") return <Landmark className="h-3.5 w-3.5" />;
+    if (kind === "word") return <Languages className="h-3.5 w-3.5" />;
+    return <Compass className="h-3.5 w-3.5" />;
+  };
+
+  return (
+    <div className="mx-auto max-w-6xl px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+      {/* Breadcrumb */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <Link
+          href={`/tracks/${lesson.track}`}
+          className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--ink-muted)] hover:text-[var(--ink)]"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" /> Back to {trackName} Track
+        </Link>
+        {alreadyCompleted && (
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-[var(--emerald-soft)] text-[var(--emerald)]">
+            <CheckCircle2 className="h-3.5 w-3.5" /> Completed (Best quiz: {alreadyCompleted.quizScore}/{alreadyCompleted.quizTotal})
+          </span>
+        )}
+      </div>
+
+      {/* Header Banner */}
+      <div className="scholar-card p-6 sm:p-8 space-y-4">
+        <div className="flex flex-wrap items-center gap-2.5 text-xs">
+          <span
+            className="font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full text-white"
+            style={{ backgroundColor: trackColor }}
+          >
+            {trackName} · Lesson {lesson.order}
+          </span>
+          <span className="inline-flex items-center gap-1 text-[var(--ink-muted)]">
+            <Clock className="h-3.5 w-3.5" /> {lesson.estimatedMinutes} min
+          </span>
+          <span className="inline-flex items-center gap-1 font-bold text-[var(--gold)]">
+            <Sparkles className="h-3.5 w-3.5" /> +{lesson.xpReward} XP (+25 perfect quiz)
+          </span>
+        </div>
+        <h1 className="font-serif-scripture text-3xl sm:text-4xl font-semibold leading-tight">
+          {lesson.title}
+        </h1>
+        <p className="text-[var(--ink-muted)] text-base leading-relaxed">{lesson.subtitle}</p>
+
+        {/* Historical Context Metadata Strip */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
+          <div className="scholar-surface p-3">
+            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Era</div>
+            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.era}</div>
+          </div>
+          <div className="scholar-surface p-3">
+            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Date</div>
+            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.date}</div>
+          </div>
+          <div className="scholar-surface p-3">
+            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Author</div>
+            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.author}</div>
+          </div>
+          <div className="scholar-surface p-3">
+            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Region</div>
+            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.region}</div>
+          </div>
+        </div>
+      </div>
+
+      {/* Main Split: Scripture + Context Sidebar */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        {/* Scripture Pane */}
+        <div className="lg:col-span-7 space-y-5">
+          <div className="scholar-card overflow-hidden">
+            <div className="px-5 py-3.5 border-b border-[var(--border)] bg-[var(--surface)]/70 flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2 text-sm font-semibold">
+                <BookOpen className="h-4 w-4 text-[var(--gold)]" />
+                Berean Standard Bible (BSB)
+              </div>
+              <button
+                onClick={() => setInterlinearOn((v) => !v)}
+                className="text-xs font-semibold px-3 py-1.5 rounded-lg border transition inline-flex items-center gap-1.5"
+                style={
+                  interlinearOn
+                    ? {
+                        backgroundColor: "var(--gold-soft)",
+                        borderColor: "var(--gold)",
+                        color: "var(--ink)",
+                      }
+                    : {
+                        backgroundColor: "var(--card)",
+                        borderColor: "var(--border)",
+                        color: "var(--ink-muted)",
+                      }
+                }
+              >
+                <Languages className="h-3.5 w-3.5" />
+                {interlinearOn ? "Hebrew/Greek Interlinear: ON" : "Enable Interlinear Words"}
+              </button>
+            </div>
+
+            <div className="p-5 sm:p-7 space-y-7">
+              {passages.map((block, bIdx) => (
+                <div key={bIdx} className="space-y-3">
+                  <div className="flex items-center justify-between gap-2 pb-1.5 border-b border-[var(--border)]">
+                    <h2 className="font-serif-scripture text-lg font-semibold text-[var(--primary)] dark:text-[var(--gold)]">
+                      {block.label}
+                    </h2>
+                    <Link
+                      href={`/bible/${block.bookCode}/${block.chapter}`}
+                      className="text-[11px] text-[var(--ink-muted)] hover:text-[var(--gold)]"
+                    >
+                      Read full chapter →
+                    </Link>
+                  </div>
+
+                  {block.verses.map((v) => {
+                    const interTokens = block.interlinearTokens[String(v.v)] ?? [];
+                    return (
+                      <div key={v.v} className="space-y-1">
+                        {v.h && (
+                          <div className="text-xs font-bold uppercase tracking-wider text-[var(--gold)] pt-2">
+                            {v.h}
+                          </div>
+                        )}
+                        {v.sub && (
+                          <div className="text-xs italic text-[var(--ink-muted)]">{v.sub}</div>
+                        )}
+                        {interlinearOn && interTokens.length > 0 ? (
+                          <div className="flex flex-wrap items-start gap-x-2 gap-y-2.5 leading-snug pt-1">
+                            <span className="text-xs font-bold text-[var(--gold)] mt-1 mr-0.5">
+                              {v.v}
+                            </span>
+                            {interTokens.map(([word, strongs], ti) => {
+                              const entry = strongs ? lexicon[strongs] : null;
+                              if (!entry) {
+                                return (
+                                  <span key={ti} className="font-serif-scripture text-base">
+                                    {word}
+                                  </span>
+                                );
+                              }
+                              return (
+                                <button
+                                  key={ti}
+                                  onClick={() => setSelectedStrongs(entry.code)}
+                                  className="group text-left px-1.5 py-0.5 rounded-md border border-transparent hover:border-[var(--gold)] hover:bg-[var(--gold-soft)]/50 transition"
+                                  title={`${entry.translit} (${entry.code}) — click to inspect`}
+                                >
+                                  <span className="block font-serif-scripture text-base font-medium leading-tight">
+                                    {word}
+                                  </span>
+                                  <span
+                                    className={`block text-[11px] leading-tight mt-0.5 ${
+                                      entry.lang === "el"
+                                        ? "font-serif-scripture text-[var(--primary)] dark:text-[#93aee8]"
+                                        : "font-hebrew text-[var(--primary)] dark:text-[#93aee8]"
+                                    }`}
+                                    dir={entry.lang === "el" ? "ltr" : "rtl"}
+                                  >
+                                    {entry.lemma}
+                                  </span>
+                                  <span className="block text-[9px] font-mono text-[var(--ink-muted)]">
+                                    {entry.code}
+                                  </span>
+                                </button>
+                              );
+                            })}
+                          </div>
+                        ) : (
+                          <p className="font-serif-scripture text-[1.08rem] leading-[1.85]">
+                            <sup className="text-[11px] font-sans font-bold text-[var(--gold)] mr-1.5">
+                              {v.v}
+                            </sup>
+                            {v.t}
+                          </p>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Verse-by-Verse Commentary */}
+          <div className="scholar-card p-6 space-y-4">
+            <h3 className="font-serif-scripture text-xl font-semibold">Verse-by-Verse Commentary</h3>
+            <div className="space-y-3">
+              {lesson.verseCommentary.map((c, idx) => (
+                <div key={idx} className="scholar-surface p-4 space-y-1">
+                  <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] dark:text-[var(--gold)]">
+                    {c.ref}
+                  </div>
+                  <p className="text-sm leading-relaxed">{c.note}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Context Sidebar */}
+        <aside className="lg:col-span-5 space-y-5">
+          {/* Interactive Context Chips */}
+          {lesson.contextChips.length > 0 && (
+            <div className="scholar-card p-5 space-y-3.5">
+              <h3 className="font-serif-scripture text-lg font-semibold">
+                Units, Geography & Culture Notes
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {lesson.contextChips.map((chip, idx) => (
+                  <button
+                    key={idx}
+                    onClick={() => setActiveChip(idx)}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition"
+                    style={
+                      activeChip === idx
+                        ? {
+                            backgroundColor: "var(--gold-soft)",
+                            borderColor: "var(--gold)",
+                            color: "var(--ink)",
+                          }
+                        : {
+                            backgroundColor: "var(--surface)",
+                            borderColor: "var(--border)",
+                            color: "var(--ink-muted)",
+                          }
+                    }
+                  >
+                    {chipIcon(chip.kind)}
+                    {chip.label}
+                  </button>
+                ))}
+              </div>
+              <div className="scholar-surface p-4 text-sm leading-relaxed">
+                <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] mb-1">
+                  {lesson.contextChips[activeChip]?.kind}
+                </div>
+                {lesson.contextChips[activeChip]?.detail}
+              </div>
+            </div>
+          )}
+
+          {/* Featured Strong's Word Studies */}
+          {lesson.featuredStrongs.length > 0 && (
+            <div className="scholar-card p-5 space-y-3">
+              <h3 className="font-serif-scripture text-lg font-semibold flex items-center gap-2">
+                <Languages className="h-4 w-4 text-[var(--gold)]" /> Key Hebrew / Greek Roots
+              </h3>
+              <div className="space-y-2">
+                {lesson.featuredStrongs.map((code) => {
+                  const lx = lexicon[code];
+                  if (!lx) return null;
+                  return (
+                    <button
+                      key={code}
+                      onClick={() => setSelectedStrongs(code)}
+                      className="w-full text-left scholar-surface p-3 hover:border-[var(--gold)] transition flex items-center justify-between gap-3"
+                    >
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-2">
+                          <span className="text-xs font-mono font-bold text-[var(--gold)]">
+                            {code}
+                          </span>
+                          <span className="text-xs italic text-[var(--ink-muted)] truncate">
+                            {lx.translit}
+                          </span>
+                        </div>
+                        <div className="text-sm font-medium capitalize truncate">
+                          {lx.gloss || "Inspect word"}
+                        </div>
+                      </div>
+                      <span
+                        className={`text-2xl shrink-0 ${
+                          lx.lang === "el" ? "font-serif-scripture" : "font-hebrew"
+                        }`}
+                        dir={lx.lang === "el" ? "ltr" : "rtl"}
+                      >
+                        {lx.lemma}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* Archaeology & Culture */}
+          <div className="scholar-card p-5 space-y-3">
+            <h3 className="font-serif-scripture text-lg font-semibold flex items-center gap-2">
+              <Landmark className="h-4 w-4 text-[var(--gold)]" /> Setting & Archaeology
+            </h3>
+            <p className="text-sm text-[var(--ink-muted)] leading-relaxed">
+              {lesson.historicalContext.setting}
+            </p>
+            <div className="scholar-surface p-3.5 text-xs leading-relaxed">
+              <strong className="text-[var(--ink)] block mb-1">Archaeological & Literary Note</strong>
+              {lesson.historicalContext.archaeologyNote}
+            </div>
+            <ul className="space-y-1.5 text-xs text-[var(--ink-muted)] list-disc pl-4">
+              {lesson.historicalContext.culturalInsights.map((ci, i) => (
+                <li key={i} className="leading-relaxed">
+                  {ci}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </aside>
+      </div>
+
+      {/* Knowledge Check Quiz */}
+      <section className="scholar-card p-6 sm:p-8 space-y-6">
+        <div>
+          <p className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">
+            Active Recall Check
+          </p>
+          <h2 className="font-serif-scripture text-2xl font-semibold mt-0.5">
+            Complete the Quiz to Earn +{lesson.xpReward} XP
+          </h2>
+        </div>
+
+        <div className="space-y-6">
+          {lesson.quiz.map((q, qIdx) => {
+            const chosen = answers[qIdx];
+            const isRight = chosen === q.correctIndex;
+            return (
+              <div key={qIdx} className="space-y-2.5">
+                <p className="font-semibold text-sm sm:text-base">
+                  {qIdx + 1}. {q.prompt}
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {q.options.map((opt, oIdx) => {
+                    const selected = chosen === oIdx;
+                    let borderStyle = "border-[var(--border)] bg-[var(--surface)]/50";
+                    if (submitted && oIdx === q.correctIndex) {
+                      borderStyle = "border-[var(--emerald)] bg-[var(--emerald-soft)]";
+                    } else if (submitted && selected && !isRight) {
+                      borderStyle = "border-[var(--terracotta)] bg-red-500/10";
+                    } else if (selected) {
+                      borderStyle = "border-[var(--gold)] bg-[var(--gold-soft)]";
+                    }
+                    return (
+                      <button
+                        key={oIdx}
+                        disabled={submitted}
+                        onClick={() => setAnswers((prev) => ({ ...prev, [qIdx]: oIdx }))}
+                        className={`text-left px-4 py-3 rounded-xl border text-sm transition ${borderStyle}`}
+                      >
+                        {opt}
+                      </button>
+                    );
+                  })}
+                </div>
+                {submitted && (
+                  <div
+                    className={`text-xs p-3 rounded-lg flex items-start gap-2 ${
+                      isRight
+                        ? "bg-[var(--emerald-soft)] text-[var(--emerald)]"
+                        : "bg-red-500/10 text-[var(--terracotta)]"
+                    }`}
+                  >
+                    {isRight ? (
+                      <CheckCircle2 className="h-4 w-4 shrink-0 mt-0.5" />
+                    ) : (
+                      <XCircle className="h-4 w-4 shrink-0 mt-0.5" />
+                    )}
+                    <span className="leading-relaxed text-[var(--ink)]">{q.explanation}</span>
+                  </div>
+                )}
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--border)]">
+          {!submitted ? (
+            <button
+              onClick={handleSubmitQuiz}
+              disabled={!allAnswered}
+              className="btn-primary px-6 py-2.5 text-sm disabled:opacity-40"
+            >
+              Submit Quiz & Claim XP
+            </button>
+          ) : (
+            <div className="flex flex-wrap items-center gap-4">
+              <span className="font-semibold text-sm">
+                Score: {score}/{lesson.quiz.length}
+                {score === lesson.quiz.length && " — Perfect bonus (+25 XP)!"}
+              </span>
+              <button
+                onClick={() => {
+                  setSubmitted(false);
+                  setAnswers({});
+                }}
+                className="btn-outline px-4 py-2 text-xs"
+              >
+                Retake Quiz
+              </button>
+            </div>
+          )}
+
+          {nextLessonSlug && (
+            <Link
+              href={`/lessons/${nextLessonSlug}`}
+              className="btn-gold px-5 py-2.5 text-sm inline-flex items-center gap-2"
+            >
+              Next: {nextLessonTitle} <ArrowRight className="h-4 w-4" />
+            </Link>
+          )}
+        </div>
+      </section>
+
+      {/* Reflection Prompt -> Journal */}
+      <section className="scholar-card p-6 space-y-3">
+        <div className="flex items-center gap-2">
+          <NotebookPen className="h-5 w-5 text-[var(--gold)]" />
+          <h3 className="font-serif-scripture text-xl font-semibold">Reflection & Study Journal</h3>
+        </div>
+        <p className="text-sm text-[var(--ink-muted)] italic">{lesson.reflectionPrompt}</p>
+        <textarea
+          value={reflection}
+          onChange={(e) => {
+            setReflection(e.target.value);
+            setSavedReflection(false);
+          }}
+          rows={3}
+          placeholder="Write your thoughts, questions, or prayer here..."
+          className="w-full rounded-xl border border-[var(--border)] bg-[var(--surface)]/50 p-3 text-sm focus:outline-none focus:border-[var(--gold)]"
+        />
+        <div className="flex items-center justify-between gap-2">
+          <button
+            onClick={handleSaveReflection}
+            disabled={!reflection.trim()}
+            className="btn-outline px-4 py-2 text-xs font-semibold disabled:opacity-40"
+          >
+            {savedReflection ? "✓ Saved to Journal" : "Save Reflection"}
+          </button>
+          <Link href="/journal" className="text-xs text-[var(--gold)] hover:underline">
+            View all journal notes →
+          </Link>
+        </div>
+      </section>
+
+      <WordStudyDrawer strongsCode={selectedStrongs} onClose={() => setSelectedStrongs(null)} />
+    </div>
+  );
+}

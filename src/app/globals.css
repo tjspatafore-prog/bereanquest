@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #faf7f0;
+  --surface: #f2ece0;
+  --card: #fffdf8;
+  --card-elevated: #ffffff;
+  --ink: #1e2433;
+  --ink-muted: #555e70;
+  --border: #dfd6c3;
+  --primary: #2c3e6b;
+  --primary-fg: #faf7f0;
+  --gold: #b68a35;
+  --gold-soft: #f5ebd1;
+  --emerald: #2d6a4f;
+  --emerald-soft: #e3f1ea;
+  --terracotta: #8c4a32;
+}
+
+.dark {
+  --bg: #11151e;
+  --surface: #181e2c;
+  --card: #1d2434;
+  --card-elevated: #232b3e;
+  --ink: #f3ede0;
+  --ink-muted: #a6aec0;
+  --border: #2e374d;
+  --primary: #6382c9;
+  --primary-fg: #0e131d;
+  --gold: #d4a84f;
+  --gold-soft: #2c2517;
+  --emerald: #57a982;
+  --emerald-soft: #172b23;
+  --terracotta: #d07b5d;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+.font-serif-scripture {
+  font-family: var(--font-serif), Georgia, "Times New Roman", serif;
+}
+
+.font-hebrew {
+  font-family: var(--font-hebrew), "SBL Hebrew", "Ezra SIL", Georgia, serif;
+}
+
+.scholar-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 0.875rem;
+}
+
+.scholar-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.875rem;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--primary-fg);
+  border-radius: 0.625rem;
+  font-weight: 600;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  opacity: 0.92;
+}
+
+.btn-primary:active {
+  transform: scale(0.99);
+}
+
+.btn-gold {
+  background-color: var(--gold);
+  color: #16130d;
+  border-radius: 0.625rem;
+  font-weight: 600;
+  transition: opacity 0.15s ease;
+}
+
+.btn-gold:hover {
+  opacity: 0.92;
+}
+
+.btn-outline {
+  border: 1px solid var(--border);
+  background-color: var(--card);
+  color: var(--ink);
+  border-radius: 0.625rem;
+  font-weight: 500;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-outline:hover {
+  border-color: var(--gold);
+  background-color: var(--surface);
+}

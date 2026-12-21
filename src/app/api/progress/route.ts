@@ -1,0 +1,397 @@
+import { NextRequest } from "next/server";
+import { metric } from "@vercel/functions";
+import { eq } from "drizzle-orm";
+import { z } from "zod";
+import { getDb, isDatabaseConfigured } from "@/db";
+import {
+  goalCompletions,
+  lessonCompletions,
+  studyNotes,
+  unlockedFieldGuide,
+  userProfiles,
+  verseBookmarks,
+} from "@/db/schema";
+import { getServerSession } from "@/lib/auth";
+import {
+  computeStreakUpdate,
+  INITIAL_PROGRESS_STATE,
+  type BereanProgressState,
+  type TrackId,
+} from "@/lib/gamification";
+import { getTodayIso } from "@/lib/utils";
+import { getLessonById } from "@/data/tracks";
+import { GOAL_PATHS } from "@/data/goals";
+
+const ProgressActionSchema = z.discriminatedUnion("action", [
+  z.object({
+    action: z.literal("set_track"),
+    trackId: z.enum(["beginner", "intermediate", "advanced", "scholar"]),
+  }),
+  z.object({
+    action: z.literal("complete_lesson"),
+    lessonId: z.string().min(1).max(80),
+    quizScore: z.number().int().min(0).max(20),
+    quizTotal: z.number().int().min(0).max(20),
+  }),
+  z.object({
+    action: z.literal("claim_goal"),
+    goalId: z.string().min(1).max(80),
+  }),
+  z.object({
+    action: z.literal("toggle_topic"),
+    topicId: z.string().min(1).max(80),
+    xpReward: z.number().int().min(0).max(500).optional(),
+    pillar: z.string().max(40).optional(),
+  }),
+  z.object({
+    action: z.literal("toggle_era"),
+    eraId: z.string().min(1).max(80),
+    xpReward: z.number().int().min(0).max(500).optional(),
+  }),
+  z.object({
+    action: z.literal("unlock_field_guide"),
+    entryId: z.string().min(1).max(80),
+  }),
+  z.object({
+    action: z.literal("set_weekly_goal"),
+    days: z.number().int().min(1).max(7),
+  }),
+]);
+
+async function ensureProfile(userId: string) {
+  const db = getDb();
+  const existing = await db
+    .select()
+    .from(userProfiles)
+    .where(eq(userProfiles.userId, userId))
+    .limit(1);
+
+  if (existing[0]) return existing[0];
+
+  const [created] = await db
+    .insert(userProfiles)
+    .values({
+      userId,
+      activeTrack: "beginner",
+      xp: 0,
+      streakCount: 0,
+      longestStreak: 0,
+      graceDays: 2,
+      weeklyGoalDays: 4,
+      completedErasJson: [],
+      completedTopicsJson: [],
+      pillarXpJson: {},
+      studyDaysJson: [],
+    })
+    .returning();
+  return created;
+}
+
+async function loadCloudProgress(userId: string): Promise<BereanProgressState> {
+  const db = getDb();
+  const profile = await ensureProfile(userId);
+  const [lessons, goals, bookmarks, notes, fg] = await Promise.all([
+    db.select().from(lessonCompletions).where(eq(lessonCompletions.userId, userId)),
+    db.select().from(goalCompletions).where(eq(goalCompletions.userId, userId)),
+    db.select().from(verseBookmarks).where(eq(verseBookmarks.userId, userId)),
+    db.select().from(studyNotes).where(eq(studyNotes.userId, userId)),
+    db.select().from(unlockedFieldGuide).where(eq(unlockedFieldGuide.userId, userId)),
+  ]);
+
+  const completedLessons: BereanProgressState["completedLessons"] = {};
+  for (const row of lessons) {
+    completedLessons[row.lessonId] = {
+      lessonId: row.lessonId,
+      trackId: row.trackId as TrackId,
+      quizScore: row.quizScore,
+      quizTotal: row.quizTotal,
+      xpEarned: row.xpEarned,
+      completedAt: row.completedAt.toISOString(),
+    };
+  }
+
+  return {
+    mode: "cloud",
+    activeTrack: (profile.activeTrack as TrackId) || "beginner",
+    xp: profile.xp,
+    streakCount: profile.streakCount,
+    longestStreak: profile.longestStreak,
+    graceDays: profile.graceDays,
+    weeklyGoalDays: profile.weeklyGoalDays,
+    lastStudyDate: profile.lastStudyDate,
+    studyDays: profile.studyDaysJson ?? [],
+    pillarXp: profile.pillarXpJson ?? {},
+    completedLessons,
+    claimedGoals: goals.map((g) => g.goalId),
+    completedTopics: profile.completedTopicsJson ?? [],
+    completedEras: profile.completedErasJson ?? [],
+    unlockedFieldGuide: Array.from(
+      new Set(["unit-cubit", "geo-jerusalem-jericho", ...fg.map((f) => f.entryId)])
+    ),
+    bookmarks: bookmarks.map((b) => ({
+      id: String(b.id),
+      bookCode: b.bookCode,
+      chapter: b.chapter,
+      verse: b.verse,
+      label: b.label,
+      createdAt: b.createdAt.toISOString(),
+    })),
+    notes: notes
+      .sort((a, b) => b.updatedAt.getTime() - a.updatedAt.getTime())
+      .map((n) => ({
+        id: n.id,
+        refKey: n.refKey,
+        title: n.title,
+        content: n.content,
+        updatedAt: n.updatedAt.toISOString(),
+      })),
+  };
+}
+
+export async function GET() {
+  if (!isDatabaseConfigured()) {
+    return Response.json({
+      mode: "guest",
+      databaseConfigured: false,
+      user: null,
+      state: INITIAL_PROGRESS_STATE,
+    });
+  }
+
+  const session = await getServerSession();
+  if (!session?.user) {
+    return Response.json({
+      mode: "guest",
+      databaseConfigured: true,
+      user: null,
+      state: INITIAL_PROGRESS_STATE,
+    });
+  }
+
+  try {
+    const state = await loadCloudProgress(session.user.id);
+    metric("bereanquest.progress.sync", 1, { outcome: "success", mode: "cloud" });
+    return Response.json({
+      mode: "cloud",
+      databaseConfigured: true,
+      user: {
+        id: session.user.id,
+        name: session.user.name,
+        email: session.user.email,
+      },
+      state,
+    });
+  } catch (err) {
+    metric("bereanquest.progress.sync", 1, { outcome: "error", mode: "cloud" });
+    console.error("Load progress error:", err);
+    return Response.json({ error: "Failed to load progress" }, { status: 500 });
+  }
+}
+
+export async function POST(req: NextRequest) {
+  if (!isDatabaseConfigured()) {
+    return Response.json({ mode: "guest", message: "Cloud database not configured" }, { status: 200 });
+  }
+
+  const session = await getServerSession();
+  if (!session?.user) {
+    return Response.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  const parsed = ProgressActionSchema.safeParse(await req.json().catch(() => null));
+  if (!parsed.success) {
+    return Response.json({ error: "Invalid request payload" }, { status: 400 });
+  }
+
+  const db = getDb();
+  const userId = session.user.id;
+  const body = parsed.data;
+  const profile = await ensureProfile(userId);
+  const today = getTodayIso();
+
+  try {
+    if (body.action === "set_track") {
+      await db
+        .update(userProfiles)
+        .set({ activeTrack: body.trackId, updatedAt: new Date() })
+        .where(eq(userProfiles.userId, userId));
+    } else if (body.action === "set_weekly_goal") {
+      await db
+        .update(userProfiles)
+        .set({ weeklyGoalDays: body.days, updatedAt: new Date() })
+        .where(eq(userProfiles.userId, userId));
+    } else if (body.action === "unlock_field_guide") {
+      await db
+        .insert(unlockedFieldGuide)
+        .values({ userId, entryId: body.entryId })
+        .onConflictDoNothing();
+    } else if (body.action === "complete_lesson") {
+      const lesson = getLessonById(body.lessonId);
+      if (!lesson) {
+        return Response.json({ error: "Lesson not found" }, { status: 404 });
+      }
+      const existing = await db
+        .select()
+        .from(lessonCompletions)
+        .where(eq(lessonCompletions.userId, userId));
+      const alreadyDone = existing.some((r) => r.lessonId === lesson.id);
+
+      const quizBonus =
+        body.quizTotal > 0 && body.quizScore === body.quizTotal ? 25 : body.quizScore * 5;
+      const xpToAward = alreadyDone ? 0 : lesson.xpReward + quizBonus;
+
+      await db
+        .insert(lessonCompletions)
+        .values({
+          userId,
+          lessonId: lesson.id,
+          trackId: lesson.track,
+          quizScore: body.quizScore,
+          quizTotal: body.quizTotal,
+          xpEarned: lesson.xpReward + quizBonus,
+        })
+        .onConflictDoNothing();
+
+      for (const fgId of lesson.unlocksFieldGuideIds) {
+        await db
+          .insert(unlockedFieldGuide)
+          .values({ userId, entryId: fgId })
+          .onConflictDoNothing();
+      }
+
+      const streak = computeStreakUpdate(
+        {
+          streakCount: profile.streakCount,
+          longestStreak: profile.longestStreak,
+          graceDays: profile.graceDays,
+          lastStudyDate: profile.lastStudyDate,
+          studyDays: profile.studyDaysJson ?? [],
+        },
+        today
+      );
+
+      const pillarXp = { ...(profile.pillarXpJson ?? {}) };
+      if (xpToAward > 0) {
+        pillarXp[lesson.pillar] = (pillarXp[lesson.pillar] ?? 0) + xpToAward;
+        if (lesson.featuredStrongs.length > 0) {
+          pillarXp.languages = (pillarXp.languages ?? 0) + 20;
+        }
+        if (lesson.contextChips.length > 0) {
+          pillarXp.context = (pillarXp.context ?? 0) + 15;
+        }
+      }
+
+      await db
+        .update(userProfiles)
+        .set({
+          xp: profile.xp + xpToAward,
+          pillarXpJson: pillarXp,
+          streakCount: streak.streakCount,
+          longestStreak: streak.longestStreak,
+          graceDays: streak.graceDays,
+          lastStudyDate: streak.lastStudyDate,
+          studyDaysJson: streak.studyDays,
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+
+      metric("bereanquest.lesson.completed", 1, {
+        outcome: alreadyDone ? "repeat" : "new",
+        track: lesson.track,
+      });
+    } else if (body.action === "claim_goal") {
+      const goal = GOAL_PATHS.find((g) => g.id === body.goalId);
+      if (!goal) {
+        return Response.json({ error: "Goal not found" }, { status: 404 });
+      }
+      const existingGoals = await db
+        .select()
+        .from(goalCompletions)
+        .where(eq(goalCompletions.userId, userId));
+      if (!existingGoals.some((g) => g.goalId === goal.id)) {
+        await db
+          .insert(goalCompletions)
+          .values({ userId, goalId: goal.id, xpBonus: goal.bonusXp })
+          .onConflictDoNothing();
+        await db
+          .update(userProfiles)
+          .set({ xp: profile.xp + goal.bonusXp, updatedAt: new Date() })
+          .where(eq(userProfiles.userId, userId));
+      }
+    } else if (body.action === "toggle_topic") {
+      const topics = new Set(profile.completedTopicsJson ?? []);
+      let xpDelta = 0;
+      const pillarXp = { ...(profile.pillarXpJson ?? {}) };
+      if (!topics.has(body.topicId)) {
+        topics.add(body.topicId);
+        xpDelta = body.xpReward ?? 100;
+        const p = body.pillar ?? "context";
+        pillarXp[p] = (pillarXp[p] ?? 0) + xpDelta;
+      }
+      const streak = computeStreakUpdate(
+        {
+          streakCount: profile.streakCount,
+          longestStreak: profile.longestStreak,
+          graceDays: profile.graceDays,
+          lastStudyDate: profile.lastStudyDate,
+          studyDays: profile.studyDaysJson ?? [],
+        },
+        today
+      );
+      await db
+        .update(userProfiles)
+        .set({
+          completedTopicsJson: Array.from(topics),
+          xp: profile.xp + xpDelta,
+          pillarXpJson: pillarXp,
+          streakCount: streak.streakCount,
+          longestStreak: streak.longestStreak,
+          graceDays: streak.graceDays,
+          lastStudyDate: streak.lastStudyDate,
+          studyDaysJson: streak.studyDays,
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+    } else if (body.action === "toggle_era") {
+      const eras = new Set(profile.completedErasJson ?? []);
+      let xpDelta = 0;
+      const pillarXp = { ...(profile.pillarXpJson ?? {}) };
+      if (!eras.has(body.eraId)) {
+        eras.add(body.eraId);
+        xpDelta = body.xpReward ?? 75;
+        pillarXp.history = (pillarXp.history ?? 0) + xpDelta;
+        pillarXp.context = (pillarXp.context ?? 0) + 20;
+      }
+      const streak = computeStreakUpdate(
+        {
+          streakCount: profile.streakCount,
+          longestStreak: profile.longestStreak,
+          graceDays: profile.graceDays,
+          lastStudyDate: profile.lastStudyDate,
+          studyDays: profile.studyDaysJson ?? [],
+        },
+        today
+      );
+      await db
+        .update(userProfiles)
+        .set({
+          completedErasJson: Array.from(eras),
+          xp: profile.xp + xpDelta,
+          pillarXpJson: pillarXp,
+          streakCount: streak.streakCount,
+          longestStreak: streak.longestStreak,
+          graceDays: streak.graceDays,
+          lastStudyDate: streak.lastStudyDate,
+          studyDaysJson: streak.studyDays,
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+    }
+
+    const updated = await loadCloudProgress(userId);
+    return Response.json({ mode: "cloud", state: updated });
+  } catch (err) {
+    console.error("Update progress error:", err);
+    return Response.json({ error: "Failed to save progress" }, { status: 500 });
+  }
+}
