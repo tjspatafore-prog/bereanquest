@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
-import { getLessonsByTrack, TRACKS } from "@/data/tracks";
+import { getLessonsByTrack, LESSONS, TRACKS } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
 
 export default function TracksPage() {
@@ -13,7 +13,7 @@ export default function TracksPage() {
     <div className="mx-auto max-w-7xl px-4 sm:px-6 py-10 space-y-10">
       <div className="max-w-3xl space-y-2">
         <p className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">
-          Structured Curriculum · 107 Live Lessons &amp; Growing
+          Structured Curriculum · {LESSONS.length} Live Lessons &amp; Growing
         </p>
         <h1 className="font-serif-scripture text-4xl font-semibold">Difficulty Study Tracks</h1>
         <p className="text-[var(--ink-muted)] leading-relaxed">

@@ -6,10 +6,10 @@ Works seamlessly on **Vercel** AND moves cleanly to **any custom domain or self-
 
 ## Highlights
 
-- **107 Live Guided Lessons** (modular architecture ready to grow to 1,025+)
+- **166 Live Guided Lessons** (modular architecture ready to grow to 1,025+)
   - **Beginner (`75 / 75` Live!)**: 10 Story Units walking from Genesis 1 through Revelation 21 in bite-sized (~10–20 verse) lessons with multi-part arcs (*7 Days of Creation*, *Fall*, *Noah*, *Joseph*, *Moses & Exodus*, *Samson*, *Samuel*, *3-part David & Goliath*, *Job*, *Esther*, *Psalms*, *Proverbs*, *Daniel & Lions' Den*, *Jonah*, *Gospels*, *Acts*, *Romans*, *Paul's Letters*, *John's Letters*, *Revelation*). Every lesson ends with a **"What We Learned About God's Character"** faith-foundation recap!
-  - **Intermediate (`12 / 150` Target)**: Passover, Leviticus holiness laws, Shema, Deborah, Ruth & Boaz, Elijah, Hezekiah's Tunnel, Nehemiah, Sermon on the Mount, Good Samaritan, Ephesians 2.
-  - **Advanced (`10 / 300` Target)**: Isaiah 53, Jeremiah 31, Ezekiel 37, Daniel 7, Jonah, Habakkuk, John 10, Hebrews 9, Romans 3, Colossians 1.
+  - **Intermediate (`45 / 150` Live)**: Expanded Torah & Leviticus laws (Tabernacle, Golden Calf, Kosher/Clean laws, Jubilee, Bronze Serpent, Cities of Refuge, Shema), Judges & Kings (Gideon, Ruth, Hannah's Song, En-Gedi, Mephibosheth, Psalm 51, Solomon, Elijah, Elisha & Naaman), Prophets & Wisdom (Hezekiah, Josiah, Psalm 1, Ecclesiastes 3, Amos, Micah, Hosea, Ezra, Malachi), and Gospels & Acts (Woman at the Well, Centurion, Good Samaritan, Transfiguration, Widow's Mite, Zacchaeus, Foot Washing, Emmaus, Stephen, Jerusalem Council, Areopagus, Ephesians 2).
+  - **Advanced (`36 / 300` Live)**: Deep prophetic & theological synthesis across Isaiah 11/40/53, Jeremiah 31, Ezekiel 36/37, Daniel 2/7, Jonah, Joel 2, Habakkuk, Zechariah 9/12, Matthew 1, Temple Cleansing, AD 70 Olivet Discourse, John 6/10/15/17, Romans 3/4/5/11, 1 Cor 15, 2 Cor 3, Gal 3, Eph 6, Col 1, Hebrews 4/7/9/11, James 2, 1 Peter 2, and Revelation 1/12.
   - **Scholar (`10 / 500` Target)**: Hebrew & Greek exegesis (*Bārāʾ*, *Ḥesed*, Ketef Hinnom Aaronic Blessing, Isaiah 6 *Qādōš*, *Logos*, *Hilastērion*, *Kenosis*, *Katallagē*, *Charaktēr*, New Creation Temple-City).
 - **100 Progressive Levels & 22 Achievement Badges**
   - Level XP increases progressively from Level 1 (`Seeker I`) all the way to **Level 100 (`Grand Berean Scholar`)**.
