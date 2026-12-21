@@ -1,28 +1,21 @@
 # BereanQuest
 
-A full-featured Bible learning platform built with **Next.js 16 (App Router, TypeScript, Tailwind CSS)**, **Drizzle ORM + Neon Postgres**, **Better Auth**, and the complete **66-book public-domain Berean Standard Bible (BSB)** with clickable **Hebrew, Aramaic, and Greek Strong's interlinear data**.
+A portable, self-contained Bible learning platform built with **Next.js 16 (App Router, TypeScript, Tailwind CSS)**, **Drizzle ORM + Standard PostgreSQL (`pg`)**, **Better Auth (Email/Password + Google OAuth)**, and the complete **66-book public-domain Berean Standard Bible (BSB)** with clickable **Hebrew, Aramaic, and Greek Strong's interlinear data**.
 
-## Features
+Works seamlessly on **Vercel** AND moves cleanly to **any custom domain or self-hosted server** (Docker, VPS, Coolify, Railway, Render, DigitalOcean) with zero vendor lock-in!
 
-- **4 Difficulty Study Tracks (22 Guided Lessons)**
-  - **Beginner**: Curated landmark chapters (*Creation*, *Abraham*, *Saul & David in 1 Samuel 16–17*, *Psalm 23*, *John 3*, *Romans 8*)
-  - **Intermediate**: Covenant, Law & context (*Passover*, *Major Laws of Leviticus 16 & 19*, *Deborah*, *Elijah on Carmel*, *Sermon on the Mount*, *Ephesians 2*)
-  - **Advanced**: Prophecy & cross-testament links (*Isaiah 53*, *Daniel 7*, *Jonah*, *Hebrews 9*, *Romans 3*)
-  - **Scholar**: Original-language exegesis (*Bārāʾ & Tōhū wā-Bōhū*, *Ḥesed & ʾĕmeṯ*, *Logos Prologue*, *Hilastērion & Dikaiosynē*, *New Creation Temple-City*)
+## Highlights
+
+- **107 Live Guided Lessons** (modular architecture ready to grow to 1,025+)
+  - **Beginner (`75 / 75` Live!)**: 10 Story Units walking from Genesis 1 through Revelation 21 in bite-sized (~10–20 verse) lessons with multi-part arcs (*7 Days of Creation*, *Fall*, *Noah*, *Joseph*, *Moses & Exodus*, *Samson*, *Samuel*, *3-part David & Goliath*, *Job*, *Esther*, *Psalms*, *Proverbs*, *Daniel & Lions' Den*, *Jonah*, *Gospels*, *Acts*, *Romans*, *Paul's Letters*, *John's Letters*, *Revelation*). Every lesson ends with a **"What We Learned About God's Character"** faith-foundation recap!
+  - **Intermediate (`12 / 150` Target)**: Passover, Leviticus holiness laws, Shema, Deborah, Ruth & Boaz, Elijah, Hezekiah's Tunnel, Nehemiah, Sermon on the Mount, Good Samaritan, Ephesians 2.
+  - **Advanced (`10 / 300` Target)**: Isaiah 53, Jeremiah 31, Ezekiel 37, Daniel 7, Jonah, Habakkuk, John 10, Hebrews 9, Romans 3, Colossians 1.
+  - **Scholar (`10 / 500` Target)**: Hebrew & Greek exegesis (*Bārāʾ*, *Ḥesed*, Ketef Hinnom Aaronic Blessing, Isaiah 6 *Qādōš*, *Logos*, *Hilastērion*, *Kenosis*, *Katallagē*, *Charaktēr*, New Creation Temple-City).
+- **100 Progressive Levels & 22 Achievement Badges**
+  - Level XP increases progressively from Level 1 (`Seeker I`) all the way to **Level 100 (`Grand Berean Scholar`)**.
+  - Auto-awarded badges with bonus XP for streaks (`3–100 days`), daily study bursts (`2/5/10 lessons in one day`), lesson milestones, perfect quizzes, Topical Studies, Categorical Studies, Chronological Eras, and Journal Notes!
 - **Full 66-Book BSB Reader & Search** (`31,102` verses, `13,876` Strong's Hebrew/Aramaic/Greek entries)
-  - Instant offline-ready full-text search & Strong's lexicon lookup
-  - Clickable word-by-word interlinear inspector drawer showing original script, transliteration, gloss, morphology, occurrence count, and sample verses
-  - Verse bookmarking and inline study note capture
-- **Chronological Timeline**: 12 eras in historical sequence showing overlapping prophets, kings, empires, and harmonized readings
-- **Topical Studies**: Deep threads tracing *Righteousness*, *The Blood & Atonement*, *The Cross*, *Faith*, *Covenant & Chesed*, and *The Kingdom of God*
-- **Categorical Studies**: 10 biblical divisions with genre guides, hermeneutic tips, and direct book links
-- **Reference Lab & Field Guide**:
-  - Interactive Biblical Weights, Measures, Currency & Time converter (cubits, spans, stadia, shekels, talents, denarii, Jewish hours, Roman night watches)
-  - Archaeology & Geography cards with unlock tracking
-  - Hebrew & Greek Word Vault
-- **Gamification & Persistence**
-  - 10 Scholarly Levels (`Seeker` → `Master Scholar`), 8-Pillar Mastery breakdown, Grace-Friendly Streaks, and 6 Goal Paths with bonus XP & badges
-  - Seamless **dual persistence**: cloud sync via Neon Postgres + Better Auth when configured, and instant local-storage guest preview out of the box
+- **Chronological Timeline (12 Eras)**, **Topical Studies (6)**, **Categorical Studies (10, XP-enabled)**, **Reference Lab** (cubits/denarii/watches converter, archaeology & geography atlas, Strong's vault), and **Study Journal & Bookmarks**.
 
 ## Local Setup
 
@@ -31,26 +24,32 @@ npm install
 npm run dev
 ```
 
-Visit `http://localhost:3000` — all 66 books, interlinear tools, lessons, quizzes, goals, and journal work immediately in local guest mode even before connecting Postgres!
+Visit `http://localhost:3000` — works immediately in local guest mode even without a database!
 
-### Connecting Neon Postgres & Better Auth (Cloud Accounts)
+## Portable PostgreSQL + Google Sign-In (Any Host or Custom Domain)
 
-1. Deploy this repository to **Vercel**.
-2. In your Vercel project, go to **Storage / Marketplace → Neon** and attach a Postgres database (auto-provisions `DATABASE_URL`).
-3. Add `BETTER_AUTH_SECRET` in Vercel Environment Variables:
-   ```bash
-   node -e "console.log(require('crypto').randomBytes(32).toString('base64url'))"
+Because BereanQuest uses **standard `pg` + Drizzle ORM + Better Auth** (not tied to Neon), you can host it anywhere:
+
+1. Provision **any** PostgreSQL database (self-hosted Postgres, Docker, Railway, Render, DigitalOcean, Supabase, or Neon).
+2. Set environment variables (see `.env.example`):
+   ```env
+   DATABASE_URL=postgres://user:pass@host:5432/bereanquest
+   BETTER_AUTH_SECRET=<random-32-byte-base64url>
+   BETTER_AUTH_URL=https://your-custom-domain.com
+   NEXT_PUBLIC_APP_URL=https://your-custom-domain.com
+   # Optional Google Sign-In:
+   GOOGLE_CLIENT_ID=<from-google-cloud-console>
+   GOOGLE_CLIENT_SECRET=<from-google-cloud-console>
    ```
-4. Set `BETTER_AUTH_URL` to your production domain (leave unset on Preview deployments so Better Auth infers the preview host).
-5. Pull env vars locally and push the Drizzle schema:
+3. In Google Cloud Console → *OAuth 2.0 Credentials*, add the authorized redirect URI:
+   `https://your-custom-domain.com/api/auth/callback/google`
+4. Push the database schema:
    ```bash
-   vercel env pull .env.local
    npm run db:push
    ```
+5. Start the server anywhere: `npm run build && npm run start`.
 
-### Rebuilding the BSB Dataset
-
-The compiled JSON dataset lives in `data/bsb/` (~15 MB total, git-committed for zero-latency Vercel builds). To regenerate it from the official Berean Bible TSV table:
+## Rebuilding the BSB Dataset
 
 ```bash
 # Place bsb_tables.tsv in data/raw/bsb_tables.tsv, then:
@@ -59,13 +58,4 @@ npm run data:bsb
 
 ## Scripture Attribution
 
-Scripture text and Hebrew/Aramaic/Greek interlinear alignments are sourced from the **Berean Standard Bible (BSB)** (`https://bereanbible.com/bsb_tables.tsv`), dedicated to the **Public Domain** (CC0 equivalent) for unlimited free use and distribution.
-
-## Custom Observability Metrics
-
-Server API routes emit low-cardinality Vercel Custom Metrics via `@vercel/functions`:
-- `bereanquest.bible.chapter_ms` (`outcome`, `mode`)
-- `bereanquest.bible.search_ms` (`outcome`, `mode`)
-- `bereanquest.lesson.completed` (`outcome`, `track`)
-- `bereanquest.progress.sync` (`outcome`, `mode`)
-- `bereanquest.journal.saved` (`outcome`)
+Scripture text and Hebrew/Aramaic/Greek interlinear alignments come from the **Berean Standard Bible (BSB)** (`https://bereanbible.com/bsb_tables.tsv`), dedicated to the **Public Domain** (CC0 equivalent) for unlimited free use and distribution.

@@ -1,10 +1,18 @@
 "use client";
 
-import React from "react";
+import React, { useMemo, useState } from "react";
 import Link from "next/link";
 import { useParams } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle2, Clock, Languages, MapPin, Sparkles } from "lucide-react";
-import { getLessonsByTrack, getTrackMeta } from "@/data/tracks";
+import {
+  ArrowLeft,
+  ArrowRight,
+  CheckCircle2,
+  Clock,
+  Heart,
+  Languages,
+  Sparkles,
+} from "lucide-react";
+import { getLessonsByTrack, getTrackMeta, type Lesson } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
 import type { TrackId } from "@/lib/gamification";
 
@@ -12,6 +20,25 @@ export default function TrackDetailPage() {
   const params = useParams<{ track: string }>();
   const track = getTrackMeta(params.track);
   const { state, setActiveTrack } = useProgress();
+  const [filter, setFilter] = useState<"all" | "remaining" | "done">("all");
+
+  const lessons = useMemo(
+    () => (track ? getLessonsByTrack(track.id as TrackId) : []),
+    [track]
+  );
+
+  const groupedUnits = useMemo(() => {
+    const map = new Map<string, Lesson[]>();
+    for (const l of lessons) {
+      const done = Boolean(state.completedLessons[l.id]);
+      if (filter === "remaining" && done) continue;
+      if (filter === "done" && !done) continue;
+      const list = map.get(l.unit) ?? [];
+      list.push(l);
+      map.set(l.unit, list);
+    }
+    return Array.from(map.entries());
+  }, [lessons, filter, state.completedLessons]);
 
   if (!track) {
     return (
@@ -24,9 +51,8 @@ export default function TrackDetailPage() {
     );
   }
 
-  const lessons = getLessonsByTrack(track.id as TrackId);
   const doneCount = lessons.filter((l) => Boolean(state.completedLessons[l.id])).length;
-  const pct = Math.round((doneCount / lessons.length) * 100);
+  const pct = lessons.length > 0 ? Math.round((doneCount / lessons.length) * 100) : 0;
   const isActive = state.activeTrack === track.id;
 
   return (
@@ -40,14 +66,16 @@ export default function TrackDetailPage() {
 
       <div className="scholar-card p-6 sm:p-8 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <span
               className="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full text-white"
               style={{ backgroundColor: track.color }}
             >
               {track.name} Track
             </span>
-            <span className="text-xs text-[var(--ink-muted)]">{track.pacing}</span>
+            <span className="text-xs text-[var(--ink-muted)]">
+              {track.pacing} · {lessons.length}/{track.targetLessonCount} roadmap target
+            </span>
           </div>
           {!isActive ? (
             <button
@@ -78,57 +106,118 @@ export default function TrackDetailPage() {
         </div>
       </div>
 
-      {/* Lesson Roadmap */}
-      <div className="space-y-4">
-        {lessons.map((lesson) => {
-          const completed = state.completedLessons[lesson.id];
-          return (
-            <Link
-              key={lesson.id}
-              href={`/lessons/${lesson.slug}`}
-              className="scholar-card p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-[var(--gold)] transition group"
+      {/* Filters */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex gap-1.5">
+          {(
+            [
+              ["all", `All (${lessons.length})`],
+              ["remaining", `Remaining (${lessons.length - doneCount})`],
+              ["done", `Completed (${doneCount})`],
+            ] as const
+          ).map(([id, label]) => (
+            <button
+              key={id}
+              onClick={() => setFilter(id)}
+              className="px-3.5 py-1.5 rounded-full text-xs font-semibold border transition"
+              style={
+                filter === id
+                  ? { backgroundColor: "var(--gold-soft)", borderColor: "var(--gold)" }
+                  : { backgroundColor: "var(--card)", borderColor: "var(--border)" }
+              }
             >
-              <div className="flex items-start gap-4">
-                <div
-                  className="h-10 w-10 rounded-xl flex items-center justify-center font-bold text-sm shrink-0"
-                  style={
-                    completed
-                      ? { backgroundColor: "var(--emerald-soft)", color: "var(--emerald)" }
-                      : { backgroundColor: "var(--surface)", color: "var(--ink)" }
-                  }
-                >
-                  {completed ? <CheckCircle2 className="h-5 w-5" /> : lesson.order}
-                </div>
-                <div className="space-y-1">
-                  <h2 className="font-serif-scripture text-xl font-semibold group-hover:text-[var(--gold)] transition">
-                    {lesson.title}
-                  </h2>
-                  <p className="text-sm text-[var(--ink-muted)]">{lesson.subtitle}</p>
-                  <div className="flex flex-wrap items-center gap-3 text-xs text-[var(--ink-muted)] pt-1">
-                    <span className="inline-flex items-center gap-1">
-                      <Clock className="h-3.5 w-3.5" /> {lesson.estimatedMinutes} min
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <MapPin className="h-3.5 w-3.5" /> {lesson.historicalContext.region}
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <Languages className="h-3.5 w-3.5" /> {lesson.featuredStrongs.length} word roots
-                    </span>
-                  </div>
-                </div>
-              </div>
+              {label}
+            </button>
+          ))}
+        </div>
+      </div>
 
-              <div className="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0 pl-14 sm:pl-0">
-                <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
-                  {completed ? `✓ ${completed.quizScore}/${completed.quizTotal}` : `+${lesson.xpReward} XP`}
-                </span>
-                <span className="text-xs font-semibold text-[var(--primary)] dark:text-[var(--gold)] inline-flex items-center gap-1">
-                  {completed ? "Review" : "Begin Lesson"} <ArrowRight className="h-3.5 w-3.5" />
-                </span>
-              </div>
-            </Link>
-          );
-        })}
+      {/* Grouped Story Units */}
+      <div className="space-y-8">
+        {groupedUnits.length === 0 ? (
+          <div className="scholar-surface p-8 text-center text-sm text-[var(--ink-muted)]">
+            No lessons match this filter yet!
+          </div>
+        ) : (
+          groupedUnits.map(([unitTitle, unitLessons]) => {
+            const fullUnitLessons = lessons.filter((l) => l.unit === unitTitle);
+            const fullUnitDone = fullUnitLessons.filter((l) =>
+              Boolean(state.completedLessons[l.id])
+            ).length;
+            return (
+              <section key={unitTitle} className="space-y-3">
+                <div className="flex items-center justify-between border-b border-[var(--border)] pb-2">
+                  <h2 className="font-serif-scripture text-2xl font-semibold">{unitTitle}</h2>
+                  <span className="text-xs font-semibold text-[var(--ink-muted)]">
+                    {fullUnitDone}/{fullUnitLessons.length} done
+                  </span>
+                </div>
+                <div className="space-y-3">
+                  {unitLessons.map((lesson) => {
+                    const completed = state.completedLessons[lesson.id];
+                    return (
+                      <Link
+                        key={lesson.id}
+                        href={`/lessons/${lesson.slug}`}
+                        className="scholar-card p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-[var(--gold)] transition group"
+                      >
+                        <div className="flex items-start gap-3.5 min-w-0">
+                          <div
+                            className="h-9 w-9 rounded-xl flex items-center justify-center font-bold text-xs shrink-0 mt-0.5"
+                            style={
+                              completed
+                                ? { backgroundColor: "var(--emerald-soft)", color: "var(--emerald)" }
+                                : { backgroundColor: "var(--surface)", color: "var(--ink)" }
+                            }
+                          >
+                            {completed ? <CheckCircle2 className="h-4 w-4" /> : lesson.order}
+                          </div>
+                          <div className="space-y-1 min-w-0">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <h3 className="font-serif-scripture text-lg sm:text-xl font-semibold group-hover:text-[var(--gold)] transition">
+                                {lesson.title}
+                              </h3>
+                              {lesson.arcPart && (
+                                <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
+                                  {lesson.arcPart}
+                                </span>
+                              )}
+                            </div>
+                            <p className="text-xs sm:text-sm text-[var(--ink-muted)]">
+                              {lesson.subtitle}
+                            </p>
+                            <div className="flex flex-wrap items-center gap-3 text-[11px] text-[var(--ink-muted)] pt-0.5">
+                              <span className="inline-flex items-center gap-1">
+                                <Clock className="h-3 w-3" /> {lesson.estimatedMinutes} min
+                              </span>
+                              <span className="inline-flex items-center gap-1">
+                                <Languages className="h-3 w-3" /> {lesson.featuredStrongs.length} roots
+                              </span>
+                              <span className="inline-flex items-center gap-1 text-[var(--gold)]">
+                                <Heart className="h-3 w-3" /> {lesson.godCharacterRecap.attributes[0]}
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="flex sm:flex-col items-center sm:items-end justify-between gap-1.5 shrink-0 pl-12 sm:pl-0">
+                          <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
+                            {completed
+                              ? `✓ ${completed.quizScore}/${completed.quizTotal}`
+                              : `+${lesson.xpReward} XP`}
+                          </span>
+                          <span className="text-xs font-semibold text-[var(--primary)] dark:text-[var(--gold)] inline-flex items-center gap-1">
+                            {completed ? "Review" : "Begin"} <ArrowRight className="h-3.5 w-3.5" />
+                          </span>
+                        </div>
+                      </Link>
+                    );
+                  })}
+                </div>
+              </section>
+            );
+          })
+        )}
       </div>
     </div>
   );

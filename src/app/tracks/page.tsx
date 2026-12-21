@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Clock, Sparkles } from "lucide-react";
+import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 import { getLessonsByTrack, TRACKS } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
 
@@ -13,13 +13,14 @@ export default function TracksPage() {
     <div className="mx-auto max-w-7xl px-4 sm:px-6 py-10 space-y-10">
       <div className="max-w-3xl space-y-2">
         <p className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">
-          Structured Curriculum
+          Structured Curriculum · 107 Live Lessons &amp; Growing
         </p>
         <h1 className="font-serif-scripture text-4xl font-semibold">Difficulty Study Tracks</h1>
         <p className="text-[var(--ink-muted)] leading-relaxed">
-          Every student starts in a different place. Choose a track matched to your pacing—whether
-          you want the landmark chapters of the Bible clearly laid out, or deep Hebrew & Greek
-          word-by-word exegesis. Switch tracks anytime without losing XP.
+          Start with the complete <strong>75-lesson Beginner Track</strong> (Genesis 1 through
+          Revelation 21 in bite-sized stories with God&apos;s Character recaps), or dive deeper
+          into Intermediate, Advanced, and Scholar Hebrew/Greek exegesis—all feeding into 100
+          progressive levels!
         </p>
       </div>
 
@@ -27,8 +28,9 @@ export default function TracksPage() {
         {TRACKS.map((track) => {
           const lessons = getLessonsByTrack(track.id);
           const doneCount = lessons.filter((l) => Boolean(state.completedLessons[l.id])).length;
-          const pct = Math.round((doneCount / lessons.length) * 100);
+          const pct = lessons.length > 0 ? Math.round((doneCount / lessons.length) * 100) : 0;
           const isActive = state.activeTrack === track.id;
+          const uniqueUnits = Array.from(new Set(lessons.map((l) => l.unit)));
 
           return (
             <div
@@ -39,12 +41,15 @@ export default function TracksPage() {
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <div className="flex items-center gap-2">
+                    <div className="flex flex-wrap items-center gap-2">
                       <span
                         className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full text-white"
                         style={{ backgroundColor: track.color }}
                       >
                         {track.badge}
+                      </span>
+                      <span className="text-[11px] font-medium text-[var(--ink-muted)]">
+                        {lessons.length} live / {track.targetLessonCount} roadmap target
                       </span>
                       {isActive && (
                         <span className="text-[11px] font-semibold text-[var(--gold)]">
@@ -70,35 +75,35 @@ export default function TracksPage() {
                   <strong className="text-[var(--ink)]">Best for:</strong> {track.idealFor}
                 </div>
 
-                {/* Mini Lesson Preview */}
+                {/* Story Unit Preview */}
                 <div className="space-y-1.5">
-                  {lessons.map((l) => {
-                    const done = Boolean(state.completedLessons[l.id]);
-                    return (
-                      <Link
-                        key={l.id}
-                        href={`/lessons/${l.slug}`}
-                        className="flex items-center justify-between gap-2 px-3 py-2 rounded-lg hover:bg-[var(--surface)] transition text-sm"
-                      >
-                        <span className="flex items-center gap-2 min-w-0">
-                          {done ? (
-                            <CheckCircle2 className="h-4 w-4 text-[var(--emerald)] shrink-0" />
-                          ) : (
-                            <span className="h-4 w-4 rounded-full border border-[var(--border)] shrink-0 text-[10px] flex items-center justify-center text-[var(--ink-muted)]">
-                              {l.order}
-                            </span>
-                          )}
-                          <span className="truncate font-medium">{l.title}</span>
-                        </span>
-                        <span className="shrink-0 text-[11px] text-[var(--ink-muted)] inline-flex items-center gap-2">
-                          <span className="hidden sm:inline-flex items-center gap-0.5">
-                            <Clock className="h-3 w-3" /> {l.estimatedMinutes}m
+                  <div className="text-[11px] uppercase tracking-wider font-semibold text-[var(--ink-muted)]">
+                    Story Units ({uniqueUnits.length})
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                    {uniqueUnits.map((unitName) => {
+                      const unitLessons = lessons.filter((l) => l.unit === unitName);
+                      const unitDone = unitLessons.filter((l) =>
+                        Boolean(state.completedLessons[l.id])
+                      ).length;
+                      return (
+                        <div
+                          key={unitName}
+                          className="flex items-center justify-between gap-2 px-3 py-1.5 rounded-lg bg-[var(--surface)]/70 text-xs"
+                        >
+                          <span className="truncate font-medium">
+                            {unitName.replace(/^Unit \d+:\s*/, "")}
                           </span>
-                          <span className="font-semibold text-[var(--gold)]">+{l.xpReward}</span>
-                        </span>
-                      </Link>
-                    );
-                  })}
+                          <span className="shrink-0 text-[11px] font-semibold inline-flex items-center gap-1 text-[var(--ink-muted)]">
+                            {unitDone === unitLessons.length && unitDone > 0 && (
+                              <CheckCircle2 className="h-3.5 w-3.5 text-[var(--emerald)]" />
+                            )}
+                            {unitDone}/{unitLessons.length}
+                          </span>
+                        </div>
+                      );
+                    })}
+                  </div>
                 </div>
               </div>
 
@@ -106,7 +111,7 @@ export default function TracksPage() {
                 <div>
                   <div className="flex justify-between text-xs mb-1">
                     <span className="font-medium">
-                      Progress: {doneCount}/{lessons.length} lessons
+                      Your Progress: {doneCount}/{lessons.length} live lessons
                     </span>
                     <span className="font-semibold">{pct}%</span>
                   </div>

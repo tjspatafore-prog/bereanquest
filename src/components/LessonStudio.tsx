@@ -9,6 +9,7 @@ import {
   CheckCircle2,
   Clock,
   Compass,
+  Heart,
   Landmark,
   Languages,
   MapPin,
@@ -113,12 +114,20 @@ export function LessonStudio({
           >
             {trackName} · Lesson {lesson.order}
           </span>
+          {lesson.arcName && (
+            <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
+              {lesson.arcName} {lesson.arcPart ? `· ${lesson.arcPart}` : ""}
+            </span>
+          )}
           <span className="inline-flex items-center gap-1 text-[var(--ink-muted)]">
             <Clock className="h-3.5 w-3.5" /> {lesson.estimatedMinutes} min
           </span>
           <span className="inline-flex items-center gap-1 font-bold text-[var(--gold)]">
             <Sparkles className="h-3.5 w-3.5" /> +{lesson.xpReward} XP (+25 perfect quiz)
           </span>
+        </div>
+        <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+          {lesson.unit}
         </div>
         <h1 className="font-serif-scripture text-3xl sm:text-4xl font-semibold leading-tight">
           {lesson.title}
@@ -386,6 +395,29 @@ export function LessonStudio({
           </div>
         </aside>
       </div>
+
+      {/* What We Learned About God's Character Recap */}
+      <section className="rounded-2xl border-2 border-[var(--gold)]/50 bg-[var(--gold-soft)]/55 p-6 sm:p-8 space-y-4">
+        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--gold)]">
+          <Heart className="h-4 w-4 fill-current" /> What We Learned About God&apos;s Character
+        </div>
+        <h2 className="font-serif-scripture text-2xl sm:text-3xl font-semibold">
+          {lesson.godCharacterRecap.headline}
+        </h2>
+        <div className="flex flex-wrap gap-2">
+          {lesson.godCharacterRecap.attributes.map((attr) => (
+            <span
+              key={attr}
+              className="text-xs font-semibold px-3 py-1 rounded-full bg-[var(--card)] border border-[var(--gold)]/40 text-[var(--ink)]"
+            >
+              {attr}
+            </span>
+          ))}
+        </div>
+        <p className="text-sm sm:text-base leading-relaxed text-[var(--ink)]/90">
+          {lesson.godCharacterRecap.summary}
+        </p>
+      </section>
 
       {/* Knowledge Check Quiz */}
       <section className="scholar-card p-6 sm:p-8 space-y-6">

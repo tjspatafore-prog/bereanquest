@@ -5,7 +5,25 @@ import { headers } from "next/headers";
 import { getDb, isDatabaseConfigured } from "@/db";
 import * as schema from "@/db/schema";
 
+export function isGoogleAuthConfigured(): boolean {
+  return Boolean(
+    process.env.GOOGLE_CLIENT_ID &&
+      process.env.GOOGLE_CLIENT_ID.trim().length > 0 &&
+      process.env.GOOGLE_CLIENT_SECRET &&
+      process.env.GOOGLE_CLIENT_SECRET.trim().length > 0
+  );
+}
+
 function createAuth() {
+  const socialProviders = isGoogleAuthConfigured()
+    ? {
+        google: {
+          clientId: process.env.GOOGLE_CLIENT_ID!,
+          clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
+        },
+      }
+    : undefined;
+
   return betterAuth({
     database: drizzleAdapter(getDb(), {
       provider: "pg",
@@ -20,6 +38,7 @@ function createAuth() {
     emailAndPassword: {
       enabled: true,
     },
+    ...(socialProviders ? { socialProviders } : {}),
     session: {
       cookieCache: {
         enabled: true,
@@ -34,6 +53,7 @@ let _auth: ReturnType<typeof createAuth> | null = null;
 
 /**
  * Lazily creates the Better Auth instance so Next.js builds succeed without DATABASE_URL.
+ * Runs fully self-contained inside your app on any hosting provider or custom domain.
  */
 export function getAuth() {
   if (!isDatabaseConfigured()) {

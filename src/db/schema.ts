@@ -78,6 +78,10 @@ export const userProfiles = pgTable("user_profiles", {
   lastStudyDate: text("last_study_date"),
   completedErasJson: jsonb("completed_eras_json").$type<string[]>().notNull().default([]),
   completedTopicsJson: jsonb("completed_topics_json").$type<string[]>().notNull().default([]),
+  completedCategoriesJson: jsonb("completed_categories_json").$type<string[]>().notNull().default([]),
+  earnedBadgesJson: jsonb("earned_badges_json").$type<string[]>().notNull().default([]),
+  dailyLessonCountsJson: jsonb("daily_lesson_counts_json").$type<Record<string, number>>().notNull().default({}),
+  perfectQuizzesCount: integer("perfect_quizzes_count").notNull().default(0),
   pillarXpJson: jsonb("pillar_xp_json")
     .$type<Record<string, number>>()
     .notNull()

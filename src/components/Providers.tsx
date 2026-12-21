@@ -3,6 +3,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from "react";
 import {
   computeStreakUpdate,
+  evaluateNewBadges,
   getLevelInfo,
   INITIAL_PROGRESS_STATE,
   type BereanProgressState,
@@ -11,7 +12,7 @@ import {
 import { getLessonById } from "@/data/tracks";
 import { GOAL_PATHS } from "@/data/goals";
 import { getTodayIso } from "@/lib/utils";
-import { Award, CheckCircle2, Sparkles, X } from "lucide-react";
+import { Award, CheckCircle2, Sparkles, Trophy, X } from "lucide-react";
 
 const STORAGE_KEY = "bereanquest_progress_v1";
 const THEME_KEY = "bereanquest_theme";
@@ -32,7 +33,7 @@ interface ToastMessage {
   id: number;
   title: string;
   subtitle?: string;
-  kind: "xp" | "level" | "goal" | "info";
+  kind: "xp" | "level" | "goal" | "badge" | "info";
 }
 
 // ===================== PROGRESS =====================
@@ -46,12 +47,14 @@ interface ProgressCtx {
   state: BereanProgressState;
   loaded: boolean;
   databaseConfigured: boolean;
+  googleAuthEnabled: boolean;
   user: AuthUserInfo | null;
   refreshFromServer: () => Promise<void>;
   setActiveTrack: (trackId: TrackId) => Promise<void>;
   completeLesson: (lessonId: string, quizScore: number, quizTotal: number) => Promise<void>;
   claimGoal: (goalId: string) => Promise<void>;
   toggleTopicComplete: (topicId: string, xpReward: number, pillar: string) => Promise<void>;
+  toggleCategoryComplete: (categoryId: string, xpReward: number, pillar: string) => Promise<void>;
   toggleEraComplete: (eraId: string, xpReward: number) => Promise<void>;
   unlockFieldGuideEntry: (entryId: string) => Promise<void>;
   setWeeklyGoalDays: (days: number) => Promise<void>;
@@ -79,6 +82,10 @@ function loadGuestState(): BereanProgressState {
       ...INITIAL_PROGRESS_STATE,
       ...parsed,
       mode: "guest",
+      completedCategories: parsed.completedCategories ?? [],
+      earnedBadges: parsed.earnedBadges ?? [],
+      dailyLessonCounts: parsed.dailyLessonCounts ?? {},
+      perfectQuizzesCount: parsed.perfectQuizzesCount ?? 0,
       unlockedFieldGuide: Array.from(
         new Set([...INITIAL_PROGRESS_STATE.unlockedFieldGuide, ...(parsed.unlockedFieldGuide ?? [])])
       ),
@@ -102,16 +109,31 @@ export function Providers({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<BereanProgressState>(INITIAL_PROGRESS_STATE);
   const [loaded, setLoaded] = useState(false);
   const [databaseConfigured, setDatabaseConfigured] = useState(false);
+  const [googleAuthEnabled, setGoogleAuthEnabled] = useState(false);
   const [user, setUser] = useState<AuthUserInfo | null>(null);
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
 
   const pushToast = useCallback((toast: Omit<ToastMessage, "id">) => {
     const id = Date.now() + Math.random();
-    setToasts((prev) => [...prev.slice(-2), { ...toast, id }]);
+    setToasts((prev) => [...prev.slice(-3), { ...toast, id }]);
     window.setTimeout(() => {
       setToasts((prev) => prev.filter((t) => t.id !== id));
-    }, 4200);
+    }, 4800);
   }, []);
+
+  const announceNewBadges = useCallback(
+    (newBadges?: { id: string; name: string; bonusXp: number }[]) => {
+      if (!newBadges || newBadges.length === 0) return;
+      for (const b of newBadges.slice(0, 2)) {
+        pushToast({
+          kind: "badge",
+          title: `Badge Unlocked: ${b.name}!`,
+          subtitle: `Bonus +${b.bonusXp} XP awarded toward your level.`,
+        });
+      }
+    },
+    [pushToast]
+  );
 
   // Init theme
   useEffect(() => {
@@ -139,6 +161,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
       if (!res.ok) throw new Error("progress fetch failed");
       const data = await res.json();
       setDatabaseConfigured(Boolean(data.databaseConfigured));
+      setGoogleAuthEnabled(Boolean(data.googleAuthEnabled));
       if (data.mode === "cloud" && data.user && data.state) {
         setUser(data.user);
         setState(data.state);
@@ -161,6 +184,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
       .then((data) => {
         if (!active) return;
         setDatabaseConfigured(Boolean(data.databaseConfigured));
+        setGoogleAuthEnabled(Boolean(data.googleAuthEnabled));
         if (data.mode === "cloud" && data.user && data.state) {
           setUser(data.user);
           setState(data.state);
@@ -182,13 +206,27 @@ export function Providers({ children }: { children: React.ReactNode }) {
     };
   }, []);
 
-  const applyGuestUpdate = useCallback((updater: (prev: BereanProgressState) => BereanProgressState) => {
-    setState((prev) => {
-      const next = updater(prev);
-      persistGuestState(next);
-      return next;
-    });
-  }, []);
+  const applyGuestUpdate = useCallback(
+    (updater: (prev: BereanProgressState) => BereanProgressState, checkBadges = true) => {
+      setState((prev) => {
+        let next = updater(prev);
+        if (checkBadges) {
+          const { newBadges, totalBonusXp } = evaluateNewBadges(next);
+          if (newBadges.length > 0) {
+            next = {
+              ...next,
+              xp: next.xp + totalBonusXp,
+              earnedBadges: Array.from(new Set([...next.earnedBadges, ...newBadges.map((b) => b.id)])),
+            };
+            window.setTimeout(() => announceNewBadges(newBadges), 50);
+          }
+        }
+        persistGuestState(next);
+        return next;
+      });
+    },
+    [announceNewBadges]
+  );
 
   const setActiveTrack = useCallback(
     async (trackId: TrackId) => {
@@ -204,7 +242,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
           return;
         }
       }
-      applyGuestUpdate((prev) => ({ ...prev, activeTrack: trackId }));
+      applyGuestUpdate((prev) => ({ ...prev, activeTrack: trackId }), false);
     },
     [user, applyGuestUpdate]
   );
@@ -223,7 +261,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
           return;
         }
       }
-      applyGuestUpdate((prev) => ({ ...prev, weeklyGoalDays: days }));
+      applyGuestUpdate((prev) => ({ ...prev, weeklyGoalDays: days }), false);
     },
     [user, applyGuestUpdate]
   );
@@ -235,7 +273,8 @@ export function Providers({ children }: { children: React.ReactNode }) {
 
       const prevLevel = getLevelInfo(state.xp).level;
       const alreadyDone = Boolean(state.completedLessons[lessonId]);
-      const quizBonus = quizTotal > 0 && quizScore === quizTotal ? 25 : quizScore * 5;
+      const isPerfect = quizTotal > 0 && quizScore === quizTotal;
+      const quizBonus = isPerfect ? 25 : quizScore * 5;
       const earned = alreadyDone ? 0 : lesson.xpReward + quizBonus;
 
       if (user) {
@@ -264,6 +303,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
                   : `${lesson.title} completed (${quizScore}/${quizTotal} quiz).`,
               });
             }
+            announceNewBadges(d.newBadges);
           }
           return;
         }
@@ -278,28 +318,37 @@ export function Providers({ children }: { children: React.ReactNode }) {
           if (lesson.featuredStrongs.length > 0) pillarXp.languages = (pillarXp.languages ?? 0) + 20;
           if (lesson.contextChips.length > 0) pillarXp.context = (pillarXp.context ?? 0) + 15;
         }
+        const dailyLessonCounts = { ...prev.dailyLessonCounts };
+        if (!alreadyDone) {
+          dailyLessonCounts[today] = (dailyLessonCounts[today] ?? 0) + 1;
+        }
         const newXp = prev.xp + earned;
         const nextLevel = getLevelInfo(newXp).level;
-        if (nextLevel > getLevelInfo(prev.xp).level) {
-          pushToast({
-            kind: "level",
-            title: `Level Up! Level ${nextLevel} — ${getLevelInfo(newXp).title}`,
-            subtitle: `+${earned} XP from ${lesson.title}`,
-          });
-        } else {
-          pushToast({
-            kind: "xp",
-            title: alreadyDone ? "Lesson reviewed!" : `+${earned} XP earned!`,
-            subtitle: alreadyDone
-              ? `Quiz score: ${quizScore}/${quizTotal}`
-              : `${lesson.title} complete!`,
-          });
-        }
+        window.setTimeout(() => {
+          if (nextLevel > getLevelInfo(prev.xp).level) {
+            pushToast({
+              kind: "level",
+              title: `Level Up! Level ${nextLevel} — ${getLevelInfo(newXp).title}`,
+              subtitle: `+${earned} XP from ${lesson.title}`,
+            });
+          } else {
+            pushToast({
+              kind: "xp",
+              title: alreadyDone ? "Lesson reviewed!" : `+${earned} XP earned!`,
+              subtitle: alreadyDone
+                ? `Quiz score: ${quizScore}/${quizTotal}`
+                : `${lesson.title} complete!`,
+            });
+          }
+        }, 0);
         return {
           ...prev,
           ...streak,
           xp: newXp,
           pillarXp,
+          dailyLessonCounts,
+          perfectQuizzesCount:
+            prev.perfectQuizzesCount + (!alreadyDone && isPerfect ? 1 : 0),
           completedLessons: {
             ...prev.completedLessons,
             [lesson.id]: {
@@ -317,7 +366,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
         };
       });
     },
-    [state.xp, state.completedLessons, user, applyGuestUpdate, pushToast]
+    [state.xp, state.completedLessons, user, applyGuestUpdate, pushToast, announceNewBadges]
   );
 
   const claimGoal = useCallback(
@@ -339,6 +388,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
             title: `Goal Reward Claimed: +${goal.bonusXp} XP!`,
             subtitle: `Badge unlocked: ${goal.badgeName}`,
           });
+          announceNewBadges(d.newBadges);
           return;
         }
       }
@@ -354,7 +404,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
         subtitle: `Badge unlocked: ${goal.badgeName}`,
       });
     },
-    [state.claimedGoals, user, applyGuestUpdate, pushToast]
+    [state.claimedGoals, user, applyGuestUpdate, pushToast, announceNewBadges]
   );
 
   const toggleTopicComplete = useCallback(
@@ -370,6 +420,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
           const d = await res.json();
           if (d.state) setState(d.state);
           if (!already) pushToast({ kind: "xp", title: `+${xpReward} XP!`, subtitle: "Topical study completed." });
+          announceNewBadges(d.newBadges);
           return;
         }
       }
@@ -387,7 +438,41 @@ export function Providers({ children }: { children: React.ReactNode }) {
       });
       if (!already) pushToast({ kind: "xp", title: `+${xpReward} XP!`, subtitle: "Topical study completed." });
     },
-    [state.completedTopics, user, applyGuestUpdate, pushToast]
+    [state.completedTopics, user, applyGuestUpdate, pushToast, announceNewBadges]
+  );
+
+  const toggleCategoryComplete = useCallback(
+    async (categoryId: string, xpReward: number, pillar: string) => {
+      const already = state.completedCategories.includes(categoryId);
+      if (user) {
+        const res = await fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "toggle_category", categoryId, xpReward, pillar }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.state) setState(d.state);
+          if (!already) pushToast({ kind: "xp", title: `+${xpReward} XP!`, subtitle: "Category study completed." });
+          announceNewBadges(d.newBadges);
+          return;
+        }
+      }
+      const today = getTodayIso();
+      applyGuestUpdate((prev) => {
+        if (prev.completedCategories.includes(categoryId)) return prev;
+        const streak = computeStreakUpdate(prev, today);
+        return {
+          ...prev,
+          ...streak,
+          xp: prev.xp + xpReward,
+          pillarXp: { ...prev.pillarXp, [pillar]: (prev.pillarXp[pillar] ?? 0) + xpReward },
+          completedCategories: [...prev.completedCategories, categoryId],
+        };
+      });
+      if (!already) pushToast({ kind: "xp", title: `+${xpReward} XP!`, subtitle: "Category study completed." });
+    },
+    [state.completedCategories, user, applyGuestUpdate, pushToast, announceNewBadges]
   );
 
   const toggleEraComplete = useCallback(
@@ -403,6 +488,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
           const d = await res.json();
           if (d.state) setState(d.state);
           if (!already) pushToast({ kind: "xp", title: `+${xpReward} XP!`, subtitle: "Timeline era completed." });
+          announceNewBadges(d.newBadges);
           return;
         }
       }
@@ -424,7 +510,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
       });
       if (!already) pushToast({ kind: "xp", title: `+${xpReward} XP!`, subtitle: "Timeline era completed." });
     },
-    [state.completedEras, user, applyGuestUpdate, pushToast]
+    [state.completedEras, user, applyGuestUpdate, pushToast, announceNewBadges]
   );
 
   const unlockFieldGuideEntry = useCallback(
@@ -442,10 +528,13 @@ export function Providers({ children }: { children: React.ReactNode }) {
           return;
         }
       }
-      applyGuestUpdate((prev) => ({
-        ...prev,
-        unlockedFieldGuide: Array.from(new Set([...prev.unlockedFieldGuide, entryId])),
-      }));
+      applyGuestUpdate(
+        (prev) => ({
+          ...prev,
+          unlockedFieldGuide: Array.from(new Set([...prev.unlockedFieldGuide, entryId])),
+        }),
+        false
+      );
     },
     [state.unlockedFieldGuide, user, applyGuestUpdate]
   );
@@ -479,10 +568,10 @@ export function Providers({ children }: { children: React.ReactNode }) {
           (b) => b.bookCode === bookCode && b.chapter === chapter && b.verse === verse
         );
         if (exists) {
-          pushToast({ kind: "info", title: "Bookmark removed", subtitle: label });
+          window.setTimeout(() => pushToast({ kind: "info", title: "Bookmark removed", subtitle: label }), 0);
           return { ...prev, bookmarks: prev.bookmarks.filter((b) => b.id !== exists.id) };
         }
-        pushToast({ kind: "info", title: "Verse bookmarked", subtitle: label });
+        window.setTimeout(() => pushToast({ kind: "info", title: "Verse bookmarked", subtitle: label }), 0);
         return {
           ...prev,
           bookmarks: [
@@ -497,7 +586,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
             ...prev.bookmarks,
           ],
         };
-      });
+      }, false);
     },
     [user, applyGuestUpdate, pushToast]
   );
@@ -538,7 +627,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
         setState((prev) => ({ ...prev, notes: prev.notes.filter((n) => n.id !== id) }));
         return;
       }
-      applyGuestUpdate((prev) => ({ ...prev, notes: prev.notes.filter((n) => n.id !== id) }));
+      applyGuestUpdate((prev) => ({ ...prev, notes: prev.notes.filter((n) => n.id !== id) }), false);
     },
     [user, applyGuestUpdate]
   );
@@ -556,12 +645,14 @@ export function Providers({ children }: { children: React.ReactNode }) {
           state,
           loaded,
           databaseConfigured,
+          googleAuthEnabled,
           user,
           refreshFromServer,
           setActiveTrack,
           completeLesson,
           claimGoal,
           toggleTopicComplete,
+          toggleCategoryComplete,
           toggleEraComplete,
           unlockFieldGuideEntry,
           setWeeklyGoalDays,
@@ -581,12 +672,16 @@ export function Providers({ children }: { children: React.ReactNode }) {
               className="pointer-events-auto scholar-card shadow-lg p-3.5 flex items-start gap-3 border-l-4"
               style={{
                 borderLeftColor:
-                  t.kind === "level" || t.kind === "goal" ? "var(--gold)" : "var(--emerald)",
+                  t.kind === "level" || t.kind === "goal" || t.kind === "badge"
+                    ? "var(--gold)"
+                    : "var(--emerald)",
               }}
             >
               <div className="mt-0.5 shrink-0">
                 {t.kind === "level" ? (
                   <Sparkles className="h-5 w-5 text-[var(--gold)]" />
+                ) : t.kind === "badge" ? (
+                  <Trophy className="h-5 w-5 text-[var(--gold)]" />
                 ) : t.kind === "goal" ? (
                   <Award className="h-5 w-5 text-[var(--gold)]" />
                 ) : (

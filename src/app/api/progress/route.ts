@@ -11,9 +11,10 @@ import {
   userProfiles,
   verseBookmarks,
 } from "@/db/schema";
-import { getServerSession } from "@/lib/auth";
+import { getServerSession, isGoogleAuthConfigured } from "@/lib/auth";
 import {
   computeStreakUpdate,
+  evaluateNewBadges,
   INITIAL_PROGRESS_STATE,
   type BereanProgressState,
   type TrackId,
@@ -40,6 +41,12 @@ const ProgressActionSchema = z.discriminatedUnion("action", [
   z.object({
     action: z.literal("toggle_topic"),
     topicId: z.string().min(1).max(80),
+    xpReward: z.number().int().min(0).max(500).optional(),
+    pillar: z.string().max(40).optional(),
+  }),
+  z.object({
+    action: z.literal("toggle_category"),
+    categoryId: z.string().min(1).max(80),
     xpReward: z.number().int().min(0).max(500).optional(),
     pillar: z.string().max(40).optional(),
   }),
@@ -80,6 +87,10 @@ async function ensureProfile(userId: string) {
       weeklyGoalDays: 4,
       completedErasJson: [],
       completedTopicsJson: [],
+      completedCategoriesJson: [],
+      earnedBadgesJson: [],
+      dailyLessonCountsJson: {},
+      perfectQuizzesCount: 0,
       pillarXpJson: {},
       studyDaysJson: [],
     })
@@ -124,7 +135,11 @@ async function loadCloudProgress(userId: string): Promise<BereanProgressState> {
     completedLessons,
     claimedGoals: goals.map((g) => g.goalId),
     completedTopics: profile.completedTopicsJson ?? [],
+    completedCategories: profile.completedCategoriesJson ?? [],
     completedEras: profile.completedErasJson ?? [],
+    earnedBadges: profile.earnedBadgesJson ?? [],
+    dailyLessonCounts: profile.dailyLessonCountsJson ?? {},
+    perfectQuizzesCount: profile.perfectQuizzesCount ?? 0,
     unlockedFieldGuide: Array.from(
       new Set(["unit-cubit", "geo-jerusalem-jericho", ...fg.map((f) => f.entryId)])
     ),
@@ -148,11 +163,35 @@ async function loadCloudProgress(userId: string): Promise<BereanProgressState> {
   };
 }
 
+async function syncEarnedBadges(userId: string) {
+  const db = getDb();
+  const state = await loadCloudProgress(userId);
+  const { newBadges, totalBonusXp } = evaluateNewBadges(state);
+  if (newBadges.length === 0) return { state, newBadges: [] };
+
+  const updatedBadges = Array.from(new Set([...state.earnedBadges, ...newBadges.map((b) => b.id)]));
+  await db
+    .update(userProfiles)
+    .set({
+      earnedBadgesJson: updatedBadges,
+      xp: state.xp + totalBonusXp,
+      updatedAt: new Date(),
+    })
+    .where(eq(userProfiles.userId, userId));
+
+  return {
+    state: { ...state, earnedBadges: updatedBadges, xp: state.xp + totalBonusXp },
+    newBadges,
+  };
+}
+
 export async function GET() {
+  const googleAuthEnabled = isGoogleAuthConfigured();
   if (!isDatabaseConfigured()) {
     return Response.json({
       mode: "guest",
       databaseConfigured: false,
+      googleAuthEnabled,
       user: null,
       state: INITIAL_PROGRESS_STATE,
     });
@@ -163,6 +202,7 @@ export async function GET() {
     return Response.json({
       mode: "guest",
       databaseConfigured: true,
+      googleAuthEnabled,
       user: null,
       state: INITIAL_PROGRESS_STATE,
     });
@@ -174,6 +214,7 @@ export async function GET() {
     return Response.json({
       mode: "cloud",
       databaseConfigured: true,
+      googleAuthEnabled,
       user: {
         id: session.user.id,
         name: session.user.name,
@@ -190,7 +231,7 @@ export async function GET() {
 
 export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) {
-    return Response.json({ mode: "guest", message: "Cloud database not configured" }, { status: 200 });
+    return Response.json({ mode: "guest", message: "PostgreSQL not configured" }, { status: 200 });
   }
 
   const session = await getServerSession();
@@ -236,8 +277,8 @@ export async function POST(req: NextRequest) {
         .where(eq(lessonCompletions.userId, userId));
       const alreadyDone = existing.some((r) => r.lessonId === lesson.id);
 
-      const quizBonus =
-        body.quizTotal > 0 && body.quizScore === body.quizTotal ? 25 : body.quizScore * 5;
+      const isPerfect = body.quizTotal > 0 && body.quizScore === body.quizTotal;
+      const quizBonus = isPerfect ? 25 : body.quizScore * 5;
       const xpToAward = alreadyDone ? 0 : lesson.xpReward + quizBonus;
 
       await db
@@ -270,6 +311,11 @@ export async function POST(req: NextRequest) {
         today
       );
 
+      const dailyCounts = { ...(profile.dailyLessonCountsJson ?? {}) };
+      if (!alreadyDone) {
+        dailyCounts[today] = (dailyCounts[today] ?? 0) + 1;
+      }
+
       const pillarXp = { ...(profile.pillarXpJson ?? {}) };
       if (xpToAward > 0) {
         pillarXp[lesson.pillar] = (pillarXp[lesson.pillar] ?? 0) + xpToAward;
@@ -291,6 +337,9 @@ export async function POST(req: NextRequest) {
           graceDays: streak.graceDays,
           lastStudyDate: streak.lastStudyDate,
           studyDaysJson: streak.studyDays,
+          dailyLessonCountsJson: dailyCounts,
+          perfectQuizzesCount:
+            (profile.perfectQuizzesCount ?? 0) + (!alreadyDone && isPerfect ? 1 : 0),
           updatedAt: new Date(),
         })
         .where(eq(userProfiles.userId, userId));
@@ -352,6 +401,40 @@ export async function POST(req: NextRequest) {
           updatedAt: new Date(),
         })
         .where(eq(userProfiles.userId, userId));
+    } else if (body.action === "toggle_category") {
+      const cats = new Set(profile.completedCategoriesJson ?? []);
+      let xpDelta = 0;
+      const pillarXp = { ...(profile.pillarXpJson ?? {}) };
+      if (!cats.has(body.categoryId)) {
+        cats.add(body.categoryId);
+        xpDelta = body.xpReward ?? 100;
+        const p = body.pillar ?? "context";
+        pillarXp[p] = (pillarXp[p] ?? 0) + xpDelta;
+      }
+      const streak = computeStreakUpdate(
+        {
+          streakCount: profile.streakCount,
+          longestStreak: profile.longestStreak,
+          graceDays: profile.graceDays,
+          lastStudyDate: profile.lastStudyDate,
+          studyDays: profile.studyDaysJson ?? [],
+        },
+        today
+      );
+      await db
+        .update(userProfiles)
+        .set({
+          completedCategoriesJson: Array.from(cats),
+          xp: profile.xp + xpDelta,
+          pillarXpJson: pillarXp,
+          streakCount: streak.streakCount,
+          longestStreak: streak.longestStreak,
+          graceDays: streak.graceDays,
+          lastStudyDate: streak.lastStudyDate,
+          studyDaysJson: streak.studyDays,
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
     } else if (body.action === "toggle_era") {
       const eras = new Set(profile.completedErasJson ?? []);
       let xpDelta = 0;
@@ -388,8 +471,12 @@ export async function POST(req: NextRequest) {
         .where(eq(userProfiles.userId, userId));
     }
 
-    const updated = await loadCloudProgress(userId);
-    return Response.json({ mode: "cloud", state: updated });
+    const { state, newBadges } = await syncEarnedBadges(userId);
+    return Response.json({
+      mode: "cloud",
+      state,
+      newBadges: newBadges.map((b) => ({ id: b.id, name: b.name, bonusXp: b.bonusXp })),
+    });
   } catch (err) {
     console.error("Update progress error:", err);
     return Response.json({ error: "Failed to save progress" }, { status: 500 });

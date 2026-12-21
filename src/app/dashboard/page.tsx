@@ -8,13 +8,15 @@ import {
   CheckCircle2,
   Cloud,
   Flame,
+  Lock,
   NotebookPen,
   ShieldCheck,
   Sparkles,
   Trash2,
+  Trophy,
 } from "lucide-react";
 import { useProgress } from "@/components/Providers";
-import { getLevelInfo, getPillarLevel, PILLARS } from "@/lib/gamification";
+import { BADGES, getLevelInfo, getPillarLevel, PILLARS } from "@/lib/gamification";
 import { evaluateGoalProgress, GOAL_PATHS } from "@/data/goals";
 import { LESSONS, TRACKS } from "@/data/tracks";
 import { FIELD_GUIDE_ENTRIES } from "@/data/reference";
@@ -50,7 +52,7 @@ export default function DashboardPage() {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
           <p className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">
-            Progress & Mastery
+            Progress &amp; Mastery · 100 Levels
           </p>
           <h1 className="font-serif-scripture text-3xl sm:text-4xl font-semibold mt-1">
             Study Dashboard
@@ -60,7 +62,7 @@ export default function DashboardPage() {
           <Cloud className="h-4 w-4 text-[var(--primary)] dark:text-[var(--gold)]" />
           {user ? (
             <span>
-              Synced to Neon Cloud as <strong>{user.email}</strong>
+              Synced to PostgreSQL as <strong>{user.email}</strong>
             </span>
           ) : databaseConfigured ? (
             <span>
@@ -70,7 +72,7 @@ export default function DashboardPage() {
               </Link>
             </span>
           ) : (
-            <span>Local Guest Preview — connect Neon Postgres on Vercel for cloud accounts</span>
+            <span>Local Guest Preview — connect any PostgreSQL DB for portable cloud accounts</span>
           )}
         </div>
       </div>
@@ -81,12 +83,12 @@ export default function DashboardPage() {
           <div className="flex items-center justify-between gap-4">
             <div>
               <span className="text-xs font-semibold uppercase tracking-wider text-[var(--gold)]">
-                Level {level.level} Scholar Rank
+                Level {level.level} of 100 · {level.tier} Tier
               </span>
               <h2 className="font-serif-scripture text-3xl font-semibold mt-0.5">{level.title}</h2>
               <p className="text-sm text-[var(--ink-muted)] mt-0.5">{level.tagline}</p>
             </div>
-            <div className="h-16 w-16 rounded-2xl bg-[var(--gold-soft)] text-[var(--gold)] flex items-center justify-center font-serif-scripture text-3xl font-bold shrink-0">
+            <div className="h-16 w-16 rounded-2xl bg-[var(--gold-soft)] text-[var(--gold)] flex items-center justify-center font-serif-scripture text-2xl font-bold shrink-0">
               {level.level}
             </div>
           </div>
@@ -97,7 +99,7 @@ export default function DashboardPage() {
               <span className="text-[var(--ink-muted)]">
                 {level.nextLevelXp
                   ? `${(level.nextLevelXp - state.xp).toLocaleString()} XP to Level ${level.level + 1}`
-                  : "Highest Rank Achieved"}
+                  : "Level 100 Grand Scholar Reached!"}
               </span>
             </div>
             <div className="h-3 rounded-full bg-[var(--surface)] overflow-hidden">
@@ -116,21 +118,21 @@ export default function DashboardPage() {
               </div>
             </div>
             <div className="scholar-surface p-3">
-              <div className="text-[11px] text-[var(--ink-muted)]">Goals Claimed</div>
+              <div className="text-[11px] text-[var(--ink-muted)]">Badges Earned</div>
               <div className="text-xl font-bold">
-                {state.claimedGoals.length}/{GOAL_PATHS.length}
+                {state.earnedBadges.length}/{BADGES.length}
+              </div>
+            </div>
+            <div className="scholar-surface p-3">
+              <div className="text-[11px] text-[var(--ink-muted)]">Topics / Cats</div>
+              <div className="text-xl font-bold">
+                {state.completedTopics.length + state.completedCategories.length}
               </div>
             </div>
             <div className="scholar-surface p-3">
               <div className="text-[11px] text-[var(--ink-muted)]">Field Guide</div>
               <div className="text-xl font-bold">
                 {state.unlockedFieldGuide.length}/{FIELD_GUIDE_ENTRIES.length + 2}
-              </div>
-            </div>
-            <div className="scholar-surface p-3">
-              <div className="text-[11px] text-[var(--ink-muted)]">Notes / Saves</div>
-              <div className="text-xl font-bold">
-                {state.notes.length + state.bookmarks.length}
               </div>
             </div>
           </div>
@@ -157,7 +159,9 @@ export default function DashboardPage() {
 
           <div>
             <div className="flex justify-between text-xs mb-2">
-              <span className="font-medium">Last 7 Days ({studiedThisWeek}/{state.weeklyGoalDays} goal)</span>
+              <span className="font-medium">
+                Last 7 Days ({studiedThisWeek}/{state.weeklyGoalDays} goal)
+              </span>
               <select
                 value={state.weeklyGoalDays}
                 onChange={(e) => setWeeklyGoalDays(Number(e.target.value))}
@@ -213,13 +217,63 @@ export default function DashboardPage() {
         </div>
       </div>
 
+      {/* Achievement Badges Showcase */}
+      <section className="space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <Trophy className="h-5 w-5 text-[var(--gold)]" />
+            <h2 className="font-serif-scripture text-2xl font-semibold">
+              Achievement Badges ({state.earnedBadges.length}/{BADGES.length})
+            </h2>
+          </div>
+          <span className="text-xs text-[var(--ink-muted)]">
+            Every badge awards bonus XP toward Level 100!
+          </span>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          {BADGES.map((badge) => {
+            const earned = state.earnedBadges.includes(badge.id);
+            return (
+              <div
+                key={badge.id}
+                className="scholar-card p-4 space-y-2 transition"
+                style={
+                  earned
+                    ? { borderColor: badge.accentColor, borderWidth: 1.5 }
+                    : { opacity: 0.72 }
+                }
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span
+                    className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full text-white"
+                    style={{ backgroundColor: earned ? badge.accentColor : "#6c7585" }}
+                  >
+                    {badge.category}
+                  </span>
+                  <span className="text-xs font-bold text-[var(--gold)] inline-flex items-center gap-1">
+                    {earned ? (
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[var(--emerald)]" />
+                    ) : (
+                      <Lock className="h-3 w-3 text-[var(--ink-muted)]" />
+                    )}
+                    +{badge.bonusXp} XP
+                  </span>
+                </div>
+                <div className="font-semibold text-sm">{badge.name}</div>
+                <p className="text-xs text-[var(--ink-muted)] leading-snug">{badge.description}</p>
+              </div>
+            );
+          })}
+        </div>
+      </section>
+
       {/* Goal Paths */}
       <section className="space-y-4">
         <div className="flex items-center gap-2">
           <Award className="h-5 w-5 text-[var(--gold)]" />
-          <h2 className="font-serif-scripture text-2xl font-semibold">Goal Paths & Bonus Rewards</h2>
+          <h2 className="font-serif-scripture text-2xl font-semibold">Goal Paths &amp; Bonus Rewards</h2>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           {GOAL_PATHS.map((goal) => {
             const evalRes = evaluateGoalProgress(goal, state);
             return (
@@ -258,14 +312,14 @@ export default function DashboardPage() {
 
                 {evalRes.isClaimed ? (
                   <div className="text-xs font-semibold text-[var(--emerald)] flex items-center gap-1.5">
-                    <CheckCircle2 className="h-4 w-4" /> Badge Claimed: {goal.badgeName}
+                    <CheckCircle2 className="h-4 w-4" /> Claimed: {goal.badgeName}
                   </div>
                 ) : evalRes.isComplete ? (
                   <button
                     onClick={() => claimGoal(goal.id)}
                     className="btn-gold px-4 py-2 text-xs flex items-center justify-center gap-1.5"
                   >
-                    <Sparkles className="h-3.5 w-3.5" /> Claim +{goal.bonusXp} XP & Badge
+                    <Sparkles className="h-3.5 w-3.5" /> Claim +{goal.bonusXp} XP
                   </button>
                 ) : (
                   <Link href={goal.href} className="btn-outline px-4 py-2 text-xs text-center">
