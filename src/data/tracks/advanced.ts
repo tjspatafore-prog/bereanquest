@@ -6,6 +6,10 @@ import { ADVANCED_PART_4 } from "./advanced-part4";
 import { ADVANCED_PART_5 } from "./advanced-part5";
 import { ADVANCED_PART_6 } from "./advanced-part6";
 import { ADVANCED_PART_7 } from "./advanced-part7";
+import { ADVANCED_PART_8 } from "./advanced-part8";
+import { ADVANCED_PART_9 } from "./advanced-part9";
+import { ADVANCED_PART_10 } from "./advanced-part10";
+import { ADVANCED_PART_11 } from "./advanced-part11";
 
 export const ADVANCED_LESSONS: Lesson[] = [
   ...ADVANCED_PART_1,
@@ -15,4 +19,8 @@ export const ADVANCED_LESSONS: Lesson[] = [
   ...ADVANCED_PART_5,
   ...ADVANCED_PART_6,
   ...ADVANCED_PART_7,
+  ...ADVANCED_PART_8,
+  ...ADVANCED_PART_9,
+  ...ADVANCED_PART_10,
+  ...ADVANCED_PART_11,
 ];
