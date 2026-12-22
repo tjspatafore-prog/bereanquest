@@ -27,6 +27,10 @@ import { getTodayIso } from "@/lib/utils";
 import { getLessonById } from "@/data/tracks";
 import { GOAL_PATHS } from "@/data/goals";
 
+export const dynamic = "force-dynamic";
+
+const NO_STORE_HEADERS = { "Cache-Control": "no-store, max-age=0" };
+
 const ProgressActionSchema = z.discriminatedUnion("action", [
   z.object({
     action: z.literal("set_track"),
@@ -193,72 +197,90 @@ export async function GET() {
   const googleAuthEnabled = isGoogleAuthConfigured();
   const authSecretConfigured = isAuthSecretConfigured();
   if (!isDatabaseConfigured()) {
-    return Response.json({
-      mode: "guest",
-      databaseConfigured: false,
-      authSecretConfigured,
-      googleAuthEnabled,
-      user: null,
-      state: INITIAL_PROGRESS_STATE,
-    });
+    return Response.json(
+      {
+        mode: "guest",
+        databaseConfigured: false,
+        authSecretConfigured,
+        googleAuthEnabled,
+        user: null,
+        state: INITIAL_PROGRESS_STATE,
+      },
+      { headers: NO_STORE_HEADERS }
+    );
   }
 
   if (!authSecretConfigured) {
-    return Response.json({
-      mode: "guest",
-      databaseConfigured: true,
-      authSecretConfigured: false,
-      googleAuthEnabled,
-      user: null,
-      state: INITIAL_PROGRESS_STATE,
-    });
+    return Response.json(
+      {
+        mode: "guest",
+        databaseConfigured: true,
+        authSecretConfigured: false,
+        googleAuthEnabled,
+        user: null,
+        state: INITIAL_PROGRESS_STATE,
+      },
+      { headers: NO_STORE_HEADERS }
+    );
   }
 
   try {
     await ensureDatabaseSchema();
   } catch (err) {
     console.error("Database schema init error:", err);
-    return Response.json({
-      mode: "guest",
-      databaseConfigured: true,
-      authSecretConfigured,
-      googleAuthEnabled,
-      user: null,
-      state: INITIAL_PROGRESS_STATE,
-    });
+    return Response.json(
+      {
+        mode: "guest",
+        databaseConfigured: true,
+        authSecretConfigured,
+        googleAuthEnabled,
+        user: null,
+        state: INITIAL_PROGRESS_STATE,
+      },
+      { headers: NO_STORE_HEADERS }
+    );
   }
 
   const session = await getServerSession();
   if (!session?.user) {
-    return Response.json({
-      mode: "guest",
-      databaseConfigured: true,
-      authSecretConfigured,
-      googleAuthEnabled,
-      user: null,
-      state: INITIAL_PROGRESS_STATE,
-    });
+    return Response.json(
+      {
+        mode: "guest",
+        databaseConfigured: true,
+        authSecretConfigured,
+        googleAuthEnabled,
+        user: null,
+        state: INITIAL_PROGRESS_STATE,
+      },
+      { headers: NO_STORE_HEADERS }
+    );
   }
 
   try {
     const state = await loadCloudProgress(session.user.id);
     metric("bereanquest.progress.sync", 1, { outcome: "success", mode: "cloud" });
-    return Response.json({
-      mode: "cloud",
-      databaseConfigured: true,
-      authSecretConfigured,
-      googleAuthEnabled,
-      user: {
-        id: session.user.id,
-        name: session.user.name,
-        email: session.user.email,
+    return Response.json(
+      {
+        mode: "cloud",
+        databaseConfigured: true,
+        authSecretConfigured,
+        googleAuthEnabled,
+        user: {
+          id: session.user.id,
+          name: session.user.name,
+          email: session.user.email,
+        },
+        state,
       },
-      state,
-    });
+      { headers: NO_STORE_HEADERS }
+    );
   } catch (err) {
     metric("bereanquest.progress.sync", 1, { outcome: "error", mode: "cloud" });
     console.error("Load progress error:", err);
-    return Response.json({ error: "Failed to load progress" }, { status: 500 });
+    return Response.json(
+      { error: "Failed to load progress" },
+      { status: 500, headers: NO_STORE_HEADERS }
+    );
   }
 }
 

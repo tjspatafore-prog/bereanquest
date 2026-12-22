@@ -3,6 +3,8 @@ import { toNextJsHandler } from "better-auth/next-js";
 import { ensureDatabaseSchema, isDatabaseConfigured } from "@/db";
 import { getAuth, isAuthSecretConfigured } from "@/lib/auth";
 
+export const dynamic = "force-dynamic";
+
 function unconfiguredResponse() {
   return Response.json(
     {

@@ -46,10 +46,14 @@ export default function SignUpPage() {
     setError(null);
     setGoogleLoading(true);
     try {
-      await authClient.signIn.social({
+      const result = await authClient.signIn.social({
         provider: "google",
         callbackURL: "/dashboard",
       });
+      if (result?.error) {
+        setError(result.error.message || "Could not start Google sign-up.");
+        setGoogleLoading(false);
+      }
     } catch {
       setError("Could not start Google sign-up.");
       setGoogleLoading(false);
