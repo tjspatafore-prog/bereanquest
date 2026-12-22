@@ -9,7 +9,13 @@ import { useProgress } from "@/components/Providers";
 
 export default function SignUpPage() {
   const router = useRouter();
-  const { databaseConfigured, googleAuthEnabled, refreshFromServer } = useProgress();
+  const {
+    databaseConfigured,
+    authSecretConfigured,
+    googleAuthEnabled,
+    refreshFromServer,
+  } = useProgress();
+  const authReady = databaseConfigured && authSecretConfigured;
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -67,8 +73,22 @@ export default function SignUpPage() {
           <div className="p-3.5 rounded-xl bg-[var(--gold-soft)] border border-[var(--gold)]/40 text-xs flex items-start gap-2.5">
             <CloudOff className="h-4 w-4 text-[var(--gold)] shrink-0 mt-0.5" />
             <div>
-              <strong>PostgreSQL not connected yet.</strong> Set <code>DATABASE_URL</code> to any
-              PostgreSQL database and run <code>npm run db:push</code> to activate accounts.
+              <strong>PostgreSQL not connected yet.</strong> Connect any PostgreSQL database
+              (Supabase, Prisma Postgres, Railway, Render, or self-hosted Postgres via{" "}
+              <code>DATABASE_URL</code> or <code>POSTGRES_URL</code>) plus{" "}
+              <code>BETTER_AUTH_SECRET</code> and redeploy. Tables initialize automatically on your
+              first request—no manual <code>db:push</code> required!
+            </div>
+          </div>
+        )}
+
+        {databaseConfigured && !authSecretConfigured && (
+          <div className="p-3.5 rounded-xl bg-[var(--gold-soft)] border border-[var(--gold)]/40 text-xs flex items-start gap-2.5">
+            <CloudOff className="h-4 w-4 text-[var(--gold)] shrink-0 mt-0.5" />
+            <div>
+              <strong>Almost ready! Add <code>BETTER_AUTH_SECRET</code>.</strong> PostgreSQL is
+              connected. Set a random 32+ character <code>BETTER_AUTH_SECRET</code> in your
+              environment variables and redeploy to activate accounts.
             </div>
           </div>
         )}
@@ -78,7 +98,7 @@ export default function SignUpPage() {
           <button
             type="button"
             onClick={handleGoogle}
-            disabled={!databaseConfigured || !googleAuthEnabled || googleLoading}
+            disabled={!authReady || !googleAuthEnabled || googleLoading}
             className="w-full btn-outline py-2.5 px-4 text-sm flex items-center justify-center gap-2.5 disabled:opacity-50"
           >
             {googleLoading ? (
@@ -105,7 +125,7 @@ export default function SignUpPage() {
             )}
             <span>Continue with Google</span>
           </button>
-          {databaseConfigured && !googleAuthEnabled && (
+          {authReady && !googleAuthEnabled && (
             <p className="text-[11px] text-center text-[var(--ink-muted)]">
               Add <code>GOOGLE_CLIENT_ID</code> &amp; <code>GOOGLE_CLIENT_SECRET</code> to enable
               Google Sign-In.
@@ -161,7 +181,7 @@ export default function SignUpPage() {
 
           <button
             type="submit"
-            disabled={loading || !databaseConfigured}
+            disabled={loading || !authReady}
             className="w-full btn-primary py-2.5 text-sm flex items-center justify-center gap-2 disabled:opacity-50"
           >
             {loading && <Loader2 className="h-4 w-4 animate-spin" />}

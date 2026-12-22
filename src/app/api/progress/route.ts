@@ -2,7 +2,7 @@ import { NextRequest } from "next/server";
 import { metric } from "@vercel/functions";
 import { eq } from "drizzle-orm";
 import { z } from "zod";
-import { getDb, isDatabaseConfigured } from "@/db";
+import { ensureDatabaseSchema, getDb, isDatabaseConfigured } from "@/db";
 import {
   goalCompletions,
   lessonCompletions,
@@ -11,7 +11,11 @@ import {
   userProfiles,
   verseBookmarks,
 } from "@/db/schema";
-import { getServerSession, isGoogleAuthConfigured } from "@/lib/auth";
+import {
+  getServerSession,
+  isAuthSecretConfigured,
+  isGoogleAuthConfigured,
+} from "@/lib/auth";
 import {
   computeStreakUpdate,
   evaluateNewBadges,
@@ -187,10 +191,37 @@ async function syncEarnedBadges(userId: string) {
 
 export async function GET() {
   const googleAuthEnabled = isGoogleAuthConfigured();
+  const authSecretConfigured = isAuthSecretConfigured();
   if (!isDatabaseConfigured()) {
     return Response.json({
       mode: "guest",
       databaseConfigured: false,
+      authSecretConfigured,
+      googleAuthEnabled,
+      user: null,
+      state: INITIAL_PROGRESS_STATE,
+    });
+  }
+
+  if (!authSecretConfigured) {
+    return Response.json({
+      mode: "guest",
+      databaseConfigured: true,
+      authSecretConfigured: false,
+      googleAuthEnabled,
+      user: null,
+      state: INITIAL_PROGRESS_STATE,
+    });
+  }
+
+  try {
+    await ensureDatabaseSchema();
+  } catch (err) {
+    console.error("Database schema init error:", err);
+    return Response.json({
+      mode: "guest",
+      databaseConfigured: true,
+      authSecretConfigured,
       googleAuthEnabled,
       user: null,
       state: INITIAL_PROGRESS_STATE,
@@ -202,6 +233,7 @@ export async function GET() {
     return Response.json({
       mode: "guest",
       databaseConfigured: true,
+      authSecretConfigured,
       googleAuthEnabled,
       user: null,
       state: INITIAL_PROGRESS_STATE,
@@ -214,6 +246,7 @@ export async function GET() {
     return Response.json({
       mode: "cloud",
       databaseConfigured: true,
+      authSecretConfigured,
       googleAuthEnabled,
       user: {
         id: session.user.id,
@@ -234,6 +267,7 @@ export async function POST(req: NextRequest) {
     return Response.json({ mode: "guest", message: "PostgreSQL not configured" }, { status: 200 });
   }
 
+  await ensureDatabaseSchema();
   const session = await getServerSession();
   if (!session?.user) {
     return Response.json({ error: "Unauthorized" }, { status: 401 });

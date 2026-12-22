@@ -1,7 +1,7 @@
 import { NextRequest } from "next/server";
 import { and, eq } from "drizzle-orm";
 import { z } from "zod";
-import { getDb, isDatabaseConfigured } from "@/db";
+import { ensureDatabaseSchema, getDb, isDatabaseConfigured } from "@/db";
 import { verseBookmarks } from "@/db/schema";
 import { getServerSession } from "@/lib/auth";
 
@@ -14,6 +14,7 @@ const BookmarkSchema = z.object({
 
 export async function GET() {
   if (!isDatabaseConfigured()) return Response.json({ mode: "guest", bookmarks: [] });
+  await ensureDatabaseSchema();
   const session = await getServerSession();
   if (!session?.user) return Response.json({ mode: "guest", bookmarks: [] });
 
@@ -38,6 +39,7 @@ export async function GET() {
 
 export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) return Response.json({ mode: "guest" });
+  await ensureDatabaseSchema();
   const session = await getServerSession();
   if (!session?.user) return Response.json({ error: "Unauthorized" }, { status: 401 });
 

@@ -47,6 +47,7 @@ interface ProgressCtx {
   state: BereanProgressState;
   loaded: boolean;
   databaseConfigured: boolean;
+  authSecretConfigured: boolean;
   googleAuthEnabled: boolean;
   user: AuthUserInfo | null;
   refreshFromServer: () => Promise<void>;
@@ -109,6 +110,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
   const [state, setState] = useState<BereanProgressState>(INITIAL_PROGRESS_STATE);
   const [loaded, setLoaded] = useState(false);
   const [databaseConfigured, setDatabaseConfigured] = useState(false);
+  const [authSecretConfigured, setAuthSecretConfigured] = useState(true);
   const [googleAuthEnabled, setGoogleAuthEnabled] = useState(false);
   const [user, setUser] = useState<AuthUserInfo | null>(null);
   const [toasts, setToasts] = useState<ToastMessage[]>([]);
@@ -161,6 +163,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
       if (!res.ok) throw new Error("progress fetch failed");
       const data = await res.json();
       setDatabaseConfigured(Boolean(data.databaseConfigured));
+      setAuthSecretConfigured(data.authSecretConfigured ?? true);
       setGoogleAuthEnabled(Boolean(data.googleAuthEnabled));
       if (data.mode === "cloud" && data.user && data.state) {
         setUser(data.user);
@@ -184,6 +187,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
       .then((data) => {
         if (!active) return;
         setDatabaseConfigured(Boolean(data.databaseConfigured));
+        setAuthSecretConfigured(data.authSecretConfigured ?? true);
         setGoogleAuthEnabled(Boolean(data.googleAuthEnabled));
         if (data.mode === "cloud" && data.user && data.state) {
           setUser(data.user);
@@ -645,6 +649,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
           state,
           loaded,
           databaseConfigured,
+          authSecretConfigured,
           googleAuthEnabled,
           user,
           refreshFromServer,

@@ -2,7 +2,7 @@ import { NextRequest } from "next/server";
 import { metric } from "@vercel/functions";
 import { and, eq } from "drizzle-orm";
 import { z } from "zod";
-import { getDb, isDatabaseConfigured } from "@/db";
+import { ensureDatabaseSchema, getDb, isDatabaseConfigured } from "@/db";
 import { studyNotes } from "@/db/schema";
 import { getServerSession } from "@/lib/auth";
 
@@ -15,6 +15,7 @@ const NoteUpsertSchema = z.object({
 
 export async function GET() {
   if (!isDatabaseConfigured()) return Response.json({ mode: "guest", notes: [] });
+  await ensureDatabaseSchema();
   const session = await getServerSession();
   if (!session?.user) return Response.json({ mode: "guest", notes: [] });
 
@@ -41,6 +42,7 @@ export async function POST(req: NextRequest) {
   if (!isDatabaseConfigured()) {
     return Response.json({ mode: "guest" }, { status: 200 });
   }
+  await ensureDatabaseSchema();
   const session = await getServerSession();
   if (!session?.user) {
     return Response.json({ error: "Unauthorized" }, { status: 401 });
@@ -102,6 +104,7 @@ export async function POST(req: NextRequest) {
 
 export async function DELETE(req: NextRequest) {
   if (!isDatabaseConfigured()) return Response.json({ mode: "guest" });
+  await ensureDatabaseSchema();
   const session = await getServerSession();
   if (!session?.user) return Response.json({ error: "Unauthorized" }, { status: 401 });
 
