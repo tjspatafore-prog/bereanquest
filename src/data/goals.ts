@@ -120,7 +120,7 @@ export const GOAL_PATHS: GoalPath[] = [
     bonusXp: 1000,
     kind: "lessons",
     requiredIds: [
-      "sch-gen-1-bara",
+      "sch-deep-gen-1-aleph-tav",
       "sch-exo-34-chesed",
       "sch-num-6-aaronic",
       "sch-isa-6-holy",

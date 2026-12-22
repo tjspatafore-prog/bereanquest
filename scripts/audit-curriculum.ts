@@ -1,6 +1,12 @@
 import fs from "node:fs";
-import { LESSONS, getLessonsByTrack } from "../src/data/tracks";
-import { LEVELS, BADGES } from "../src/lib/gamification";
+import {
+  ALL_LESSONS,
+  ARCHIVED_LESSONS,
+  LESSONS,
+  getChronologicalPosition,
+  getLessonsByTrack,
+} from "../src/data/tracks";
+import { LEVELS, BADGES, type TrackId } from "../src/lib/gamification";
 import { GOAL_PATHS } from "../src/data/goals";
 
 const lex = JSON.parse(fs.readFileSync("data/bsb/lexicon.json", "utf8")) as Record<string, unknown>;
@@ -23,12 +29,22 @@ const counts = {
   scholar: getLessonsByTrack("scholar").length,
 };
 
-console.log("Track counts:", counts, "Total:", LESSONS.length);
+console.log(
+  "Active track counts:",
+  counts,
+  "Active total:",
+  LESSONS.length,
+  "Archived:",
+  ARCHIVED_LESSONS.length,
+  "Grand total:",
+  ALL_LESSONS.length
+);
 console.log("Levels:", LEVELS.length, "Lv2:", LEVELS[1].minXp, "Lv100:", LEVELS[99].minXp);
 console.log("Badges:", BADGES.length);
 
 const ids = new Set<string>();
 const slugs = new Set<string>();
+const activeIds = new Set<string>(LESSONS.map((l) => l.id));
 const issues: string[] = [];
 
 for (let i = 1; i < LEVELS.length; i++) {
@@ -37,7 +53,22 @@ for (let i = 1; i < LEVELS.length; i++) {
   }
 }
 
-for (const l of LESSONS) {
+// Verify strict chronological era monotonicity across every active track
+for (const track of ["beginner", "intermediate", "advanced", "scholar"] as TrackId[]) {
+  const ls = getLessonsByTrack(track);
+  let prevEra = 0;
+  for (const l of ls) {
+    const pos = getChronologicalPosition(l);
+    if (pos.eraIndex < prevEra) {
+      issues.push(
+        `Non-chronological order in ${track}: #${l.order} ${l.id} (era ${pos.eraIndex} < ${prevEra})`
+      );
+    }
+    prevEra = pos.eraIndex;
+  }
+}
+
+for (const l of ALL_LESSONS) {
   if (ids.has(l.id)) issues.push(`Duplicate id: ${l.id}`);
   if (slugs.has(l.slug)) issues.push(`Duplicate slug: ${l.slug}`);
   ids.add(l.id);
@@ -59,7 +90,9 @@ for (const l of LESSONS) {
       (v) => v.v >= p.startVerse && v.v <= p.endVerse
     );
     if (vs.length === 0) {
-      issues.push(`Empty passage: ${l.id} -> ${p.bookCode} ${p.chapter}:${p.startVerse}-${p.endVerse}`);
+      issues.push(
+        `Empty passage: ${l.id} -> ${p.bookCode} ${p.chapter}:${p.startVerse}-${p.endVerse}`
+      );
     }
   }
   for (const s of l.featuredStrongs) {
@@ -72,8 +105,8 @@ for (const l of LESSONS) {
 for (const g of GOAL_PATHS) {
   if (g.kind === "lessons") {
     for (const req of g.requiredIds) {
-      if (!ids.has(req)) {
-        issues.push(`Goal ${g.id} references missing lesson: ${req}`);
+      if (!activeIds.has(req)) {
+        issues.push(`Goal ${g.id} references missing/archived lesson: ${req}`);
       }
     }
   }

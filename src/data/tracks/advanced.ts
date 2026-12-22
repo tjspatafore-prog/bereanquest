@@ -1,4 +1,5 @@
 import type { Lesson } from "./types";
+import { ADVANCED_GENESIS_OPEN } from "./advanced-genesis-open";
 import { ADVANCED_PART_1 } from "./advanced-part1";
 import { ADVANCED_PART_2 } from "./advanced-part2";
 import { ADVANCED_PART_3 } from "./advanced-part3";
@@ -12,6 +13,7 @@ import { ADVANCED_PART_10 } from "./advanced-part10";
 import { ADVANCED_PART_11 } from "./advanced-part11";
 
 export const ADVANCED_LESSONS: Lesson[] = [
+  ...ADVANCED_GENESIS_OPEN,
   ...ADVANCED_PART_1,
   ...ADVANCED_PART_2,
   ...ADVANCED_PART_3,

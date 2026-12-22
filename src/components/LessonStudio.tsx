@@ -93,10 +93,11 @@ export function LessonStudio({
       {/* Breadcrumb */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Link
-          href={`/tracks/${lesson.track}`}
+          href={lesson.archived ? "/archive" : `/tracks/${lesson.track}`}
           className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--ink-muted)] hover:text-[var(--ink)]"
         >
-          <ArrowLeft className="h-3.5 w-3.5" /> Back to {trackName} Track
+          <ArrowLeft className="h-3.5 w-3.5" />{" "}
+          {lesson.archived ? "Back to Lesson Archive" : `Back to ${trackName} Track`}
         </Link>
         {alreadyCompleted && (
           <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-[var(--emerald-soft)] text-[var(--emerald)]">
@@ -112,8 +113,13 @@ export function LessonStudio({
             className="font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full text-white"
             style={{ backgroundColor: trackColor }}
           >
-            {trackName} · Lesson {lesson.order}
+            {lesson.archived ? `${trackName} Archive · #${lesson.order}` : `${trackName} · Lesson ${lesson.order}`}
           </span>
+          {lesson.archived && (
+            <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface)] text-[var(--ink-muted)]">
+              Archived Bonus · Full XP
+            </span>
+          )}
           {lesson.arcName && (
             <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
               {lesson.arcName} {lesson.arcPart ? `· ${lesson.arcPart}` : ""}

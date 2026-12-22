@@ -1,4 +1,5 @@
 import type { Lesson } from "./types";
+import { SCHOLAR_GENESIS_DEEP } from "./scholar-genesis-deep";
 import { SCHOLAR_PART_1 } from "./scholar-part1";
 import { SCHOLAR_PART_2 } from "./scholar-part2";
 import { SCHOLAR_PART_3 } from "./scholar-part3";
@@ -23,6 +24,7 @@ import { SCHOLAR_PART_21 } from "./scholar-part21";
 import { SCHOLAR_PART_22 } from "./scholar-part22";
 
 export const SCHOLAR_LESSONS: Lesson[] = [
+  ...SCHOLAR_GENESIS_DEEP,
   ...SCHOLAR_PART_1,
   ...SCHOLAR_PART_2,
   ...SCHOLAR_PART_3,

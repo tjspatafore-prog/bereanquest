@@ -17,54 +17,54 @@ export const TRACKS: TrackMeta[] = [
   {
     id: "beginner",
     name: "Beginner",
-    tagline: "Core Stories, God's Character & Big-Picture Faith",
-    pacing: "Bite-Sized · ~10–20 Verses / Lesson",
+    tagline: "Chronological Stories & God's Character (Genesis → Revelation)",
+    pacing: "Surface Level · Bite-Sized (~10–20 Verses)",
     description:
-      "75 complete lessons walking from the 7 days of creation and the Fall through Noah, Babel, Abraham, Isaac, Jacob, Joseph, Moses, Joshua, Samson, Samuel, Saul & David, Job, Esther, Psalms, Proverbs, Daniel, Jonah, the Gospels, Acts, Romans, Paul, John, and Revelation—each ending with a recap of God's character!",
-    idealFor: "New readers, returning learners, families, and anyone building a rock-solid faith foundation.",
+      "75 chronological lessons walking from Genesis 1 through Revelation 21—getting to know the great Bible stories and the character and nature of God in an approachable, faith-building way.",
+    idealFor: "New readers, returning learners, families, and anyone building a warm faith foundation.",
     color: "#2D6A4F",
-    badge: "75 Lessons Live",
+    badge: "75 Chronological",
     xpPerLessonRange: "100–130 XP",
     targetLessonCount: 75,
   },
   {
     id: "intermediate",
     name: "Intermediate",
-    tagline: "Covenant, Law & Historical Context",
-    pacing: "Steady · Multi-Chapter Context",
+    tagline: "Chronological Covenant, Law & Basic Revelation",
+    pacing: "Basic Revelation · Multi-Chapter Context",
     description:
-      "Connect the dots between Old Testament foundations and the world of Jesus—Passover, major Leviticus laws, Judges, Elijah & Elisha, prophets, parables, and the Early Church.",
-    idealFor: "Students familiar with major stories who want cultural, geographic, and covenant clarity.",
+      "Connect the dots chronologically from Creation through the Patriarchs, Passover, Leviticus laws, Judges, Kings, Prophets, Gospels, and Early Church with clear historical and cultural context.",
+    idealFor: "Students familiar with core stories who want covenant, geographic, and basic revelation clarity.",
     color: "#2C3E6B",
-    badge: "150 Lessons Live",
+    badge: "152 Chronological",
     xpPerLessonRange: "145–175 XP",
-    targetLessonCount: 150,
+    targetLessonCount: 152,
   },
   {
     id: "advanced",
     name: "Advanced",
-    tagline: "Prophecy, Hermeneutics & Cross-Testament Links",
+    tagline: "Chronological Prophecy, Typology & Deep Theology",
     pacing: "Deep · Theological Synthesis",
     description:
-      "Trace messianic prophecies, apocalyptic symbolism, and New Testament theological arguments grounded in empires, archaeology, and literary context.",
-    idealFor: "Committed students ready for rigorous theological synthesis and sound interpretation.",
+      "Trace cosmic temple theology, typology, messianic prophecy, apocalyptic symbolism, and New Testament arguments chronologically from Genesis 1:1 through Revelation 22 and cross-canonical synthesis.",
+    idealFor: "Committed students ready for deep theological synthesis, cross-testament links, and hermeneutics.",
     color: "#8C4A32",
-    badge: "300 Lessons Live",
+    badge: "301 Chronological",
     xpPerLessonRange: "185–220 XP",
-    targetLessonCount: 300,
+    targetLessonCount: 301,
   },
   {
     id: "scholar",
     name: "Scholar",
-    tagline: "Hebrew, Aramaic & Greek Exegesis",
-    pacing: "Intensive · Word-by-Word",
+    tagline: "Profound Chronological Hebrew, Aramaic & Greek Exegesis",
+    pacing: "Profound · Slow Word-by-Word Depth",
     description:
-      "Dive into original-language roots, morphology, temple cosmology, and ancient Near Eastern parallels directly through the BSB Hebrew & Greek interlinear.",
-    idealFor: "Deep-dive learners, teachers, and future theologians hungry for original-text precision.",
+      "Begin slowly in Genesis 1:1 with the hidden Aleph-Tav (אֵת) and Aleph-Vav-Tav (אוֹת) pointing to the Pierced Messiah, Tōhû wā-Ḇōhû, Genesis 5's 10 prophetic names, Noah's Tēḇāh & Yom Kippur pitch (Kōper), and walk chronologically through every era in original-language depth.",
+    idealFor: "Deep-dive learners, teachers, and theologians hungry for profound original-text revelation.",
     color: "#B68A35",
-    badge: "500 Lessons Live",
+    badge: "454 Chronological",
     xpPerLessonRange: "235–275 XP",
-    targetLessonCount: 500,
+    targetLessonCount: 454,
   },
 ];
 
@@ -125,4 +125,6 @@ export interface Lesson {
   quiz: QuizQuestion[];
   reflectionPrompt: string;
   unlocksFieldGuideIds: string[];
+  archived?: boolean;
+  archiveReason?: string;
 }

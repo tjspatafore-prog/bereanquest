@@ -1,5 +1,10 @@
 import { notFound } from "next/navigation";
-import { getLessonBySlug, getLessonsByTrack, getTrackMeta } from "@/data/tracks";
+import {
+  getArchivedLessons,
+  getLessonBySlug,
+  getLessonsByTrack,
+  getTrackMeta,
+} from "@/data/tracks";
 import { getChapterInterlinear, getLexiconEntry, getPassage, type LexiconEntry } from "@/lib/bsb";
 import { LessonStudio, type LoadedPassageBlock } from "@/components/LessonStudio";
 
@@ -13,7 +18,9 @@ export default async function LessonPage({
   if (!lesson) notFound();
 
   const trackMeta = getTrackMeta(lesson.track);
-  const trackLessons = getLessonsByTrack(lesson.track);
+  const trackLessons = lesson.archived
+    ? getArchivedLessons(lesson.track)
+    : getLessonsByTrack(lesson.track);
   const curIdx = trackLessons.findIndex((l) => l.id === lesson.id);
   const nextLesson = curIdx >= 0 ? trackLessons[curIdx + 1] ?? null : null;
 

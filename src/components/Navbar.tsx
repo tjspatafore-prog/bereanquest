@@ -26,6 +26,7 @@ const NAV_LINKS = [
   { href: "/categories", label: "Categories" },
   { href: "/bible", label: "BSB Reader" },
   { href: "/reference", label: "Reference" },
+  { href: "/archive", label: "Archive" },
   { href: "/journal", label: "Journal" },
 ];
 

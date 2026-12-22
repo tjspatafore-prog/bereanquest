@@ -2,8 +2,8 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
-import { getLessonsByTrack, LESSONS, TRACKS } from "@/data/tracks";
+import { Archive, ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
+import { ARCHIVED_LESSONS, getLessonsByTrack, LESSONS, TRACKS } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
 
 export default function TracksPage() {
@@ -13,14 +13,19 @@ export default function TracksPage() {
     <div className="mx-auto max-w-7xl px-4 sm:px-6 py-10 space-y-10">
       <div className="max-w-3xl space-y-2">
         <p className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">
-          Structured Curriculum · {LESSONS.length} Live Lessons &amp; Growing
+          Chronological Curriculum · {LESSONS.length.toLocaleString()} Active Lessons +{" "}
+          {ARCHIVED_LESSONS.length} Archive Bonus Lessons
         </p>
-        <h1 className="font-serif-scripture text-4xl font-semibold">Difficulty Study Tracks</h1>
+        <h1 className="font-serif-scripture text-4xl font-semibold">
+          Chronological Study Tracks
+        </h1>
         <p className="text-[var(--ink-muted)] leading-relaxed">
-          Start with the complete <strong>75-lesson Beginner Track</strong> (Genesis 1 through
-          Revelation 21 in bite-sized stories with God&apos;s Character recaps), or dive deeper
-          into Intermediate, Advanced, and Scholar Hebrew/Greek exegesis—all feeding into 100
-          progressive levels!
+          Every single track now flows in <strong>biblical chronological order</strong> from{" "}
+          <strong>Genesis 1:1 through Revelation 22:21</strong> — scaling from surface-level stories
+          and God&apos;s character (<strong>Beginner</strong>) to basic revelation (
+          <strong>Intermediate</strong>), deep theology &amp; typology (<strong>Advanced</strong>),
+          and profound word-by-word Hebrew, Aramaic &amp; Greek exegesis (<strong>Scholar</strong>
+          ).
         </p>
       </div>
 
@@ -78,7 +83,7 @@ export default function TracksPage() {
                 {/* Story Unit Preview */}
                 <div className="space-y-1.5">
                   <div className="text-[11px] uppercase tracking-wider font-semibold text-[var(--ink-muted)]">
-                    Story Units ({uniqueUnits.length})
+                    Chronological Eras ({uniqueUnits.length})
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
                     {uniqueUnits.map((unitName) => {
@@ -92,7 +97,7 @@ export default function TracksPage() {
                           className="flex items-center justify-between gap-2 px-3 py-1.5 rounded-lg bg-[var(--surface)]/70 text-xs"
                         >
                           <span className="truncate font-medium">
-                            {unitName.replace(/^Unit \d+:\s*/, "")}
+                            {unitName.replace(/^(Unit|Era) \d+:\s*/, "")}
                           </span>
                           <span className="shrink-0 text-[11px] font-semibold inline-flex items-center gap-1 text-[var(--ink-muted)]">
                             {unitDone === unitLessons.length && unitDone > 0 && (
@@ -143,6 +148,32 @@ export default function TracksPage() {
           );
         })}
       </div>
+
+      {/* Lesson Archive Banner */}
+      {ARCHIVED_LESSONS.length > 0 && (
+        <div className="scholar-card p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-[var(--gold)]/30">
+          <div className="space-y-1">
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[var(--gold)]">
+              <Archive className="h-3.5 w-3.5" /> Bonus XP · {ARCHIVED_LESSONS.length} Archived
+              Lessons
+            </div>
+            <h2 className="font-serif-scripture text-2xl font-semibold">
+              Explore the Lesson Archive
+            </h2>
+            <p className="text-sm text-[var(--ink-muted)] max-w-2xl">
+              Earlier and alternate-angle lessons removed during our chronological reorganization
+              stay right here—fully playable with quizzes, interlinear roots, and full XP toward
+              Level 100!
+            </p>
+          </div>
+          <Link
+            href="/archive"
+            className="btn-outline px-5 py-2.5 text-xs font-semibold inline-flex items-center gap-1.5 shrink-0 justify-center"
+          >
+            Open Lesson Archive <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
+        </div>
+      )}
     </div>
   );
 }
