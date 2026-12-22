@@ -62,7 +62,7 @@ export const TRACKS: TrackMeta[] = [
       "Dive into original-language roots, morphology, temple cosmology, and ancient Near Eastern parallels directly through the BSB Hebrew & Greek interlinear.",
     idealFor: "Deep-dive learners, teachers, and future theologians hungry for original-text precision.",
     color: "#B68A35",
-    badge: "201 Live · Growing to 500",
+    badge: "500 Lessons Live",
     xpPerLessonRange: "235–275 XP",
     targetLessonCount: 500,
   },
