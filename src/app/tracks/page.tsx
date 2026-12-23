@@ -5,6 +5,7 @@ import Link from "next/link";
 import { Archive, ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 import { ARCHIVED_LESSONS, getLessonsByTrack, LESSONS, TRACKS } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
+import { PdfDownloadButton } from "@/components/PdfDownloadButton";
 
 export default function TracksPage() {
   const { state, setActiveTrack } = useProgress();
@@ -134,6 +135,13 @@ export default function TracksPage() {
                   >
                     Open {track.name} Roadmap <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
+                  <PdfDownloadButton
+                    href={`/api/pdf/track/${track.id}`}
+                    label="Download All PDF"
+                    loadingLabel="Building PDF..."
+                    fallbackFilename={`BereanQuest-${track.name}-Track.pdf`}
+                    className="btn-outline px-3.5 py-2 text-xs inline-flex items-center gap-1.5"
+                  />
                   {!isActive && (
                     <button
                       onClick={() => setActiveTrack(track.id)}

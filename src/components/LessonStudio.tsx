@@ -22,6 +22,7 @@ import type { Lesson } from "@/data/tracks";
 import type { BsbVerse, InterlinearToken, LexiconEntry } from "@/lib/bsb";
 import { useProgress } from "./Providers";
 import { WordStudyDrawer } from "./WordStudyDrawer";
+import { PdfDownloadButton } from "./PdfDownloadButton";
 
 export interface LoadedPassageBlock {
   label: string;
@@ -108,29 +109,37 @@ export function LessonStudio({
 
       {/* Header Banner */}
       <div className="scholar-card p-6 sm:p-8 space-y-4">
-        <div className="flex flex-wrap items-center gap-2.5 text-xs">
-          <span
-            className="font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full text-white"
-            style={{ backgroundColor: trackColor }}
-          >
-            {lesson.archived ? `${trackName} Archive · #${lesson.order}` : `${trackName} · Lesson ${lesson.order}`}
-          </span>
-          {lesson.archived && (
-            <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface)] text-[var(--ink-muted)]">
-              Archived Bonus · Full XP
+        <div className="flex flex-wrap items-center justify-between gap-2.5">
+          <div className="flex flex-wrap items-center gap-2.5 text-xs">
+            <span
+              className="font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full text-white"
+              style={{ backgroundColor: trackColor }}
+            >
+              {lesson.archived ? `${trackName} Archive · #${lesson.order}` : `${trackName} · Lesson ${lesson.order}`}
             </span>
-          )}
-          {lesson.arcName && (
-            <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
-              {lesson.arcName} {lesson.arcPart ? `· ${lesson.arcPart}` : ""}
+            {lesson.archived && (
+              <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface)] text-[var(--ink-muted)]">
+                Archived Bonus · Full XP
+              </span>
+            )}
+            {lesson.arcName && (
+              <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
+                {lesson.arcName} {lesson.arcPart ? `· ${lesson.arcPart}` : ""}
+              </span>
+            )}
+            <span className="inline-flex items-center gap-1 text-[var(--ink-muted)]">
+              <Clock className="h-3.5 w-3.5" /> {lesson.estimatedMinutes} min
             </span>
-          )}
-          <span className="inline-flex items-center gap-1 text-[var(--ink-muted)]">
-            <Clock className="h-3.5 w-3.5" /> {lesson.estimatedMinutes} min
-          </span>
-          <span className="inline-flex items-center gap-1 font-bold text-[var(--gold)]">
-            <Sparkles className="h-3.5 w-3.5" /> +{lesson.xpReward} XP (+25 perfect quiz)
-          </span>
+            <span className="inline-flex items-center gap-1 font-bold text-[var(--gold)]">
+              <Sparkles className="h-3.5 w-3.5" /> +{lesson.xpReward} XP (+25 perfect quiz)
+            </span>
+          </div>
+          <PdfDownloadButton
+            href={`/api/pdf/lesson/${lesson.slug}`}
+            label="Download PDF"
+            loadingLabel="Building PDF..."
+            fallbackFilename={`BereanQuest-Lesson-${lesson.order}.pdf`}
+          />
         </div>
         <div className="text-[11px] font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
           {lesson.unit}

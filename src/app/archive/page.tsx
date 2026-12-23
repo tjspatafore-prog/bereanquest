@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { ARCHIVED_LESSONS, getTrackMeta } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
+import { PdfDownloadButton } from "@/components/PdfDownloadButton";
 import type { TrackId } from "@/lib/gamification";
 
 type TrackFilter = "all" | TrackId;
@@ -83,9 +84,18 @@ export default function ArchivePage() {
           <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
             <Archive className="h-3.5 w-3.5" /> Lesson Archive · Full XP Enabled
           </div>
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--gold)]">
-            <Sparkles className="h-3.5 w-3.5" /> Up to +{totalBonusXp.toLocaleString()} Bonus XP
-          </span>
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--gold)]">
+              <Sparkles className="h-3.5 w-3.5" /> Up to +{totalBonusXp.toLocaleString()} Bonus XP
+            </span>
+            <PdfDownloadButton
+              href="/api/pdf/track/archive"
+              label="Download All Archive (PDF)"
+              loadingLabel="Building Archive PDF..."
+              fallbackFilename="BereanQuest-Archive-Lessons.pdf"
+              className="btn-gold px-3.5 py-1.5 text-xs inline-flex items-center gap-1.5"
+            />
+          </div>
         </div>
         <h1 className="font-serif-scripture text-3xl sm:text-4xl font-semibold">
           Archived &amp; Alternate-Angle Lessons

@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { getLessonsByTrack, getTrackMeta, type Lesson } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
+import { PdfDownloadButton } from "@/components/PdfDownloadButton";
 import type { TrackId } from "@/lib/gamification";
 
 export default function TrackDetailPage() {
@@ -77,16 +78,25 @@ export default function TrackDetailPage() {
               {track.pacing} · {lessons.length}/{track.targetLessonCount} roadmap target
             </span>
           </div>
-          {!isActive ? (
-            <button
-              onClick={() => setActiveTrack(track.id)}
-              className="btn-outline px-3.5 py-1.5 text-xs inline-flex items-center gap-1.5"
-            >
-              <Sparkles className="h-3.5 w-3.5" /> Set as Active Track
-            </button>
-          ) : (
-            <span className="text-xs font-semibold text-[var(--gold)]">★ Your Active Track</span>
-          )}
+          <div className="flex flex-wrap items-center gap-2">
+            <PdfDownloadButton
+              href={`/api/pdf/track/${track.id}`}
+              label="Download All (PDF)"
+              loadingLabel={`Building ${lessons.length} lessons...`}
+              fallbackFilename={`BereanQuest-${track.name}-Track.pdf`}
+              className="btn-gold px-3.5 py-1.5 text-xs inline-flex items-center gap-1.5"
+            />
+            {!isActive ? (
+              <button
+                onClick={() => setActiveTrack(track.id)}
+                className="btn-outline px-3.5 py-1.5 text-xs inline-flex items-center gap-1.5"
+              >
+                <Sparkles className="h-3.5 w-3.5" /> Set as Active Track
+              </button>
+            ) : (
+              <span className="text-xs font-semibold text-[var(--gold)]">★ Your Active Track</span>
+            )}
+          </div>
         </div>
         <h1 className="font-serif-scripture text-3xl sm:text-4xl font-semibold">{track.tagline}</h1>
         <p className="text-[var(--ink-muted)] leading-relaxed">{track.description}</p>
