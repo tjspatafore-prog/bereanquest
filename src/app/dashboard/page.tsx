@@ -58,22 +58,30 @@ export default function DashboardPage() {
             Study Dashboard
           </h1>
         </div>
-        <div className="flex items-center gap-2 text-xs px-3.5 py-2 rounded-full border border-[var(--border)] bg-[var(--card)]">
-          <Cloud className="h-4 w-4 text-[var(--primary)] dark:text-[var(--gold)]" />
-          {user ? (
-            <span>
-              Synced to PostgreSQL as <strong>{user.email}</strong>
-            </span>
-          ) : databaseConfigured ? (
-            <span>
-              Guest mode (saved locally) ·{" "}
-              <Link href="/sign-in" className="font-semibold text-[var(--gold)] underline">
-                Sign in to sync
-              </Link>
-            </span>
-          ) : (
-            <span>Local Guest Preview — connect any PostgreSQL DB for portable cloud accounts</span>
-          )}
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            href="/review"
+            className="btn-gold px-3.5 py-2 text-xs font-semibold inline-flex items-center gap-1.5"
+          >
+            <Sparkles className="h-3.5 w-3.5" /> Daily Review
+          </Link>
+          <div className="flex items-center gap-2 text-xs px-3.5 py-2 rounded-full border border-[var(--border)] bg-[var(--card)]">
+            <Cloud className="h-4 w-4 text-[var(--primary)] dark:text-[var(--gold)]" />
+            {user ? (
+              <span>
+                Synced to PostgreSQL as <strong>{user.email}</strong>
+              </span>
+            ) : databaseConfigured ? (
+              <span>
+                Guest mode (saved locally) ·{" "}
+                <Link href="/sign-in" className="font-semibold text-[var(--gold)] underline">
+                  Sign in to sync
+                </Link>
+              </span>
+            ) : (
+              <span>Local Guest Preview — connect any PostgreSQL DB for portable cloud accounts</span>
+            )}
+          </div>
         </div>
       </div>
 

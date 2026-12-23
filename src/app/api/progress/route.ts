@@ -71,6 +71,11 @@ const ProgressActionSchema = z.discriminatedUnion("action", [
     action: z.literal("set_weekly_goal"),
     days: z.number().int().min(1).max(7),
   }),
+  z.object({
+    action: z.literal("complete_review"),
+    cardsReviewed: z.number().int().min(1).max(50),
+    correctCount: z.number().int().min(0).max(50),
+  }),
 ]);
 
 async function ensureProfile(userId: string) {
@@ -520,6 +525,36 @@ export async function POST(req: NextRequest) {
           streakCount: streak.streakCount,
           longestStreak: streak.longestStreak,
           graceDays: streak.graceDays,
+          lastStudyDate: streak.lastStudyDate,
+          studyDaysJson: streak.studyDays,
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+    } else if (body.action === "complete_review") {
+      const xpDelta = Math.min(body.cardsReviewed * 15, 150);
+      const pillarXp = { ...(profile.pillarXpJson ?? {}) };
+      pillarXp.context = (pillarXp.context ?? 0) + Math.round(xpDelta / 2);
+      pillarXp.languages = (pillarXp.languages ?? 0) + (xpDelta - Math.round(xpDelta / 2));
+      const streak = computeStreakUpdate(
+        {
+          streakCount: profile.streakCount,
+          longestStreak: profile.longestStreak,
+          graceDays: profile.graceDays,
+          lastStudyDate: profile.lastStudyDate,
+          studyDays: profile.studyDaysJson ?? [],
+        },
+        today
+      );
+      const nextGrace =
+        body.cardsReviewed >= 5 ? Math.min(5, streak.graceDays + 1) : streak.graceDays;
+      await db
+        .update(userProfiles)
+        .set({
+          xp: profile.xp + xpDelta,
+          pillarXpJson: pillarXp,
+          streakCount: streak.streakCount,
+          longestStreak: streak.longestStreak,
+          graceDays: nextGrace,
           lastStudyDate: streak.lastStudyDate,
           studyDaysJson: streak.studyDays,
           updatedAt: new Date(),

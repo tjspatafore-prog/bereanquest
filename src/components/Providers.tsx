@@ -62,6 +62,7 @@ interface ProgressCtx {
   toggleBookmark: (bookCode: string, chapter: number, verse: number, label: string) => Promise<void>;
   saveNote: (refKey: string, title: string, content: string, id?: string) => Promise<void>;
   deleteNote: (id: string) => Promise<void>;
+  recordReviewSession: (cardsReviewed: number, correctCount: number) => Promise<number>;
   resetGuestProgress: () => void;
 }
 
@@ -636,6 +637,60 @@ export function Providers({ children }: { children: React.ReactNode }) {
     [user, applyGuestUpdate]
   );
 
+  const recordReviewSession = useCallback(
+    async (cardsReviewed: number, correctCount: number): Promise<number> => {
+      if (cardsReviewed <= 0) return 0;
+      const earned = Math.min(cardsReviewed * 15, 150);
+      const bonusGrace = cardsReviewed >= 5;
+
+      if (user) {
+        const res = await fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "complete_review", cardsReviewed, correctCount }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.state) setState(d.state);
+          pushToast({
+            kind: "xp",
+            title: `Review Complete: +${earned} XP!`,
+            subtitle: bonusGrace
+              ? `${cardsReviewed} cards reviewed · +1 Grace Day earned.`
+              : `${cardsReviewed} cards reviewed (${correctCount} recalled).`,
+          });
+          announceNewBadges(d.newBadges);
+          return earned;
+        }
+      }
+
+      const today = getTodayIso();
+      applyGuestUpdate((prev) => {
+        const streak = computeStreakUpdate(prev, today);
+        const pillarXp = { ...prev.pillarXp };
+        const half = Math.round(earned / 2);
+        pillarXp.context = (pillarXp.context ?? 0) + half;
+        pillarXp.languages = (pillarXp.languages ?? 0) + (earned - half);
+        return {
+          ...prev,
+          ...streak,
+          graceDays: bonusGrace ? Math.min(5, streak.graceDays + 1) : streak.graceDays,
+          xp: prev.xp + earned,
+          pillarXp,
+        };
+      });
+      pushToast({
+        kind: "xp",
+        title: `Review Complete: +${earned} XP!`,
+        subtitle: bonusGrace
+          ? `${cardsReviewed} cards reviewed · +1 Grace Day earned.`
+          : `${cardsReviewed} cards reviewed (${correctCount} recalled).`,
+      });
+      return earned;
+    },
+    [user, applyGuestUpdate, pushToast, announceNewBadges]
+  );
+
   const resetGuestProgress = useCallback(() => {
     window.localStorage.removeItem(STORAGE_KEY);
     setState(INITIAL_PROGRESS_STATE);
@@ -664,6 +719,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
           toggleBookmark,
           saveNote,
           deleteNote,
+          recordReviewSession,
           resetGuestProgress,
         }}
       >

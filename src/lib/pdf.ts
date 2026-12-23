@@ -1395,3 +1395,130 @@ export async function buildTrackPdf(
   w.stampHeadersAndFooters(true);
   return doc.save({ useObjectStreams: true, objectsPerTick: Infinity });
 }
+
+export interface JournalPdfNote {
+  title: string;
+  refKey: string;
+  content: string;
+  updatedAt: string;
+  tags?: string[];
+  pinned?: boolean;
+}
+
+export interface JournalPdfBookmark {
+  label: string;
+  bookCode: string;
+  chapter: number;
+  verse: number;
+}
+
+/**
+ * Generates a clean, printable PDF export of a student's Study Journal notes
+ * (highlighting pinned Treasure Chest insights and tags) plus bookmarked verses.
+ */
+export async function buildJournalPdf(
+  notes: JournalPdfNote[],
+  bookmarks: JournalPdfBookmark[]
+): Promise<Uint8Array> {
+  const doc = await PDFDocument.create();
+  doc.setTitle("BereanQuest — Personal Study Journal");
+  doc.setAuthor("BereanQuest");
+  doc.setSubject("Personal Study Notes, Treasure Chest Insights & Bookmarks");
+  doc.setCreator("BereanQuest Study Platform");
+
+  const fonts = await createFontSet(doc);
+  let needHeb = false;
+  let needUni = false;
+  for (const n of notes) {
+    const hay = `${n.title} ${n.content} ${n.refKey}`;
+    if (!needHeb && hasAnyHebrew(hay)) needHeb = true;
+    if (!needUni && hasAnyUnicodeGreekOrSpecial(hay, fonts.winCharSet)) needUni = true;
+  }
+  await Promise.all([
+    needHeb ? fonts.ensureHebrewFonts() : Promise.resolve(),
+    needUni ? fonts.ensureUnicodeFonts() : Promise.resolve(),
+  ]);
+
+  const w = new PdfWriter(doc, fonts, "BereanQuest  ·  Personal Study Journal", COLOR_GOLD);
+  w.drawParagraph("BEREANQUEST  ·  PERSONAL STUDY JOURNAL", {
+    style: "bold",
+    size: 8.5,
+    color: COLOR_GOLD,
+    spaceAfter: 6,
+  });
+  w.drawParagraph("Study Notes & Treasure Chest", {
+    style: "bold",
+    size: 22,
+    lineHeight: 27,
+    color: COLOR_INK,
+    spaceAfter: 4,
+  });
+  w.drawParagraph(
+    `Exported ${new Date().toISOString().slice(0, 10)}  ·  ${notes.length} notes  ·  ${bookmarks.length} bookmarked verses`,
+    { style: "italic", size: 9, color: COLOR_MUTED, spaceAfter: 12 }
+  );
+
+  const pinnedNotes = notes.filter((n) => n.pinned);
+  const regularNotes = notes.filter((n) => !n.pinned);
+
+  const drawNote = (n: JournalPdfNote) => {
+    const metaParts: string[] = [];
+    if (n.refKey && n.refKey !== "general") metaParts.push(n.refKey);
+    if (n.updatedAt) metaParts.push(n.updatedAt.slice(0, 10));
+    if (n.tags && n.tags.length > 0) metaParts.push(n.tags.map((t) => `#${t}`).join(" "));
+    const metaLine = metaParts.join("  ·  ");
+
+    if (n.pinned) {
+      w.drawCalloutBox(
+        `★ ${n.title}`,
+        metaLine ? [metaLine, n.content] : [n.content],
+        COLOR_SOFT_GOLD,
+        COLOR_GOLD
+      );
+    } else {
+      w.ensureSpace(36);
+      w.drawParagraph(n.title, { style: "bold", size: 10.5, color: COLOR_INK, spaceAfter: 1.5 });
+      if (metaLine) {
+        w.drawParagraph(metaLine, { style: "italic", size: 8, color: COLOR_MUTED, spaceAfter: 2.5 });
+      }
+      w.drawParagraph(n.content, { style: "regular", size: 9.2, lineHeight: 13.4, spaceAfter: 8 });
+      w.page.drawLine({
+        start: { x: MARGIN_X, y: w.y + 3 },
+        end: { x: PAGE_W - MARGIN_X, y: w.y + 3 },
+        thickness: 0.4,
+        color: COLOR_BORDER,
+      });
+      w.y -= 4;
+    }
+  };
+
+  if (pinnedNotes.length > 0) {
+    w.drawSectionLabel(`Treasure Chest (${pinnedNotes.length})`);
+    for (const n of pinnedNotes) drawNote(n);
+  }
+
+  if (regularNotes.length > 0) {
+    w.drawSectionLabel(`Journal Entries (${regularNotes.length})`);
+    for (const n of regularNotes) drawNote(n);
+  }
+
+  if (notes.length === 0) {
+    w.drawParagraph("No journal entries included in this export.", {
+      style: "italic",
+      size: 9.5,
+      color: COLOR_MUTED,
+      spaceAfter: 10,
+    });
+  }
+
+  if (bookmarks.length > 0) {
+    w.drawSectionLabel(`Bookmarked Verses (${bookmarks.length})`);
+    const lines = bookmarks.map((b) => `• ${b.label}`);
+    for (const line of lines) {
+      w.drawParagraph(line, { style: "regular", size: 9, indent: 6, spaceAfter: 2 });
+    }
+  }
+
+  w.stampHeadersAndFooters(false);
+  return doc.save({ useObjectStreams: true, objectsPerTick: Infinity });
+}

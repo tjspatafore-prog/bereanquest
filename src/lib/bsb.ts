@@ -339,3 +339,305 @@ export function searchLexicon(query: string, limit = 30): LexiconEntry[] {
 
   return out.slice(0, Math.min(limit, 80));
 }
+
+/**
+ * Decodes compact BSB/Robinson/Hebrew morphology codes into clear, readable descriptions.
+ */
+export function decodeMorphology(morph: string, lang: "he" | "arc" | "el"): string {
+  if (!morph) return "Unparsed grammatical form";
+  const m = morph.trim();
+
+  if (lang === "el") {
+    const parts = m.split("-");
+    const posMap: Record<string, string> = {
+      V: "Verb",
+      N: "Noun",
+      Adj: "Adjective",
+      A: "Adjective",
+      Adv: "Adverb",
+      P: "Pronoun",
+      R: "Pronoun",
+      Prep: "Preposition",
+      Conj: "Conjunction",
+      C: "Conjunction",
+      Art: "Article",
+      T: "Article",
+      Prt: "Particle",
+      I: "Interjection",
+      D: "Demonstrative",
+    };
+    const tenseMap: Record<string, string> = {
+      P: "Present",
+      I: "Imperfect",
+      F: "Future",
+      A: "Aorist",
+      R: "Perfect",
+      L: "Pluperfect",
+    };
+    const voiceMap: Record<string, string> = {
+      A: "Active",
+      M: "Middle",
+      P: "Passive",
+      "M/P": "Middle/Passive",
+      D: "Deponent",
+    };
+    const moodMap: Record<string, string> = {
+      I: "Indicative",
+      S: "Subjunctive",
+      O: "Optative",
+      M: "Imperative",
+      N: "Infinitive",
+      P: "Participle",
+    };
+    const caseMap: Record<string, string> = {
+      N: "Nominative",
+      G: "Genitive",
+      D: "Dative",
+      A: "Accusative",
+      V: "Vocative",
+    };
+    const genderMap: Record<string, string> = { M: "Masculine", F: "Feminine", N: "Neuter" };
+    const numMap: Record<string, string> = { S: "Singular", P: "Plural" };
+
+    const out: string[] = [];
+    const pos = posMap[parts[0]] ?? parts[0];
+    out.push(pos);
+
+    if (parts[0] === "V" && parts[1] && parts[1].length === 3) {
+      const [t, v, md] = parts[1].split("");
+      if (tenseMap[t]) out.push(tenseMap[t]);
+      if (voiceMap[v]) out.push(voiceMap[v]);
+      if (moodMap[md]) out.push(moodMap[md]);
+      if (parts[2]) {
+        if (/^[123][SP]$/.test(parts[2])) {
+          out.push(`${parts[2][0]}${parts[2][0] === "1" ? "st" : parts[2][0] === "2" ? "nd" : "rd"} ${numMap[parts[2][1]]}`);
+        } else if (parts[2].length === 3) {
+          if (caseMap[parts[2][0]]) out.push(caseMap[parts[2][0]]);
+          if (genderMap[parts[2][1]]) out.push(genderMap[parts[2][1]]);
+          if (numMap[parts[2][2]]) out.push(numMap[parts[2][2]]);
+        }
+      }
+      return out.join(" · ");
+    }
+
+    if (parts[1] && /^[NGDAV][MFN][SP]$/.test(parts[1])) {
+      out.push(caseMap[parts[1][0]]);
+      out.push(genderMap[parts[1][1]]);
+      out.push(numMap[parts[1][2]]);
+      return out.join(" · ");
+    }
+    return parts.length > 1 ? `${pos} (${parts.slice(1).join(" ")})` : pos;
+  }
+
+  // Hebrew & Aramaic BSB morphology tokens (e.g., "V-Qal-Perf-3ms", "N-ms", "Prep-l | N-fsc")
+  const hebTokens: Record<string, string> = {
+    V: "Verb",
+    N: "Noun",
+    Adj: "Adjective",
+    Adv: "Adverb",
+    Prep: "Preposition",
+    Conj: "Conjunction",
+    Art: "Definite Article",
+    Pro: "Pronoun",
+    DirObjM: "Direct-Object Marker",
+    Prt: "Particle",
+    Interj: "Interjection",
+    Qal: "Qal (simple active)",
+    Nifal: "Niphal (passive/reflexive)",
+    Piel: "Piel (intensive)",
+    Pual: "Pual (intensive passive)",
+    Hifil: "Hiphil (causative)",
+    Hofal: "Hophal (causative passive)",
+    Hitpael: "Hitpael (reflexive)",
+    Perf: "Perfect",
+    Imperf: "Imperfect",
+    ConsecImperf: "Wayyiqtol (narrative)",
+    Ptcpl: "Participle",
+    Imp: "Imperative",
+    Inf: "Infinitive",
+    ms: "Masc. Sing.",
+    mp: "Masc. Pl.",
+    fs: "Fem. Sing.",
+    fp: "Fem. Pl.",
+    msc: "Masc. Sing. Construct",
+    fsc: "Fem. Sing. Construct",
+    mpc: "Masc. Pl. Construct",
+    fpc: "Fem. Pl. Construct",
+    cs: "Common Sing.",
+    cp: "Common Pl.",
+    "3ms": "3rd Masc. Sing.",
+    "3fs": "3rd Fem. Sing.",
+    "3mp": "3rd Masc. Pl.",
+    "3cp": "3rd Common Pl.",
+    "2ms": "2nd Masc. Sing.",
+    "2fs": "2nd Fem. Sing.",
+    "2mp": "2nd Masc. Pl.",
+    "1cs": "1st Sing.",
+    "1cp": "1st Pl.",
+  };
+
+  return m
+    .split("|")
+    .map((segment) =>
+      segment
+        .trim()
+        .split("-")
+        .map((t) => hebTokens[t] ?? t)
+        .join(" · ")
+    )
+    .join(" + ");
+}
+
+export interface ConcordanceBookStat {
+  bookCode: string;
+  bookName: string;
+  testament: "OT" | "NT";
+  count: number;
+}
+
+export interface ConcordanceOccurrence {
+  refKey: string;
+  label: string;
+  bookCode: string;
+  bookName: string;
+  testament: "OT" | "NT";
+  chapter: number;
+  verse: number;
+  text: string;
+}
+
+interface CachedConcordance {
+  total: number;
+  otCount: number;
+  ntCount: number;
+  books: ConcordanceBookStat[];
+  hits: { bookCode: string; bookName: string; testament: "OT" | "NT"; chapter: number; verse: number }[];
+}
+
+const _concordanceCache = new Map<string, CachedConcordance>();
+
+function getOrBuildConcordance(code: string): CachedConcordance {
+  const normalized = code.trim().toUpperCase();
+  const cached = _concordanceCache.get(normalized);
+  if (cached) return cached;
+
+  const isGreek = normalized.startsWith("G");
+  const isHebrew = normalized.startsWith("H");
+  const manifest = getManifest();
+  const booksToScan = manifest.books.filter((b) =>
+    isGreek ? b.testament === "NT" : isHebrew ? b.testament === "OT" : true
+  );
+
+  let otCount = 0;
+  let ntCount = 0;
+  const books: ConcordanceBookStat[] = [];
+  const hits: CachedConcordance["hits"] = [];
+
+  for (const meta of booksToScan) {
+    let bookInter = _interlinearCache.get(meta.code);
+    if (!bookInter) {
+      const filePath = path.join(DATA_ROOT, "interlinear", `${meta.code}.json`);
+      if (!fs.existsSync(filePath)) continue;
+      bookInter = JSON.parse(fs.readFileSync(filePath, "utf8")) as Record<
+        string,
+        Record<string, InterlinearToken[]>
+      >;
+      _interlinearCache.set(meta.code, bookInter);
+    }
+
+    let bookCount = 0;
+    const chKeys = Object.keys(bookInter).sort((a, b) => Number(a) - Number(b));
+    for (const chKey of chKeys) {
+      const chObj = bookInter[chKey];
+      const vKeys = Object.keys(chObj).sort((a, b) => Number(a) - Number(b));
+      for (const vKey of vKeys) {
+        const tokens = chObj[vKey];
+        if (tokens.some((tk) => tk[1] === normalized)) {
+          bookCount++;
+          if (hits.length < 2500) {
+            hits.push({
+              bookCode: meta.code,
+              bookName: meta.name,
+              testament: meta.testament,
+              chapter: Number(chKey),
+              verse: Number(vKey),
+            });
+          }
+        }
+      }
+    }
+
+    if (bookCount > 0) {
+      if (meta.testament === "OT") otCount += bookCount;
+      else ntCount += bookCount;
+      books.push({
+        bookCode: meta.code,
+        bookName: meta.name,
+        testament: meta.testament,
+        count: bookCount,
+      });
+    }
+  }
+
+  const result: CachedConcordance = {
+    total: otCount + ntCount,
+    otCount,
+    ntCount,
+    books,
+    hits,
+  };
+
+  if (_concordanceCache.size >= 200) {
+    const firstKey = _concordanceCache.keys().next().value;
+    if (firstKey) _concordanceCache.delete(firstKey);
+  }
+  _concordanceCache.set(normalized, result);
+  return result;
+}
+
+export function getStrongsConcordance(
+  code: string,
+  options?: { testament?: "ALL" | "OT" | "NT"; bookCode?: string; limit?: number }
+): {
+  total: number;
+  otCount: number;
+  ntCount: number;
+  books: ConcordanceBookStat[];
+  occurrences: ConcordanceOccurrence[];
+} {
+  const data = getOrBuildConcordance(code);
+  const testament = options?.testament ?? "ALL";
+  const bookFilter = options?.bookCode?.trim().toUpperCase() || "";
+  const limit = Math.min(Math.max(options?.limit ?? 40, 1), 80);
+
+  const filtered = data.hits.filter((h) => {
+    if (testament !== "ALL" && h.testament !== testament) return false;
+    if (bookFilter && h.bookCode !== bookFilter) return false;
+    return true;
+  });
+
+  const occurrences: ConcordanceOccurrence[] = [];
+  for (const h of filtered.slice(0, limit)) {
+    const ch = getChapter(h.bookCode, h.chapter);
+    const v = ch?.verses.find((x) => x.v === h.verse);
+    if (!v) continue;
+    occurrences.push({
+      refKey: `${h.bookCode}.${h.chapter}.${h.verse}`,
+      label: `${h.bookName} ${h.chapter}:${h.verse}`,
+      bookCode: h.bookCode,
+      bookName: h.bookName,
+      testament: h.testament,
+      chapter: h.chapter,
+      verse: h.verse,
+      text: v.t,
+    });
+  }
+
+  return {
+    total: data.total,
+    otCount: data.otCount,
+    ntCount: data.ntCount,
+    books: data.books,
+    occurrences,
+  };
+}
