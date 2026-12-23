@@ -6,13 +6,13 @@ Works seamlessly on **Vercel** AND moves cleanly to **any custom domain or self-
 
 ## Highlights
 
-- **1,039 Total Playable Lessons (`982` Active Chronological + `57` Full-XP Archive Bonus Lessons!)**
+- **1,048 Total Playable Lessons (`985` Active Chronological + `63` Full-XP Archive Bonus Lessons)**
   - **Every single track flows chronologically from Genesis 1:1 through Revelation 22:21** across clean Biblical Eras (including Job in the Patriarchal Era, Psalm 90 in the Wilderness, Ruth in the Judges Era, Jonah before Daniel, Esther in Persian Return, harmonized Life of Christ Gospels, and Acts + Epistles in historical order):
-  - **Beginner (`75` Chronological)**: Surface-level stories and God's Character recaps across 12 Chronological Eras from Creation through Revelation 21.
+  - **Beginner (`84` Chronological)**: Warm stories and God's Character recaps across 12 Chronological Eras from Creation through Revelation 22 (with expanded Prophets, Post-Exilic Return, and Revelation stories; Strong's IDs simplified on Beginner cards & PDFs).
   - **Intermediate (`152` Chronological)**: Basic revelation, covenant foundations, Leviticus laws, Judges, Monarchy, Prophets, Gospels, and Early Church.
   - **Advanced (`301` Chronological)**: Deep theology, cosmic temple cosmology, typology, prophecy, apocalyptic architecture, and Era 13 Cross-Canonical Synthesis.
-  - **Scholar (`454` Chronological)**: Slow-paced, profoundly deep original-language Hebrew, Aramaic & Koine Greek exegesis opening with Genesis 1:1 (*Bǝrēʾšîṯ*, hidden Aleph-Tav `אֵת` & Aleph-Vav-Tav `אוֹת` pointing to the Pierced Messiah), *Tōhû wā-Ḇōhû*, Days of Creation, Eden's Sanctuary, Fall & Curse, Genesis 5's 10 Prophetic Names, Noah's *Tēḇāh* Ark & *Kōper* (Yom Kippur pitch), all the way to Revelation 22:21.
-  - **Lesson Archive (`/archive` — `57` Bonus XP Lessons)**: Superseded and alternate-angle lessons preserved so students can still complete every single one for full XP, quizzes, streaks, and badges toward Level 100!
+  - **Scholar (`448` Chronological)**: Slow-paced, measured original-language Hebrew, Aramaic & Koine Greek exegesis opening with Genesis 1:1 (*Bǝrēʾšîṯ*, direct-object marker *ʾēṯ*, *ʾôṯ*, and canonical echoes), *Tōhû wā-Ḇōhû*, Days of Creation, Eden's Sanctuary, Fall & Curse, Genesis 5's ten names & 969-year chronology, Noah's *Tēḇāh* Ark & *Kōper* pitch, through Revelation 22:21.
+  - **Lesson Archive (`/archive` — `63` Bonus XP Lessons)**: Superseded and merged duplicate/alternate-angle lessons preserved so students can still complete every single one for full XP, quizzes, streaks, and badges toward Level 100.
 - **100 Progressive Levels & 22 Achievement Badges**
   - Level XP increases progressively from Level 1 (`Seeker I`) all the way to **Level 100 (`Grand Berean Scholar`)**.
   - Auto-awarded badges with bonus XP for streaks (`3–100 days`), daily study bursts (`2/5/10 lessons in one day`), lesson milestones, perfect quizzes, Topical Studies, Categorical Studies, Chronological Eras, and Journal Notes!

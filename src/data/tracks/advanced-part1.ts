@@ -24,15 +24,15 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 730 BC",
       author: "Isaiah son of Amoz",
       region: "Jerusalem",
-      setting: "After Assyria chops down the proud 'cedars' of empires (ch. 10), David's royal tree looks like a dead stump—until a tiny green shoot sprouts!",
-      archaeologyNote: "Calling the Messiah a shoot of *Jesse* (David's humble farmer father, not King David!) signals fresh humble beginnings!",
-      culturalInsights: ["Hebrew *nēṣer* ('branch/shoot') plays directly into Matthew 2:23 linking Jesus to Nazareth!"],
+      setting: "After Assyria chops down the proud 'cedars' of empires (ch. 10), David's royal tree looks like a dead stump—until a tiny green shoot sprouts.",
+      archaeologyNote: "Calling the Messiah a shoot of *Jesse* (David's humble farmer father, not King David.) signals fresh humble beginnings.",
+      culturalInsights: ["Hebrew *nēṣer* ('branch/shoot') plays directly into Matthew 2:23 linking Jesus to Nazareth."],
     },
     contextChips: [
       { label: "Branch (Nēṣer)", kind: "word", detail: "Echoes humble Bethlehem beginnings—and the Spirit resting sevenfold on Messiah." },
     ],
     verseCommentary: [
-      { ref: "Isa 11:6–9", note: "Wolf and lamb lying down reverses Eden's curse—righteous rule heals creation itself!" },
+      { ref: "Isa 11:6–9", note: "Wolf and lamb lying down reverses Eden's curse—righteous rule heals creation itself." },
     ],
     featuredStrongs: ["H5342", "H7307", "H4941"],
     godCharacterRecap: {
@@ -77,15 +77,15 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 700 BC (speaking comfort to future exiles)",
       author: "Isaiah",
       region: "Judah → Babylon",
-      setting: "Isaiah 40 turns the entire book from warning to radiant consolation—cited by *all four Gospels* to introduce John the Baptist!",
+      setting: "Isaiah 40 turns the entire book from warning to radiant consolation—cited by *all four Gospels* to introduce John the Baptist.",
       archaeologyNote: "Ancient Near Eastern kings repaired rough desert highways ahead of royal visits ('make straight in the desert a highway').",
-      culturalInsights: ["Contrast: infinite God measures the ocean in the palm of His hand (v. 12)—yet gathers tiny lambs in His arms (v. 11)!"],
+      culturalInsights: ["Contrast: infinite God measures the ocean in the palm of His hand (v. 12)—yet gathers tiny lambs in His arms (v. 11)."],
     },
     contextChips: [
-      { label: "Wait (Qāwāh)", kind: "word", detail: "Pictures braiding weak threads together into an unbreakable rope of hope in the LORD!" },
+      { label: "Wait (Qāwāh)", kind: "word", detail: "Pictures braiding weak threads together into an unbreakable rope of hope in the LORD." },
     ],
     verseCommentary: [
-      { ref: "Isa 40:3", note: "Prepares not a road for armies, but a royal highway for Yahweh Himself returning to redeem His people!" },
+      { ref: "Isa 40:3", note: "Prepares not a road for armies, but a royal highway for Yahweh Himself returning to redeem His people." },
     ],
     featuredStrongs: ["H5162", "H6960", "H3581"],
     godCharacterRecap: {
@@ -98,7 +98,7 @@ export const ADVANCED_PART_1: Lesson[] = [
         prompt: "Which New Testament herald directly fulfills Isaiah 40:3 ('voice crying in the wilderness')?",
         options: ["John the Baptist", "Stephen", "Silas", "Barnabas"],
         correctIndex: 0,
-        explanation: "All four Gospels open Jesus' ministry with Isaiah 40:3!",
+        explanation: "All four Gospels open Jesus' ministry with Isaiah 40:3.",
       },
       {
         prompt: "What does the Hebrew verb qāwāh ('wait/hope in the LORD', v. 31) vividly suggest?",
@@ -132,11 +132,11 @@ export const ADVANCED_PART_1: Lesson[] = [
       culturalInsights: ["Prophetic perfect tense treats future redemption as already certain."],
     },
     contextChips: [
-      { label: "Qumran Great Scroll", kind: "archaeology", detail: "24-ft leather scroll predating Jesus by >100 years!" },
+      { label: "Qumran Great Scroll", kind: "archaeology", detail: "24-ft leather scroll predating Jesus by >100 years." },
       { label: "Guilt Offering (Āšām)", kind: "word", detail: "Links straight to Leviticus 5 legal restitution." },
     ],
     verseCommentary: [
-      { ref: "Isa 53:10–12", note: "Killed (v. 8–9) yet *sees His offspring* and *prolongs His days*—quietly pointing to resurrection!" },
+      { ref: "Isa 53:10–12", note: "Killed (v. 8–9) yet *sees His offspring* and *prolongs His days*—quietly pointing to resurrection." },
     ],
     featuredStrongs: ["H7965", "H5771", "H6662"],
     godCharacterRecap: {
@@ -178,15 +178,15 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 587 BC",
       author: "Jeremiah",
       region: "Besieged Jerusalem",
-      setting: "As Babylon torches the temple, Jeremiah announces an unbreakable covenant written directly onto human hearts!",
+      setting: "As Babylon torches the temple, Jeremiah announces an unbreakable covenant written directly onto human hearts.",
       archaeologyNote: "Lachish Letters (ostraca discovered in Judah) vividly capture the tense final months before Jerusalem's 586 BC fall.",
-      culturalInsights: ["The *only* time the phrase 'New Covenant' appears in the entire Old Testament!"],
+      culturalInsights: ["The *only* time the phrase 'New Covenant' appears in the entire Old Testament."],
     },
     contextChips: [
-      { label: "Written on Hearts", kind: "word", detail: "Sinai wrote on external stone; the New Covenant transforms internal desire by the Spirit!" },
+      { label: "Written on Hearts", kind: "word", detail: "Sinai wrote on external stone; the New Covenant transforms internal desire by the Spirit." },
     ],
     verseCommentary: [
-      { ref: "Jer 31:34", note: "'I will remember their sins no more'—deliberate covenant forgetting of forgiven debt!" },
+      { ref: "Jer 31:34", note: "'I will remember their sins no more'—deliberate covenant forgetting of forgiven debt." },
     ],
     featuredStrongs: ["H1285", "H2319", "H5545"],
     godCharacterRecap: {
@@ -228,15 +228,15 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 585 BC",
       author: "Ezekiel",
       region: "Babylon",
-      setting: "Paired directly with Jeremiah 31! God promises both external cleansing ('clean water') and internal power ('My Spirit inside you').",
-      archaeologyNote: "This exact chapter explains why Jesus told Nicodemus in John 3:10, 'You are Israel's teacher—and you don't understand *water and Spirit*?!'",
-      culturalInsights: ["Notice God repeats **'I will...'** again and again—regeneration is 100% God's gracious work!"],
+      setting: "Paired directly with Jeremiah 31. God promises both external cleansing ('clean water') and internal power ('My Spirit inside you').",
+      archaeologyNote: "This exact chapter explains why Jesus told Nicodemus in John 3:10, 'You are Israel's teacher—and you don't understand *water and Spirit*?'",
+      culturalInsights: ["Notice God repeats **'I will..'** again and again—regeneration is 100% God's gracious work."],
     },
     contextChips: [
       { label: "For My Name's Sake", kind: "word", detail: "Salvation rests on *God's* steadfast honor, never on Israel earning a second chance." },
     ],
     verseCommentary: [
-      { ref: "Ezk 36:26–27", note: "A heart of stone can't massage itself soft—it takes a Spirit-powered heart transplant!" },
+      { ref: "Ezk 36:26–27", note: "A heart of stone can't massage itself soft—it takes a Spirit-powered heart transplant." },
     ],
     featuredStrongs: ["H3820", "H68", "H7307"],
     godCharacterRecap: {
@@ -249,10 +249,10 @@ export const ADVANCED_PART_1: Lesson[] = [
         prompt: "Which Gospel conversation relies directly on Ezekiel 36:25–27 ('water and Spirit')?",
         options: ["Jesus & Nicodemus (John 3)", "Wedding at Cana", "Feeding 5,000", "Emmaus road"],
         correctIndex: 0,
-        explanation: "Jesus expected a Pharisee teacher to recognize the promised Spirit rebirth!",
+        explanation: "Jesus expected a Pharisee teacher to recognize the promised Spirit rebirth.",
       },
       {
-        prompt: "Why does God repeatedly say 'not for your sake... but for My holy name'?",
+        prompt: "Why does God repeatedly say 'not for your sake.. but for My holy name'?",
         options: ["Because salvation rests on God's faithful grace, not human merit", "Because He forgot Israel", "Anger only", "None"],
         correctIndex: 0,
         explanation: "God's steadfast integrity guarantees the rescue succeeds.",
@@ -278,12 +278,12 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 585 BC",
       author: "Ezekiel",
       region: "Kebar River Canal (Babylon)",
-      setting: "Exiled Israelites sighed, 'Our bones are dried up; our hope is gone.' God shows a bone-filled battlefield roaring back to life!",
-      archaeologyNote: "Hebrew *rûaḥ* appears **10 times** in 14 verses—simultaneously meaning wind, breath, and Holy Spirit!",
+      setting: "Exiled Israelites sighed, 'Our bones are dried up; our hope is gone.' God shows a bone-filled battlefield roaring back to life.",
+      archaeologyNote: "Hebrew *rûaḥ* appears **10 times** in 14 verses—simultaneously meaning wind, breath, and Holy Spirit.",
       culturalInsights: ["Echoes Genesis 2:7—God breathes new creation life into lifeless dust again."],
     },
     contextChips: [
-      { label: "Ruach × 10", kind: "word", detail: "Watch 'wind / breath / Spirit' knit the entire vision together!" },
+      { label: "Ruach × 10", kind: "word", detail: "Watch 'wind / breath / Spirit' knit the entire vision together." },
     ],
     verseCommentary: [
       { ref: "Ezk 37:3", note: "'Can these bones live?' Ezekiel's humble reply: 'Sovereign LORD, *You alone know.*'" },
@@ -299,7 +299,7 @@ export const ADVANCED_PART_1: Lesson[] = [
         prompt: "Which Hebrew word repeats 10 times in Ezekiel 37 uniting wind, breath, and Spirit?",
         options: ["Shalom", "Ruach", "Omer", "Bara"],
         correctIndex: 1,
-        explanation: "Ruach echoes Genesis 1:2 and 2:7—new creation through God's Spirit!",
+        explanation: "Ruach echoes Genesis 1:2 and 2:7—new creation through God's Spirit.",
       },
       {
         prompt: "What real despair did the vision directly answer in v. 11?",
@@ -328,15 +328,15 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 603 BC",
       author: "Daniel",
       region: "Babylon (Nebuchadnezzar's Court)",
-      setting: "In Aramaic, Daniel maps Babylon → Medo-Persia → Greece → Rome—and a mysterious stone cut *without human hands* growing to fill the whole earth!",
-      archaeologyNote: "Notice the metals decrease in value (gold → silver → bronze → iron/clay) while growing harder/harsher—empires never naturally upgrade into utopia!",
-      culturalInsights: ["When Jesus proclaims 'the kingdom of God is at hand' under *Rome*, Jewish listeners immediately thought of Daniel 2's rock!"],
+      setting: "In Aramaic, Daniel maps Babylon → Medo-Persia → Greece → Rome—and a mysterious stone cut *without human hands* growing to fill the whole earth.",
+      archaeologyNote: "Notice the metals decrease in value (gold → silver → bronze → iron/clay) while growing harder/harsher—empires never naturally upgrade into utopia.",
+      culturalInsights: ["When Jesus proclaims 'the kingdom of God is at hand' under *Rome*, Jewish listeners immediately thought of Daniel 2's rock."],
     },
     contextChips: [
-      { label: "Cut Without Hands", kind: "word", detail: "Divinely launched—not built by political campaigning, swords, or empires!" },
+      { label: "Cut Without Hands", kind: "word", detail: "Divinely launched—not built by political campaigning, swords, or empires." },
     ],
     verseCommentary: [
-      { ref: "Dan 2:44", note: "A tiny stone growing into a global mountain—echoed in Jesus' mustard seed and leaven parables!" },
+      { ref: "Dan 2:44", note: "A tiny stone growing into a global mountain—echoed in Jesus' mustard seed and leaven parables." },
     ],
     featuredStrongs: ["H69", "H4437"],
     godCharacterRecap: {
@@ -355,7 +355,7 @@ export const ADVANCED_PART_1: Lesson[] = [
         prompt: "What happened to the stone after shattering the statue?",
         options: ["It sank", "It became a huge mountain filling the whole earth", "It cracked", "It vanished"],
         correctIndex: 1,
-        explanation: "Echoes Jesus' parables of unstoppable Kingdom growth!",
+        explanation: "Echoes Jesus' parables of unstoppable Kingdom growth.",
       },
     ],
     reflectionPrompt: "How does knowing earthly power is temporary iron-and-clay free us from idolizing politics?",
@@ -368,7 +368,7 @@ export const ADVANCED_PART_1: Lesson[] = [
     unit: "Unit 1: Prophetic & Messianic Hope",
     order: 8,
     title: "Four Beasts & the Son of Man",
-    subtitle: "Decoding apocalyptic imagery in Daniel 7 (written in Aramaic!)",
+    subtitle: "Decoding apocalyptic imagery in Daniel 7 (written in Aramaic.)",
     xpReward: 195,
     pillar: "prophets",
     estimatedMinutes: 15,
@@ -379,11 +379,11 @@ export const ADVANCED_PART_1: Lesson[] = [
       author: "Daniel",
       region: "Babylon",
       setting: "Chapters 2–7 are uniquely written in *Aramaic* to address all earthly empires directly.",
-      archaeologyNote: "Winged lions lined Babylon's Ishtar Gate—matching Daniel's very first beast!",
-      culturalInsights: ["Jesus adopted 'Son of Man' >80 times straight from Daniel 7:13–14!"],
+      archaeologyNote: "Winged lions lined Babylon's Ishtar Gate—matching Daniel's very first beast.",
+      culturalInsights: ["Jesus adopted 'Son of Man' >80 times straight from Daniel 7:13–14."],
     },
     contextChips: [
-      { label: "Riding the Clouds", kind: "culture", detail: "Reserved exclusively for God in the OT—making Jesus' quote at His trial a direct divine claim!" },
+      { label: "Riding the Clouds", kind: "culture", detail: "Reserved exclusively for God in the OT—making Jesus' quote at His trial a direct divine claim." },
     ],
     verseCommentary: [
       { ref: "Dan 7:13–14", note: "Empires roar like beasts; God's eternal King arrives truly human yet sharing divine cloud-glory." },
@@ -418,7 +418,7 @@ export const ADVANCED_PART_1: Lesson[] = [
     unit: "Unit 1: Prophetic & Messianic Hope",
     order: 9,
     title: "Jonah & the Reluctant Prophet",
-    subtitle: "Irony, nationalism, and quoting Exodus 34:6 as a complaint!",
+    subtitle: "Irony, nationalism, and quoting Exodus 34:6 as a complaint.",
     xpReward: 185,
     pillar: "prophets",
     estimatedMinutes: 13,
@@ -436,10 +436,10 @@ export const ADVANCED_PART_1: Lesson[] = [
       culturalInsights: ["The book intentionally ends with God's open question aimed at the reader."],
     },
     contextChips: [
-      { label: "Exod 34:6 Complaint", kind: "word", detail: "Jonah knew God was compassionate—that's *why* he ran!" },
+      { label: "Exod 34:6 Complaint", kind: "word", detail: "Jonah knew God was compassionate—that's *why* he ran." },
     ],
     verseCommentary: [
-      { ref: "Jon 4:11", note: "God even mentions compassion for Nineveh's *cattle*—His mercy misses nothing!" },
+      { ref: "Jon 4:11", note: "God even mentions compassion for Nineveh's *cattle*—His mercy misses nothing." },
     ],
     featuredStrongs: ["H2617", "H7356"],
     godCharacterRecap: {
@@ -481,12 +481,12 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 835–500 BC",
       author: "Joel",
       region: "Judah",
-      setting: "In the Old Testament, God's Spirit empowered mainly select prophets, priests, and kings. Joel explodes the barrier wide open: sons, daughters, elders, youth, servants!",
-      archaeologyNote: "Paul also quotes Joel 2:32 ('everyone who calls on the name of the LORD will be saved') in Romans 10:13—applying Yahweh's name directly to Jesus!",
-      culturalInsights: ["Fulfills Moses' ancient longing in Numbers 11:29: 'I wish all the LORD's people were prophets!'"],
+      setting: "In the Old Testament, God's Spirit empowered mainly select prophets, priests, and kings. Joel explodes the barrier wide open: sons, daughters, elders, youth, servants.",
+      archaeologyNote: "Paul also quotes Joel 2:32 ('everyone who calls on the name of the LORD will be saved') in Romans 10:13—applying Yahweh's name directly to Jesus.",
+      culturalInsights: ["Fulfills Moses' ancient longing in Numbers 11:29: 'I wish all the LORD's people were prophets.'"],
     },
     contextChips: [
-      { label: "All Flesh", kind: "word", detail: "Zero VIP tier in the New Covenant—every believer receives God's Spirit equally!" },
+      { label: "All Flesh", kind: "word", detail: "Zero VIP tier in the New Covenant—every believer receives God's Spirit equally." },
     ],
     verseCommentary: [
       { ref: "Jol 2:32", note: "Calling on the Name of the LORD brings wide-open deliverance." },
@@ -495,7 +495,7 @@ export const ADVANCED_PART_1: Lesson[] = [
     godCharacterRecap: {
       headline: "God Pours His Spirit Generously—Not Rationing by Status",
       attributes: ["Generous", "Impartial", "Empowering", "Saving"],
-      summary: "Old barriers of age, gender, wealth, and rank melt away at Pentecost—God trusts *ordinary* sons and daughters with His own living presence!",
+      summary: "Old barriers of age, gender, wealth, and rank melt away at Pentecost—God trusts *ordinary* sons and daughters with His own living presence.",
     },
     quiz: [
       {
@@ -535,20 +535,20 @@ export const ADVANCED_PART_1: Lesson[] = [
       author: "Habakkuk",
       region: "Judah",
       setting: "Habakkuk wrestles boldly with the problem of evil: why does God seem silent—and why use wicked Babylon to discipline Judah?",
-      archaeologyNote: "Quoted in Romans 1:17, Galatians 3:11, and Hebrews 10:38—a golden pillar of NT theology!",
+      archaeologyNote: "Quoted in Romans 1:17, Galatians 3:11, and Hebrews 10:38—a golden pillar of NT theology.",
       culturalInsights: ["Hebrew *ʾĕmûnāh* ('faith/faithfulness') means steady, rooted trust while waiting."],
     },
     contextChips: [
       { label: "Emunah", kind: "word", detail: "Firm, steadfast reliance on God when visible circumstances make zero sense." },
     ],
     verseCommentary: [
-      { ref: "Hab 3:17–18", note: "Even if *every single crop and flock* fails—'yet I will rejoice in the LORD!'" },
+      { ref: "Hab 3:17–18", note: "Even if *every single crop and flock* fails—'yet I will rejoice in the LORD.'" },
     ],
     featuredStrongs: ["H530", "H6662"],
     godCharacterRecap: {
       headline: "God Welcomes Hard Questions & Anchors Joy Above Circumstance",
       attributes: ["Patient", "Just", "Trustworthy", "Strength-Giver"],
-      summary: "Habakkuk proves wrestling honestly with God doesn't break faith—it deepens it! Justice always arrives right on God's appointed clock.",
+      summary: "Habakkuk proves wrestling honestly with God doesn't break faith—it deepens it. Justice always arrives right on God's appointed clock.",
     },
     quiz: [
       {
@@ -587,9 +587,9 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. 520–480 BC",
       author: "Zechariah",
       region: "Jerusalem",
-      setting: "War-horse kings conquered by crushing enemies. Zechariah predicts Israel's righteous King riding a *gentle donkey*—speaking peace to all nations!",
-      archaeologyNote: "Both Matthew 21:5 (Palm Sunday) and John 19:37 (Jesus pierced on the cross!) explicitly cite Zechariah!",
-      culturalInsights: ["Amazing pronoun shift in Zech 12:10: Yahweh speaks—'they will look on **Me**, the one they have pierced'!"],
+      setting: "War-horse kings conquered by crushing enemies. Zechariah predicts Israel's righteous King riding a *gentle donkey*—speaking peace to all nations.",
+      archaeologyNote: "Both Matthew 21:5 (Palm Sunday) and John 19:37 (Jesus pierced on the cross.) explicitly cite Zechariah.",
+      culturalInsights: ["Amazing pronoun shift in Zech 12:10: Yahweh speaks—'they will look on **Me**, the one they have pierced'."],
     },
     contextChips: [
       { label: "Donkey vs. War Horse", kind: "culture", detail: "Solomon rode a mule into peace; Roman generals rode white war horses into slaughter." },
@@ -608,7 +608,7 @@ export const ADVANCED_PART_1: Lesson[] = [
         prompt: "What contrast made riding a donkey in Zechariah 9:9 so deeply symbolic?",
         options: ["Peaceful humility rather than aggressive war-horse conquest", "Fast speed", "Cheaper ride", "Cold weather"],
         correctIndex: 0,
-        explanation: "Jesus consciously staged Palm Sunday to declare He is Zechariah's peaceful King!",
+        explanation: "Jesus consciously staged Palm Sunday to declare He is Zechariah's peaceful King.",
       },
       {
         prompt: "Which Gospel quotes Zechariah 12:10 ('look on the one they have pierced') at the cross?",
@@ -639,28 +639,28 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. AD 55–65",
       author: "Matthew",
       region: "Judea / Antioch",
-      setting: "Ancient royal genealogies hid scandals and omitted women. Matthew intentionally spotlights **four Gentile/scandalous women**—Tamar, Rahab, Ruth, and Bathsheba—alongside Mary!",
-      archaeologyNote: "Three sets of 14 generations echo the numerical value of David's Hebrew name (**D-W-D** = 4 + 6 + 4 = **14**!)—gematria shouting 'Son of David!'",
-      culturalInsights: ["God isn't embarrassed by messy family trees—He weaves broken stories directly into Messiah's lineage!"],
+      setting: "Ancient royal genealogies hid scandals and omitted women. Matthew intentionally spotlights **four Gentile/scandalous women**—Tamar, Rahab, Ruth, and Bathsheba—alongside Mary.",
+      archaeologyNote: "Three sets of 14 generations echo the numerical value of David's Hebrew name (**D-W-D** = 4 + 6 + 4 = **14**.)—gematria shouting 'Son of David.'",
+      culturalInsights: ["God isn't embarrassed by messy family trees—He weaves broken stories directly into Messiah's lineage."],
     },
     contextChips: [
-      { label: "D-W-D = 14", kind: "word", detail: "Hebrew gematria: Daleth(4) + Waw(6) + Daleth(4) = 14—structural megaphone proclaiming Jesus as David's royal Heir!" },
+      { label: "D-W-D = 14", kind: "word", detail: "Hebrew gematria: Daleth(4) + Waw(6) + Daleth(4) = 14—structural megaphone proclaiming Jesus as David's royal Heir." },
     ],
     verseCommentary: [
-      { ref: "Mat 1:1", note: "Links Abraham (global blessing) and David (eternal throne) in one opening sentence!" },
+      { ref: "Mat 1:1", note: "Links Abraham (global blessing) and David (eternal throne) in one opening sentence." },
     ],
     featuredStrongs: ["G976", "G1078"],
     godCharacterRecap: {
       headline: "God Isn't Ashamed of Messy Family Trees—He Writes Grace Into Them",
       attributes: ["Redemptive", "Inclusive", "Promise-Keeping", "Unashamed"],
-      summary: "Matthew refuses to airbrush out Rahab the prostitute, Ruth the Moabite, or David's sin with Bathsheba. If Jesus proudly claims *that* family tree, He gladly claims yours too!",
+      summary: "Matthew refuses to airbrush out Rahab the prostitute, Ruth the Moabite, or David's sin with Bathsheba. If Jesus proudly claims *that* family tree, He gladly claims yours too.",
     },
     quiz: [
       {
         prompt: "What Hebrew numerical clue sits behind Matthew structuring the genealogy into three sets of 14?",
         options: ["14 months", "Hebrew gematria value of David's name (D+W+D = 4+6+4 = 14)", "14 disciples", "14 rivers"],
         correctIndex: 1,
-        explanation: "Every structural beat announces Jesus as the promised Son of David!",
+        explanation: "Every structural beat announces Jesus as the promised Son of David.",
       },
       {
         prompt: "Why is including Tamar, Rahab, Ruth, and Bathsheba in Jesus' genealogy so radical?",
@@ -689,12 +689,12 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "AD 30",
       author: "John Mark",
       region: "Court of the Gentiles, Jerusalem Temple",
-      setting: "Pilgrims needed unblemished sacrifices and non-idolatrous Tyrian coins—yet moneychangers exploited poor worshipers *right inside the only court open to non-Jews!*",
-      archaeologyNote: "'Den of robbers' quotes **Jeremiah 7:11**—not just overcharging, but treating God's house like a criminal *hideout* promising fake safety while ignoring justice!",
-      culturalInsights: ["Paired with Isaiah 56:7 ('house of prayer for *all nations*'), Jesus defends global access to God!"],
+      setting: "Pilgrims needed unblemished sacrifices and non-idolatrous Tyrian coins—yet moneychangers exploited poor worshipers *right inside the only court open to non-Jews.*",
+      archaeologyNote: "'Den of robbers' quotes **Jeremiah 7:11**—not just overcharging, but treating God's house like a criminal *hideout* promising fake safety while ignoring justice.",
+      culturalInsights: ["Paired with Isaiah 56:7 ('house of prayer for *all nations*'), Jesus defends global access to God."],
     },
     contextChips: [
-      { label: "Court of Gentiles", kind: "geography", detail: "The *one* space where non-Jews could pray had been turned into a noisy livestock mall!" },
+      { label: "Court of Gentiles", kind: "geography", detail: "The *one* space where non-Jews could pray had been turned into a noisy livestock mall." },
     ],
     verseCommentary: [
       { ref: "Mrk 11:17", note: "Jesus fuses Isaiah 56:7 + Jeremiah 7:11—calling religion back from hypocrisy to open-hearted worship." },
@@ -710,7 +710,7 @@ export const ADVANCED_PART_1: Lesson[] = [
         prompt: "Which exact temple court did Jesus clear out in Mark 11:15–17?",
         options: ["The Court of the Gentiles (only area open to non-Jewish worshipers)", "The Holy of Holies", "Solomon's palace", "A synagogue"],
         correctIndex: 0,
-        explanation: "Greedy commerce crowded out the nations' place to pray!",
+        explanation: "Greedy commerce crowded out the nations' place to pray.",
       },
       {
         prompt: "What prophet did Jesus quote with 'den of robbers' (Jeremiah 7:11)?",
@@ -739,12 +739,12 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "AD 30 (fulfilled historically AD 70!)",
       author: "Luke",
       region: "Mount of Olives overlooking Jerusalem",
-      setting: "Herod's massive white limestone blocks weighed up to 100+ tons—yet just 40 years later (AD 70), Titus' Roman legions burned and toppled the temple *stone by stone*!",
-      archaeologyNote: "Toppled limestone blocks **still lie piled beside the Western Wall pavement** today—literally fulfilling Luke 21:6! Early Christians recalled Jesus' warning and fled safely to Pella.",
+      setting: "Herod's massive white limestone blocks weighed up to 100+ tons—yet just 40 years later (AD 70), Titus' Roman legions burned and toppled the temple *stone by stone*.",
+      archaeologyNote: "Toppled limestone blocks **still lie piled beside the Western Wall pavement** today—literally fulfilling Luke 21:6. Early Christians recalled Jesus' warning and fled safely to Pella.",
       culturalInsights: ["Sound hermeneutics distinguishes near-horizon judgment (AD 70) from far-horizon final consummation."],
     },
     contextChips: [
-      { label: "Flee to Mountains", kind: "archaeology", detail: "Historian Eusebius reports Jerusalem Christians obeyed Jesus' warning before Titus besieged the city in AD 70!" },
+      { label: "Flee to Mountains", kind: "archaeology", detail: "Historian Eusebius reports Jerusalem Christians obeyed Jesus' warning before Titus besieged the city in AD 70." },
     ],
     verseCommentary: [
       { ref: "Luk 21:13–19", note: "Hard times become witness opportunities—'Stand firm, and you will win life.'" },
@@ -789,15 +789,15 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. AD 29 (Capernaum Synagogue)",
       author: "John the Apostle",
       region: "Capernaum",
-      setting: "The day after feeding 5,000, crowds chase Jesus wanting a permanent free bakery! Jesus challenges them: stop chasing temporary bread—trust *Me*!",
-      archaeologyNote: "First of John's seven iconic **'I AM' (*egō eimi*)** sayings echoing Exodus 3:14!",
+      setting: "The day after feeding 5,000, crowds chase Jesus wanting a permanent free bakery. Jesus challenges them: stop chasing temporary bread—trust *Me*.",
+      archaeologyNote: "First of John's seven iconic **'I AM' (*egō eimi*)** sayings echoing Exodus 3:14.",
       culturalInsights: ["Manna kept Israelites alive physically for a day; Jesus gives eternal life that never goes hungry."],
     },
     contextChips: [
-      { label: "Egō Eimi = I AM", kind: "word", detail: "Echoes Yahweh's burning bush name—Jesus puts His own identity at the center of salvation!" },
+      { label: "Egō Eimi = I AM", kind: "word", detail: "Echoes Yahweh's burning bush name—Jesus puts His own identity at the center of salvation." },
     ],
     verseCommentary: [
-      { ref: "Jhn 6:37", note: "One of Scripture's warmest guarantees: 'Whoever comes to Me I will *never* cast out!'" },
+      { ref: "Jhn 6:37", note: "One of Scripture's warmest guarantees: 'Whoever comes to Me I will *never* cast out.'" },
     ],
     featuredStrongs: ["G740", "G2222"],
     godCharacterRecap: {
@@ -839,12 +839,12 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "c. AD 29",
       author: "John the Apostle",
       region: "Jerusalem",
-      setting: "After corrupt Pharisees cast out a healed blind man (John 9), Jesus echoes Ezekiel 34—where God promised *He Himself* would come rescue His flock!",
-      archaeologyNote: "Ancient stone sheepfolds often had a single doorway where the shepherd literally *slept across the entrance*—acting as the gate!",
+      setting: "After corrupt Pharisees cast out a healed blind man (John 9), Jesus echoes Ezekiel 34—where God promised *He Himself* would come rescue His flock.",
+      archaeologyNote: "Ancient stone sheepfolds often had a single doorway where the shepherd literally *slept across the entrance*—acting as the gate.",
       culturalInsights: ["Eastern shepherds knew every sheep by distinct voice and called them ahead."],
     },
     contextChips: [
-      { label: "I Am the Gate", kind: "culture", detail: "The shepherd lay physically in the doorway so no wolf or thief could pass without going through him!" },
+      { label: "I Am the Gate", kind: "culture", detail: "The shepherd lay physically in the doorway so no wolf or thief could pass without going through him." },
     ],
     verseCommentary: [
       { ref: "John 10:17–18", note: "Jesus emphasizes His willing love: 'No one takes My life from Me; I lay it down of My own accord.'" },
@@ -889,12 +889,12 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "AD 30",
       author: "John the Apostle",
       region: "Jerusalem (walking past golden temple vines!)",
-      setting: "In Isaiah 5 and Psalm 80, Israel is God's beloved vineyard that kept yielding bitter grapes. Jesus declares **'I am the *true* Vine!'**",
-      archaeologyNote: "Josephus describes a massive **gleaming golden vine** carved right above the entrance of Herod's temple!",
-      culturalInsights: ["Greek *kathairō* ('prune/clean') shares a clever wordplay with *katharos* ('clean')—God prunes healthy branches purely for richer fruit, never cruelty!"],
+      setting: "In Isaiah 5 and Psalm 80, Israel is God's beloved vineyard that kept yielding bitter grapes. Jesus declares **'I am the *true* Vine.'**",
+      archaeologyNote: "Josephus describes a massive **gleaming golden vine** carved right above the entrance of Herod's temple.",
+      culturalInsights: ["Greek *kathairō* ('prune/clean') shares a clever wordplay with *katharos* ('clean')—God prunes healthy branches purely for richer fruit, never cruelty."],
     },
     contextChips: [
-      { label: "Abide (Menō)", kind: "word", detail: "Appears 11 times in 11 verses! Simply means stay home, remain connected, draw life daily from Jesus." },
+      { label: "Abide (Menō)", kind: "word", detail: "Appears 11 times in 11 verses. Simply means stay home, remain connected, draw life daily from Jesus." },
     ],
     verseCommentary: [
       { ref: "Jhn 15:5", note: "'Apart from Me you can do nothing'—humbling freedom replacing exhausted self-reliance." },
@@ -903,7 +903,7 @@ export const ADVANCED_PART_1: Lesson[] = [
     godCharacterRecap: {
       headline: "The Father Is a Tender Gardener Pruning Us for Joyful Fruit",
       attributes: ["Nurturing", "Wise", "Joy-Sharing", "Connected"],
-      summary: "The Gardener never throws away living branches—He gently snips distractions so Christ's own joy overflows inside us and becomes full!",
+      summary: "The Gardener never throws away living branches—He gently snips distractions so Christ's own joy overflows inside us and becomes full.",
     },
     quiz: [
       {
@@ -929,7 +929,7 @@ export const ADVANCED_PART_1: Lesson[] = [
     unit: "Unit 2: Christology & Gospels in Depth",
     order: 19,
     title: "Jesus' High Priestly Prayer for *Us*",
-    subtitle: "John 17—the breathtaking discovery that Jesus prayed for you by faith on His final night",
+    subtitle: "John 17—the striking discovery that Jesus prayed for you by faith on His final night",
     xpReward: 200,
     pillar: "gospels",
     estimatedMinutes: 15,
@@ -942,21 +942,21 @@ export const ADVANCED_PART_1: Lesson[] = [
       date: "AD 30",
       author: "John the Apostle",
       region: "Jerusalem",
-      setting: "While the 'Our Father' teaches *us* how to pray, John 17 lets us eavesdrop directly on the **Son talking to the Father** before the cross!",
-      archaeologyNote: "Eternal life is defined relationally in v. 3: *knowing* the Father and Jesus Christ—never merely knowing facts *about* them!",
-      culturalInsights: ["In v. 20, Jesus literally widens His prayer beyond the Twelve to '*those who will believe through their message*'—**that's us!**"],
+      setting: "While the 'Our Father' teaches *us* how to pray, John 17 lets us eavesdrop directly on the **Son talking to the Father** before the cross.",
+      archaeologyNote: "Eternal life is defined relationally in v. 3: *knowing* the Father and Jesus Christ—never merely knowing facts *about* them.",
+      culturalInsights: ["In v. 20, Jesus literally widens His prayer beyond the Twelve to '*those who will believe through their message*'—**that's us.**"],
     },
     contextChips: [
-      { label: "One in Love", kind: "word", detail: "Visible unity among believers serves as Jesus' #1 credibility witness to a watching world!" },
+      { label: "One in Love", kind: "word", detail: "Visible unity among believers serves as Jesus' #1 credibility witness to a watching world." },
     ],
     verseCommentary: [
-      { ref: "Jhn 17:24", note: "Jesus wants us with Him to behold His glory—the Father loves us *with the exact same love* He has for the Son!" },
+      { ref: "Jhn 17:24", note: "Jesus wants us with Him to behold His glory—the Father loves us *with the exact same love* He has for the Son." },
     ],
     featuredStrongs: ["G1520", "G1391"],
     godCharacterRecap: {
       headline: "The Father Loves Us With the Exact Love He Has for Jesus",
       attributes: ["Interceding", "Unifying", "Loving", "Glorious"],
-      summary: "If you ever question whether God merely tolerates you, read John 17:23. You are loved *even as the Father loves His own Son*—and Jesus prayed for you personally before going to Calvary!",
+      summary: "If you ever question whether God merely tolerates you, read John 17:23. You are loved *even as the Father loves His own Son*—and Jesus prayed for you personally before going to Calvary.",
     },
     quiz: [
       {

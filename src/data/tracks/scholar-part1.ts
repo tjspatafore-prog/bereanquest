@@ -22,7 +22,7 @@ export const SCHOLAR_PART_1: Lesson[] = [
       author: "Moses (trad.)",
       region: "Ancient Levant",
       setting: "Seven Hebrew words (28 letters) intentionally patterned around sacred wholeness.",
-      archaeologyNote: "Inspect ʾēṯ (H853), bārāʾ (H1254), and rûaḥ (H7307) in the interlinear viewer!",
+      archaeologyNote: "Inspect ʾēṯ (H853), bārāʾ (H1254), and rûaḥ (H7307) in the interlinear viewer.",
       culturalInsights: ["Days 1–3 form realms solving tōhū; Days 4–6 populate realms solving bōhū."],
     },
     contextChips: [
@@ -35,7 +35,7 @@ export const SCHOLAR_PART_1: Lesson[] = [
     godCharacterRecap: {
       headline: "The Transcendent Creator Hovers Tenderly Like a Bird",
       attributes: ["Transcendent", "Monotheistic", "Tender", "Sovereign"],
-      summary: "Even the grammar of Genesis 1:1–2 unites breathtaking cosmic transcendence with intimate, eagle-like care (*mərāḥep̱eṯ*, cf. Deut 32:11).",
+      summary: "Even the grammar of Genesis 1:1–2 unites striking cosmic transcendence with intimate, eagle-like care (*mərāḥep̱eṯ*, cf. Deut 32:11).",
     },
     quiz: [
       {
@@ -73,10 +73,10 @@ export const SCHOLAR_PART_1: Lesson[] = [
       region: "Mount Sinai",
       setting: "After the golden calf, God reveals His glory primarily through preaching His ethical *Name*.",
       archaeologyNote: "Echoed in Ps 86, 103, 145, Joel 2, Jonah 4, Nah 1, and Neh 9.",
-      culturalInsights: ["ʾerek ʾappayim literally means 'long of nostrils/breathing'—patient restraint!"],
+      culturalInsights: ["ʾerek ʾappayim literally means 'long of nostrils/breathing'—patient restraint."],
     },
     contextChips: [
-      { label: "Grace & Truth Echo", kind: "culture", detail: "John 1:14 directly renders ḥesed we-ʾĕmeṯ in Jesus!" },
+      { label: "Grace & Truth Echo", kind: "culture", detail: "John 1:14 directly renders ḥesed we-ʾĕmeṯ in Jesus." },
     ],
     verseCommentary: [
       { ref: "Exo 34:6–7", note: "Mercy multiplies to thousands; accountability addresses unrepentant sin to 3rd/4th." },
@@ -111,7 +111,7 @@ export const SCHOLAR_PART_1: Lesson[] = [
     unit: "Unit 1: Hebrew & Aramaic Exegesis",
     order: 3,
     title: "The Aaronic Blessing & Ketef Hinnom",
-    subtitle: "Numbers 6:22–27—the oldest surviving Bible text ever dug from earth!",
+    subtitle: "Numbers 6:22–27—the oldest surviving Bible text ever dug from earth.",
     xpReward: 255,
     pillar: "languages",
     estimatedMinutes: 17,
@@ -121,13 +121,13 @@ export const SCHOLAR_PART_1: Lesson[] = [
       date: "c. 1445 BC (silver amulets c. 600 BC)",
       author: "Moses",
       region: "Sinai / Jerusalem",
-      setting: "Three cascading poetic lines expanding progressively: 3 words → 5 words → 7 words (15 words total, 60 Hebrew letters!).",
-      archaeologyNote: "Two tiny **Ketef Hinnom silver scrolls** (c. 600 BC) unearthed outside Jerusalem preserve this blessing—**400 years older** than the Dead Sea Scrolls!",
+      setting: "Three cascading poetic lines expanding progressively: 3 words → 5 words → 7 words (15 words total, 60 Hebrew letters.).",
+      archaeologyNote: "Two tiny **Ketef Hinnom silver scrolls** (c. 600 BC) unearthed outside Jerusalem preserve this blessing—**400 years older** than the Dead Sea Scrolls.",
       culturalInsights: ["'Make His face shine' conveys royal smile, favor, and delight—never reluctant tolerance."],
     },
     contextChips: [
-      { label: "Ketef Hinnom (600 BC)", kind: "archaeology", detail: "Oldest known physical fragment of biblical text ever recovered!" },
-      { label: "3 → 5 → 7 Words", kind: "word", detail: "Crescendo poetic structure culminating in *šālôm*—wholeness!" },
+      { label: "Ketef Hinnom (600 BC)", kind: "archaeology", detail: "Oldest known physical fragment of biblical text ever recovered." },
+      { label: "3 → 5 → 7 Words", kind: "word", detail: "Crescendo poetic structure culminating in *šālôm*—wholeness." },
     ],
     verseCommentary: [
       { ref: "Num 6:27", note: "Blessing puts God's *Name* directly on His people—a sign of belonging and royal care." },
@@ -143,7 +143,7 @@ export const SCHOLAR_PART_1: Lesson[] = [
         prompt: "What astonishing archaeological discovery preserves Numbers 6:24–26 from ~600 BC?",
         options: ["Ketef Hinnom silver amulets", "Tel Dan Stele", "Cyrus Cylinder", "Rosetta Stone"],
         correctIndex: 0,
-        explanation: "Predates even the Dead Sea Scrolls by ~400 years!",
+        explanation: "Predates even the Dead Sea Scrolls by ~400 years.",
       },
       {
         prompt: "How do the three blessing lines expand in Hebrew word count?",
@@ -172,21 +172,21 @@ export const SCHOLAR_PART_1: Lesson[] = [
       date: "740 BC (Year King Uzziah died)",
       author: "Isaiah",
       region: "Jerusalem Temple",
-      setting: "Hebrew has no '-est' ending for adjectives; repeating a word twice signals intensity, and repeating *three times* (*qādōš, qādōš, qādōš*) is the only triple-superlative attribute in Scripture!",
-      archaeologyNote: "In John 12:41, John astonishingly says Isaiah saw *Jesus'* glory in this temple vision!",
+      setting: "Hebrew has no '-est' ending for adjectives; repeating a word twice signals intensity, and repeating *three times* (*qādōš, qādōš, qādōš*) is the only triple-superlative attribute in Scripture.",
+      archaeologyNote: "In John 12:41, John astonishingly says Isaiah saw *Jesus'* glory in this temple vision.",
       culturalInsights: ["Seraphim literally means 'burning ones'—covering eyes and feet in reverence."],
     },
     contextChips: [
-      { label: "Only Triple Attribute", kind: "word", detail: "Never 'love, love, love' or 'just, just, just'—uniquely 'Holy, Holy, Holy!'" },
+      { label: "Only Triple Attribute", kind: "word", detail: "Never 'love, love, love' or 'just, just, just'—uniquely 'Holy, Holy, Holy.'" },
     ],
     verseCommentary: [
-      { ref: "Isa 6:6–7", note: "Atonement (*təkuppār*, root *kaphar*) comes from the *altar*, cleansing guilty lips into mission!" },
+      { ref: "Isa 6:6–7", note: "Atonement (*təkuppār*, root *kaphar*) comes from the *altar*, cleansing guilty lips into mission." },
     ],
     featuredStrongs: ["H6918", "H3519", "H3722"],
     godCharacterRecap: {
       headline: "God's Unmatched Holiness Purifies Rather Than Destroys the Humble",
       attributes: ["Thrice-Holy", "Glorious", "Purifying", "Commissioning"],
-      summary: "Encountering God's blazing holiness breaks pride immediately—yet God rushes a live coal straight from His altar to heal, forgive, and send us out!",
+      summary: "Encountering God's blazing holiness breaks pride immediately—yet God rushes a live coal straight from His altar to heal, forgive, and send us out.",
     },
     quiz: [
       {
@@ -199,10 +199,10 @@ export const SCHOLAR_PART_1: Lesson[] = [
         prompt: "Whose glory does John 12:41 reveal Isaiah actually saw in Isaiah 6?",
         options: ["Solomon's", "Jesus Christ's", "David's", "Moses'"],
         correctIndex: 1,
-        explanation: "A breathtaking NT affirmation of Christ's eternal deity.",
+        explanation: "A striking NT affirmation of Christ's eternal deity.",
       },
     ],
-    reflectionPrompt: "Notice the order in Isaiah 6: awe → confession → cleansing → 'Here am I, send me!' Which step resonates most right now?",
+    reflectionPrompt: "Notice the order in Isaiah 6: awe → confession → cleansing → 'Here am I, send me.' Which step resonates most right now?",
     unlocksFieldGuideIds: [],
   },
   {
@@ -224,10 +224,10 @@ export const SCHOLAR_PART_1: Lesson[] = [
       region: "Ephesus",
       setting: "Weaves Genesis 1, Jewish Memra/Wisdom, and Greek Logos into a hymn of the Incarnation.",
       archaeologyNote: "Toggle Interlinear to inspect ἦν (imperfect) vs. ἐγένετο (aorist).",
-      culturalInsights: ["*eskēnōsen* ('tabernacled') echoes Hebrew *šākan* (Shekinah dwelling!)."],
+      culturalInsights: ["*eskēnōsen* ('tabernacled') echoes Hebrew *šākan* (Shekinah dwelling.)."],
     },
     contextChips: [
-      { label: "ēn vs. egeneto", kind: "word", detail: "Eternal existence vs. coming into being—precise ontological line!" },
+      { label: "ēn vs. egeneto", kind: "word", detail: "Eternal existence vs. coming into being—precise ontological line." },
     ],
     verseCommentary: [
       { ref: "John 1:1c", note: "Qualitative anarthrous *Theos* affirms full deity while *pros ton Theon* keeps Father and Son distinct." },
@@ -273,14 +273,14 @@ export const SCHOLAR_PART_1: Lesson[] = [
       author: "Paul",
       region: "Corinth → Rome",
       setting: "Stacks three rich metaphors inside two verses: court, slave market, and Yom Kippur mercy seat.",
-      archaeologyNote: "Papyri confirm *dōrean* means 'without charge or cause'—pure free grace!",
+      archaeologyNote: "Papyri confirm *dōrean* means 'without charge or cause'—pure free grace.",
       culturalInsights: ["*hilastērion* translates Hebrew *kappōreṯ* in the LXX."],
     },
     contextChips: [
-      { label: "Dōrean (Freely)", kind: "word", detail: "Zero hidden invoice—grace without cause!" },
+      { label: "Dōrean (Freely)", kind: "word", detail: "Zero hidden invoice—grace without cause." },
     ],
     verseCommentary: [
-      { ref: "Rom 3:25", note: "What happened hidden behind the temple veil once a year is now publicly displayed (*proetheto*) on Golgotha!" },
+      { ref: "Rom 3:25", note: "What happened hidden behind the temple veil once a year is now publicly displayed (*proetheto*) on Golgotha." },
     ],
     featuredStrongs: ["G1343", "G1344", "G2435", "G629", "G4102"],
     godCharacterRecap: {
@@ -299,7 +299,7 @@ export const SCHOLAR_PART_1: Lesson[] = [
         prompt: "Which three metaphors stack inside Rom 3:24–25?",
         options: ["Law court, slave market, temple altar", "Farming, sailing, music", "Racing, boxing, war", "None"],
         correctIndex: 0,
-        explanation: "Justified, redeemed, and propitiated all at once!",
+        explanation: "Justified, redeemed, and propitiated all at once.",
       },
     ],
     reflectionPrompt: "Hold together Jesus' faithful obedience AND our trusting faith when reading Romans 3:22.",
@@ -322,12 +322,12 @@ export const SCHOLAR_PART_1: Lesson[] = [
       date: "c. AD 61",
       author: "Paul",
       region: "Rome → Philippi",
-      setting: "One of the earliest Christian hymns in existence—showing high Christology thriving within 25–30 years of Calvary!",
-      archaeologyNote: "Paul quotes **Isaiah 45:23** ('every knee will bow'), originally spoken exclusively of Yahweh, directly of *Jesus*!",
-      culturalInsights: ["*ekenōsen* ('emptied Himself') didn't mean subtracting divinity—it meant *adding* servant humanity without clutching status!"],
+      setting: "One of the earliest Christian hymns in existence—showing high Christology thriving within 25–30 years of Calvary.",
+      archaeologyNote: "Paul quotes **Isaiah 45:23** ('every knee will bow'), originally spoken exclusively of Yahweh, directly of *Jesus*.",
+      culturalInsights: ["*ekenōsen* ('emptied Himself') didn't mean subtracting divinity—it meant *adding* servant humanity without clutching status."],
     },
     contextChips: [
-      { label: "Morphē vs. Schēma", kind: "word", detail: "Morphē denotes essential nature; Christ emptied privilege, NOT divine essence!" },
+      { label: "Morphē vs. Schēma", kind: "word", detail: "Morphē denotes essential nature; Christ emptied privilege, not divine essence." },
     ],
     verseCommentary: [
       { ref: "Php 2:8–9", note: "Roman crucifixion was the lowest imaginable shame—so God exalted Jesus to the absolute highest Name (*Kyrios*)." },
@@ -374,10 +374,10 @@ export const SCHOLAR_PART_1: Lesson[] = [
       region: "Macedonia → Corinth",
       setting: "Paul defends his humble ministry by unveiling the heart of reconciliation (*katallagē*) and double imputation.",
       archaeologyNote: "'Ambassador' (*presbeuō*) was an official imperial envoy speaking on behalf of the reigning sovereign.",
-      culturalInsights: ["*kainē ktisis* ('new creation') encompasses both personal rebirth AND cosmic renewal!"],
+      culturalInsights: ["*kainē ktisis* ('new creation') encompasses both personal rebirth AND cosmic renewal."],
     },
     contextChips: [
-      { label: "Double Imputation", kind: "word", detail: "Our sin credited to Christ; His righteousness credited to us—pure grace!" },
+      { label: "Double Imputation", kind: "word", detail: "Our sin credited to Christ; His righteousness credited to us—pure grace." },
     ],
     verseCommentary: [
       { ref: "2 Co 5:21", note: "He who knew zero sin *was made* a sin offering so we become the righteousness of God in Him." },
@@ -422,21 +422,21 @@ export const SCHOLAR_PART_1: Lesson[] = [
       date: "c. AD 65–69",
       author: "Anonymous",
       region: "Jewish-Christian audience",
-      setting: "One soaring Greek sentence packed with seven breathtaking declarations about the Son.",
-      archaeologyNote: "*Charaktēr* described the engraved metal die pressing an exact wax/coin stamp—giving us English 'character'!",
-      culturalInsights: ["*Apaugasma* means active radiance shining out from light—you cannot separate sun from sunlight!"],
+      setting: "One soaring Greek sentence packed with seven striking declarations about the Son.",
+      archaeologyNote: "*Charaktēr* described the engraved metal die pressing an exact wax/coin stamp—giving us English 'character'.",
+      culturalInsights: ["*Apaugasma* means active radiance shining out from light—you cannot separate sun from sunlight."],
     },
     contextChips: [
-      { label: "Charaktēr = Coin Die", kind: "word", detail: "Exact imprint of God's *hypostasis* (essential being)!" },
+      { label: "Charaktēr = Coin Die", kind: "word", detail: "Exact imprint of God's *hypostasis* (essential being)." },
     ],
     verseCommentary: [
-      { ref: "Heb 1:3", note: "Holding the universe (*pherōn*—carrying it purposefully forward toward its goal!) then *sitting down* because purification is finished!" },
+      { ref: "Heb 1:3", note: "Holding the universe (*pherōn*—carrying it purposefully forward toward its goal.) then *sitting down* because purification is finished." },
     ],
     featuredStrongs: ["G541", "G5481", "G5287"],
     godCharacterRecap: {
       headline: "God Spoke His Final, Perfect Word in His Son",
       attributes: ["Speaking", "Radiant", "Exact-Image", "Finished-Work"],
-      summary: "Priests in the OT never had chairs inside the temple because sacrifices never stopped. Jesus *sat down*—His purification of sin is complete forever!",
+      summary: "Priests in the OT never had chairs inside the temple because sacrifices never stopped. Jesus *sat down*—His purification of sin is complete forever.",
     },
     quiz: [
       {
@@ -447,7 +447,7 @@ export const SCHOLAR_PART_1: Lesson[] = [
       },
       {
         prompt: "Why is Jesus *sitting down* at God's right hand (v. 3) so deeply meaningful?",
-        options: ["He was tired", "Priests had no chairs because work never ended—Jesus' sacrifice is completely finished!", "Poetry only", "None"],
+        options: ["He was tired", "Priests had no chairs because work never ended—Jesus' sacrifice is completely finished.", "Poetry only", "None"],
         correctIndex: 1,
         explanation: "Atonement is permanently accomplished.",
       },
@@ -473,14 +473,14 @@ export const SCHOLAR_PART_1: Lesson[] = [
       author: "John the Apostle",
       region: "Patmos → New Creation",
       setting: "Revelation 21 unites Genesis 1–2 and Ezekiel 40–48: heaven comes *down* so creation itself is healed.",
-      archaeologyNote: "12,000 stadia cubed (~1,400 mi!) replicates the Holy of Holies cube (1 Ki 6:20).",
-      culturalInsights: ["*kainos* = qualitatively renewed; NOT *neos* (unrelated replacement)."],
+      archaeologyNote: "12,000 stadia cubed (~1,400 mi.) replicates the Holy of Holies cube (1 Ki 6:20).",
+      culturalInsights: ["*kainos* = qualitatively renewed; not *neos* (unrelated replacement)."],
     },
     contextChips: [
-      { label: "Kainos vs. Neos", kind: "word", detail: "Creation redeemed and glorified—echoing Romans 8:21!" },
+      { label: "Kainos vs. Neos", kind: "word", detail: "Creation redeemed and glorified—echoing Romans 8:21." },
     ],
     verseCommentary: [
-      { ref: "Rev 21:3–5", note: "*skēnē* closes the tabernacle arc forever: 'I am making *all things new*!'" },
+      { ref: "Rev 21:3–5", note: "*skēnē* closes the tabernacle arc forever: 'I am making *all things new*.'" },
     ],
     featuredStrongs: ["G2537", "G4633", "G3772", "G1093"],
     godCharacterRecap: {

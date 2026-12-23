@@ -52,6 +52,18 @@ const SUPERSEDED_ARCHIVE_REASONS: Record<string, string> = {
     "Superseded by Scholar Genesis 3:1–15 (Serpent, Fall & First Gospel) — still awards full XP!",
   "sch-gen-3-protoevangelium":
     "Superseded by Scholar Genesis 3:1–15 (Serpent, Fall & Singular Seed) — still awards full XP!",
+  "sch-psa-103-yetser":
+    "Merged duplicate Psalm 103 study (kept Rāḥam & Yēṣer active in Scholar track) — still awards full XP!",
+  "sch-w7-ecc-1-hebel":
+    "Merged duplicate Ecclesiastes 1 Heḇel study (kept primary Heḇel lesson active) — still awards full XP!",
+  "sch-w7-1ki-19-whisper":
+    "Merged duplicate 1 Kings 19 Qôl Dǝmāmāh Daqqāh study (kept primary lesson active) — still awards full XP!",
+  "sch-w7-jhn-3-anothen":
+    "Merged duplicate John 3 Anōthen & Pneuma study (kept primary lesson active) — still awards full XP!",
+  "sch-w7-act-17-bereans":
+    "Merged duplicate Acts 17 Berean study (kept Eugenesteroi & Anakrinō active) — still awards full XP!",
+  "sch-w7-eph-2-poiema":
+    "Merged duplicate Ephesians 2 Poiēma study (kept Chariti & Poiēma active) — still awards full XP!",
 };
 
 /**

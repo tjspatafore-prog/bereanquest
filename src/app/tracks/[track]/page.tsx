@@ -201,9 +201,11 @@ export default function TrackDetailPage() {
                               <span className="inline-flex items-center gap-1">
                                 <Clock className="h-3 w-3" /> {lesson.estimatedMinutes} min
                               </span>
-                              <span className="inline-flex items-center gap-1">
-                                <Languages className="h-3 w-3" /> {lesson.featuredStrongs.length} roots
-                              </span>
+                              {track.id !== "beginner" && lesson.featuredStrongs.length > 0 && (
+                                <span className="inline-flex items-center gap-1">
+                                  <Languages className="h-3 w-3" /> {lesson.featuredStrongs.length} roots
+                                </span>
+                              )}
                               <span className="inline-flex items-center gap-1 text-[var(--gold)]">
                                 <Heart className="h-3 w-3" /> {lesson.godCharacterRecap.attributes[0]}
                               </span>

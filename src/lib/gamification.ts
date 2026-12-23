@@ -55,7 +55,7 @@ const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
 /**
  * 100 Progressive Levels — Level 2 starts at 120 XP (achievable right after Lesson 1!),
  * with the XP gap increasing by +38 XP every level up to Level 100 (~199,980 XP).
- * Designed so the complete 1,025-lesson roadmap plus bonuses carries learners to Lv 100.
+ * Designed so the complete curriculum across all tracks plus bonuses carries learners to Lv 100.
  */
 export const LEVELS: LevelDefinition[] = (() => {
   const out: LevelDefinition[] = [];
@@ -258,7 +258,7 @@ export const BADGES: BadgeDefinition[] = [
   { id: "lessons-50", name: "Halfway Hero", category: "Lessons", description: "Complete 50 lessons", bonusXp: 1000, accentColor: "#8C4A32", check: (s) => s.totalLessons >= 50 },
   { id: "lessons-75", name: "75-Lesson Scholar", category: "Lessons", description: "Complete 75 lessons", bonusXp: 1500, accentColor: "#B68A35", check: (s) => s.totalLessons >= 75 },
   { id: "lessons-150", name: "Seasoned Student", category: "Lessons", description: "Complete 150 lessons", bonusXp: 3000, accentColor: "#6B4E71", check: (s) => s.totalLessons >= 150 },
-  { id: "track-beginner-complete", name: "Foundations Graduate", category: "Lessons", description: "Complete all 75 Beginner lessons", bonusXp: 2000, accentColor: "#B68A35", check: (s) => s.beginnerLessons >= 75 },
+  { id: "track-beginner-complete", name: "Foundations Graduate", category: "Lessons", description: "Complete all 84 Beginner lessons", bonusXp: 2000, accentColor: "#B68A35", check: (s) => s.beginnerLessons >= 84 },
 
   // Quizzes
   { id: "quiz-perfect-1", name: "Sharp Mind", category: "Quizzes", description: "Ace your first lesson quiz (100%)", bonusXp: 75, accentColor: "#2D6A4F", check: (s) => s.perfectQuizzesCount >= 1 },

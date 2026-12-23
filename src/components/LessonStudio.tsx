@@ -349,8 +349,8 @@ export function LessonStudio({
             </div>
           )}
 
-          {/* Featured Strong's Word Studies */}
-          {lesson.featuredStrongs.length > 0 && (
+          {/* Featured Strong's Word Studies (hidden on Beginner to keep onboarding calm & jargon-free) */}
+          {lesson.track !== "beginner" && lesson.featuredStrongs.length > 0 && (
             <div className="scholar-card p-5 space-y-3">
               <h3 className="font-serif-scripture text-lg font-semibold flex items-center gap-2">
                 <Languages className="h-4 w-4 text-[var(--gold)]" /> Key Hebrew / Greek Roots

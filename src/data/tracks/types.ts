@@ -20,12 +20,12 @@ export const TRACKS: TrackMeta[] = [
     tagline: "Chronological Stories & God's Character (Genesis → Revelation)",
     pacing: "Surface Level · Bite-Sized (~10–20 Verses)",
     description:
-      "75 chronological lessons walking from Genesis 1 through Revelation 21—getting to know the great Bible stories and the character and nature of God in an approachable, faith-building way.",
+      "84 chronological lessons walking from Genesis 1 through Revelation 22—getting to know the great Bible stories and the character and nature of God in an approachable, faith-building way.",
     idealFor: "New readers, returning learners, families, and anyone building a warm faith foundation.",
     color: "#2D6A4F",
-    badge: "75 Chronological",
+    badge: "84 Chronological",
     xpPerLessonRange: "100–130 XP",
-    targetLessonCount: 75,
+    targetLessonCount: 84,
   },
   {
     id: "intermediate",
@@ -62,9 +62,9 @@ export const TRACKS: TrackMeta[] = [
       "Begin slowly in Genesis 1:1 with the hidden Aleph-Tav (אֵת) and Aleph-Vav-Tav (אוֹת) pointing to the Pierced Messiah, Tōhû wā-Ḇōhû, Genesis 5's 10 prophetic names, Noah's Tēḇāh & Yom Kippur pitch (Kōper), and walk chronologically through every era in original-language depth.",
     idealFor: "Deep-dive learners, teachers, and theologians hungry for profound original-text revelation.",
     color: "#B68A35",
-    badge: "454 Chronological",
+    badge: "448 Chronological",
     xpPerLessonRange: "235–275 XP",
-    targetLessonCount: 454,
+    targetLessonCount: 448,
   },
 ];
 
