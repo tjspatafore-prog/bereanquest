@@ -6,6 +6,7 @@ import { INTERMEDIATE_PART_3 } from "./intermediate-part3";
 import { INTERMEDIATE_PART_4 } from "./intermediate-part4";
 import { INTERMEDIATE_PART_5 } from "./intermediate-part5";
 import { INTERMEDIATE_PART_6 } from "./intermediate-part6";
+import { INTERMEDIATE_EXPANSION } from "./intermediate-expansion";
 
 export const INTERMEDIATE_LESSONS: Lesson[] = [
   ...INTERMEDIATE_GENESIS_OPEN,
@@ -15,4 +16,5 @@ export const INTERMEDIATE_LESSONS: Lesson[] = [
   ...INTERMEDIATE_PART_4,
   ...INTERMEDIATE_PART_5,
   ...INTERMEDIATE_PART_6,
+  ...INTERMEDIATE_EXPANSION,
 ];

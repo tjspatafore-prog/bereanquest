@@ -135,13 +135,13 @@ export const ADVANCED_PART_11: Lesson[] = [
       date: "8th c. BC → AD 28",
       author: "Isaiah & Luke",
       region: "Nazareth Synagogue",
-      setting: "Looking straight at **two distant mountain peaks**, they appear jammed side by side—you can't see the **massive valley between them** until you climb Peak #1. **Prophets saw Messiah's First and Second Comings stacked like twin peaks.** Watch **Jesus prove it live in Luke 4:19**: reading **Isaiah 61:1–2**, He proclaims *'the year of the LORD's favor'*, **CLOSES THE SCROLL MID-SENTENCE *right before* '..and the day of vengeance.'**—sitting straight inside *that comma* for 2,000+ years of mercy.",
+      setting: "Looking straight at **two distant mountain peaks**, they appear jammed side by side—you can't see the **massive valley between them** until you climb Peak #1. **Prophets saw Messiah's First and Second Comings stacked like twin peaks.** Watch **Jesus illustrate this in Luke 4:19**: reading **Isaiah 61:1–2**, He proclaims *'the year of the LORD's favor'* and **closes the scroll right before '..and the day of vengeance.'**—a vivid picture (often called a '2,000-year comma' of grace, illustrating prophetic foreshortening rather than literal Hebrew punctuation) of our extended season of mercy.",
       archaeologyNote: "First-century synagogue liturgy called ordinary males up to stand reading the Torah/Prophets scroll (*haftarah*) and then **sit down** (*ex cathedra*, authoritative teacher.) to expound it.",
       culturalInsights: ["**Already / Not Yet**: the Kingdom *already* broke in at Jesus' first coming (demons flee, sins forgiven.)—yet *not yet* completely (final victory awaits His return.).", "Jesus holds **the vengeance clause open** so *billions more* can walk into the door of *favor.*"],
     },
     contextChips: [
       { label: "Twin Mountain Peaks", kind: "geography", detail: "Classic visual explaining why OT prophecy merged First & Second Advents onto one canvas." },
-      { label: "The 2,000-Year Comma", kind: "word", detail: "Jesus literally rolled the scroll shut halfway through Isaiah 61:2 to announce the Age of Grace." },
+      { label: "The '2,000-Year Comma'", kind: "word", detail: "A vivid illustration of prophetic foreshortening as Jesus closes the scroll before Isaiah 61:2b's vengeance." },
     ],
     verseCommentary: [
       { ref: "Luk 4:21", note: "What makes Jesus' sermon shortest and boldest ever? **'*TODAY* this Scripture is fulfilled in your hearing.'**" },
@@ -1579,8 +1579,8 @@ export const ADVANCED_PART_11: Lesson[] = [
     track: "advanced",
     unit: "Unit 22: General Epistles Synthesis & Advanced Track Graduation",
     order: 300,
-    title: "Advanced 300 Capstone: The Unbroken Thread",
-    subtitle: "Genesis 3:14–15, Romans 11:33–36 & Revelation 22:1–5—*graduating all 300 lessons.*",
+    title: "Advanced Track Grand Capstone: The Unbroken Thread",
+    subtitle: "Genesis 3:14–15, Romans 11:33–36 & Revelation 22:1–5—graduating the complete Advanced Track.",
     xpReward: 220,
     pillar: "context",
     estimatedMinutes: 16,
@@ -1594,12 +1594,12 @@ export const ADVANCED_PART_11: Lesson[] = [
       date: "Eternity Past → Eternity Future",
       author: "Moses, Paul & John",
       region: "Eden → Rome → New Jerusalem",
-      setting: "Congratulations on completing **all 300 ADVANCED LESSONS.** Step back and admire the **66-book cathedral** in **three anchor passages**: **1) Genesis 3:15** (crushed serpent's head, bruised heel—the very first Gospel whisper.) → **2) Romans 11:36** (Paul's jaw-dropped doxology: ***'FROM Him, THROUGH Him, and FOR Him are all things.'***) → **3) Revelation 22:3–4** (the final healing: ***'no LONGER will there be any curse… **and they will see His face.***')",
+      setting: "Congratulations on completing **every era of the Advanced Track.** Step back and admire the **66-book cathedral** in **three anchor passages**: **1) Genesis 3:15** (crushed serpent's head, bruised heel—the very first Gospel whisper.) → **2) Romans 11:36** (Paul's doxology: ***'FROM Him, THROUGH Him, and FOR Him are all things.'***) → **3) Revelation 22:3–4** (the final healing: ***'no LONGER will there be any curse… and they will see His face.'***)",
       archaeologyNote: "Roughly **1,500+ years, 40+ authors, 3 languages (Hebrew, Aramaic, Greek), and 3 continents** converge on **one unified storyline**: *Creation → Rebellion → Covenant Rescue → Cross & Resurrection → New Creation.*",
       culturalInsights: ["Every **preposition in Romans 11:36** crowns our Creator: **Source** (*from Him*) · **Sustainer** (*through Him*) · **Goal** (*for Him.*).", "**Tree of Life** guarded by flaming swords in Gen 3:24 **stands wide open** on both sides of the river in Rev 22:2."],
     },
     contextChips: [
-      { label: "300 / 300 Advanced Complete", kind: "word", detail: "Creation → Fall → Promise → Cross → New Creation: every book verified inside one unbroken arc." },
+      { label: "Advanced Track Complete", kind: "word", detail: "Creation → Fall → Promise → Cross → New Creation: every book verified inside one unbroken arc." },
       { label: "From · Through · For Him", kind: "word", detail: "All true theology begins in awe and finishes in *doxology*—worship that lasts forever." },
     ],
     verseCommentary: [
@@ -1609,7 +1609,7 @@ export const ADVANCED_PART_11: Lesson[] = [
     godCharacterRecap: {
       headline: "From Him, Through Him, and For Him Are All Things—Until We See His Face.",
       attributes: ["Alpha-and-Omega", "Curse-Breaker", "All-Wise-Author", "Face-to-Face-Father"],
-      summary: "300 lessons of prophecy, archaeology, typology, and synthesis end right where every great book should: **on our knees singing *'To Him be the glory forever. Amen!'***",
+      summary: "Every era of prophecy, archaeology, typology, and synthesis ends right where every great book should: **on our knees singing *'To Him be the glory forever. Amen!'***",
     },
     quiz: [
       {
@@ -1625,7 +1625,7 @@ export const ADVANCED_PART_11: Lesson[] = [
         explanation: "What broke in Genesis 3 ends completely healed—and even richer—in Revelation 22.",
       },
     ],
-    reflectionPrompt: "After finishing this 300-lesson Advanced journey, which *one truth about God's character* stays stamped deepest on your heart?",
+    reflectionPrompt: "After finishing the Advanced Track journey, which *one truth about God's character* stays stamped deepest on your heart?",
     unlocksFieldGuideIds: [],
   },
 ];

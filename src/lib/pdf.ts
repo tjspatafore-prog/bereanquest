@@ -855,13 +855,15 @@ function renderLessonContent(
         });
       }
       const verseText = data.verses.map((v) => `[${v.v}] ${v.t}`).join(" ");
+      const roomyFullVerse =
+        opts.compact && (lesson.track === "beginner" || lesson.track === "intermediate");
       w.drawParagraph(verseText, {
         style: "regular",
-        size: opts.compact ? 7.5 : 9.4,
-        lineHeight: opts.compact ? 10 : 13.6,
+        size: opts.compact ? (roomyFullVerse ? 7.9 : 7.5) : 9.4,
+        lineHeight: opts.compact ? (roomyFullVerse ? 10.7 : 10) : 13.6,
         color: COLOR_INK,
         indent: 5,
-        spaceAfter: opts.compact ? 2.5 : 5,
+        spaceAfter: opts.compact ? (roomyFullVerse ? 4.5 : 2.5) : 5,
       });
     }
   } else {
@@ -870,6 +872,24 @@ function renderLessonContent(
       size: 8.1,
       color: COLOR_INK,
       spaceAfter: 2.5,
+    });
+  }
+
+  if (
+    lesson.lookCloserPrompt ||
+    lesson.track === "beginner" ||
+    lesson.track === "intermediate"
+  ) {
+    const promptText =
+      lesson.lookCloserPrompt ??
+      "Pause over the verses above before reading the notes: What is the main action God takes here, and which word or promise stands out most to you?";
+    w.drawParagraph(`Look Closer (Observe First): ${promptText}`, {
+      style: "italic",
+      size: opts.compact ? 7.7 : 8.9,
+      lineHeight: opts.compact ? 10.4 : 12.6,
+      color: w.accent,
+      indent: 5,
+      spaceAfter: opts.compact ? 3.5 : 5,
     });
   }
 
@@ -1041,7 +1061,7 @@ function renderLessonContent(
       thickness: 0.45,
       color: COLOR_BORDER,
     });
-    w.y -= 7;
+    w.y -= lesson.track === "beginner" || lesson.track === "intermediate" ? 10 : 7;
   }
 }
 

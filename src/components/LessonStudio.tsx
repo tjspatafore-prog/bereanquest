@@ -289,6 +289,25 @@ export function LessonStudio({
             </div>
           </div>
 
+          {/* Look Closer Observation Prompt (teaches active reading before commentary!) */}
+          {(lesson.lookCloserPrompt ||
+            lesson.track === "beginner" ||
+            lesson.track === "intermediate") && (
+            <div className="rounded-2xl border border-[var(--gold)]/45 bg-[var(--surface)]/80 p-5 space-y-1.5">
+              <div className="text-[11px] font-bold uppercase tracking-widest text-[var(--gold)]">
+                Look Closer · Observe Before Reading Notes
+              </div>
+              <p className="text-sm leading-relaxed text-[var(--ink)]/90 italic">
+                <RichText
+                  text={
+                    lesson.lookCloserPrompt ??
+                    "Pause over the verses above before reading the commentary: What is the main action God takes here, and which word or promise stands out most to you?"
+                  }
+                />
+              </p>
+            </div>
+          )}
+
           {/* Verse-by-Verse Commentary */}
           <div className="scholar-card p-6 space-y-4">
             <h3 className="font-serif-scripture text-xl font-semibold">Verse-by-Verse Commentary</h3>

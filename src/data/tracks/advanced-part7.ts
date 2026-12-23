@@ -1523,12 +1523,12 @@ export const ADVANCED_PART_7: Lesson[] = [
       date: "Genesis → Revelation",
       author: "One Divine Author, Diverse Human Voices",
       region: "Eden → Jerusalem → Global New Creation",
-      setting: "Pause in stunned awe across **180 Advanced lessons.** Written over **1,500 years on 3 continents in 3 languages by kings, fishermen, doctors, shepherds, and poets**—yet **Genesis 1–3 and Revelation 21–22 snap together like two halves of one ring.**",
+      setting: "Pause in awe across the **Advanced Track's canonical sweep.** Written over **1,500 years on 3 continents in 3 languages by kings, fishermen, doctors, shepherds, and poets**—yet **Genesis 1–3 and Revelation 21–22 snap together like two halves of one ring.**",
       archaeologyNote: "Check the **7-fold mirror symmetry**: **(1)** Heavens & earth created → *renewed*; **(2)** Sun/moon lights → *God's own glory*; **(3)** Tree of Life guarded → *wide open both sides*; **(4)** River flows out → *flows from the Throne*; **(5)** Curse strikes dirt → *zero curse left*; **(6)** Exiled from Face → *they will see His Face.*; **(7)** Night exists → *no more night.*",
       culturalInsights: ["And notice **the upgrade**: Revelation 22 doesn't just rewind to *Genesis 2's garden*—it blossoms into **a rich *garden-city* filled with every redeemed nation.**"],
     },
     contextChips: [
-      { label: "180 / 300 Milestone", kind: "culture", detail: "Sixty percent of the Advanced track live—spanning Genesis 1 to Revelation 22." },
+      { label: "Canonical Arch Milestone", kind: "culture", detail: "Linking Creation and New Creation across all 66 books from Genesis 1 to Revelation 22." },
       { label: "7-Fold Canonical Mirror", kind: "word", detail: "1,500 years of human authors telling *one unified story centered on Jesus.*" },
     ],
     verseCommentary: [

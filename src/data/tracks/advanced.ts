@@ -11,6 +11,7 @@ import { ADVANCED_PART_8 } from "./advanced-part8";
 import { ADVANCED_PART_9 } from "./advanced-part9";
 import { ADVANCED_PART_10 } from "./advanced-part10";
 import { ADVANCED_PART_11 } from "./advanced-part11";
+import { ADVANCED_EXPANSION } from "./advanced-expansion";
 
 export const ADVANCED_LESSONS: Lesson[] = [
   ...ADVANCED_GENESIS_OPEN,
@@ -25,4 +26,5 @@ export const ADVANCED_LESSONS: Lesson[] = [
   ...ADVANCED_PART_9,
   ...ADVANCED_PART_10,
   ...ADVANCED_PART_11,
+  ...ADVANCED_EXPANSION,
 ];

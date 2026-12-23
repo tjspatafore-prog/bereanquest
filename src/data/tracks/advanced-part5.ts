@@ -25,7 +25,7 @@ export const ADVANCED_PART_5: Lesson[] = [
       author: "Moses (trad.)",
       region: "East of Eden (Land of Nod)",
       setting: "Before Cain raises one hand against Abel, God stoops down like a patient counselor warning that **sin (*ḥaṭṭāʾṯ*) crouches like a predator at the doorway.**",
-      archaeologyNote: "Hebrew *rōḇēṣ* (H7257) mirrors Akkadian *rābiṣu*—a lurking demon/beast poised to ambush. Notice Hebrews 12:24 contrasts Abel's blood crying **vengeance** with Jesus' blood crying **mercy.**",
+      archaeologyNote: "Hebrew *rōḇēṣ* (`H7257`, 'crouching / lying in wait'—not English 'robes') parallels Akkadian *rābiṣu*, an ambush demon or lurking beast. Notice Hebrews 12:24 contrasts Abel's blood crying **vengeance** with Jesus' blood crying **mercy.**",
       culturalInsights: ["Even when banishing Cain, God refuses mob vigilante revenge—placing a **protective mark** (*ʾôt*) safeguarding even a guilty murderer."],
     },
     contextChips: [

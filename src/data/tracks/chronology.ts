@@ -150,6 +150,13 @@ function getGospelStageRank(bookCode: string, chapter: number, startVerse: numbe
   return 70 + g;
 }
 
+const INTERTESTAMENTAL_BRIDGE_ORDER: Record<string, number> = {
+  "int-e8-between-empires": 91,
+  "int-e8-between-fullness": 92,
+  "adv-e8-between-apocalyptic": 91,
+  "adv-e8-between-second-temple": 92,
+};
+
 export function getChronologicalPosition(lesson: Lesson): ChronologicalPosition {
   if (SYNTHESIS_CAPSTONE_RE.test(lesson.id)) {
     const isFinal = FINAL_CAPSTONE_IDS.has(lesson.id);
@@ -157,6 +164,18 @@ export function getChronologicalPosition(lesson: Lesson): ChronologicalPosition 
       eraIndex: 13,
       eraLabel: ERA_LABELS[13],
       subRank: isFinal ? 9999 : lesson.order,
+      chapter: 0,
+      startVerse: 0,
+      endVerse: 0,
+    };
+  }
+
+  const bridgeRank = INTERTESTAMENTAL_BRIDGE_ORDER[lesson.id];
+  if (bridgeRank !== undefined) {
+    return {
+      eraIndex: 8,
+      eraLabel: ERA_LABELS[8],
+      subRank: bridgeRank,
       chapter: 0,
       startVerse: 0,
       endVerse: 0,

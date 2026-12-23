@@ -26,12 +26,12 @@ export const INTERMEDIATE_PART_4: Lesson[] = [
       author: "Moses (trad.)",
       region: "Ancient Near East",
       setting: "Measured in **cubits** (~18 in / 45 cm each), the ark stretched **300 × 50 × 30 cubits** (≈ **450 ft long × 75 ft wide × 45 ft high**)—nearly 1½ football fields long with three decks!",
-      archaeologyNote: "Naval architects recognize a **6:1 length-to-width ratio** as the classic sweet spot for open-water **stability** against capsizing—dramatically unlike the unstable **1:1 cube** described in the Babylonian *Epic of Gilgamesh*!",
-      culturalInsights: ["Hebrew *kōp̱er* ('pitch/tar', Gen 6:14) shares the exact root of **kāpar** ('to cover / atone'—Yom Kippur!). Waterproofing the ark literally prefigures God's covering mercy."],
+      archaeologyNote: "A **6:1 length-to-width ratio** (`300 × 50` cubits) is a classic cargo-barge proportion often compared with stable ocean-going vessels—dramatically unlike the **1:1 cube** described in the Babylonian *Epic of Gilgamesh*. While dimensions alone cannot specify hull curves or loading, the biblical text clearly records God's careful design to preserve Noah's household safely through judgment.",
+      culturalInsights: ["Hebrew *kōp̱er* ('pitch/tar', Gen 6:14) belongs to the same Hebrew root family (`k-p-r`) as **kāpar** ('to cover / atone' / ransom—Yom Kippur!). Waterproofing the ark gives a vivid biblical picture of God sealing His people safely inside His covering mercy."],
     },
     contextChips: [
-      { label: "300×50×30 Cubits", kind: "measure", detail: "≈ 450 × 75 × 45 ft—matching modern cargo-barge stability ratios!" },
-      { label: "Kōp̱er = Pitch / Cover", kind: "word", detail: "Same Hebrew root as Yom Kippur atonement—sealing judgment outside!" },
+      { label: "300×50×30 Cubits", kind: "measure", detail: "≈ 450 × 75 × 45 ft—an unusually long 6:1 cargo-barge proportion designed for preservation!" },
+      { label: "Kōp̱er = Root of Kippur", kind: "word", detail: "Shares the Hebrew root family (`k-p-r`) with ransom and Yom Kippur atonement—sealing judgment outside!" },
     ],
     verseCommentary: [
       { ref: "Gen 6:18", note: "The very first time the word **covenant** (*bǝrîṯ*) appears in the Bible arrives right inside Noah's blueprints—salvation starts with God's sworn promise!" },
@@ -44,10 +44,10 @@ export const INTERMEDIATE_PART_4: Lesson[] = [
     },
     quiz: [
       {
-        prompt: "What approximate length-to-width ratio gave Noah's ark superior stability over Gilgamesh's cube-shaped vessel?",
+        prompt: "What length-to-width proportion did God give Noah's ark in Genesis 6:15 (unlike Gilgamesh's cube-shaped vessel)?",
         options: ["6:1 (300 × 50 cubits)", "1:1 (perfect cube)", "20:1", "2:1"],
         correctIndex: 0,
-        explanation: "A 6:1 hull resists capsizing and rolling even in violent swells.",
+        explanation: "A 6:1 barge proportion is far more practical for carrying cargo than a spinning cube—showing God's thoughtful care for Noah's family.",
       },
       {
         prompt: "Which major covenant word makes its very first biblical appearance in Genesis 6:18?",

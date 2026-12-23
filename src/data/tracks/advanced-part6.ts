@@ -1487,7 +1487,7 @@ export const ADVANCED_PART_6: Lesson[] = [
       date: "c. AD 61 (Roman House Arrest)",
       author: "Paul",
       region: "Rome (Chained to rotating elite soldiers!)",
-      setting: "Talk about flipping lemons into lemonade. Chained **24/7 by an 18-inch iron wrist link** to rotating shifts of **Caesar's elite Praetorian Guard**, Paul jokes: **'They think they're guarding me—actually I have a *captive audience* inside Caesar's palace.'**",
+      setting: "Talk about turning chains into a pulpit. Under Roman guard, Paul writes that the Gospel became known throughout the **`πραιτώριον` (*praitōrion*)**—which refers to **Caesar's elite Praetorian Guard** (or a provincial governor's official headquarters), meaning Christ's message penetrated right into Rome's military and official ranks.",
       archaeologyNote: "Watch **Greek `προκοπή` (*prokopē*, 'advance', v. 12)**—an army engineering term for **pioneers chopping fresh roads through dense forests.** Chains *literally cleared a highway* straight into Rome's headquarters.",
       culturalInsights: ["And read **v. 21**—invincible peace: **'For to me, to live is *Christ*, and to die is *gain.*'**—what on earth can threaten someone holding *both* outcomes as wins?"],
     },
@@ -1507,7 +1507,7 @@ export const ADVANCED_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What unexpected mission field did Paul's 24/7 Roman arrest create (Phil 1:13)?",
-        options: ["Sea pirates", "The entire elite Praetorian palace guard heard the Gospel firsthand.", "Empty desert", "None"],
+        options: ["Sea pirates", "Rome's imperial guard / official headquarters (*praitōrion*) heard the Gospel firsthand.", "Empty desert", "None"],
         correctIndex: 1,
         explanation: "Every soldier chained to Paul became a captive listener.",
       },

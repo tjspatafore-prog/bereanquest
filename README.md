@@ -6,11 +6,11 @@ Works seamlessly on **Vercel** AND moves cleanly to **any custom domain or self-
 
 ## Highlights
 
-- **1,048 Total Playable Lessons (`985` Active Chronological + `63` Full-XP Archive Bonus Lessons)**
-  - **Every single track flows chronologically from Genesis 1:1 through Revelation 22:21** across clean Biblical Eras (including Job in the Patriarchal Era, Psalm 90 in the Wilderness, Ruth in the Judges Era, Jonah before Daniel, Esther in Persian Return, harmonized Life of Christ Gospels, and Acts + Epistles in historical order):
+- **1,055 Total Playable Lessons (`992` Active Chronological + `63` Full-XP Archive Bonus Lessons)**
+  - **Every single track flows chronologically from Genesis 1:1 through Revelation 22:21** across clean Biblical Eras (including Job in the Patriarchal Era, Psalm 90 in the Wilderness, Ruth in the Judges Era, Jonah before Daniel, Esther in Persian Return, a **"Between the Testaments"** bridge leading into the harmonized Life of Christ Gospels, and Acts + Epistles in historical order):
   - **Beginner (`84` Chronological)**: Warm stories and God's Character recaps across 12 Chronological Eras from Creation through Revelation 22 (with expanded Prophets, Post-Exilic Return, and Revelation stories; Strong's IDs simplified on Beginner cards & PDFs).
-  - **Intermediate (`152` Chronological)**: Basic revelation, covenant foundations, Leviticus laws, Judges, Monarchy, Prophets, Gospels, and Early Church.
-  - **Advanced (`301` Chronological)**: Deep theology, cosmic temple cosmology, typology, prophecy, apocalyptic architecture, and Era 13 Cross-Canonical Synthesis.
+  - **Intermediate (`157` Chronological)**: Basic revelation, covenant foundations, Leviticus laws, Judges, Monarchy, Prophets, expanded Exile hope (Jer 31, Ezk 37, Dan 9), a 2-lesson **Between the Testaments** bridge, Gospels, and Early Church.
+  - **Advanced (`303` Chronological)**: Deep theology, cosmic temple cosmology, typology, prophecy, apocalyptic architecture, a 2-lesson **Between the Testaments** bridge, and Era 13 Cross-Canonical Synthesis.
   - **Scholar (`448` Chronological)**: Slow-paced, measured original-language Hebrew, Aramaic & Koine Greek exegesis opening with Genesis 1:1 (*Bǝrēʾšîṯ*, direct-object marker *ʾēṯ*, *ʾôṯ*, and canonical echoes), *Tōhû wā-Ḇōhû*, Days of Creation, Eden's Sanctuary, Fall & Curse, Genesis 5's ten names & 969-year chronology, Noah's *Tēḇāh* Ark & *Kōper* pitch, through Revelation 22:21.
   - **Lesson Archive (`/archive` — `63` Bonus XP Lessons)**: Superseded and merged duplicate/alternate-angle lessons preserved so students can still complete every single one for full XP, quizzes, streaks, and badges toward Level 100.
 - **100 Progressive Levels & 22 Achievement Badges**

@@ -75,7 +75,7 @@ export const ADVANCED_PART_4: Lesson[] = [
       date: "c. 2060 BC",
       author: "Moses (trad.)",
       region: "Beersheba → Mount Moriah (~45–50 miles, 3 days!)",
-      setting: "2 Chronicles 3:1 drops an pivotal geographical link: **Mount Moriah is the exact ridge where Solomon built Jerusalem's Temple**—right across from Golgotha.",
+      setting: "2 Chronicles 3:1 drops a pivotal geographical link: **Mount Moriah is where Solomon built Jerusalem's Temple**—and Christian theology has long treasured the rich typological arc pointing from Abraham's hill to Christ's sacrifice at Calvary nearby.",
       archaeologyNote: "Unlike surrounding Canaanite gods demanding human child sacrifice, Yahweh **explicitly halts the blade**—then reveals the striking **ram caught in thorns** as a substitute.",
       culturalInsights: ["Hebrew *yāḥîḏ* (**'only beloved son'**, v. 2) echoes straight into **John 3:16**, and Abraham's **'God Himself will provide the lamb'** (v. 8) stays prophetically open until **John 1:29.**"],
     },

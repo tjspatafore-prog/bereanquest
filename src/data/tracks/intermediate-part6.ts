@@ -894,12 +894,12 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
       author: "Paul",
       region: "Rome → Ephesus",
       setting: "Chained inside a cramped Roman rental, **Paul kneels down** (unusual posture—Jews normally prayed standing!) to pray one of the **widest, tallest, deepest prayers ever written!**",
-      archaeologyNote: "Watch **Paul coin a monster triple-prefix Greek word** in v. 20: **`ὑπερεκπερισσοῦ`** (*hyperekperissou*)—literally **'super-above-and-beyond-beyond-all-measure!'**",
+      archaeologyNote: "Watch **Paul use an exceptionally emphatic compound Greek expression** in v. 20: **`ὑπερεκπερισσοῦ`** (*hyperekperissou*)—meaning **'far beyond all measure!'**",
       culturalInsights: ["Note the delicious paradox of v. 19: praying to **'know this love that *surpasses knowledge*!'**—you never hit the bottom edge of Christ's ocean!"],
     },
     contextChips: [
       { label: "4D Love Dimensions", kind: "word", detail: "Wide enough for all nations · long forever · high to heaven · deep to lowest ash!" },
-      { label: "Hyperekperissou!", kind: "word", detail: "Triple-superlative Greek word bursting past everything we dare ask *or even imagine!*" },
+      { label: "Hyperekperissou!", kind: "word", detail: "Emphatic compound Greek expression meaning 'far beyond all measure'—past all we ask or imagine!" },
     ],
     verseCommentary: [
       { ref: "Eph 3:17–18", note: "Note the **community secret**: it takes **'together with ALL the Lord's people'** to grasp how wide Christ's love truly stretches!" },
@@ -1090,7 +1090,7 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     unit: "Unit 14: Apostolic Churches, Pastoral Letters & Finisher's Crown",
     order: 150,
     title: "Jude's Finale: Able to Keep You Standing!",
-    subtitle: "Jude 1:17–25—completing the entire 150-lesson Intermediate Track in praise!",
+    subtitle: "Jude 1:17–25—completing the complete Intermediate Track in praise!",
     xpReward: 175,
     pillar: "epistles",
     estimatedMinutes: 14,
@@ -1100,12 +1100,12 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
       date: "c. AD 65–80",
       author: "Jude (brother of James & half-brother of Jesus!)",
       region: "Jewish-Christian Churches",
-      setting: "Congratulations—you just completed **ALL 150 Intermediate Track Lessons!** What better closing song than **arguably the most glorious doxology in the entire New Testament!**",
+      setting: "Congratulations—you just completed **the entire Intermediate Track!** What better closing song than **arguably the most glorious doxology in the entire New Testament!**",
       archaeologyNote: "Watch **Jude's stunning humility**: he never flexes *'Jesus' biological brother!'*—he simply calls himself **'Jude, a *servant* of Jesus Christ!'**",
       culturalInsights: ["Paired Greek **`ἀπταίστους` (*aptaistous*, 'without stumbling')** described a **sure-footed horse** navigating treacherous mountain shale without a single slip—**God keeps you sure-footed all the way home!**"],
     },
     contextChips: [
-      { label: "150 / 150 Milestone!", kind: "culture", detail: "You bridged Torah, Kings, Prophets, Parables, Acts & Epistles!" },
+      { label: "Intermediate Complete!", kind: "culture", detail: "You bridged Torah, Kings, Prophets, Parables, Acts & Epistles!" },
       { label: "Aptaistous = Sure-Footed", kind: "word", detail: "Not your fragile grip holding God—His mighty grip keeping you standing!" },
     ],
     verseCommentary: [
@@ -1115,7 +1115,7 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     godCharacterRecap: {
       headline: "The Only God Our Savior Keeps You Sure-Footed and Presents You With Great Joy!",
       attributes: ["Keeper", "Only-Savior", "Joy-Presenting", "Eternal-Majesty"],
-      summary: "After 150 lessons tracing covenant, law, prophecy, cross, and epistle, hear Jude's thunderous benediction over your own walk: **He IS able to keep you from stumbling—to Him be glory, majesty, power, and authority forever!**",
+      summary: "After completing the Intermediate Track tracing covenant, law, prophecy, cross, and epistle, hear Jude's thunderous benediction over your own walk: **He IS able to keep you from stumbling—to Him be glory, majesty, power, and authority forever!**",
     },
     quiz: [
       {
@@ -1131,7 +1131,7 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
         explanation: "Humble devotion dwarfs even earthly family prestige!",
       },
     ],
-    reflectionPrompt: "Look back over all 150 Intermediate lessons: which single story or covenant insight changed how you read Scripture forever?",
+    reflectionPrompt: "Look back over the entire Intermediate Track: which single story or covenant insight changed how you read Scripture forever?",
     unlocksFieldGuideIds: [],
   },
 ];

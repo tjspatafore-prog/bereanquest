@@ -77,7 +77,7 @@ export const BEGINNER_PART_1: Lesson[] = [
     xpReward: 100,
     pillar: "law",
     estimatedMinutes: 7,
-    passages: [{ label: "Genesis 1:20–2:3", bookCode: "GEN", chapter: 1, startVerse: 20, endVerse: 31 }, { label: "Genesis 2:1–3", bookCode: "GEN", chapter: 2, startVerse: 1, endVerse: 3 }],
+    passages: [{ label: "Genesis 1:20–31", bookCode: "GEN", chapter: 1, startVerse: 20, endVerse: 31 }, { label: "Genesis 2:1–3", bookCode: "GEN", chapter: 2, startVerse: 1, endVerse: 3 }],
     historicalContext: {
       era: "Creation & Patriarchs",
       date: "Foundational Pre-History",
@@ -680,12 +680,12 @@ export const BEGINNER_PART_1: Lesson[] = [
       author: "Moses (trad.)",
       region: "Mount Moriah (Future Jerusalem!)",
       setting: "Ancient Canaanite nations practiced child sacrifice to appease idols. God tests Abraham's trust—and then decisively *stops* the sacrifice, providing a ram instead.",
-      archaeologyNote: "2 Chronicles 3:1 identifies Mount Moriah as the exact ridge where Solomon later built the Temple—right beside Calvary!",
+      archaeologyNote: "2 Chronicles 3:1 identifies Mount Moriah as the site where Solomon later built the Temple in Jerusalem—and Christian readers have long treasured the rich typological connection looking ahead to Christ's sacrifice at Calvary nearby.",
       culturalInsights: ["Isaac carried the wood up the hill on his back—an unforgettable foreshadowing of Jesus carrying His cross."],
     },
     contextChips: [
       { label: "Jehovah-Jireh", kind: "word", detail: "Hebrew Yhwh yirʾeh literally means 'The LORD will see to it / provide.'" },
-      { label: "Mount Moriah", kind: "geography", detail: "Same mountain ridge where Jerusalem's temple and later Jesus' sacrifice would stand!" },
+      { label: "Mount Moriah", kind: "geography", detail: "The ridge associated with Jerusalem's Temple (2 Chron 3:1) and treasured as a typological pointer to Christ's sacrifice!" },
     ],
     verseCommentary: [
       { ref: "Gen 22:8", note: "'God Himself will provide the lamb'—fulfilled centuries later at the cross of Christ!" },
@@ -946,7 +946,7 @@ export const BEGINNER_PART_1: Lesson[] = [
       author: "Moses (trad.)",
       region: "Egypt (Famine Year 2)",
       setting: "Joseph holds absolute power to execute the brothers who sold him. Instead, he clears the room, weeps loudly, and embraces them.",
-      archaeologyNote: "Seven-year Nile famine cycles are well documented in Egyptian inscriptions.",
+      archaeologyNote: "Multi-year Nile famines were a real, dreaded reality in ancient Egypt, echoed in Egyptian texts such as the Famine Stela at Sehel.",
       culturalInsights: ["Three times in vv. 5–8 Joseph tells them: 'It was not you who sent me here, but *God*!'"],
     },
     contextChips: [
@@ -1427,7 +1427,7 @@ export const BEGINNER_PART_1: Lesson[] = [
       date: "c. 1406 BC",
       author: "Joshua (trad.)",
       region: "Jericho (~825 ft below sea level)",
-      setting: "Ancient Jericho was a heavily fortified oasis gateway guarding the climb up toward Jerusalem.",
+      setting: "Ancient Jericho was a heavily fortified oasis gateway guarding the climb up toward Jerusalem. Notice both sides of God's justice and mercy here: after 400 years of patient waiting (Gen 15:16), judgment finally came on Canaanite idolatry—while God eagerly welcomed Rahab and her whole family into Israel (and Christ's own genealogy!).",
       archaeologyNote: "Rams' horn trumpets (*šōp̱ār*) announced sacred celebrations—not typical siege warfare!",
       culturalInsights: ["Marching silently for six days tested patience and trust before the shout of praise on Day 7."],
     },
@@ -1496,7 +1496,7 @@ export const BEGINNER_PART_1: Lesson[] = [
     godCharacterRecap: {
       headline: "God Raises Rescuers Even When His People Forget Him",
       attributes: ["Persistent", "Merciful", "Empowering", "Patient"],
-      summary: "Notice that Israel didn't even cry out for help in Judges 13—yet God graciously stepped in anyway to begin delivering them. Even with a deeply flawed hero like Samson, God's mercy stays relentlessly active.",
+      summary: "Notice that Israel didn't even cry out for help in Judges 13—yet God graciously stepped in anyway to begin delivering them. Samson was a deeply flawed judge whose sin brought real sorrow, yet God's mercy kept working through him without ever excusing his compromises.",
     },
     quiz: [
       {

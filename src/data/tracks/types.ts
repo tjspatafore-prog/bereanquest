@@ -36,9 +36,9 @@ export const TRACKS: TrackMeta[] = [
       "Connect the dots chronologically from Creation through the Patriarchs, Passover, Leviticus laws, Judges, Kings, Prophets, Gospels, and Early Church with clear historical and cultural context.",
     idealFor: "Students familiar with core stories who want covenant, geographic, and basic revelation clarity.",
     color: "#2C3E6B",
-    badge: "152 Chronological",
+    badge: "157 Chronological",
     xpPerLessonRange: "145–175 XP",
-    targetLessonCount: 152,
+    targetLessonCount: 157,
   },
   {
     id: "advanced",
@@ -49,9 +49,9 @@ export const TRACKS: TrackMeta[] = [
       "Trace cosmic temple theology, typology, messianic prophecy, apocalyptic symbolism, and New Testament arguments chronologically from Genesis 1:1 through Revelation 22 and cross-canonical synthesis.",
     idealFor: "Committed students ready for deep theological synthesis, cross-testament links, and hermeneutics.",
     color: "#8C4A32",
-    badge: "301 Chronological",
+    badge: "303 Chronological",
     xpPerLessonRange: "185–220 XP",
-    targetLessonCount: 301,
+    targetLessonCount: 303,
   },
   {
     id: "scholar",
@@ -121,6 +121,7 @@ export interface Lesson {
   contextChips: LessonContextChip[];
   verseCommentary: { ref: string; note: string }[];
   featuredStrongs: string[];
+  lookCloserPrompt?: string;
   godCharacterRecap: GodCharacterRecap;
   quiz: QuizQuestion[];
   reflectionPrompt: string;

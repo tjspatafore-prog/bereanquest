@@ -84,7 +84,7 @@ export const BEGINNER_PART_2: Lesson[] = [
       date: "Patriarchal setting",
       author: "Anonymous",
       region: "Land of Uz",
-      setting: "After 35 chapters of painful questioning, God speaks—not handing Job a spreadsheet explaining *why*, but giving Job *Himself*.",
+      setting: "After 35 chapters of painful questioning, God speaks—not handing Job a neat formula explaining every trial, but giving Job *Himself*, which heals deeper than easy answers.",
       archaeologyNote: "Job 38 echoes Genesis 1's architectural blueprint: foundations, cornerstone, singing morning stars, and doors holding back the sea.",
       culturalInsights: ["God praises Job's raw honesty over his friends' stiff, lecturing clichés!"],
     },
@@ -392,7 +392,7 @@ export const BEGINNER_PART_2: Lesson[] = [
       author: "Daniel",
       region: "Plain of Dura (Babylon)",
       setting: "Exiled Hebrew young men refuse to bow to Nebuchadnezzar's 90-foot gold statue—even facing a blazing industrial brick kiln.",
-      archaeologyNote: "At 60 cubits tall (~90 ft!), Babylon's brick kilns could easily reach >1,500°F. Notice the fourth figure walking *right inside* the fire!",
+      archaeologyNote: "At 60 cubits tall (~90 ft!), Babylon's brick kilns could easily reach >1,500°F. Nebuchadnezzar described the fourth figure walking inside as 'like a son of the gods'—widely cherished by Christians as a pre-incarnate appearance of the Son of God!",
       culturalInsights: ["Their golden sentence ('But even if He does not...') defines mature, unconditional faithfulness."],
     },
     contextChips: [
@@ -413,7 +413,7 @@ export const BEGINNER_PART_2: Lesson[] = [
         prompt: "What astonishing sight stunned King Nebuchadnezzar when he peered into the blazing furnace?",
         options: ["Ice covered the floor", "Four men walking unbound—with the fourth looking like a son of the gods", "The statue melted", "Rain fell"],
         correctIndex: 1,
-        explanation: "God Himself joined Shadrach, Meshach, and Abednego right inside the fire!",
+        explanation: "Christians have long seen the fourth figure as the pre-incarnate Son of God standing with Shadrach, Meshach, and Abednego inside the fire!",
       },
       {
         prompt: "Why is 'But even if He does not' (Dan 3:18) such courageous faith?",
@@ -1119,7 +1119,7 @@ export const BEGINNER_PART_2: Lesson[] = [
       author: "John the Apostle",
       region: "Garden Tomb outside Jerusalem",
       setting: "While the disciples hid behind fear, Mary Magdalene stayed weeping—and became the very first witness sent to announce the Resurrection!",
-      archaeologyNote: "In 1st-century courts, women's testimony wasn't legally valued—meaning historians note no inventor would fabricate Mary as Witness #1 unless it actually happened!",
+      archaeologyNote: "In 1st-century courts, women's testimony was often discounted—meaning historians note no inventor would fabricate Mary as Witness #1 unless it actually happened!",
       culturalInsights: ["A *garden*, dawn, and a voice calling her name—quietly reversing Eden's dark fall!"],
     },
     contextChips: [
@@ -1500,7 +1500,7 @@ export const BEGINNER_PART_2: Lesson[] = [
         prompt: "Which city was famous for blurry polished bronze mirrors referenced in 1 Corinthians 13:12?",
         options: ["Corinth", "Nineveh", "Jericho", "Susa"],
         correctIndex: 0,
-        explanation: "Paul used a familiar hometown craft to promise crystal-clear vision in eternity.",
+        explanation: "Paul used a craft well known to the Corinthian church to promise crystal-clear vision in eternity.",
       },
       {
         prompt: "Which three endure forever, and which is the greatest in v. 13?",
