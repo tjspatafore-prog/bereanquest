@@ -53,10 +53,12 @@ for (let i = 1; i < LEVELS.length; i++) {
   }
 }
 
-// Verify strict chronological era monotonicity across every active track
+// Verify strict chronological era monotonicity and quiz key balance across every active track
 for (const track of ["beginner", "intermediate", "advanced", "scholar"] as TrackId[]) {
   const ls = getLessonsByTrack(track);
   let prevEra = 0;
+  const dist = [0, 0, 0, 0];
+  let totalQ = 0;
   for (const l of ls) {
     const pos = getChronologicalPosition(l);
     if (pos.eraIndex < prevEra) {
@@ -65,7 +67,23 @@ for (const track of ["beginner", "intermediate", "advanced", "scholar"] as Track
       );
     }
     prevEra = pos.eraIndex;
+    for (const q of l.quiz) {
+      if (q.correctIndex >= 0 && q.correctIndex < 4) {
+        dist[q.correctIndex]++;
+        totalQ++;
+      }
+    }
   }
+  const pcts = dist.map((c) => ((c / Math.max(totalQ, 1)) * 100).toFixed(1) + "%");
+  console.log(`Quiz key distribution [${track}]:`, dist, `(${pcts.join(", ")})`);
+  dist.forEach((c, idx) => {
+    const share = c / Math.max(totalQ, 1);
+    if (totalQ >= 40 && (share < 0.18 || share > 0.32)) {
+      issues.push(
+        `Skewed quiz key ${["A", "B", "C", "D"][idx]} in ${track}: ${(share * 100).toFixed(1)}% (${c}/${totalQ})`
+      );
+    }
+  });
 }
 
 for (const l of ALL_LESSONS) {

@@ -15,6 +15,7 @@ import {
 import { ARCHIVED_LESSONS, getTrackMeta } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
 import { PdfDownloadButton } from "@/components/PdfDownloadButton";
+import { RichText } from "@/components/RichText";
 import type { TrackId } from "@/lib/gamification";
 
 type TrackFilter = "all" | TrackId;
@@ -243,9 +244,11 @@ export default function ArchivePage() {
                       </span>
                     </div>
                     <h2 className="font-serif-scripture text-lg sm:text-xl font-semibold group-hover:text-[var(--gold)] transition">
-                      {lesson.title}
+                      <RichText text={lesson.title} />
                     </h2>
-                    <p className="text-xs sm:text-sm text-[var(--ink-muted)]">{lesson.subtitle}</p>
+                    <p className="text-xs sm:text-sm text-[var(--ink-muted)]">
+                      <RichText text={lesson.subtitle} />
+                    </p>
                     {lesson.archiveReason && (
                       <p className="text-[11px] text-[var(--gold)]/90 italic pt-0.5">
                         {lesson.archiveReason}

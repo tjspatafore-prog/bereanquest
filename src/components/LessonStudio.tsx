@@ -23,6 +23,7 @@ import type { BsbVerse, InterlinearToken, LexiconEntry } from "@/lib/bsb";
 import { useProgress } from "./Providers";
 import { WordStudyDrawer } from "./WordStudyDrawer";
 import { PdfDownloadButton } from "./PdfDownloadButton";
+import { RichText } from "./RichText";
 
 export interface LoadedPassageBlock {
   label: string;
@@ -145,9 +146,11 @@ export function LessonStudio({
           {lesson.unit}
         </div>
         <h1 className="font-serif-scripture text-3xl sm:text-4xl font-semibold leading-tight">
-          {lesson.title}
+          <RichText text={lesson.title} />
         </h1>
-        <p className="text-[var(--ink-muted)] text-base leading-relaxed">{lesson.subtitle}</p>
+        <p className="text-[var(--ink-muted)] text-base leading-relaxed">
+          <RichText text={lesson.subtitle} />
+        </p>
 
         {/* Historical Context Metadata Strip */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
@@ -295,7 +298,9 @@ export function LessonStudio({
                   <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] dark:text-[var(--gold)]">
                     {c.ref}
                   </div>
-                  <p className="text-sm leading-relaxed">{c.note}</p>
+                  <p className="text-sm leading-relaxed">
+                    <RichText text={c.note} />
+                  </p>
                 </div>
               ))}
             </div>
@@ -339,7 +344,7 @@ export function LessonStudio({
                 <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] mb-1">
                   {lesson.contextChips[activeChip]?.kind}
                 </div>
-                {lesson.contextChips[activeChip]?.detail}
+                <RichText text={lesson.contextChips[activeChip]?.detail} />
               </div>
             </div>
           )}
@@ -394,16 +399,16 @@ export function LessonStudio({
               <Landmark className="h-4 w-4 text-[var(--gold)]" /> Setting & Archaeology
             </h3>
             <p className="text-sm text-[var(--ink-muted)] leading-relaxed">
-              {lesson.historicalContext.setting}
+              <RichText text={lesson.historicalContext.setting} />
             </p>
             <div className="scholar-surface p-3.5 text-xs leading-relaxed">
               <strong className="text-[var(--ink)] block mb-1">Archaeological & Literary Note</strong>
-              {lesson.historicalContext.archaeologyNote}
+              <RichText text={lesson.historicalContext.archaeologyNote} />
             </div>
             <ul className="space-y-1.5 text-xs text-[var(--ink-muted)] list-disc pl-4">
               {lesson.historicalContext.culturalInsights.map((ci, i) => (
                 <li key={i} className="leading-relaxed">
-                  {ci}
+                  <RichText text={ci} />
                 </li>
               ))}
             </ul>
@@ -417,7 +422,7 @@ export function LessonStudio({
           <Heart className="h-4 w-4 fill-current" /> What We Learned About God&apos;s Character
         </div>
         <h2 className="font-serif-scripture text-2xl sm:text-3xl font-semibold">
-          {lesson.godCharacterRecap.headline}
+          <RichText text={lesson.godCharacterRecap.headline} />
         </h2>
         <div className="flex flex-wrap gap-2">
           {lesson.godCharacterRecap.attributes.map((attr) => (
@@ -430,7 +435,7 @@ export function LessonStudio({
           ))}
         </div>
         <p className="text-sm sm:text-base leading-relaxed text-[var(--ink)]/90">
-          {lesson.godCharacterRecap.summary}
+          <RichText text={lesson.godCharacterRecap.summary} />
         </p>
       </section>
 
@@ -452,7 +457,7 @@ export function LessonStudio({
             return (
               <div key={qIdx} className="space-y-2.5">
                 <p className="font-semibold text-sm sm:text-base">
-                  {qIdx + 1}. {q.prompt}
+                  {qIdx + 1}. <RichText text={q.prompt} />
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   {q.options.map((opt, oIdx) => {
@@ -472,7 +477,7 @@ export function LessonStudio({
                         onClick={() => setAnswers((prev) => ({ ...prev, [qIdx]: oIdx }))}
                         className={`text-left px-4 py-3 rounded-xl border text-sm transition ${borderStyle}`}
                       >
-                        {opt}
+                        <RichText text={opt} />
                       </button>
                     );
                   })}
@@ -490,7 +495,9 @@ export function LessonStudio({
                     ) : (
                       <XCircle className="h-4 w-4 shrink-0 mt-0.5" />
                     )}
-                    <span className="leading-relaxed text-[var(--ink)]">{q.explanation}</span>
+                    <span className="leading-relaxed text-[var(--ink)]">
+                      <RichText text={q.explanation} />
+                    </span>
                   </div>
                 )}
               </div>
@@ -542,7 +549,9 @@ export function LessonStudio({
           <NotebookPen className="h-5 w-5 text-[var(--gold)]" />
           <h3 className="font-serif-scripture text-xl font-semibold">Reflection & Study Journal</h3>
         </div>
-        <p className="text-sm text-[var(--ink-muted)] italic">{lesson.reflectionPrompt}</p>
+        <p className="text-sm text-[var(--ink-muted)] italic">
+          <RichText text={lesson.reflectionPrompt} />
+        </p>
         <textarea
           value={reflection}
           onChange={(e) => {

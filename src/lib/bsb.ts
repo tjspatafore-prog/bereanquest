@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { LEXICON_GLOSS_OVERRIDES, normalizeGloss } from "@/data/lexicon-glosses";
 
 export interface BsbBookMeta {
   code: string;
@@ -144,12 +145,13 @@ export function getLexiconEntry(code: string): LexiconEntry | null {
   const normalized = code.trim().toUpperCase();
   const raw = loadRawLexicon()[normalized];
   if (!raw) return null;
+  const override = LEXICON_GLOSS_OVERRIDES[normalized];
   return {
     code: normalized,
     lang: raw.l,
     lemma: raw.w,
-    translit: raw.tr,
-    gloss: raw.g,
+    translit: override?.translit ?? raw.tr,
+    gloss: normalizeGloss(normalized, raw.g),
     morph: raw.m,
     count: raw.n,
     sampleRefs: raw.r,
@@ -185,12 +187,13 @@ export function getChapterInterlinear(
       const s = tk[1];
       if (s && !needed[s] && rawLex[s]) {
         const entry = rawLex[s];
+        const override = LEXICON_GLOSS_OVERRIDES[s];
         needed[s] = {
           code: s,
           lang: entry.l,
           lemma: entry.w,
-          translit: entry.tr,
-          gloss: entry.g,
+          translit: override?.translit ?? entry.tr,
+          gloss: normalizeGloss(s, entry.g),
           morph: entry.m,
           count: entry.n,
           sampleRefs: entry.r,
@@ -303,10 +306,14 @@ export function searchLexicon(query: string, limit = 30): LexiconEntry[] {
   const out: LexiconEntry[] = [];
 
   for (const [code, entry] of Object.entries(rawLex)) {
+    const override = LEXICON_GLOSS_OVERRIDES[code];
+    const translit = override?.translit ?? entry.tr;
+    const gloss = normalizeGloss(code, entry.g);
     if (
       code.toLowerCase() === q ||
       code.toLowerCase().startsWith(q) ||
-      entry.tr.toLowerCase().includes(q) ||
+      translit.toLowerCase().includes(q) ||
+      gloss.toLowerCase().includes(q) ||
       entry.g.toLowerCase().includes(q) ||
       entry.w.includes(query.trim())
     ) {
@@ -314,8 +321,8 @@ export function searchLexicon(query: string, limit = 30): LexiconEntry[] {
         code,
         lang: entry.l,
         lemma: entry.w,
-        translit: entry.tr,
-        gloss: entry.g,
+        translit,
+        gloss,
         morph: entry.m,
         count: entry.n,
         sampleRefs: entry.r,

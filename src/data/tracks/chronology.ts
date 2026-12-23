@@ -297,6 +297,47 @@ export function getChronologicalPosition(lesson: Lesson): ChronologicalPosition 
   return { eraIndex: 12, eraLabel: ERA_LABELS[12], subRank: 1, chapter, startVerse, endVerse };
 }
 
+function fnv1aHash(str: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+const FIXED_OPTION_RE =
+  /\b(all of the above|none of the above|both a and b|both b and c|a and b|a, b, and c)\b/i;
+
+/**
+ * Deterministically permutes quiz option positions so A/B/C/D answer keys
+ * sit evenly around ~25% each across every track while skipping meta-options
+ * like "All of the above" or "Both A and B".
+ */
+export function rebalanceLessonQuizzes(lesson: Lesson): Lesson {
+  if (!lesson.quiz || lesson.quiz.length === 0) return lesson;
+  let changed = false;
+  const newQuiz = lesson.quiz.map((q, qi) => {
+    const n = q.options.length;
+    if (n < 2) return q;
+    if (q.options.some((opt) => FIXED_OPTION_RE.test(opt))) return q;
+    const targetIdx = fnv1aHash(`${lesson.id}:${qi}`) % n;
+    if (targetIdx === q.correctIndex) return q;
+
+    const options = [...q.options];
+    const tmp = options[targetIdx];
+    options[targetIdx] = options[q.correctIndex];
+    options[q.correctIndex] = tmp;
+    changed = true;
+    return {
+      ...q,
+      options,
+      correctIndex: targetIdx,
+    };
+  });
+  return changed ? { ...lesson, quiz: newQuiz } : lesson;
+}
+
 function compareChronological(a: Lesson, b: Lesson): number {
   const pa = getChronologicalPosition(a);
   const pb = getChronologicalPosition(b);
@@ -385,27 +426,28 @@ export function organizeTrackCurriculum(
     }
   }
 
-  // 4) Re-sort to guarantee strict chronological monotonicity and assign Era units & order 1..N
+  // 4) Re-sort to guarantee strict chronological monotonicity, assign Era units & order 1..N,
+  //    and deterministically rebalance quiz answer keys across A/B/C/D (~25% each)
   active.sort(compareChronological);
   const finalizedActive = active.map((lesson, idx) => {
     const pos = getChronologicalPosition(lesson);
-    return {
+    return rebalanceLessonQuizzes({
       ...lesson,
       order: idx + 1,
       unit: pos.eraLabel,
       archived: false,
-    };
+    });
   });
 
   archived.sort(compareChronological);
   const finalizedArchived = archived.map((lesson, idx) => {
     const pos = getChronologicalPosition(lesson);
-    return {
+    return rebalanceLessonQuizzes({
       ...lesson,
       order: idx + 1,
       unit: pos.eraLabel,
       archived: true,
-    };
+    });
   });
 
   return { active: finalizedActive, archived: finalizedArchived };

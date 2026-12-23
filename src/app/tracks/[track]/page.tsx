@@ -15,6 +15,7 @@ import {
 import { getLessonsByTrack, getTrackMeta, type Lesson } from "@/data/tracks";
 import { useProgress } from "@/components/Providers";
 import { PdfDownloadButton } from "@/components/PdfDownloadButton";
+import { RichText } from "@/components/RichText";
 import type { TrackId } from "@/lib/gamification";
 
 export default function TrackDetailPage() {
@@ -185,7 +186,7 @@ export default function TrackDetailPage() {
                           <div className="space-y-1 min-w-0">
                             <div className="flex flex-wrap items-center gap-2">
                               <h3 className="font-serif-scripture text-lg sm:text-xl font-semibold group-hover:text-[var(--gold)] transition">
-                                {lesson.title}
+                                <RichText text={lesson.title} />
                               </h3>
                               {lesson.arcPart && (
                                 <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
@@ -194,7 +195,7 @@ export default function TrackDetailPage() {
                               )}
                             </div>
                             <p className="text-xs sm:text-sm text-[var(--ink-muted)]">
-                              {lesson.subtitle}
+                              <RichText text={lesson.subtitle} />
                             </p>
                             <div className="flex flex-wrap items-center gap-3 text-[11px] text-[var(--ink-muted)] pt-0.5">
                               <span className="inline-flex items-center gap-1">
