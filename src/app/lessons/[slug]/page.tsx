@@ -57,6 +57,7 @@ export default async function LessonPage({
       lesson={lesson}
       trackColor={trackMeta?.color ?? "#2C3E6B"}
       trackName={trackMeta?.name ?? lesson.track}
+      trackLessonCount={trackLessons.length}
       passages={passages}
       lexicon={lexicon}
       nextLessonSlug={nextLesson?.slug ?? null}

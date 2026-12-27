@@ -79,6 +79,8 @@ export interface QuizQuestion {
   options: string[];
   correctIndex: number;
   explanation: string;
+  kind?: "context" | "connection";
+  connectionRef?: string;
 }
 
 export interface LessonPassageRef {
@@ -142,6 +144,38 @@ export interface BeginnerReadingGuide {
   inlineWords: InlineWordDef[];
 }
 
+export interface PoetryStanza {
+  label: string;
+  bookCode?: string;
+  chapter?: number;
+  startVerse: number;
+  endVerse: number;
+}
+
+export interface PairedPassageMeta {
+  leftLabel: string;
+  rightLabel: string;
+  connectionNote: string;
+}
+
+export interface ContextHighlight {
+  match: string;
+  label: string;
+  kind: LessonContextChip["kind"];
+  detail: string;
+}
+
+export interface IntermediateStudyGuide {
+  eraShort: string;
+  dateShort: string;
+  chronologicalCue: string;
+  isPoetry?: boolean;
+  stanzas?: PoetryStanza[];
+  pairedMeta?: PairedPassageMeta;
+  contextHighlights: ContextHighlight[];
+  connectionQuestion: QuizQuestion;
+}
+
 export interface Lesson {
   id: string;
   slug: string;
@@ -170,6 +204,7 @@ export interface Lesson {
   featuredStrongs: string[];
   lookCloserPrompt?: string;
   beginnerGuide?: BeginnerReadingGuide;
+  intermediateGuide?: IntermediateStudyGuide;
   godCharacterRecap: GodCharacterRecap;
   quiz: QuizQuestion[];
   reflectionPrompt: string;

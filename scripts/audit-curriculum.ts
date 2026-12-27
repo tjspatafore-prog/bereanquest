@@ -125,6 +125,93 @@ for (const l of ALL_LESSONS) {
     }
   }
 
+  // Validate Intermediate Study Guides for all active Intermediate lessons
+  if (l.track === "intermediate" && !l.archived) {
+    const ig = l.intermediateGuide;
+    if (!ig) {
+      issues.push(`Missing intermediateGuide on active Intermediate lesson: ${l.id}`);
+    } else {
+      if (!ig.eraShort?.trim() || !ig.dateShort?.trim() || !ig.chronologicalCue?.trim()) {
+        issues.push(`Missing breadcrumb fields on ${l.id}`);
+      }
+      if (l.passages.length === 2) {
+        if (
+          !ig.pairedMeta?.leftLabel?.trim() ||
+          !ig.pairedMeta?.rightLabel?.trim() ||
+          !ig.pairedMeta?.connectionNote?.trim()
+        ) {
+          issues.push(`Missing pairedMeta on paired Intermediate lesson: ${l.id}`);
+        }
+      }
+      const POETIC_BOOKS = new Set(["PSA", "PRO", "JOB", "SNG", "LAM", "ECC"]);
+      const poeticPassages = l.passages.filter(
+        (p) =>
+          POETIC_BOOKS.has(p.bookCode) ||
+          (ig.stanzas ?? []).some((s) => {
+            if (s.bookCode && s.bookCode !== p.bookCode) return false;
+            if (s.chapter !== undefined && s.chapter !== p.chapter) return false;
+            return true;
+          }) ||
+          (Boolean(ig.isPoetry) && l.passages.length === 1)
+      );
+      if (poeticPassages.length > 0) {
+        if (!ig.stanzas || ig.stanzas.length < 1) {
+          issues.push(`Missing stanzas on poetic Intermediate lesson: ${l.id}`);
+        } else {
+          for (const pp of poeticPassages) {
+            const chs = getBook(pp.bookCode);
+            const expectedKeys = (chs[String(pp.chapter)] || [])
+              .filter((v) => v.v >= pp.startVerse && v.v <= pp.endVerse)
+              .map((v) => `${pp.bookCode}.${pp.chapter}.${v.v}`);
+            const actualKeys: string[] = [];
+            for (const s of ig.stanzas) {
+              const sBook = s.bookCode ?? pp.bookCode;
+              const sChap = s.chapter ?? pp.chapter;
+              if (sBook !== pp.bookCode || sChap !== pp.chapter) continue;
+              const svs = (chs[String(pp.chapter)] || []).filter(
+                (v) => v.v >= s.startVerse && v.v <= s.endVerse
+              );
+              for (const v of svs) actualKeys.push(`${pp.bookCode}.${pp.chapter}.${v.v}`);
+            }
+            if (
+              actualKeys.length !== expectedKeys.length ||
+              actualKeys.some((k, i) => k !== expectedKeys[i])
+            ) {
+              issues.push(
+                `Stanza coverage mismatch on ${l.id} (${pp.label}): expected ${expectedKeys.length}, got ${actualKeys.length}`
+              );
+            }
+          }
+        }
+      }
+      if (!ig.contextHighlights || ig.contextHighlights.length < 1) {
+        issues.push(`Missing contextHighlights on ${l.id}`);
+      } else {
+        const joinedText = lessonVerseTexts.join(" ");
+        for (const ch of ig.contextHighlights) {
+          const escaped = ch.match.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          const re = new RegExp(`(?<![A-Za-z])${escaped}(?![A-Za-z])`, "i");
+          if (!ch.match.trim() || !re.test(joinedText)) {
+            issues.push(`contextHighlight match not found in verses: ${l.id} -> "${ch.match}"`);
+          }
+        }
+      }
+      if (l.quiz.length !== 2) {
+        issues.push(`Expected 2 quiz questions on Intermediate lesson ${l.id}, got ${l.quiz.length}`);
+      } else {
+        if (l.quiz[0].kind !== "context") {
+          issues.push(`Quiz Q1 missing kind="context" on ${l.id}`);
+        }
+        if (l.quiz[1].kind !== "connection") {
+          issues.push(`Quiz Q2 missing kind="connection" on ${l.id}`);
+        }
+        if (l.quiz[1].options.length !== 4 || l.quiz[1].correctIndex < 0 || l.quiz[1].correctIndex > 3) {
+          issues.push(`Invalid Q2 options/correctIndex on ${l.id}`);
+        }
+      }
+    }
+  }
+
   // Validate Beginner Reading Guides for all active Beginner lessons
   if (l.track === "beginner" && !l.archived) {
     const g = l.beginnerGuide;

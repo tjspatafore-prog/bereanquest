@@ -4,6 +4,7 @@ import fontkit from "@pdf-lib/fontkit";
 import { PDFDocument, rgb, StandardFonts, type PDFFont, type PDFPage, type RGB } from "pdf-lib";
 import type { Lesson, TrackMeta } from "@/data/tracks/types";
 import { parseBeatDialogue } from "@/lib/dialogue";
+import { groupPoeticStanzas, isPoeticBook, splitPoeticLines } from "@/lib/poetry";
 import { getBookMeta, getLexiconEntry, getPassage } from "@/lib/bsb";
 import { stripMarkdown } from "@/components/RichText";
 
@@ -774,6 +775,27 @@ async function prepareNeededUnicodeFonts(
         inspect(w.definition);
       }
     }
+    if (l.intermediateGuide) {
+      const ig = l.intermediateGuide;
+      inspect(ig.eraShort);
+      inspect(ig.dateShort);
+      inspect(ig.chronologicalCue);
+      if (ig.stanzas) {
+        for (const s of ig.stanzas) inspect(s.label);
+      }
+      if (ig.pairedMeta) {
+        inspect(ig.pairedMeta.leftLabel);
+        inspect(ig.pairedMeta.rightLabel);
+        inspect(ig.pairedMeta.connectionNote);
+      }
+      for (const ch of ig.contextHighlights) {
+        inspect(ch.label);
+        inspect(ch.detail);
+      }
+      inspect(ig.connectionQuestion.prompt);
+      inspect(ig.connectionQuestion.explanation);
+      for (const opt of ig.connectionQuestion.options) inspect(opt);
+    }
     if (includeStrongsRoots) {
       for (const code of l.featuredStrongs) {
         const entry = getLexiconEntry(code);
@@ -857,6 +879,100 @@ function renderLessonContent(
     lesson.track === "beginner" &&
     Boolean(lesson.beginnerGuide) &&
     opts.includeFullScripture;
+  const useIntermediateGuide =
+    lesson.track === "intermediate" && Boolean(lesson.intermediateGuide);
+
+  if (useIntermediateGuide && lesson.intermediateGuide) {
+    const ig = lesson.intermediateGuide;
+    w.drawParagraph(`${ig.eraShort}  ·  ${ig.dateShort}  ·  ${ig.chronologicalCue}`, {
+      style: "bold",
+      size: opts.compact ? 7.6 : 8.5,
+      lineHeight: opts.compact ? 10.2 : 11.8,
+      color: w.accent,
+      spaceAfter: opts.compact ? 2.5 : 4.5,
+    });
+  }
+
+  const renderSingleIntermediatePassage = (
+    p: Lesson["passages"][number],
+    headingLabel?: string
+  ) => {
+    const data = getPassage(p.bookCode, p.chapter, p.startVerse, p.endVerse);
+    if (!data) return;
+    const ig = lesson.intermediateGuide!;
+    const matchingStanzas = (ig.stanzas ?? []).filter((s) => {
+      if (s.bookCode && s.bookCode !== p.bookCode) return false;
+      if (s.chapter !== undefined && s.chapter !== p.chapter) return false;
+      return true;
+    });
+    const poetic =
+      isPoeticBook(p.bookCode) ||
+      matchingStanzas.length > 0 ||
+      (Boolean(ig.isPoetry) && lesson.passages.length === 1);
+
+    if (headingLabel) {
+      w.ensureSpace(opts.compact ? 24 : 34);
+      w.drawParagraph(headingLabel, {
+        style: "bold",
+        size: opts.compact ? 8 : 9.4,
+        color: w.accent,
+        spaceAfter: opts.compact ? 1.5 : 2.5,
+      });
+    } else if (!opts.compact) {
+      w.drawParagraph(p.label, {
+        style: "bold",
+        size: 8.8,
+        color: w.accent,
+        spaceAfter: 1.5,
+      });
+    }
+
+    if (poetic) {
+      const groups = groupPoeticStanzas(data.verses, ig.stanzas, p.bookCode, p.chapter);
+      groups.forEach((gr, gi) => {
+        if (gr.label) {
+          w.ensureSpace(opts.compact ? 20 : 28);
+          w.drawParagraph(
+            `${gr.label}${gr.rangeLabel ? ` (${gr.rangeLabel})` : ""}`,
+            {
+              style: "bold",
+              size: opts.compact ? 7.5 : 8.6,
+              color: COLOR_GOLD,
+              indent: 4,
+              spaceAfter: opts.compact ? 0.8 : 1.5,
+            }
+          );
+        }
+        for (const v of gr.verses) {
+          const lines = splitPoeticLines(v.t);
+          lines.forEach((ln, li) => {
+            const text = li === 0 ? `[${v.v}] ${ln.text}` : ln.text;
+            w.drawParagraph(text, {
+              style: "regular",
+              size: opts.compact ? 7.6 : 9.1,
+              lineHeight: opts.compact ? 10 : 12.6,
+              color: COLOR_INK,
+              indent: ln.indent === 1 ? (opts.compact ? 14 : 18) : opts.compact ? 5 : 6,
+              spaceAfter: li === lines.length - 1 ? (opts.compact ? 1.2 : 2) : 0.3,
+            });
+          });
+        }
+        if (gi < groups.length - 1) {
+          w.y -= opts.compact ? 2 : 3.5;
+        }
+      });
+    } else {
+      const verseText = data.verses.map((v) => `[${v.v}] ${v.t}`).join(" ");
+      w.drawParagraph(verseText, {
+        style: "regular",
+        size: opts.compact ? 7.9 : 9.4,
+        lineHeight: opts.compact ? 10.7 : 13.6,
+        color: COLOR_INK,
+        indent: 5,
+        spaceAfter: opts.compact ? 3.5 : 5,
+      });
+    }
+  };
 
   if (useBeginnerBeats && lesson.beginnerGuide) {
     const guide = lesson.beginnerGuide;
@@ -972,6 +1088,33 @@ function renderLessonContent(
         });
       }
       w.y -= opts.compact ? 1.5 : 3;
+    }
+  } else if (useIntermediateGuide && opts.includeFullScripture && lesson.intermediateGuide) {
+    const ig = lesson.intermediateGuide;
+    if (!opts.compact) {
+      w.drawSectionLabel(`Scripture Reading (BSB)  ·  ${refList}`);
+    }
+    if (lesson.passages.length === 2 && ig.pairedMeta) {
+      renderSingleIntermediatePassage(
+        lesson.passages[0],
+        `Part 1 — ${ig.pairedMeta.leftLabel}: ${lesson.passages[0].label}`
+      );
+      w.drawParagraph(`How They Connect: ${ig.pairedMeta.connectionNote}`, {
+        style: "italic",
+        size: opts.compact ? 7.6 : 8.7,
+        lineHeight: opts.compact ? 10.1 : 12.2,
+        color: COLOR_MUTED,
+        indent: 8,
+        spaceAfter: opts.compact ? 3 : 4.5,
+      });
+      renderSingleIntermediatePassage(
+        lesson.passages[1],
+        `Part 2 — ${ig.pairedMeta.rightLabel}: ${lesson.passages[1].label}`
+      );
+    } else {
+      for (const p of lesson.passages) {
+        renderSingleIntermediatePassage(p, opts.compact ? `Scripture (BSB): ${p.label}` : undefined);
+      }
     }
   } else if (opts.includeFullScripture) {
     if (!opts.compact) {
@@ -1154,7 +1297,13 @@ function renderLessonContent(
     }
 
     lesson.quiz.forEach((q, qi) => {
-      w.drawParagraph(`${qi + 1}. ${q.prompt}`, {
+      const kindTag =
+        q.kind === "connection"
+          ? "[Connect the Dots] "
+          : q.kind === "context"
+          ? "[Context] "
+          : "";
+      w.drawParagraph(`${qi + 1}. ${kindTag}${q.prompt}`, {
         style: "bold",
         size: opts.compact ? 7.6 : 9,
         lineHeight: opts.compact ? 10.2 : 12.6,
@@ -1177,7 +1326,8 @@ function renderLessonContent(
       lesson.quiz.forEach((q, qi) => {
         const ansLetter = CHOICE_LETTERS[q.correctIndex] ?? String(q.correctIndex + 1);
         const ansText = q.options[q.correctIndex] ?? "";
-        w.drawParagraph(`${qi + 1}. ${ansLetter}) ${ansText} — ${q.explanation}`, {
+        const refSuffix = q.connectionRef ? ` (See ${q.connectionRef})` : "";
+        w.drawParagraph(`${qi + 1}. ${ansLetter}) ${ansText} — ${q.explanation}${refSuffix}`, {
           style: "regular",
           size: 8.6,
           indent: 5,

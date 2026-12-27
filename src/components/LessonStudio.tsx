@@ -26,6 +26,7 @@ import { WordStudyDrawer } from "./WordStudyDrawer";
 import { PdfDownloadButton } from "./PdfDownloadButton";
 import { RichText } from "./RichText";
 import { BeginnerStoryReader } from "./BeginnerStoryReader";
+import { IntermediateStudyReader } from "./IntermediateStudyReader";
 
 export interface LoadedPassageBlock {
   label: string;
@@ -40,6 +41,7 @@ export function LessonStudio({
   lesson,
   trackColor,
   trackName,
+  trackLessonCount,
   passages,
   lexicon,
   nextLessonSlug,
@@ -48,6 +50,7 @@ export function LessonStudio({
   lesson: Lesson;
   trackColor: string;
   trackName: string;
+  trackLessonCount?: number;
   passages: LoadedPassageBlock[];
   lexicon: Record<string, LexiconEntry>;
   nextLessonSlug: string | null;
@@ -58,8 +61,11 @@ export function LessonStudio({
   const [selectedStrongs, setSelectedStrongs] = useState<string | null>(null);
   const [activeChip, setActiveChip] = useState<number>(0);
   const [showMeta, setShowMeta] = useState(false);
+  const [intermediateSplit, setIntermediateSplit] = useState(false);
 
   const isBeginnerGuided = lesson.track === "beginner" && Boolean(lesson.beginnerGuide);
+  const isIntermediateGuided =
+    lesson.track === "intermediate" && Boolean(lesson.intermediateGuide);
 
   // Quiz state
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -123,6 +129,11 @@ export function LessonStudio({
             >
               {lesson.archived ? `${trackName} Archive · #${lesson.order}` : `${trackName} · Lesson ${lesson.order}`}
             </span>
+            {isIntermediateGuided && trackLessonCount ? (
+              <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface)] border border-[var(--border)] text-[var(--ink-muted)]">
+                Lesson {lesson.order} of {trackLessonCount}
+              </span>
+            ) : null}
             {lesson.archived && (
               <span className="font-semibold px-2.5 py-0.5 rounded-full bg-[var(--surface)] text-[var(--ink-muted)]">
                 Archived Bonus · Full XP
@@ -157,7 +168,7 @@ export function LessonStudio({
           <RichText text={lesson.subtitle} />
         </p>
 
-        {/* Historical Context Metadata Strip (collapsible pill on Beginner Guided lessons) */}
+        {/* Historical Context Metadata Strip (collapsible on Beginner & 1-line breadcrumb on Intermediate) */}
         {isBeginnerGuided ? (
           <div className="pt-1 space-y-3">
             <button
@@ -176,6 +187,55 @@ export function LessonStudio({
                 className={`h-3.5 w-3.5 transition-transform ${showMeta ? "rotate-180" : ""}`}
               />
             </button>
+            {showMeta && (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Era</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.era}</div>
+                </div>
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Date</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.date}</div>
+                </div>
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Author</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.author}</div>
+                </div>
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Region</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.region}</div>
+                </div>
+              </div>
+            )}
+          </div>
+        ) : isIntermediateGuided && lesson.intermediateGuide ? (
+          <div className="pt-1 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)]/80 px-3.5 py-2">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
+                <Compass className="h-3.5 w-3.5 text-[var(--primary)] dark:text-[var(--gold)] shrink-0" />
+                <span className="font-bold text-[var(--primary)] dark:text-[var(--gold)]">
+                  {lesson.intermediateGuide.eraShort}
+                </span>
+                <span className="text-[var(--ink-muted)]">•</span>
+                <span className="font-semibold text-[var(--ink)]">
+                  {lesson.intermediateGuide.dateShort}
+                </span>
+                <span className="text-[var(--ink-muted)] hidden sm:inline">•</span>
+                <span className="text-[var(--ink-muted)] w-full sm:w-auto pl-5 sm:pl-0">
+                  {lesson.intermediateGuide.chronologicalCue}
+                </span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowMeta((v) => !v)}
+                className="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] hover:opacity-80 shrink-0 ml-auto"
+              >
+                {showMeta ? "Hide Details" : "Author & Region"}
+                <ChevronDown
+                  className={`h-3.5 w-3.5 transition-transform ${showMeta ? "rotate-180" : ""}`}
+                />
+              </button>
+            </div>
             {showMeta && (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
                 <div className="scholar-surface p-3">
@@ -325,10 +385,166 @@ export function LessonStudio({
             </div>
           </details>
         </div>
+      ) : isIntermediateGuided && intermediateSplit ? (
+      <div className="space-y-6">
+        <IntermediateStudyReader
+          lesson={lesson}
+          trackColor={trackColor}
+          passages={passages}
+          lexicon={lexicon}
+          onSelectStrongs={setSelectedStrongs}
+          onSplitLayoutChange={setIntermediateSplit}
+        />
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div className="lg:col-span-7 space-y-5">
+            {(lesson.lookCloserPrompt || lesson.track === "intermediate") && (
+              <div className="rounded-2xl border border-[var(--gold)]/45 bg-[var(--surface)]/80 p-5 space-y-1.5">
+                <div className="text-[11px] font-bold uppercase tracking-widest text-[var(--gold)]">
+                  Look Closer · Observe Before Reading Notes
+                </div>
+                <p className="text-sm leading-relaxed text-[var(--ink)]/90 italic">
+                  <RichText
+                    text={
+                      lesson.lookCloserPrompt ??
+                      "Pause over the verses above before reading the commentary: What is the main action God takes here, and which word or promise stands out most to you?"
+                    }
+                  />
+                </p>
+              </div>
+            )}
+            <div className="scholar-card p-6 space-y-4">
+              <h3 className="font-serif-scripture text-xl font-semibold">Verse-by-Verse Commentary</h3>
+              <div className="space-y-3">
+                {lesson.verseCommentary.map((c, idx) => (
+                  <div key={idx} className="scholar-surface p-4 space-y-1">
+                    <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] dark:text-[var(--gold)]">
+                      {c.ref}
+                    </div>
+                    <p className="text-sm leading-relaxed">
+                      <RichText text={c.note} />
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+          <aside className="lg:col-span-5 space-y-5">
+            {lesson.contextChips.length > 0 && (
+              <div className="scholar-card p-5 space-y-3.5">
+                <h3 className="font-serif-scripture text-lg font-semibold">
+                  Units, Geography &amp; Culture Notes
+                </h3>
+                <div className="flex flex-wrap gap-2">
+                  {lesson.contextChips.map((chip, idx) => (
+                    <button
+                      key={idx}
+                      onClick={() => setActiveChip(idx)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition"
+                      style={
+                        activeChip === idx
+                          ? {
+                              backgroundColor: "var(--gold-soft)",
+                              borderColor: "var(--gold)",
+                              color: "var(--ink)",
+                            }
+                          : {
+                              backgroundColor: "var(--surface)",
+                              borderColor: "var(--border)",
+                              color: "var(--ink-muted)",
+                            }
+                      }
+                    >
+                      {chipIcon(chip.kind)}
+                      {chip.label}
+                    </button>
+                  ))}
+                </div>
+                <div className="scholar-surface p-4 text-sm leading-relaxed">
+                  <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] mb-1">
+                    {lesson.contextChips[activeChip]?.kind}
+                  </div>
+                  <RichText text={lesson.contextChips[activeChip]?.detail} />
+                </div>
+              </div>
+            )}
+            {lesson.featuredStrongs.length > 0 && (
+              <div className="scholar-card p-5 space-y-3">
+                <h3 className="font-serif-scripture text-lg font-semibold flex items-center gap-2">
+                  <Languages className="h-4 w-4 text-[var(--gold)]" /> Key Hebrew / Greek Roots
+                </h3>
+                <div className="space-y-2">
+                  {lesson.featuredStrongs.map((code) => {
+                    const lx = lexicon[code];
+                    if (!lx) return null;
+                    return (
+                      <button
+                        key={code}
+                        onClick={() => setSelectedStrongs(code)}
+                        className="w-full text-left scholar-surface p-3 hover:border-[var(--gold)] transition flex items-center justify-between gap-3"
+                      >
+                        <div className="min-w-0">
+                          <div className="flex items-center gap-2">
+                            <span className="text-xs font-mono font-bold text-[var(--gold)]">
+                              {code}
+                            </span>
+                            <span className="text-xs italic text-[var(--ink-muted)] truncate">
+                              {lx.translit}
+                            </span>
+                          </div>
+                          <div className="text-sm font-medium capitalize truncate">
+                            {lx.gloss || "Inspect word"}
+                          </div>
+                        </div>
+                        <span
+                          className={`text-2xl shrink-0 ${
+                            lx.lang === "el" ? "font-serif-scripture" : "font-hebrew"
+                          }`}
+                          dir={lx.lang === "el" ? "ltr" : "rtl"}
+                        >
+                          {lx.lemma}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+            <div className="scholar-card p-5 space-y-3">
+              <h3 className="font-serif-scripture text-lg font-semibold flex items-center gap-2">
+                <Landmark className="h-4 w-4 text-[var(--gold)]" /> Setting &amp; Archaeology
+              </h3>
+              <p className="text-sm text-[var(--ink-muted)] leading-relaxed">
+                <RichText text={lesson.historicalContext.setting} />
+              </p>
+              <div className="scholar-surface p-3.5 text-xs leading-relaxed">
+                <strong className="text-[var(--ink)] block mb-1">Archaeological &amp; Literary Note</strong>
+                <RichText text={lesson.historicalContext.archaeologyNote} />
+              </div>
+              <ul className="space-y-1.5 text-xs text-[var(--ink-muted)] list-disc pl-4">
+                {lesson.historicalContext.culturalInsights.map((ci, i) => (
+                  <li key={i} className="leading-relaxed">
+                    <RichText text={ci} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
       ) : (
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* Scripture Pane */}
         <div className="lg:col-span-7 space-y-5">
+          {isIntermediateGuided ? (
+            <IntermediateStudyReader
+              lesson={lesson}
+              trackColor={trackColor}
+              passages={passages}
+              lexicon={lexicon}
+              onSelectStrongs={setSelectedStrongs}
+              onSplitLayoutChange={setIntermediateSplit}
+            />
+          ) : (
           <div className="scholar-card overflow-hidden">
             <div className="px-5 py-3.5 border-b border-[var(--border)] bg-[var(--surface)]/70 flex flex-wrap items-center justify-between gap-3">
               <div className="flex items-center gap-2 text-sm font-semibold">
@@ -440,6 +656,7 @@ export function LessonStudio({
               ))}
             </div>
           </div>
+          )}
 
           {/* Look Closer Observation Prompt (teaches active reading before commentary!) */}
           {(lesson.lookCloserPrompt ||
@@ -628,6 +845,17 @@ export function LessonStudio({
             const isRight = chosen === q.correctIndex;
             return (
               <div key={qIdx} className="space-y-2.5">
+                {q.kind && (
+                  <span
+                    className={`inline-flex items-center text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${
+                      q.kind === "connection"
+                        ? "border-[var(--emerald)]/45 bg-[var(--emerald-soft)]/70 text-[var(--emerald)]"
+                        : "border-[var(--gold)]/45 bg-[var(--gold-soft)]/60 text-[var(--gold)]"
+                    }`}
+                  >
+                    {q.kind === "connection" ? "Connect the Dots" : "Context & Observation"}
+                  </span>
+                )}
                 <p className="font-semibold text-sm sm:text-base">
                   {qIdx + 1}. <RichText text={q.prompt} />
                 </p>
@@ -669,6 +897,11 @@ export function LessonStudio({
                     )}
                     <span className="leading-relaxed text-[var(--ink)]">
                       <RichText text={q.explanation} />
+                      {q.connectionRef && (
+                        <span className="ml-1.5 font-semibold text-[var(--emerald)]">
+                          (Cross-reference: {q.connectionRef})
+                        </span>
+                      )}
                     </span>
                   </div>
                 )}
