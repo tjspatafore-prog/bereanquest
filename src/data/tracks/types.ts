@@ -95,6 +95,53 @@ export interface GodCharacterRecap {
   summary: string;
 }
 
+export interface StoryBeatQuickCheck {
+  question: string;
+  options: string[];
+  correctIndex: number;
+  feedback: string;
+}
+
+export interface StoryBeatCallout {
+  kind: "insight" | "did-you-know" | "gods-heart";
+  label: string;
+  text: string;
+}
+
+export interface StoryBeat {
+  title: string;
+  bookCode: string;
+  chapter: number;
+  startVerse: number;
+  endVerse: number;
+  dialogueMode?: boolean;
+  speakerOverrides?: Record<number, string>;
+  callout?: StoryBeatCallout;
+  quickCheck?: StoryBeatQuickCheck;
+}
+
+export interface SpotlightVerseRef {
+  bookCode: string;
+  chapter: number;
+  verse: number;
+  label: string;
+  whyItMatters: string;
+}
+
+export interface InlineWordDef {
+  match: string;
+  strongs?: string;
+  term: string;
+  definition: string;
+}
+
+export interface BeginnerReadingGuide {
+  beforeYouRead: string;
+  beats: StoryBeat[];
+  spotlightVerse: SpotlightVerseRef;
+  inlineWords: InlineWordDef[];
+}
+
 export interface Lesson {
   id: string;
   slug: string;
@@ -122,6 +169,7 @@ export interface Lesson {
   verseCommentary: { ref: string; note: string }[];
   featuredStrongs: string[];
   lookCloserPrompt?: string;
+  beginnerGuide?: BeginnerReadingGuide;
   godCharacterRecap: GodCharacterRecap;
   quiz: QuizQuestion[];
   reflectionPrompt: string;

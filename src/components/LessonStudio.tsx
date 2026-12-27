@@ -7,6 +7,7 @@ import {
   ArrowRight,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
   Clock,
   Compass,
   Heart,
@@ -24,6 +25,7 @@ import { useProgress } from "./Providers";
 import { WordStudyDrawer } from "./WordStudyDrawer";
 import { PdfDownloadButton } from "./PdfDownloadButton";
 import { RichText } from "./RichText";
+import { BeginnerStoryReader } from "./BeginnerStoryReader";
 
 export interface LoadedPassageBlock {
   label: string;
@@ -55,6 +57,9 @@ export function LessonStudio({
   const [interlinearOn, setInterlinearOn] = useState(lesson.track === "scholar");
   const [selectedStrongs, setSelectedStrongs] = useState<string | null>(null);
   const [activeChip, setActiveChip] = useState<number>(0);
+  const [showMeta, setShowMeta] = useState(false);
+
+  const isBeginnerGuided = lesson.track === "beginner" && Boolean(lesson.beginnerGuide);
 
   // Quiz state
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -152,28 +157,175 @@ export function LessonStudio({
           <RichText text={lesson.subtitle} />
         </p>
 
-        {/* Historical Context Metadata Strip */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
-          <div className="scholar-surface p-3">
-            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Era</div>
-            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.era}</div>
+        {/* Historical Context Metadata Strip (collapsible pill on Beginner Guided lessons) */}
+        {isBeginnerGuided ? (
+          <div className="pt-1 space-y-3">
+            <button
+              type="button"
+              onClick={() => setShowMeta((v) => !v)}
+              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-medium border border-[var(--border)] bg-[var(--surface)]/75 hover:border-[var(--gold)] text-[var(--ink-muted)] hover:text-[var(--ink)] transition"
+            >
+              <MapPin className="h-3.5 w-3.5 text-[var(--gold)]" />
+              <span>
+                {lesson.historicalContext.region} · {lesson.historicalContext.era}
+              </span>
+              <span className="text-[10px] uppercase tracking-wider font-semibold text-[var(--gold)]">
+                {showMeta ? "Hide" : "Details"}
+              </span>
+              <ChevronDown
+                className={`h-3.5 w-3.5 transition-transform ${showMeta ? "rotate-180" : ""}`}
+              />
+            </button>
+            {showMeta && (
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Era</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.era}</div>
+                </div>
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Date</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.date}</div>
+                </div>
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Author</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.author}</div>
+                </div>
+                <div className="scholar-surface p-3">
+                  <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Region</div>
+                  <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.region}</div>
+                </div>
+              </div>
+            )}
           </div>
-          <div className="scholar-surface p-3">
-            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Date</div>
-            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.date}</div>
+        ) : (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
+            <div className="scholar-surface p-3">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Era</div>
+              <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.era}</div>
+            </div>
+            <div className="scholar-surface p-3">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Date</div>
+              <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.date}</div>
+            </div>
+            <div className="scholar-surface p-3">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Author</div>
+              <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.author}</div>
+            </div>
+            <div className="scholar-surface p-3">
+              <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Region</div>
+              <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.region}</div>
+            </div>
           </div>
-          <div className="scholar-surface p-3">
-            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Author</div>
-            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.author}</div>
-          </div>
-          <div className="scholar-surface p-3">
-            <div className="text-[10px] uppercase tracking-wider text-[var(--ink-muted)]">Region</div>
-            <div className="text-xs font-semibold mt-0.5">{lesson.historicalContext.region}</div>
-          </div>
-        </div>
+        )}
       </div>
 
-      {/* Main Split: Scripture + Context Sidebar */}
+      {/* Main Content Area: Guided Story Reader for Beginner vs Split Study Desk for Other Tracks */}
+      {isBeginnerGuided ? (
+        <div className="space-y-6">
+          <BeginnerStoryReader
+            lesson={lesson}
+            trackColor={trackColor}
+            passages={passages}
+            lexicon={lexicon}
+            onSelectStrongs={setSelectedStrongs}
+          />
+
+          {/* Collapsible Dig Deeper Section (keeps all rich context available without clutter) */}
+          <details className="scholar-card group overflow-hidden">
+            <summary className="px-5 py-4 cursor-pointer list-none flex items-center justify-between gap-3 hover:bg-[var(--surface)]/50 transition select-none">
+              <div className="flex items-center gap-2.5">
+                <Landmark className="h-4 w-4 text-[var(--gold)]" />
+                <span className="font-serif-scripture text-lg font-semibold">
+                  Dig Deeper (Optional)
+                </span>
+                <span className="text-xs text-[var(--ink-muted)] hidden sm:inline">
+                  Culture notes, archaeology &amp; full verse commentary
+                </span>
+              </div>
+              <ChevronDown className="h-4 w-4 text-[var(--ink-muted)] transition-transform group-open:rotate-180" />
+            </summary>
+            <div className="px-5 pb-6 pt-2 border-t border-[var(--border)] grid grid-cols-1 lg:grid-cols-12 gap-5">
+              <div className="lg:col-span-7 space-y-3">
+                <h3 className="font-serif-scripture text-base font-semibold">
+                  Verse-by-Verse Notes
+                </h3>
+                {lesson.verseCommentary.map((c, idx) => (
+                  <div key={idx} className="scholar-surface p-4 space-y-1">
+                    <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] dark:text-[var(--gold)]">
+                      {c.ref}
+                    </div>
+                    <p className="text-sm leading-relaxed">
+                      <RichText text={c.note} />
+                    </p>
+                  </div>
+                ))}
+              </div>
+              <div className="lg:col-span-5 space-y-4">
+                {lesson.contextChips.length > 0 && (
+                  <div className="space-y-2.5">
+                    <h3 className="font-serif-scripture text-base font-semibold">
+                      Units, Geography &amp; Culture
+                    </h3>
+                    <div className="flex flex-wrap gap-2">
+                      {lesson.contextChips.map((chip, idx) => (
+                        <button
+                          key={idx}
+                          type="button"
+                          onClick={() => setActiveChip(idx)}
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border transition"
+                          style={
+                            activeChip === idx
+                              ? {
+                                  backgroundColor: "var(--gold-soft)",
+                                  borderColor: "var(--gold)",
+                                  color: "var(--ink)",
+                                }
+                              : {
+                                  backgroundColor: "var(--surface)",
+                                  borderColor: "var(--border)",
+                                  color: "var(--ink-muted)",
+                                }
+                          }
+                        >
+                          {chipIcon(chip.kind)}
+                          {chip.label}
+                        </button>
+                      ))}
+                    </div>
+                    <div className="scholar-surface p-3.5 text-sm leading-relaxed">
+                      <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] mb-1">
+                        {lesson.contextChips[activeChip]?.kind}
+                      </div>
+                      <RichText text={lesson.contextChips[activeChip]?.detail} />
+                    </div>
+                  </div>
+                )}
+                <div className="space-y-2">
+                  <h3 className="font-serif-scripture text-base font-semibold">
+                    Setting &amp; Archaeology
+                  </h3>
+                  <p className="text-sm text-[var(--ink-muted)] leading-relaxed">
+                    <RichText text={lesson.historicalContext.setting} />
+                  </p>
+                  <div className="scholar-surface p-3.5 text-xs leading-relaxed">
+                    <strong className="text-[var(--ink)] block mb-1">
+                      Archaeological &amp; Literary Note
+                    </strong>
+                    <RichText text={lesson.historicalContext.archaeologyNote} />
+                  </div>
+                  <ul className="space-y-1.5 text-xs text-[var(--ink-muted)] list-disc pl-4">
+                    {lesson.historicalContext.culturalInsights.map((ci, i) => (
+                      <li key={i} className="leading-relaxed">
+                        <RichText text={ci} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      ) : (
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* Scripture Pane */}
         <div className="lg:col-span-7 space-y-5">
@@ -434,6 +586,7 @@ export function LessonStudio({
           </div>
         </aside>
       </div>
+      )}
 
       {/* What We Learned About God's Character Recap */}
       <section className="rounded-2xl border-2 border-[var(--gold)]/50 bg-[var(--gold-soft)]/55 p-6 sm:p-8 space-y-4">

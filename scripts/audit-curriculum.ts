@@ -102,6 +102,8 @@ for (const l of ALL_LESSONS) {
   if (!l.quiz || l.quiz.length < 2) {
     issues.push(`Short quiz: ${l.id}`);
   }
+  const lessonVerseKeys: string[] = [];
+  const lessonVerseTexts: string[] = [];
   for (const p of l.passages) {
     const chs = getBook(p.bookCode);
     const vs = (chs[String(p.chapter)] || []).filter(
@@ -112,10 +114,92 @@ for (const l of ALL_LESSONS) {
         `Empty passage: ${l.id} -> ${p.bookCode} ${p.chapter}:${p.startVerse}-${p.endVerse}`
       );
     }
+    for (const v of vs) {
+      lessonVerseKeys.push(`${p.bookCode}.${p.chapter}.${v.v}`);
+      lessonVerseTexts.push(v.t);
+    }
   }
   for (const s of l.featuredStrongs) {
     if (!lex[s]) {
       issues.push(`Missing Strongs in lexicon: ${l.id} -> ${s}`);
+    }
+  }
+
+  // Validate Beginner Reading Guides for all active Beginner lessons
+  if (l.track === "beginner" && !l.archived) {
+    const g = l.beginnerGuide;
+    if (!g) {
+      issues.push(`Missing beginnerGuide on active Beginner lesson: ${l.id}`);
+    } else {
+      if (!g.beforeYouRead?.trim()) {
+        issues.push(`Empty beforeYouRead: ${l.id}`);
+      }
+      if (!g.beats || g.beats.length < 2 || g.beats.length > 6) {
+        issues.push(`Invalid beat count (${g.beats?.length ?? 0}) on ${l.id} (expected 2–6)`);
+      } else {
+        const beatVerseKeys: string[] = [];
+        g.beats.forEach((b, bi) => {
+          if (!b.title?.trim()) issues.push(`Empty beat title: ${l.id} beat ${bi}`);
+          const chs = getBook(b.bookCode);
+          const vs = (chs[String(b.chapter)] || []).filter(
+            (v) => v.v >= b.startVerse && v.v <= b.endVerse
+          );
+          if (vs.length === 0 || vs.length > 6) {
+            issues.push(
+              `Beat verse count out of range (${vs.length}) on ${l.id} beat ${bi} (${b.bookCode} ${b.chapter}:${b.startVerse}-${b.endVerse})`
+            );
+          }
+          for (const v of vs) {
+            beatVerseKeys.push(`${b.bookCode}.${b.chapter}.${v.v}`);
+          }
+          if (!b.callout && !b.quickCheck) {
+            issues.push(`Beat missing callout/quickCheck: ${l.id} beat ${bi}`);
+          }
+          if (b.quickCheck) {
+            if (
+              b.quickCheck.options.length < 2 ||
+              b.quickCheck.correctIndex < 0 ||
+              b.quickCheck.correctIndex >= b.quickCheck.options.length
+            ) {
+              issues.push(`Invalid quickCheck on ${l.id} beat ${bi}`);
+            }
+          }
+        });
+        if (
+          beatVerseKeys.length !== lessonVerseKeys.length ||
+          beatVerseKeys.some((k, i) => k !== lessonVerseKeys[i])
+        ) {
+          issues.push(
+            `Beat verse parity mismatch on ${l.id}: expected ${lessonVerseKeys.length} [${lessonVerseKeys[0]}..${lessonVerseKeys[lessonVerseKeys.length - 1]}], got ${beatVerseKeys.length}`
+          );
+        }
+      }
+      // Validate spotlightVerse
+      const sv = g.spotlightVerse;
+      const svKey = `${sv.bookCode}.${sv.chapter}.${sv.verse}`;
+      if (!lessonVerseKeys.includes(svKey)) {
+        issues.push(`Spotlight verse not in lesson passages: ${l.id} -> ${svKey}`);
+      }
+      if (!sv.whyItMatters?.trim()) {
+        issues.push(`Empty spotlight whyItMatters: ${l.id}`);
+      }
+      // Validate inlineWords match lesson text or Strong's
+      if (!g.inlineWords || g.inlineWords.length < 1) {
+        issues.push(`Missing inlineWords on ${l.id}`);
+      } else {
+        const joinedText = lessonVerseTexts.join(" ");
+        for (const iw of g.inlineWords) {
+          const escaped = iw.match.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+          const re = new RegExp(`(?<![A-Za-z])${escaped}(?![A-Za-z])`, "i");
+          const matchesText = iw.match.trim().length > 0 && re.test(joinedText);
+          if (!matchesText) {
+            issues.push(`inlineWord match not found in verses: ${l.id} -> "${iw.match}"`);
+          }
+          if (iw.strongs && !lex[iw.strongs]) {
+            issues.push(`inlineWord Strongs missing in lexicon: ${l.id} -> ${iw.strongs}`);
+          }
+        }
+      }
     }
   }
 }

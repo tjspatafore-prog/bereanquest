@@ -3,7 +3,8 @@ import path from "node:path";
 import fontkit from "@pdf-lib/fontkit";
 import { PDFDocument, rgb, StandardFonts, type PDFFont, type PDFPage, type RGB } from "pdf-lib";
 import type { Lesson, TrackMeta } from "@/data/tracks/types";
-import { getLexiconEntry, getPassage } from "@/lib/bsb";
+import { parseBeatDialogue } from "@/lib/dialogue";
+import { getBookMeta, getLexiconEntry, getPassage } from "@/lib/bsb";
 import { stripMarkdown } from "@/components/RichText";
 
 const PAGE_W = 612; // US Letter 8.5 in
@@ -753,6 +754,26 @@ async function prepareNeededUnicodeFonts(
       for (const opt of q.options) inspect(opt);
     }
     inspect(l.reflectionPrompt);
+    if (l.beginnerGuide) {
+      inspect(l.beginnerGuide.beforeYouRead);
+      for (const b of l.beginnerGuide.beats) {
+        inspect(b.title);
+        if (b.callout) {
+          inspect(b.callout.label);
+          inspect(b.callout.text);
+        }
+        if (b.quickCheck) {
+          inspect(b.quickCheck.question);
+          inspect(b.quickCheck.feedback);
+          for (const opt of b.quickCheck.options) inspect(opt);
+        }
+      }
+      inspect(l.beginnerGuide.spotlightVerse.whyItMatters);
+      for (const w of l.beginnerGuide.inlineWords) {
+        inspect(w.term);
+        inspect(w.definition);
+      }
+    }
     if (includeStrongsRoots) {
       for (const code of l.featuredStrongs) {
         const entry = getLexiconEntry(code);
@@ -832,7 +853,127 @@ function renderLessonContent(
   });
 
   const refList = lesson.passages.map((p) => p.label).join("  |  ");
-  if (opts.includeFullScripture) {
+  const useBeginnerBeats =
+    lesson.track === "beginner" &&
+    Boolean(lesson.beginnerGuide) &&
+    opts.includeFullScripture;
+
+  if (useBeginnerBeats && lesson.beginnerGuide) {
+    const guide = lesson.beginnerGuide;
+    w.drawParagraph(`Before You Read: ${guide.beforeYouRead}`, {
+      style: "italic",
+      size: opts.compact ? 8 : 9.4,
+      lineHeight: opts.compact ? 10.8 : 13.4,
+      color: w.accent,
+      indent: 5,
+      spaceAfter: opts.compact ? 3.5 : 6,
+    });
+
+    guide.beats.forEach((beat, bi) => {
+      const data = getPassage(beat.bookCode, beat.chapter, beat.startVerse, beat.endVerse);
+      if (!data) return;
+      const bookName = getBookMeta(beat.bookCode)?.name ?? beat.bookCode;
+      const beatRef =
+        beat.startVerse === beat.endVerse
+          ? `${bookName} ${beat.chapter}:${beat.startVerse}`
+          : `${bookName} ${beat.chapter}:${beat.startVerse}-${beat.endVerse}`;
+
+      w.ensureSpace(opts.compact ? 36 : 52);
+      w.drawParagraph(
+        `Scene ${bi + 1}: ${beat.title}  ·  ${beatRef}`,
+        {
+          style: "bold",
+          size: opts.compact ? 8.1 : 9.6,
+          lineHeight: opts.compact ? 10.8 : 13,
+          color: w.accent,
+          spaceAfter: opts.compact ? 1.5 : 2.5,
+        }
+      );
+
+      if (beat.dialogueMode) {
+        const scriptLines = parseBeatDialogue(data.verses, beat.speakerOverrides);
+        for (const line of scriptLines) {
+          let lastVerse = -1;
+          const pieces: string[] = [];
+          for (const part of line.parts) {
+            const prefix = part.verse !== lastVerse ? `[${part.verse}] ` : "";
+            const isSameVerseCont = part.verse === lastVerse;
+            lastVerse = part.verse;
+            if (isSameVerseCont && pieces.length > 0) {
+              pieces[pieces.length - 1] += part.text;
+            } else {
+              pieces.push(`${prefix}${part.text.trim()}`);
+            }
+          }
+          const body = pieces.join(" ").replace(/\s+/g, " ").trim();
+          const lineText =
+            line.kind === "dialogue" && line.speaker ? `${line.speaker}: ${body}` : body;
+          w.drawParagraph(lineText, {
+            style: line.kind === "dialogue" ? "regular" : "italic",
+            size: opts.compact ? 7.9 : 9.4,
+            lineHeight: opts.compact ? 10.7 : 13.6,
+            color: COLOR_INK,
+            indent: line.kind === "dialogue" ? 12 : 5,
+            spaceAfter: opts.compact ? 1.8 : 3,
+          });
+        }
+      } else {
+        const verseText = data.verses.map((v) => `[${v.v}] ${v.t}`).join(" ");
+        w.drawParagraph(verseText, {
+          style: "regular",
+          size: opts.compact ? 7.9 : 9.4,
+          lineHeight: opts.compact ? 10.7 : 13.6,
+          color: COLOR_INK,
+          indent: 5,
+          spaceAfter: opts.compact ? 2.2 : 3.5,
+        });
+      }
+
+      if (beat.callout) {
+        w.drawParagraph(`${beat.callout.label}: ${beat.callout.text}`, {
+          style: "italic",
+          size: opts.compact ? 7.6 : 8.8,
+          lineHeight: opts.compact ? 10.2 : 12.4,
+          color: COLOR_MUTED,
+          indent: 10,
+          spaceAfter: opts.compact ? 3.5 : 5.5,
+        });
+      } else {
+        w.y -= opts.compact ? 2 : 3.5;
+      }
+    });
+
+    // Spotlight Verse Anchor Box
+    const sv = guide.spotlightVerse;
+    const svData = getPassage(sv.bookCode, sv.chapter, sv.verse, sv.verse);
+    const svText = svData?.verses[0]?.t;
+    if (svText) {
+      w.drawCalloutBox(
+        `If You Only Remember One Verse Today — ${sv.label}`,
+        [`"${svText}"`, sv.whyItMatters],
+        COLOR_SOFT_GOLD,
+        COLOR_GOLD,
+        opts.compact
+      );
+    }
+
+    // Plain-English Key Words (no intimidating Strong's numbers on Beginner)
+    if (guide.inlineWords.length > 0) {
+      if (!opts.compact) {
+        w.drawSectionLabel("Key Words to Know");
+      }
+      for (const iw of guide.inlineWords) {
+        w.drawParagraph(`${iw.term}: ${iw.definition}`, {
+          style: "regular",
+          size: opts.compact ? 7.5 : 8.8,
+          lineHeight: opts.compact ? 10 : 12.2,
+          indent: 5,
+          spaceAfter: 1.4,
+        });
+      }
+      w.y -= opts.compact ? 1.5 : 3;
+    }
+  } else if (opts.includeFullScripture) {
     if (!opts.compact) {
       w.drawSectionLabel(`Scripture Reading (BSB)  ·  ${refList}`);
     } else {
@@ -876,9 +1017,10 @@ function renderLessonContent(
   }
 
   if (
-    lesson.lookCloserPrompt ||
-    lesson.track === "beginner" ||
-    lesson.track === "intermediate"
+    !useBeginnerBeats &&
+    (lesson.lookCloserPrompt ||
+      lesson.track === "beginner" ||
+      lesson.track === "intermediate")
   ) {
     const promptText =
       lesson.lookCloserPrompt ??
