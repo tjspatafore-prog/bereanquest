@@ -79,7 +79,7 @@ export interface QuizQuestion {
   options: string[];
   correctIndex: number;
   explanation: string;
-  kind?: "context" | "connection";
+  kind?: "context" | "connection" | "typology" | "hermeneutics";
   connectionRef?: string;
 }
 
@@ -176,6 +176,42 @@ export interface IntermediateStudyGuide {
   connectionQuestion: QuizQuestion;
 }
 
+export interface CanonicalThreadNode {
+  ref: string;
+  stage: string;
+  summary: string;
+  isCurrent?: boolean;
+}
+
+export interface CanonicalThread {
+  arcTitle: string;
+  nodes: CanonicalThreadNode[];
+}
+
+export interface TheologicalMovement {
+  label: string;
+  fulfillmentTag?: string;
+  tone?: "gold" | "navy" | "emerald" | "terracotta";
+  bookCode: string;
+  chapter: number;
+  startVerse: number;
+  endVerse: number;
+}
+
+export interface CultureContrastCard {
+  cultureLabel: string;
+  cultureView: string;
+  scriptureLabel: string;
+  scriptureSubversion: string;
+}
+
+export interface AdvancedStudyGuide {
+  canonicalThread: CanonicalThread;
+  movements: TheologicalMovement[];
+  cultureContrast: CultureContrastCard;
+  hermeneuticsQuestion: QuizQuestion;
+}
+
 export interface Lesson {
   id: string;
   slug: string;
@@ -205,6 +241,7 @@ export interface Lesson {
   lookCloserPrompt?: string;
   beginnerGuide?: BeginnerReadingGuide;
   intermediateGuide?: IntermediateStudyGuide;
+  advancedGuide?: AdvancedStudyGuide;
   godCharacterRecap: GodCharacterRecap;
   quiz: QuizQuestion[];
   reflectionPrompt: string;

@@ -12,6 +12,7 @@ import { ADVANCED_PART_9 } from "./advanced-part9";
 import { ADVANCED_PART_10 } from "./advanced-part10";
 import { ADVANCED_PART_11 } from "./advanced-part11";
 import { ADVANCED_EXPANSION } from "./advanced-expansion";
+import { ADVANCED_GUIDES } from "./advanced-guides";
 
 export const ADVANCED_LESSONS: Lesson[] = [
   ...ADVANCED_GENESIS_OPEN,
@@ -27,4 +28,14 @@ export const ADVANCED_LESSONS: Lesson[] = [
   ...ADVANCED_PART_10,
   ...ADVANCED_PART_11,
   ...ADVANCED_EXPANSION,
-];
+].map((lesson) => {
+  const guide = ADVANCED_GUIDES[lesson.id];
+  if (!guide) return lesson;
+  const q1 = lesson.quiz[0] ? { ...lesson.quiz[0], kind: "typology" as const } : undefined;
+  const q2 = { ...guide.hermeneuticsQuestion, kind: "hermeneutics" as const };
+  return {
+    ...lesson,
+    advancedGuide: guide,
+    quiz: q1 ? [q1, q2] : [q2],
+  };
+});

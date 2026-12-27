@@ -796,6 +796,26 @@ async function prepareNeededUnicodeFonts(
       inspect(ig.connectionQuestion.explanation);
       for (const opt of ig.connectionQuestion.options) inspect(opt);
     }
+    if (l.advancedGuide) {
+      const ag = l.advancedGuide;
+      inspect(ag.canonicalThread.arcTitle);
+      for (const n of ag.canonicalThread.nodes) {
+        inspect(n.ref);
+        inspect(n.stage);
+        inspect(n.summary);
+      }
+      for (const m of ag.movements) {
+        inspect(m.label);
+        inspect(m.fulfillmentTag);
+      }
+      inspect(ag.cultureContrast.cultureLabel);
+      inspect(ag.cultureContrast.cultureView);
+      inspect(ag.cultureContrast.scriptureLabel);
+      inspect(ag.cultureContrast.scriptureSubversion);
+      inspect(ag.hermeneuticsQuestion.prompt);
+      inspect(ag.hermeneuticsQuestion.explanation);
+      for (const opt of ag.hermeneuticsQuestion.options) inspect(opt);
+    }
     if (includeStrongsRoots) {
       for (const code of l.featuredStrongs) {
         const entry = getLexiconEntry(code);
@@ -881,6 +901,20 @@ function renderLessonContent(
     opts.includeFullScripture;
   const useIntermediateGuide =
     lesson.track === "intermediate" && Boolean(lesson.intermediateGuide);
+  const useAdvancedWorkbench =
+    lesson.track === "advanced" && Boolean(lesson.advancedGuide);
+
+  if (useAdvancedWorkbench && lesson.advancedGuide) {
+    const t = lesson.advancedGuide.canonicalThread;
+    const chain = t.nodes.map((n) => `${n.ref} (${n.stage})`).join("  ->  ");
+    w.drawParagraph(`Canonical Thread — ${t.arcTitle}: ${chain}`, {
+      style: "bold",
+      size: opts.compact ? 7.4 : 8.4,
+      lineHeight: opts.compact ? 9.9 : 11.6,
+      color: w.accent,
+      spaceAfter: opts.compact ? 2.5 : 4.5,
+    });
+  }
 
   if (useIntermediateGuide && lesson.intermediateGuide) {
     const ig = lesson.intermediateGuide;
@@ -1116,6 +1150,76 @@ function renderLessonContent(
         renderSingleIntermediatePassage(p, opts.compact ? `Scripture (BSB): ${p.label}` : undefined);
       }
     }
+  } else if (useAdvancedWorkbench && opts.includeFullScripture && lesson.advancedGuide) {
+    const ag = lesson.advancedGuide;
+    if (!opts.compact) {
+      w.drawSectionLabel(`Scripture Reading (BSB)  ·  ${refList}`);
+    }
+    ag.movements.forEach((mv, mi) => {
+      const data = getPassage(mv.bookCode, mv.chapter, mv.startVerse, mv.endVerse);
+      if (!data) return;
+      const bookName = getBookMeta(mv.bookCode)?.name ?? mv.bookCode;
+      const mvRef =
+        mv.startVerse === mv.endVerse
+          ? `${bookName} ${mv.chapter}:${mv.startVerse}`
+          : `${bookName} ${mv.chapter}:${mv.startVerse}-${mv.endVerse}`;
+
+      w.ensureSpace(opts.compact ? 24 : 36);
+      w.drawParagraph(`Movement ${mi + 1}: ${mv.label}  ·  ${mvRef}`, {
+        style: "bold",
+        size: opts.compact ? 7.9 : 9.3,
+        color: w.accent,
+        spaceAfter: mv.fulfillmentTag ? 0.8 : 1.8,
+      });
+      if (mv.fulfillmentTag) {
+        w.drawParagraph(`-> ${mv.fulfillmentTag}`, {
+          style: "italic",
+          size: opts.compact ? 7.4 : 8.4,
+          color: COLOR_MUTED,
+          indent: 5,
+          spaceAfter: opts.compact ? 1.5 : 2.5,
+        });
+      }
+
+      if (isPoeticBook(mv.bookCode)) {
+        for (const v of data.verses) {
+          const lines = splitPoeticLines(v.t);
+          lines.forEach((ln, li) => {
+            const text = li === 0 ? `[${v.v}] ${ln.text}` : ln.text;
+            w.drawParagraph(text, {
+              style: "regular",
+              size: opts.compact ? 7.5 : 9,
+              lineHeight: opts.compact ? 9.8 : 12.4,
+              color: COLOR_INK,
+              indent: ln.indent === 1 ? (opts.compact ? 14 : 18) : opts.compact ? 5 : 6,
+              spaceAfter: li === lines.length - 1 ? (opts.compact ? 1.1 : 1.9) : 0.3,
+            });
+          });
+        }
+      } else {
+        const verseText = data.verses.map((v) => `[${v.v}] ${v.t}`).join(" ");
+        w.drawParagraph(verseText, {
+          style: "regular",
+          size: opts.compact ? 7.5 : 9.3,
+          lineHeight: opts.compact ? 10 : 13.4,
+          color: COLOR_INK,
+          indent: 5,
+          spaceAfter: opts.compact ? 2.6 : 4.2,
+        });
+      }
+    });
+
+    const cc = ag.cultureContrast;
+    w.drawCalloutBox(
+      "Ancient World vs. Biblical Subversion",
+      [
+        `Ancient Culture (${cc.cultureLabel}): ${cc.cultureView}`,
+        `Scripture Subversion (${cc.scriptureLabel}): ${cc.scriptureSubversion}`,
+      ],
+      COLOR_CREAM,
+      w.accent,
+      opts.compact
+    );
   } else if (opts.includeFullScripture) {
     if (!opts.compact) {
       w.drawSectionLabel(`Scripture Reading (BSB)  ·  ${refList}`);
@@ -1302,6 +1406,10 @@ function renderLessonContent(
           ? "[Connect the Dots] "
           : q.kind === "context"
           ? "[Context] "
+          : q.kind === "typology"
+          ? "[Typology & Structure] "
+          : q.kind === "hermeneutics"
+          ? "[Hermeneutics Check] "
           : "";
       w.drawParagraph(`${qi + 1}. ${kindTag}${q.prompt}`, {
         style: "bold",

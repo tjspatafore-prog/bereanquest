@@ -27,6 +27,9 @@ import { PdfDownloadButton } from "./PdfDownloadButton";
 import { RichText } from "./RichText";
 import { BeginnerStoryReader } from "./BeginnerStoryReader";
 import { IntermediateStudyReader } from "./IntermediateStudyReader";
+import { AdvancedWorkbenchReader } from "./AdvancedWorkbenchReader";
+import { CrossReferenceDrawer } from "./CrossReferenceDrawer";
+import type { ParsedScriptureRef } from "@/lib/scripture-ref";
 
 export interface LoadedPassageBlock {
   label: string;
@@ -62,10 +65,16 @@ export function LessonStudio({
   const [activeChip, setActiveChip] = useState<number>(0);
   const [showMeta, setShowMeta] = useState(false);
   const [intermediateSplit, setIntermediateSplit] = useState(false);
+  const [selectedCrossRef, setSelectedCrossRef] = useState<ParsedScriptureRef | null>(null);
 
   const isBeginnerGuided = lesson.track === "beginner" && Boolean(lesson.beginnerGuide);
   const isIntermediateGuided =
     lesson.track === "intermediate" && Boolean(lesson.intermediateGuide);
+  const isAdvancedWorkbench =
+    lesson.track === "advanced" && Boolean(lesson.advancedGuide);
+  const onRefClick = isAdvancedWorkbench
+    ? (ref: ParsedScriptureRef) => setSelectedCrossRef(ref)
+    : undefined;
 
   // Quiz state
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -356,7 +365,10 @@ export function LessonStudio({
                       <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] mb-1">
                         {lesson.contextChips[activeChip]?.kind}
                       </div>
-                      <RichText text={lesson.contextChips[activeChip]?.detail} />
+                      <RichText
+                  text={lesson.contextChips[activeChip]?.detail}
+                  onScriptureRefClick={onRefClick}
+                />
                     </div>
                   </div>
                 )}
@@ -463,7 +475,10 @@ export function LessonStudio({
                   <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] mb-1">
                     {lesson.contextChips[activeChip]?.kind}
                   </div>
-                  <RichText text={lesson.contextChips[activeChip]?.detail} />
+                  <RichText
+                  text={lesson.contextChips[activeChip]?.detail}
+                  onScriptureRefClick={onRefClick}
+                />
                 </div>
               </div>
             )}
@@ -543,6 +558,15 @@ export function LessonStudio({
               lexicon={lexicon}
               onSelectStrongs={setSelectedStrongs}
               onSplitLayoutChange={setIntermediateSplit}
+            />
+          ) : isAdvancedWorkbench ? (
+            <AdvancedWorkbenchReader
+              lesson={lesson}
+              trackColor={trackColor}
+              passages={passages}
+              lexicon={lexicon}
+              onSelectStrongs={setSelectedStrongs}
+              onOpenRef={setSelectedCrossRef}
             />
           ) : (
           <div className="scholar-card overflow-hidden">
@@ -684,10 +708,10 @@ export function LessonStudio({
               {lesson.verseCommentary.map((c, idx) => (
                 <div key={idx} className="scholar-surface p-4 space-y-1">
                   <div className="text-xs font-bold uppercase tracking-wider text-[var(--primary)] dark:text-[var(--gold)]">
-                    {c.ref}
+                    <RichText text={c.ref} onScriptureRefClick={onRefClick} />
                   </div>
                   <p className="text-sm leading-relaxed">
-                    <RichText text={c.note} />
+                    <RichText text={c.note} onScriptureRefClick={onRefClick} />
                   </p>
                 </div>
               ))}
@@ -732,7 +756,10 @@ export function LessonStudio({
                 <div className="text-[10px] uppercase tracking-wider font-bold text-[var(--gold)] mb-1">
                   {lesson.contextChips[activeChip]?.kind}
                 </div>
-                <RichText text={lesson.contextChips[activeChip]?.detail} />
+                <RichText
+                  text={lesson.contextChips[activeChip]?.detail}
+                  onScriptureRefClick={onRefClick}
+                />
               </div>
             </div>
           )}
@@ -787,16 +814,16 @@ export function LessonStudio({
               <Landmark className="h-4 w-4 text-[var(--gold)]" /> Setting & Archaeology
             </h3>
             <p className="text-sm text-[var(--ink-muted)] leading-relaxed">
-              <RichText text={lesson.historicalContext.setting} />
+              <RichText text={lesson.historicalContext.setting} onScriptureRefClick={onRefClick} />
             </p>
             <div className="scholar-surface p-3.5 text-xs leading-relaxed">
               <strong className="text-[var(--ink)] block mb-1">Archaeological & Literary Note</strong>
-              <RichText text={lesson.historicalContext.archaeologyNote} />
+              <RichText text={lesson.historicalContext.archaeologyNote} onScriptureRefClick={onRefClick} />
             </div>
             <ul className="space-y-1.5 text-xs text-[var(--ink-muted)] list-disc pl-4">
               {lesson.historicalContext.culturalInsights.map((ci, i) => (
                 <li key={i} className="leading-relaxed">
-                  <RichText text={ci} />
+                  <RichText text={ci} onScriptureRefClick={onRefClick} />
                 </li>
               ))}
             </ul>
@@ -824,7 +851,7 @@ export function LessonStudio({
           ))}
         </div>
         <p className="text-sm sm:text-base leading-relaxed text-[var(--ink)]/90">
-          <RichText text={lesson.godCharacterRecap.summary} />
+          <RichText text={lesson.godCharacterRecap.summary} onScriptureRefClick={onRefClick} />
         </p>
       </section>
 
@@ -848,12 +875,18 @@ export function LessonStudio({
                 {q.kind && (
                   <span
                     className={`inline-flex items-center text-[10px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border ${
-                      q.kind === "connection"
+                      q.kind === "connection" || q.kind === "hermeneutics"
                         ? "border-[var(--emerald)]/45 bg-[var(--emerald-soft)]/70 text-[var(--emerald)]"
                         : "border-[var(--gold)]/45 bg-[var(--gold-soft)]/60 text-[var(--gold)]"
                     }`}
                   >
-                    {q.kind === "connection" ? "Connect the Dots" : "Context & Observation"}
+                    {q.kind === "connection"
+                      ? "Connect the Dots"
+                      : q.kind === "typology"
+                      ? "Typology & Structure"
+                      : q.kind === "hermeneutics"
+                      ? "Hermeneutics Check"
+                      : "Context & Observation"}
                   </span>
                 )}
                 <p className="font-semibold text-sm sm:text-base">
@@ -896,11 +929,18 @@ export function LessonStudio({
                       <XCircle className="h-4 w-4 shrink-0 mt-0.5" />
                     )}
                     <span className="leading-relaxed text-[var(--ink)]">
-                      <RichText text={q.explanation} />
+                      <RichText text={q.explanation} onScriptureRefClick={onRefClick} />
                       {q.connectionRef && (
-                        <span className="ml-1.5 font-semibold text-[var(--emerald)]">
-                          (Cross-reference: {q.connectionRef})
-                        </span>
+                        onRefClick ? (
+                          <span className="ml-1.5 font-semibold text-[var(--emerald)]">
+                            (Cross-reference:{" "}
+                            <RichText text={q.connectionRef} onScriptureRefClick={onRefClick} />)
+                          </span>
+                        ) : (
+                          <span className="ml-1.5 font-semibold text-[var(--emerald)]">
+                            (Cross-reference: {q.connectionRef})
+                          </span>
+                        )
                       )}
                     </span>
                   </div>
@@ -982,6 +1022,10 @@ export function LessonStudio({
       </section>
 
       <WordStudyDrawer strongsCode={selectedStrongs} onClose={() => setSelectedStrongs(null)} />
+      <CrossReferenceDrawer
+        reference={selectedCrossRef}
+        onClose={() => setSelectedCrossRef(null)}
+      />
     </div>
   );
 }

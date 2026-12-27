@@ -8,6 +8,7 @@ import {
 } from "../src/data/tracks";
 import { LEVELS, BADGES, type TrackId } from "../src/lib/gamification";
 import { GOAL_PATHS } from "../src/data/goals";
+import { parseScriptureRef } from "../src/lib/scripture-ref";
 
 const lex = JSON.parse(fs.readFileSync("data/bsb/lexicon.json", "utf8")) as Record<string, unknown>;
 const bookCache = new Map<string, Record<string, { v: number; t: string }[]>>();
@@ -122,6 +123,87 @@ for (const l of ALL_LESSONS) {
   for (const s of l.featuredStrongs) {
     if (!lex[s]) {
       issues.push(`Missing Strongs in lexicon: ${l.id} -> ${s}`);
+    }
+  }
+
+  // Validate Advanced Workbench Guides for all active Advanced lessons
+  if (l.track === "advanced" && !l.archived) {
+    const ag = l.advancedGuide;
+    if (!ag) {
+      issues.push(`Missing advancedGuide on active Advanced lesson: ${l.id}`);
+    } else {
+      const ct = ag.canonicalThread;
+      if (!ct?.arcTitle?.trim() || !ct.nodes || ct.nodes.length < 3 || ct.nodes.length > 6) {
+        issues.push(`Invalid canonicalThread on ${l.id}`);
+      } else {
+        const currentCount = ct.nodes.filter((n) => n.isCurrent).length;
+        if (currentCount !== 1) {
+          issues.push(`canonicalThread must have exactly 1 isCurrent node on ${l.id} (got ${currentCount})`);
+        }
+        for (const n of ct.nodes) {
+          const parsed = parseScriptureRef(n.ref);
+          if (!parsed) {
+            issues.push(`Unparseable canonicalThread ref on ${l.id}: "${n.ref}"`);
+          } else {
+            const chs = getBook(parsed.bookCode);
+            if (!chs[String(parsed.chapter)]) {
+              issues.push(`canonicalThread ref chapter missing in BSB on ${l.id}: "${n.ref}" -> ${parsed.bookCode} ${parsed.chapter}`);
+            }
+          }
+        }
+      }
+
+      if (!ag.movements || ag.movements.length < 1) {
+        issues.push(`Missing movements on ${l.id}`);
+      } else {
+        if (lessonVerseKeys.length >= 12 && ag.movements.length < 2) {
+          issues.push(`Long lesson (${lessonVerseKeys.length}v) needs >=2 movements on ${l.id}`);
+        }
+        const mvKeys: string[] = [];
+        for (const m of ag.movements) {
+          if (!m.label?.trim()) issues.push(`Empty movement label on ${l.id}`);
+          const chs = getBook(m.bookCode);
+          const vs = (chs[String(m.chapter)] || []).filter(
+            (v) => v.v >= m.startVerse && v.v <= m.endVerse
+          );
+          if (vs.length === 0) {
+            issues.push(`Empty movement range on ${l.id}: ${m.bookCode} ${m.chapter}:${m.startVerse}-${m.endVerse}`);
+          }
+          for (const v of vs) mvKeys.push(`${m.bookCode}.${m.chapter}.${v.v}`);
+        }
+        if (
+          mvKeys.length !== lessonVerseKeys.length ||
+          mvKeys.some((k, i) => k !== lessonVerseKeys[i])
+        ) {
+          issues.push(
+            `Movement verse parity mismatch on ${l.id}: expected ${lessonVerseKeys.length}, got ${mvKeys.length}`
+          );
+        }
+      }
+
+      const cc = ag.cultureContrast;
+      if (
+        !cc?.cultureLabel?.trim() ||
+        !cc?.cultureView?.trim() ||
+        !cc?.scriptureLabel?.trim() ||
+        !cc?.scriptureSubversion?.trim()
+      ) {
+        issues.push(`Incomplete cultureContrast on ${l.id}`);
+      }
+
+      if (l.quiz.length !== 2) {
+        issues.push(`Expected 2 quiz questions on Advanced lesson ${l.id}, got ${l.quiz.length}`);
+      } else {
+        if (l.quiz[0].kind !== "typology") {
+          issues.push(`Quiz Q1 missing kind="typology" on ${l.id}`);
+        }
+        if (l.quiz[1].kind !== "hermeneutics") {
+          issues.push(`Quiz Q2 missing kind="hermeneutics" on ${l.id}`);
+        }
+        if (l.quiz[1].options.length !== 4 || l.quiz[1].correctIndex < 0 || l.quiz[1].correctIndex > 3) {
+          issues.push(`Invalid Q2 options/correctIndex on ${l.id}`);
+        }
+      }
     }
   }
 
