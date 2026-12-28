@@ -30,6 +30,7 @@ import { IntermediateStudyReader } from "./IntermediateStudyReader";
 import { AdvancedWorkbenchReader } from "./AdvancedWorkbenchReader";
 import { ScholarExegesisLab } from "./ScholarExegesisLab";
 import { CrossReferenceDrawer } from "./CrossReferenceDrawer";
+import { LessonHighlighter } from "./LessonHighlighter";
 import type { ParsedScriptureRef } from "@/lib/scripture-ref";
 
 export interface LoadedPassageBlock {
@@ -132,6 +133,7 @@ export function LessonStudio({
         )}
       </div>
 
+      <LessonHighlighter lesson={lesson} trackName={trackName}>
       {/* Header Banner */}
       <div className="scholar-card p-6 sm:p-8 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2.5">
@@ -866,6 +868,7 @@ export function LessonStudio({
           <RichText text={lesson.godCharacterRecap.summary} onScriptureRefClick={onRefClick} />
         </p>
       </section>
+      </LessonHighlighter>
 
       {/* Knowledge Check Quiz */}
       <section className="scholar-card p-6 sm:p-8 space-y-6">

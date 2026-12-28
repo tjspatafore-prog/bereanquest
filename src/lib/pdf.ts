@@ -8,6 +8,7 @@ import { groupPoeticStanzas, isPoeticBook, splitPoeticLines } from "@/lib/poetry
 import { shortGrammarTag } from "@/lib/scholar-helpers";
 import { getBookMeta, getChapterInterlinear, getLexiconEntry, getPassage } from "@/lib/bsb";
 import { stripMarkdown } from "@/components/RichText";
+import { formatNoteRefLabel } from "@/lib/highlights";
 
 const PAGE_W = 612; // US Letter 8.5 in
 const PAGE_H = 792; // US Letter 11 in
@@ -2075,15 +2076,19 @@ export async function buildJournalPdf(
 
   const drawNote = (n: JournalPdfNote) => {
     const metaParts: string[] = [];
-    if (n.refKey && n.refKey !== "general") metaParts.push(n.refKey);
+    if (n.refKey && n.refKey !== "general") metaParts.push(formatNoteRefLabel(n.refKey));
     if (n.updatedAt) metaParts.push(n.updatedAt.slice(0, 10));
     if (n.tags && n.tags.length > 0) metaParts.push(n.tags.map((t) => `#${t}`).join(" "));
     const metaLine = metaParts.join("  ·  ");
+    const contentLines = n.content
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
 
     if (n.pinned) {
       w.drawCalloutBox(
         `★ ${n.title}`,
-        metaLine ? [metaLine, n.content] : [n.content],
+        metaLine ? [metaLine, ...contentLines] : contentLines,
         COLOR_SOFT_GOLD,
         COLOR_GOLD
       );
@@ -2093,7 +2098,19 @@ export async function buildJournalPdf(
       if (metaLine) {
         w.drawParagraph(metaLine, { style: "italic", size: 8, color: COLOR_MUTED, spaceAfter: 2.5 });
       }
-      w.drawParagraph(n.content, { style: "regular", size: 9.2, lineHeight: 13.4, spaceAfter: 8 });
+      if (contentLines.length > 1) {
+        contentLines.forEach((line, idx) => {
+          w.drawParagraph(line, {
+            style: "regular",
+            size: 9.2,
+            lineHeight: 13.4,
+            indent: line.startsWith("- ") ? 6 : 0,
+            spaceAfter: idx === contentLines.length - 1 ? 8 : 2.2,
+          });
+        });
+      } else {
+        w.drawParagraph(n.content, { style: "regular", size: 9.2, lineHeight: 13.4, spaceAfter: 8 });
+      }
       w.page.drawLine({
         start: { x: MARGIN_X, y: w.y + 3 },
         end: { x: PAGE_W - MARGIN_X, y: w.y + 3 },

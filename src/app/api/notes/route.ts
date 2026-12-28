@@ -8,9 +8,9 @@ import { getServerSession } from "@/lib/auth";
 
 const NoteUpsertSchema = z.object({
   id: z.string().min(1).max(120).optional(),
-  refKey: z.string().min(1).max(120),
+  refKey: z.string().min(1).max(160),
   title: z.string().min(1).max(160),
-  content: z.string().min(1).max(10000),
+  content: z.string().min(1).max(20000),
 });
 
 export async function GET() {
@@ -54,17 +54,33 @@ export async function POST(req: NextRequest) {
   }
 
   const db = getDb();
-  const id = parsed.data.id || crypto.randomUUID();
+  const isHighlight = parsed.data.refKey.startsWith("lesson-highlights:");
   const now = new Date();
 
   try {
-    const existing = await db
-      .select()
-      .from(studyNotes)
-      .where(and(eq(studyNotes.id, id), eq(studyNotes.userId, session.user.id)))
-      .limit(1);
+    let existingRow: (typeof studyNotes.$inferSelect) | undefined;
 
-    if (existing[0]) {
+    if (parsed.data.id) {
+      const byId = await db
+        .select()
+        .from(studyNotes)
+        .where(and(eq(studyNotes.id, parsed.data.id), eq(studyNotes.userId, session.user.id)))
+        .limit(1);
+      existingRow = byId[0];
+    }
+
+    if (!existingRow && isHighlight) {
+      const byRef = await db
+        .select()
+        .from(studyNotes)
+        .where(and(eq(studyNotes.userId, session.user.id), eq(studyNotes.refKey, parsed.data.refKey)))
+        .limit(1);
+      existingRow = byRef[0];
+    }
+
+    const id = existingRow ? existingRow.id : parsed.data.id || crypto.randomUUID();
+
+    if (existingRow) {
       await db
         .update(studyNotes)
         .set({
@@ -85,7 +101,10 @@ export async function POST(req: NextRequest) {
       });
     }
 
-    metric("bereanquest.journal.saved", 1, { outcome: "success" });
+    metric("bereanquest.journal.saved", 1, {
+      outcome: "success",
+      kind: isHighlight ? "highlight" : "note",
+    });
     return Response.json({
       note: {
         id,
@@ -96,7 +115,10 @@ export async function POST(req: NextRequest) {
       },
     });
   } catch (err) {
-    metric("bereanquest.journal.saved", 1, { outcome: "error" });
+    metric("bereanquest.journal.saved", 1, {
+      outcome: "error",
+      kind: isHighlight ? "highlight" : "note",
+    });
     console.error("Save note error:", err);
     return Response.json({ error: "Failed to save note" }, { status: 500 });
   }

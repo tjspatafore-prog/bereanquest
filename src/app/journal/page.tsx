@@ -5,15 +5,26 @@ import Link from "next/link";
 import {
   BookMarked,
   Download,
+  ExternalLink,
   FileText,
+  Highlighter,
   NotebookPen,
   Plus,
   Search,
   Star,
   Tag,
   Trash2,
+  X,
 } from "lucide-react";
 import { useProgress } from "@/components/Providers";
+import {
+  formatNoteRefLabel,
+  HIGHLIGHT_COLOR_META,
+  parseHighlightsFromContent,
+  parseLessonHighlightRefKey,
+  removeHighlightItem,
+  serializeHighlightsToContent,
+} from "@/lib/highlights";
 import { formatDateShort } from "@/lib/utils";
 
 const JOURNAL_META_KEY = "bereanquest_journal_meta_v1";
@@ -56,13 +67,21 @@ export default function JournalPage() {
   const [pinOnSave, setPinOnSave] = useState(false);
 
   const [metaMap, setMetaMap] = useState<NoteMetaMap>({});
-  const [tab, setTab] = useState<"all" | "treasure">("all");
+  const [tab, setTab] = useState<"all" | "highlights" | "treasure">("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeTag, setActiveTag] = useState<string>("");
   const [exportingPdf, setExportingPdf] = useState(false);
 
   useEffect(() => {
-    const id = window.requestAnimationFrame(() => setMetaMap(loadJournalMeta()));
+    const id = window.requestAnimationFrame(() => {
+      setMetaMap(loadJournalMeta());
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("tab") === "highlights") {
+        setTab("highlights");
+      } else if (params.get("tab") === "treasure") {
+        setTab("treasure");
+      }
+    });
     return () => window.cancelAnimationFrame(id);
   }, []);
 
@@ -117,29 +136,55 @@ export default function JournalPage() {
   }, [state.notes, metaMap]);
 
   const enrichedNotes = useMemo(() => {
-    return state.notes.map((n) => ({
-      ...n,
-      tags: metaMap[n.id]?.tags ?? [],
-      pinned: Boolean(metaMap[n.id]?.pinned),
-    }));
+    return state.notes.map((n) => {
+      const highlightRef = parseLessonHighlightRefKey(n.refKey);
+      const highlightItems = highlightRef ? parseHighlightsFromContent(n.content) : [];
+      return {
+        ...n,
+        tags: metaMap[n.id]?.tags ?? [],
+        pinned: Boolean(metaMap[n.id]?.pinned),
+        highlightRef,
+        highlightItems,
+      };
+    });
   }, [state.notes, metaMap]);
 
+  const highlightCount = enrichedNotes.filter((n) => Boolean(n.highlightRef)).length;
   const treasureCount = enrichedNotes.filter((n) => n.pinned).length;
 
   const filteredNotes = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return enrichedNotes
       .filter((n) => {
+        if (tab === "highlights" && !n.highlightRef) return false;
         if (tab === "treasure" && !n.pinned) return false;
         if (activeTag && !n.tags.includes(activeTag)) return false;
         if (q) {
-          const hay = `${n.title} ${n.content} ${n.refKey} ${n.tags.join(" ")}`.toLowerCase();
+          const refLabel = formatNoteRefLabel(n.refKey);
+          const hay = `${n.title} ${n.content} ${n.refKey} ${refLabel} ${n.tags.join(" ")}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
         return true;
       })
       .sort((a, b) => Number(b.pinned) - Number(a.pinned));
   }, [enrichedNotes, tab, activeTag, searchQuery]);
+
+  const handleRemoveSingleHighlight = async (
+    note: (typeof enrichedNotes)[number],
+    index: number
+  ) => {
+    const remaining = removeHighlightItem(note.highlightItems, index);
+    if (remaining.length === 0) {
+      await deleteNote(note.id);
+      return;
+    }
+    await saveNote(
+      note.refKey,
+      note.title,
+      serializeHighlightsToContent(remaining),
+      note.id
+    );
+  };
 
   const handleExportMarkdown = () => {
     const lines: string[] = [
@@ -157,7 +202,10 @@ export default function JournalPage() {
       for (const n of list) {
         lines.push(`### ${n.pinned ? "★ " : ""}${n.title}`);
         const meta: string[] = [];
-        if (n.refKey !== "general") meta.push(`**Passage:** ${n.refKey}`);
+        if (n.refKey !== "general") {
+          const label = n.highlightRef ? "Lesson" : "Passage";
+          meta.push(`**${label}:** ${formatNoteRefLabel(n.refKey)}`);
+        }
         meta.push(`**Updated:** ${n.updatedAt.slice(0, 10)}`);
         if (n.tags.length > 0) meta.push(`**Tags:** ${n.tags.map((t) => `#${t}`).join(" ")}`);
         lines.push(meta.join(" · "), "", n.content, "", "---", "");
@@ -369,7 +417,7 @@ export default function JournalPage() {
               <h2 className="font-serif-scripture text-2xl font-semibold flex items-center gap-2">
                 <NotebookPen className="h-5 w-5 text-[var(--gold)]" /> Notes ({filteredNotes.length})
               </h2>
-              <div className="flex gap-1.5">
+              <div className="flex flex-wrap gap-1.5">
                 <button
                   onClick={() => setTab("all")}
                   className="px-3 py-1.5 rounded-full text-xs font-semibold border transition"
@@ -380,6 +428,17 @@ export default function JournalPage() {
                   }
                 >
                   All Notes ({enrichedNotes.length})
+                </button>
+                <button
+                  onClick={() => setTab("highlights")}
+                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1"
+                  style={
+                    tab === "highlights"
+                      ? { backgroundColor: "var(--gold-soft)", borderColor: "var(--gold)" }
+                      : { backgroundColor: "var(--card)", borderColor: "var(--border)" }
+                  }
+                >
+                  <Highlighter className="h-3 w-3 text-[var(--gold)]" /> Highlights ({highlightCount})
                 </button>
                 <button
                   onClick={() => setTab("treasure")}
@@ -440,7 +499,9 @@ export default function JournalPage() {
 
             {filteredNotes.length === 0 ? (
               <div className="scholar-surface p-8 text-center text-sm text-[var(--ink-muted)]">
-                {enrichedNotes.length === 0
+                {tab === "highlights" && highlightCount === 0
+                  ? "No lesson highlights yet. Select any text inside a lesson to highlight and save it here!"
+                  : enrichedNotes.length === 0
                   ? "Your journal is empty. Add an entry on the left or save a reflection inside any lesson or verse!"
                   : "No notes match your current search or filter."}
               </div>
@@ -448,13 +509,19 @@ export default function JournalPage() {
               filteredNotes.map((n) => (
                 <div
                   key={n.id}
-                  className={`scholar-card p-5 space-y-2 ${
+                  className={`scholar-card p-5 space-y-3 ${
                     n.pinned ? "border-[var(--gold)]/70 bg-[var(--gold-soft)]/20" : ""
                   }`}
                 >
                   <div className="flex items-start justify-between gap-3">
-                    <div>
+                    <div className="min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
+                        {n.highlightRef && (
+                          <span className="inline-flex items-center gap-1 text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[var(--primary)]/10 text-[var(--primary)] dark:bg-[var(--gold-soft)] dark:text-[var(--gold)]">
+                            <Highlighter className="h-3 w-3" />
+                            {n.highlightRef.trackLabel} · Lesson {n.highlightRef.order}
+                          </span>
+                        )}
                         <h3 className="font-semibold text-base">{n.title}</h3>
                         {n.pinned && (
                           <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[var(--gold-soft)] text-[var(--gold)]">
@@ -462,14 +529,31 @@ export default function JournalPage() {
                           </span>
                         )}
                       </div>
-                      <div className="text-[11px] text-[var(--ink-muted)] mt-0.5">
-                        {n.refKey !== "general" && (
-                          <span className="font-mono text-[var(--gold)] mr-2">{n.refKey}</span>
+                      <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-[var(--ink-muted)] mt-1">
+                        {n.highlightRef ? (
+                          <>
+                            <span className="font-semibold text-[var(--gold)]">
+                              {n.highlightItems.length}{" "}
+                              {n.highlightItems.length === 1 ? "highlight" : "highlights"}
+                            </span>
+                            <span>·</span>
+                            <Link
+                              href={`/lessons/${n.highlightRef.slug}`}
+                              className="inline-flex items-center gap-1 font-semibold text-[var(--primary)] dark:text-[var(--gold)] hover:underline"
+                            >
+                              Open Lesson <ExternalLink className="h-3 w-3" />
+                            </Link>
+                            <span>·</span>
+                          </>
+                        ) : (
+                          n.refKey !== "general" && (
+                            <span className="font-mono text-[var(--gold)]">{n.refKey}</span>
+                          )
                         )}
-                        {formatDateShort(n.updatedAt)}
+                        <span>{formatDateShort(n.updatedAt)}</span>
                       </div>
                     </div>
-                    <div className="flex items-center gap-1">
+                    <div className="flex items-center gap-1 shrink-0">
                       <button
                         onClick={() =>
                           updateMeta(n.id, (prev) => ({ ...prev, pinned: !prev.pinned }))
@@ -485,13 +569,39 @@ export default function JournalPage() {
                       <button
                         onClick={() => deleteNote(n.id)}
                         className="text-[var(--ink-muted)] hover:text-[var(--terracotta)] p-1"
-                        aria-label="Delete note"
+                        aria-label={n.highlightRef ? "Delete all highlights for this lesson" : "Delete note"}
+                        title={n.highlightRef ? "Delete all highlights for this lesson" : "Delete note"}
                       >
                         <Trash2 className="h-4 w-4" />
                       </button>
                     </div>
                   </div>
-                  <p className="text-sm leading-relaxed whitespace-pre-wrap">{n.content}</p>
+                  {n.highlightRef && n.highlightItems.length > 0 ? (
+                    <div className="space-y-2 pt-0.5">
+                      {n.highlightItems.map((item, idx) => {
+                        const meta = HIGHLIGHT_COLOR_META[item.color];
+                        return (
+                          <div
+                            key={`${n.id}-hl-${idx}`}
+                            className={`rounded-lg border-l-4 px-3.5 py-2.5 flex items-start justify-between gap-3 text-sm ${meta.borderClass} ${meta.bgClass}`}
+                          >
+                            <p className="leading-relaxed text-[var(--ink)]">“{item.text}”</p>
+                            <button
+                              type="button"
+                              onClick={() => handleRemoveSingleHighlight(n, idx)}
+                              className="p-0.5 rounded text-[var(--ink-muted)] hover:text-[var(--terracotta)] shrink-0 transition"
+                              aria-label="Remove this highlight"
+                              title="Remove this highlight"
+                            >
+                              <X className="h-3.5 w-3.5" />
+                            </button>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ) : (
+                    <p className="text-sm leading-relaxed whitespace-pre-wrap">{n.content}</p>
+                  )}
                   {n.tags.length > 0 && (
                     <div className="flex flex-wrap gap-1.5 pt-1">
                       {n.tags.map((t) => (

@@ -110,3 +110,44 @@
   border-color: var(--gold);
   background-color: var(--surface);
 }
+
+/* CSS Custom Highlight API — React-safe lesson text highlights */
+::highlight(bq-gold) {
+  background-color: rgba(245, 200, 66, 0.38);
+  color: inherit;
+}
+
+::highlight(bq-emerald) {
+  background-color: rgba(52, 168, 114, 0.28);
+  color: inherit;
+}
+
+::highlight(bq-sky) {
+  background-color: rgba(56, 152, 236, 0.26);
+  color: inherit;
+}
+
+::highlight(bq-rose) {
+  background-color: rgba(225, 107, 132, 0.28);
+  color: inherit;
+}
+
+.dark ::highlight(bq-gold) {
+  background-color: rgba(212, 168, 79, 0.34);
+  color: inherit;
+}
+
+.dark ::highlight(bq-emerald) {
+  background-color: rgba(87, 169, 130, 0.32);
+  color: inherit;
+}
+
+.dark ::highlight(bq-sky) {
+  background-color: rgba(99, 130, 201, 0.36);
+  color: inherit;
+}
+
+.dark ::highlight(bq-rose) {
+  background-color: rgba(208, 123, 93, 0.34);
+  color: inherit;
+}

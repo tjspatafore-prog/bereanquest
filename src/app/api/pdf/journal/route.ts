@@ -9,7 +9,7 @@ const JournalExportSchema = z.object({
     .array(
       z.object({
         title: z.string().max(200),
-        refKey: z.string().max(120).default("general"),
+        refKey: z.string().max(160).default("general"),
         content: z.string().max(20000),
         updatedAt: z.string().max(64).default(""),
         tags: z.array(z.string().max(40)).max(20).optional(),
