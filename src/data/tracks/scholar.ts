@@ -22,6 +22,7 @@ import { SCHOLAR_PART_19 } from "./scholar-part19";
 import { SCHOLAR_PART_20 } from "./scholar-part20";
 import { SCHOLAR_PART_21 } from "./scholar-part21";
 import { SCHOLAR_PART_22 } from "./scholar-part22";
+import { SCHOLAR_GUIDES } from "./scholar-guides";
 
 export const SCHOLAR_LESSONS: Lesson[] = [
   ...SCHOLAR_GENESIS_DEEP,
@@ -47,4 +48,7 @@ export const SCHOLAR_LESSONS: Lesson[] = [
   ...SCHOLAR_PART_20,
   ...SCHOLAR_PART_21,
   ...SCHOLAR_PART_22,
-];
+].map((lesson) => ({
+  ...lesson,
+  scholarGuide: SCHOLAR_GUIDES[lesson.id] ?? lesson.scholarGuide,
+}));

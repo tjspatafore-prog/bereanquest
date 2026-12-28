@@ -5,7 +5,8 @@ import { PDFDocument, rgb, StandardFonts, type PDFFont, type PDFPage, type RGB }
 import type { Lesson, TrackMeta } from "@/data/tracks/types";
 import { parseBeatDialogue } from "@/lib/dialogue";
 import { groupPoeticStanzas, isPoeticBook, splitPoeticLines } from "@/lib/poetry";
-import { getBookMeta, getLexiconEntry, getPassage } from "@/lib/bsb";
+import { shortGrammarTag } from "@/lib/scholar-helpers";
+import { getBookMeta, getChapterInterlinear, getLexiconEntry, getPassage } from "@/lib/bsb";
 import { stripMarkdown } from "@/components/RichText";
 
 const PAGE_W = 612; // US Letter 8.5 in
@@ -816,6 +817,55 @@ async function prepareNeededUnicodeFonts(
       inspect(ag.hermeneuticsQuestion.explanation);
       for (const opt of ag.hermeneuticsQuestion.options) inspect(opt);
     }
+    if (l.scholarGuide) {
+      const sg = l.scholarGuide;
+      inspect(sg.discoveryHook);
+      for (const gp of sg.grammarPoints) {
+        inspect(gp.tag);
+        inspect(gp.detail);
+      }
+      if (sg.cognates) {
+        for (const cg of sg.cognates) {
+          inspect(cg.language);
+          inspect(cg.term);
+          inspect(cg.meaning);
+        }
+      }
+      if (sg.witnessCard) {
+        inspect(sg.witnessCard.cruxTitle);
+        inspect(sg.witnessCard.verdict);
+        for (const c of sg.witnessCard.columns) {
+          inspect(c.witness);
+          inspect(c.reading);
+          inspect(c.translation);
+          inspect(c.note);
+        }
+      }
+      if (sg.diagram) {
+        inspect(sg.diagram.title);
+        inspect(sg.diagram.takeaway);
+        if (sg.diagram.kind === "chiasm") {
+          for (const ln of sg.diagram.lines) inspect(ln.text);
+        } else if (sg.diagram.kind === "wordplay") {
+          for (const pr of sg.diagram.pairs) {
+            inspect(pr.leftWord);
+            inspect(pr.rightWord);
+            inspect(pr.leftTranslit);
+            inspect(pr.rightTranslit);
+            inspect(pr.leftGloss);
+            inspect(pr.rightGloss);
+          }
+        } else if (sg.diagram.kind === "meter") {
+          for (const rw of sg.diagram.rows) {
+            inspect(rw.badge);
+            inspect(rw.script);
+            inspect(rw.text);
+          }
+        }
+      }
+      inspect(sg.detective.prompt);
+      inspect(sg.detective.explanation);
+    }
     if (includeStrongsRoots) {
       for (const code of l.featuredStrongs) {
         const entry = getLexiconEntry(code);
@@ -903,6 +953,148 @@ function renderLessonContent(
     lesson.track === "intermediate" && Boolean(lesson.intermediateGuide);
   const useAdvancedWorkbench =
     lesson.track === "advanced" && Boolean(lesson.advancedGuide);
+  const useScholarLab =
+    lesson.track === "scholar" && Boolean(lesson.scholarGuide);
+
+  if (useScholarLab && lesson.scholarGuide) {
+    const sg = lesson.scholarGuide;
+    w.drawParagraph(`Exegetical Discovery: ${sg.discoveryHook}`, {
+      style: "italic",
+      size: opts.compact ? 7.9 : 9.4,
+      lineHeight: opts.compact ? 10.6 : 13.4,
+      color: w.accent,
+      indent: 5,
+      spaceAfter: opts.compact ? 2.5 : 4.5,
+    });
+
+    if (!opts.compact) {
+      // Single-lesson PDF: full focal-verse ribbon table, witness card, diagram, grammar lab & detective challenge
+      const fv = sg.focalVerse;
+      const inter = getChapterInterlinear(fv.bookCode, fv.chapter);
+      const tks = inter?.tokens[String(fv.verse)] ?? [];
+      if (tks.length > 0 && inter) {
+        const bookName = getBookMeta(fv.bookCode)?.name ?? fv.bookCode;
+        w.drawSectionLabel(`Focal Verse Interlinear  ·  ${bookName} ${fv.chapter}:${fv.verse}`);
+        const ribbonLine = tks
+          .map(([word, code]) => {
+            const lx = code ? inter.lexicon[code] : undefined;
+            if (!lx) return word;
+            const g = shortGrammarTag(lx.morph, lx.lang, lx.count);
+            return `${lx.lemma} (${lx.translit} · ${g.tag}${g.isHapax ? "/Hapax" : ""}) "${word}" [${lx.code}]`;
+          })
+          .join("  |  ");
+        w.drawParagraph(ribbonLine, {
+          style: "regular",
+          size: 8.4,
+          lineHeight: 12.6,
+          indent: 5,
+          spaceAfter: 4,
+        });
+      }
+
+      if (sg.witnessCard) {
+        const wc = sg.witnessCard;
+        const lines = wc.columns.map(
+          (c) => `${c.witness}: ${c.reading} — "${c.translation}" (${c.note})`
+        );
+        lines.push(`Synthesis: ${wc.verdict}`);
+        w.drawCalloutBox(
+          `Manuscript Witnesses (${wc.verseRef}) — ${wc.cruxTitle}`,
+          lines,
+          COLOR_CREAM,
+          w.accent,
+          false
+        );
+      }
+
+      if (sg.diagram) {
+        const d = sg.diagram;
+        w.drawSectionLabel(`Literary Structure — ${d.title}`);
+        if (d.kind === "chiasm") {
+          for (const ln of d.lines) {
+            w.drawParagraph(
+              `${ln.isPivot ? "[PIVOT] " : ""}${ln.tier} (${ln.ref}): ${ln.text}`,
+              {
+                style: ln.isPivot ? "bold" : "regular",
+                size: 8.6,
+                lineHeight: 12,
+                color: ln.isPivot ? w.accent : COLOR_INK,
+                indent: 6 + Math.min(ln.indent, 4) * 10,
+                spaceAfter: 1.5,
+              }
+            );
+          }
+        } else if (d.kind === "wordplay") {
+          for (const pr of d.pairs) {
+            w.drawParagraph(
+              `${pr.leftWord} (${pr.leftTranslit} · ${pr.leftRoots} "${pr.leftGloss}")  <->  ${pr.rightWord} (${pr.rightTranslit} · ${pr.rightRoots} "${pr.rightGloss}")  [${pr.relation}]`,
+              { style: "regular", size: 8.7, lineHeight: 12.5, indent: 6, spaceAfter: 2 }
+            );
+          }
+        } else {
+          for (const rw of d.rows) {
+            w.drawParagraph(
+              `[${rw.badge}]${rw.script ? ` ${rw.script}` : ""} ${rw.text}${rw.ref ? ` (${rw.ref})` : ""}`,
+              { style: "regular", size: 8.6, lineHeight: 12, indent: 6, spaceAfter: 1.5 }
+            );
+          }
+        }
+        w.drawParagraph(d.takeaway, {
+          style: "italic",
+          size: 8.3,
+          color: COLOR_MUTED,
+          indent: 6,
+          spaceAfter: 4,
+        });
+      }
+
+      w.drawSectionLabel("Grammar & Lexical Lab");
+      for (const gp of sg.grammarPoints) {
+        w.drawParagraph(`[${gp.tag}] ${gp.detail}`, {
+          style: "regular",
+          size: 8.7,
+          lineHeight: 12.2,
+          indent: 5,
+          spaceAfter: 1.8,
+        });
+      }
+      if (sg.cognates && sg.cognates.length > 0) {
+        w.drawParagraph(
+          `Cognates: ${sg.cognates.map((c) => `${c.language} ${c.term} ("${c.meaning}")`).join("  |  ")}`,
+          { style: "italic", size: 8.4, color: COLOR_MUTED, indent: 5, spaceAfter: 3 }
+        );
+      }
+
+      w.drawSectionLabel("Textual Detective Challenge");
+      w.drawParagraph(sg.detective.prompt, {
+        style: "bold",
+        size: 8.8,
+        indent: 5,
+        spaceAfter: 1.5,
+      });
+      w.drawParagraph(`Solution: ${sg.detective.explanation}`, {
+        style: "italic",
+        size: 8.3,
+        color: COLOR_MUTED,
+        indent: 8,
+        spaceAfter: 3.5,
+      });
+    } else {
+      // Compact 448-lesson Track PDF: keep ultra-fast & concise
+      if (sg.witnessCard) {
+        w.drawParagraph(
+          `Witness Crux (${sg.witnessCard.verseRef} — ${sg.witnessCard.cruxTitle}): ${sg.witnessCard.verdict}`,
+          { style: "regular", size: 7.4, color: COLOR_MUTED, indent: 5, spaceAfter: 1.5 }
+        );
+      }
+      if (sg.diagram) {
+        w.drawParagraph(
+          `Literary Structure (${sg.diagram.title}): ${sg.diagram.takeaway}`,
+          { style: "regular", size: 7.4, color: COLOR_MUTED, indent: 5, spaceAfter: 1.5 }
+        );
+      }
+    }
+  }
 
   if (useAdvancedWorkbench && lesson.advancedGuide) {
     const t = lesson.advancedGuide.canonicalThread;

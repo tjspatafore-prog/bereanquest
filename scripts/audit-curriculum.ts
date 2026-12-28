@@ -12,6 +12,18 @@ import { parseScriptureRef } from "../src/lib/scripture-ref";
 
 const lex = JSON.parse(fs.readFileSync("data/bsb/lexicon.json", "utf8")) as Record<string, unknown>;
 const bookCache = new Map<string, Record<string, { v: number; t: string }[]>>();
+const interCache = new Map<string, Record<string, Record<string, ([string] | [string, string])[]>>>();
+
+function getInter(code: string) {
+  if (!interCache.has(code)) {
+    const raw = JSON.parse(fs.readFileSync(`data/bsb/interlinear/${code}.json`, "utf8")) as Record<
+      string,
+      Record<string, ([string] | [string, string])[]>
+    >;
+    interCache.set(code, raw);
+  }
+  return interCache.get(code)!;
+}
 
 function getBook(code: string) {
   if (!bookCache.has(code)) {
@@ -123,6 +135,71 @@ for (const l of ALL_LESSONS) {
   for (const s of l.featuredStrongs) {
     if (!lex[s]) {
       issues.push(`Missing Strongs in lexicon: ${l.id} -> ${s}`);
+    }
+  }
+
+  // Validate Scholar Exegesis Lab Guides for all active Scholar lessons
+  if (l.track === "scholar" && !l.archived) {
+    const sg = l.scholarGuide;
+    if (!sg) {
+      issues.push(`Missing scholarGuide on active Scholar lesson: ${l.id}`);
+    } else {
+      if (!sg.discoveryHook?.trim()) {
+        issues.push(`Empty discoveryHook on ${l.id}`);
+      }
+      if (!sg.grammarPoints || sg.grammarPoints.length < 1) {
+        issues.push(`Missing grammarPoints on ${l.id}`);
+      }
+      const fv = sg.focalVerse;
+      const fvKey = `${fv.bookCode}.${fv.chapter}.${fv.verse}`;
+      if (!lessonVerseKeys.includes(fvKey)) {
+        issues.push(`focalVerse not in lesson passages on ${l.id}: ${fvKey}`);
+      }
+      const inter = getInter(fv.bookCode);
+      const tks = inter[String(fv.chapter)]?.[String(fv.verse)] ?? [];
+      if (tks.length === 0) {
+        issues.push(`focalVerse missing interlinear tokens on ${l.id}: ${fvKey}`);
+      }
+      if (sg.detective.kind === "tap-word") {
+        const target = sg.detective.targetStrongs;
+        const present = tks.some((tk) => tk[1] === target);
+        if (!present) {
+          issues.push(
+            `tap-word targetStrongs ${target} not in focalVerse ${fvKey} on ${l.id}`
+          );
+        }
+      } else if (sg.detective.kind === "match-pairs") {
+        if (!sg.detective.pairs || sg.detective.pairs.length < 2 || sg.detective.pairs.length > 4) {
+          issues.push(`Invalid match-pairs count on ${l.id}`);
+        } else {
+          const lefts = new Set(sg.detective.pairs.map((p) => p.left));
+          const rights = new Set(sg.detective.pairs.map((p) => p.right));
+          if (lefts.size !== sg.detective.pairs.length || rights.size !== sg.detective.pairs.length) {
+            issues.push(`Duplicate match-pairs label on ${l.id}`);
+          }
+        }
+      }
+      if (sg.witnessCard) {
+        if (sg.witnessCard.columns.length < 2 || !sg.witnessCard.verdict?.trim()) {
+          issues.push(`Incomplete witnessCard on ${l.id}`);
+        }
+      }
+      if (sg.diagram) {
+        if (sg.diagram.kind === "chiasm") {
+          const pivots = sg.diagram.lines.filter((ln) => ln.isPivot).length;
+          if (sg.diagram.lines.length < 3 || pivots > 2) {
+            issues.push(`Invalid chiasm diagram on ${l.id} (lines=${sg.diagram.lines.length}, pivots=${pivots})`);
+          }
+        } else if (sg.diagram.kind === "wordplay") {
+          if (sg.diagram.pairs.length < 1) {
+            issues.push(`Empty wordplay diagram on ${l.id}`);
+          }
+        } else if (sg.diagram.kind === "meter") {
+          if (sg.diagram.rows.length < 2) {
+            issues.push(`Short meter diagram on ${l.id}`);
+          }
+        }
+      }
     }
   }
 

@@ -212,6 +212,111 @@ export interface AdvancedStudyGuide {
   hermeneuticsQuestion: QuizQuestion;
 }
 
+export interface FocalVerseRef {
+  bookCode: string;
+  chapter: number;
+  verse: number;
+}
+
+export interface ManuscriptWitnessColumn {
+  witness: string;
+  reading: string;
+  dir?: "rtl" | "ltr";
+  translation: string;
+  note: string;
+}
+
+export interface ManuscriptWitnessCard {
+  verseRef: string;
+  cruxTitle: string;
+  columns: ManuscriptWitnessColumn[];
+  verdict: string;
+}
+
+export interface ChiasmDiagram {
+  kind: "chiasm";
+  title: string;
+  lines: {
+    tier: string;
+    indent: number;
+    ref: string;
+    text: string;
+    isPivot?: boolean;
+  }[];
+  takeaway: string;
+}
+
+export interface WordplayDiagram {
+  kind: "wordplay";
+  title: string;
+  pairs: {
+    leftWord: string;
+    leftTranslit: string;
+    leftRoots: string;
+    leftGloss: string;
+    rightWord: string;
+    rightTranslit: string;
+    rightRoots: string;
+    rightGloss: string;
+    relation: string;
+    dir?: "rtl" | "ltr";
+  }[];
+  takeaway: string;
+}
+
+export interface MeterDiagram {
+  kind: "meter";
+  title: string;
+  rows: {
+    badge: string;
+    ref?: string;
+    script?: string;
+    dir?: "rtl" | "ltr";
+    text: string;
+    barWeight: number;
+  }[];
+  takeaway: string;
+}
+
+export type ScholarVisualDiagram = ChiasmDiagram | WordplayDiagram | MeterDiagram;
+
+export interface GrammarPoint {
+  tag: string;
+  detail: string;
+}
+
+export interface CognateNote {
+  language: string;
+  term: string;
+  meaning: string;
+}
+
+export interface TapWordDetective {
+  kind: "tap-word";
+  prompt: string;
+  targetStrongs: string;
+  explanation: string;
+}
+
+export interface MatchPairsDetective {
+  kind: "match-pairs";
+  prompt: string;
+  pairs: { left: string; right: string }[];
+  explanation: string;
+}
+
+export type ScholarDetectiveChallenge = TapWordDetective | MatchPairsDetective;
+
+export interface ScholarStudyGuide {
+  focalVerse: FocalVerseRef;
+  discoveryHook: string;
+  grammarPoints: GrammarPoint[];
+  cognates?: CognateNote[];
+  witnessCard?: ManuscriptWitnessCard;
+  diagram?: ScholarVisualDiagram;
+  detective: ScholarDetectiveChallenge;
+}
+
 export interface Lesson {
   id: string;
   slug: string;
@@ -242,6 +347,7 @@ export interface Lesson {
   beginnerGuide?: BeginnerReadingGuide;
   intermediateGuide?: IntermediateStudyGuide;
   advancedGuide?: AdvancedStudyGuide;
+  scholarGuide?: ScholarStudyGuide;
   godCharacterRecap: GodCharacterRecap;
   quiz: QuizQuestion[];
   reflectionPrompt: string;

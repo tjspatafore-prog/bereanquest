@@ -28,6 +28,7 @@ import { RichText } from "./RichText";
 import { BeginnerStoryReader } from "./BeginnerStoryReader";
 import { IntermediateStudyReader } from "./IntermediateStudyReader";
 import { AdvancedWorkbenchReader } from "./AdvancedWorkbenchReader";
+import { ScholarExegesisLab } from "./ScholarExegesisLab";
 import { CrossReferenceDrawer } from "./CrossReferenceDrawer";
 import type { ParsedScriptureRef } from "@/lib/scripture-ref";
 
@@ -72,9 +73,12 @@ export function LessonStudio({
     lesson.track === "intermediate" && Boolean(lesson.intermediateGuide);
   const isAdvancedWorkbench =
     lesson.track === "advanced" && Boolean(lesson.advancedGuide);
-  const onRefClick = isAdvancedWorkbench
-    ? (ref: ParsedScriptureRef) => setSelectedCrossRef(ref)
-    : undefined;
+  const isScholarLab =
+    lesson.track === "scholar" && Boolean(lesson.scholarGuide);
+  const onRefClick =
+    isAdvancedWorkbench || isScholarLab
+      ? (ref: ParsedScriptureRef) => setSelectedCrossRef(ref)
+      : undefined;
 
   // Quiz state
   const [answers, setAnswers] = useState<Record<number, number>>({});
@@ -563,6 +567,14 @@ export function LessonStudio({
             <AdvancedWorkbenchReader
               lesson={lesson}
               trackColor={trackColor}
+              passages={passages}
+              lexicon={lexicon}
+              onSelectStrongs={setSelectedStrongs}
+              onOpenRef={setSelectedCrossRef}
+            />
+          ) : isScholarLab ? (
+            <ScholarExegesisLab
+              lesson={lesson}
               passages={passages}
               lexicon={lexicon}
               onSelectStrongs={setSelectedStrongs}
