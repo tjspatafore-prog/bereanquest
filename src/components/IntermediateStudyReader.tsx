@@ -488,6 +488,11 @@ export function IntermediateStudyReader({
               </span>
             </div>
             <p className="text-[var(--ink)] font-medium capitalize">{lx.gloss}</p>
+            {lx.shortDef && (
+              <p className="text-xs text-[var(--ink)]/85 leading-relaxed">
+                {lx.shortDef}
+              </p>
+            )}
             <div className="flex flex-wrap items-center gap-3 pt-0.5 text-xs">
               <span className="text-[var(--ink-muted)]">
                 Occurs {lx.count.toLocaleString()}× in the BSB
@@ -497,7 +502,7 @@ export function IntermediateStudyReader({
                 onClick={() => onSelectStrongs(lx.code)}
                 className="font-semibold text-[var(--gold)] hover:underline"
               >
-                Open full word study →
+                Open full definition &amp; concordance →
               </button>
             </div>
           </div>

@@ -44,6 +44,13 @@ export interface BsbBookData {
 
 export type InterlinearToken = [string] | [string, string];
 
+export interface StrongsDefinition {
+  strongsDef: string;
+  usage?: string;
+  derivation?: string;
+  pronunciation?: string;
+}
+
 export interface LexiconEntry {
   code: string;
   lang: "he" | "arc" | "el";
@@ -53,6 +60,14 @@ export interface LexiconEntry {
   morph: string;
   count: number;
   sampleRefs: string[];
+  shortDef?: string;
+}
+
+interface RawStrongsDef {
+  d?: string;
+  u?: string;
+  e?: string;
+  p?: string;
 }
 
 interface RawLexiconEntry {
@@ -69,6 +84,7 @@ const DATA_ROOT = path.join(process.cwd(), "data", "bsb");
 
 let _manifest: BsbManifest | null = null;
 let _lexicon: Record<string, RawLexiconEntry> | null = null;
+let _strongsDefs: Record<string, RawStrongsDef> | null = null;
 const _bookCache = new Map<string, BsbBookData>();
 const _interlinearCache = new Map<string, Record<string, Record<string, InterlinearToken[]>>>();
 
@@ -141,6 +157,44 @@ function loadRawLexicon(): Record<string, RawLexiconEntry> {
   return _lexicon;
 }
 
+function loadStrongsDefs(): Record<string, RawStrongsDef> {
+  if (!_strongsDefs) {
+    const filePath = path.join(DATA_ROOT, "strongs-defs.json");
+    if (!fs.existsSync(filePath)) {
+      _strongsDefs = {};
+    } else {
+      const raw = fs.readFileSync(filePath, "utf8");
+      _strongsDefs = JSON.parse(raw) as Record<string, RawStrongsDef>;
+    }
+  }
+  return _strongsDefs;
+}
+
+export function getStrongsDefinition(code: string): StrongsDefinition | null {
+  const normalized = code.trim().toUpperCase();
+  const defs = loadStrongsDefs();
+  const base = normalized.replace(/[A-Z]+$/, "");
+  const raw = defs[normalized] ?? defs[base];
+  if (!raw || (!raw.d && !raw.u && !raw.e && !raw.p)) return null;
+  return {
+    strongsDef: raw.d ?? "",
+    usage: raw.u,
+    derivation: raw.e,
+    pronunciation: raw.p,
+  };
+}
+
+function makeShortDef(code: string): string | undefined {
+  const def = getStrongsDefinition(code);
+  if (!def) return undefined;
+  const src = (def.strongsDef || def.usage || "").trim();
+  if (!src) return undefined;
+  if (src.length <= 185) return src;
+  const cut = src.slice(0, 185);
+  const lastSpace = cut.lastIndexOf(" ");
+  return `${(lastSpace > 100 ? cut.slice(0, lastSpace) : cut).replace(/[,;:\s]+$/, "")}…`;
+}
+
 export function getLexiconEntry(code: string): LexiconEntry | null {
   const normalized = code.trim().toUpperCase();
   const raw = loadRawLexicon()[normalized];
@@ -155,6 +209,7 @@ export function getLexiconEntry(code: string): LexiconEntry | null {
     morph: raw.m,
     count: raw.n,
     sampleRefs: raw.r,
+    shortDef: makeShortDef(normalized),
   };
 }
 
@@ -197,6 +252,7 @@ export function getChapterInterlinear(
           morph: entry.m,
           count: entry.n,
           sampleRefs: entry.r,
+          shortDef: makeShortDef(s),
         };
       }
     }
@@ -309,13 +365,16 @@ export function searchLexicon(query: string, limit = 30): LexiconEntry[] {
     const override = LEXICON_GLOSS_OVERRIDES[code];
     const translit = override?.translit ?? entry.tr;
     const gloss = normalizeGloss(code, entry.g);
+    const shortDef = makeShortDef(code);
+    const fullDefText = q.length >= 3 ? getStrongsDefinition(code)?.strongsDef ?? "" : "";
     if (
       code.toLowerCase() === q ||
       code.toLowerCase().startsWith(q) ||
       translit.toLowerCase().includes(q) ||
       gloss.toLowerCase().includes(q) ||
       entry.g.toLowerCase().includes(q) ||
-      entry.w.includes(query.trim())
+      entry.w.includes(query.trim()) ||
+      (q.length >= 3 && fullDefText.toLowerCase().includes(q))
     ) {
       out.push({
         code,
@@ -326,6 +385,7 @@ export function searchLexicon(query: string, limit = 30): LexiconEntry[] {
         morph: entry.m,
         count: entry.n,
         sampleRefs: entry.r,
+        shortDef,
       });
     }
   }

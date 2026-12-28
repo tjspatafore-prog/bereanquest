@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "data:bsb": "node scripts/build-bsb-data.mjs",
+    "data:strongs": "node scripts/build-strongs-defs.mjs",
     "db:push": "dotenv -e .env.local -- drizzle-kit push",
     "db:generate": "dotenv -e .env.local -- drizzle-kit generate",
     "db:studio": "dotenv -e .env.local -- drizzle-kit studio"

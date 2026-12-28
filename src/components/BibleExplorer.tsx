@@ -190,6 +190,11 @@ export function BibleExplorer({ books }: { books: BsbBookMeta[] }) {
                     {lx.gloss || "—"}
                   </div>
                   <div className="text-xs italic text-[var(--ink-muted)] truncate">{lx.translit}</div>
+                  {lx.shortDef && (
+                    <div className="text-[11px] text-[var(--ink-muted)] line-clamp-2 pt-0.5 leading-snug">
+                      {lx.shortDef}
+                    </div>
+                  )}
                 </div>
                 <span
                   className={`text-2xl shrink-0 ${
