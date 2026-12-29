@@ -34,7 +34,7 @@ const NO_STORE_HEADERS = { "Cache-Control": "no-store, max-age=0" };
 const ProgressActionSchema = z.discriminatedUnion("action", [
   z.object({
     action: z.literal("set_track"),
-    trackId: z.enum(["beginner", "intermediate", "advanced", "scholar"]),
+    trackId: z.enum(["beginner", "intermediate", "advanced", "scholar", "word-study"]),
   }),
   z.object({
     action: z.literal("complete_lesson"),

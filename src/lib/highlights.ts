@@ -65,6 +65,7 @@ const TRACK_LABELS: Record<string, string> = {
   intermediate: "Intermediate",
   advanced: "Advanced",
   scholar: "Scholar",
+  "word-study": "Word Study",
 };
 
 const MAX_REF_KEY_LEN = 150;

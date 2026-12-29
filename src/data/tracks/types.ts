@@ -56,15 +56,28 @@ export const TRACKS: TrackMeta[] = [
   {
     id: "scholar",
     name: "Scholar",
-    tagline: "Profound Chronological Hebrew, Aramaic & Greek Exegesis",
-    pacing: "Profound · Slow Word-by-Word Depth",
+    tagline: "Master Chronological Deep Exegesis (Genesis → Revelation)",
+    pacing: "Profound · 6-Part Deep Study (Micro-Zoom & Macro-Context)",
     description:
-      "Begin slowly in Genesis 1:1 with the hidden Aleph-Tav (אֵת) and Aleph-Vav-Tav (אוֹת) pointing to the Pierced Messiah, Tōhû wā-Ḇōhû, Genesis 5's 10 prophetic names, Noah's Tēḇāh & Yom Kippur pitch (Kōper), and walk chronologically through every era in original-language depth.",
+      "166 landmark chronological studies walking from Genesis 1:1 to Revelation 22:21 with our 6-part deep exegesis blueprint: word-by-word Hebrew, Aramaic & Greek unpacking, inline companion BSB Scriptures, ANE & manuscript witnesses, and Christian faith synthesis.",
     idealFor: "Deep-dive learners, teachers, and theologians hungry for profound original-text revelation.",
     color: "#B68A35",
-    badge: "448 Chronological",
-    xpPerLessonRange: "235–275 XP",
-    targetLessonCount: 448,
+    badge: "166 Cornerstones",
+    xpPerLessonRange: "245–275 XP",
+    targetLessonCount: 166,
+  },
+  {
+    id: "word-study",
+    name: "Word Study",
+    tagline: "Chronological Hebrew, Aramaic & Greek Word Studies",
+    pacing: "Focused · Original-Language Root Mastery",
+    description:
+      "Explore pivotal Hebrew, Aramaic, and Greek words chronologically from Genesis through Revelation—each with an interactive Interlinear Ribbon, Strong's dictionary definitions, literary diagrams, and Textual Detective challenges.",
+    idealFor: "Students wanting deep, focused single-word studies that unlock key concepts across Scripture.",
+    color: "#6B4E71",
+    badge: "282 Word Studies",
+    xpPerLessonRange: "225–265 XP",
+    targetLessonCount: 282,
   },
 ];
 
@@ -307,14 +320,69 @@ export interface MatchPairsDetective {
 
 export type ScholarDetectiveChallenge = TapWordDetective | MatchPairsDetective;
 
+export interface ScholarWordUnpackingItem {
+  heading: string;
+  originalScript?: string;
+  dir?: "rtl" | "ltr";
+  translit?: string;
+  strongs?: string;
+  lens: "grammar" | "structure" | "canonical-echo";
+  body: string;
+}
+
+export interface CompanionScriptureRef {
+  ref: string;
+  bookCode: string;
+  chapter: number;
+  startVerse: number;
+  endVerse: number;
+  role: string;
+  insight: string;
+}
+
+export interface ScholarAncientDepth {
+  headline: string;
+  body: string;
+}
+
+export interface ScholarFaithSignificance {
+  headline: string;
+  gospelConnection: string;
+  whyItMatters: string;
+  livingApplication: string;
+}
+
 export interface ScholarStudyGuide {
   focalVerse: FocalVerseRef;
+  scopeKind?: "micro-zoom" | "macro-context";
+  scopeSummary?: string;
   discoveryHook: string;
+  wordUnpacking?: ScholarWordUnpackingItem[];
+  companionScriptures?: CompanionScriptureRef[];
+  ancientWorldDepth?: ScholarAncientDepth;
+  faithSignificance?: ScholarFaithSignificance;
   grammarPoints: GrammarPoint[];
   cognates?: CognateNote[];
   witnessCard?: ManuscriptWitnessCard;
   diagram?: ScholarVisualDiagram;
   detective: ScholarDetectiveChallenge;
+}
+
+export interface ScholarDeepUpgrade {
+  title?: string;
+  subtitle?: string;
+  estimatedMinutes?: number;
+  passages?: LessonPassageRef[];
+  scopeKind: "micro-zoom" | "macro-context";
+  scopeSummary: string;
+  discoveryHook: string;
+  wordUnpacking: ScholarWordUnpackingItem[];
+  companionScriptures: CompanionScriptureRef[];
+  ancientWorldDepth: ScholarAncientDepth;
+  faithSignificance: ScholarFaithSignificance;
+  godCharacterRecap?: GodCharacterRecap;
+  quiz?: QuizQuestion[];
+  reflectionPrompt?: string;
 }
 
 export interface Lesson {

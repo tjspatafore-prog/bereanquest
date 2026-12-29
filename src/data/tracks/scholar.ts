@@ -23,8 +23,27 @@ import { SCHOLAR_PART_20 } from "./scholar-part20";
 import { SCHOLAR_PART_21 } from "./scholar-part21";
 import { SCHOLAR_PART_22 } from "./scholar-part22";
 import { SCHOLAR_GUIDES } from "./scholar-guides";
+import { MASTER_SCHOLAR_IDS, SCHOLAR_DUPLICATE_ARCHIVE_REASONS } from "./scholar-curation";
+import { applyScholarDeepUpgrade } from "./scholar-deep";
 
-export const SCHOLAR_LESSONS: Lesson[] = [
+const LEGACY_SCHOLAR_ARCHIVE_IDS = new Set([
+  "sch-gen-1-bara",
+  "sch-gen-1-tselem",
+  "sch-w7-gen-1-moadim",
+  "sch-w7-gen-2-shabat",
+  "sch-gen-2-ezer",
+  "sch-w7-gen-3-ayyekkah",
+  "sch-gen-3-protoevangelium",
+  "sch-psa-103-yetser",
+  "sch-w7-ecc-1-hebel",
+  "sch-w7-1ki-19-whisper",
+  "sch-w7-jhn-3-anothen",
+  "sch-w7-act-17-bereans",
+  "sch-w7-eph-2-poiema",
+  ...Object.keys(SCHOLAR_DUPLICATE_ARCHIVE_REASONS),
+]);
+
+const ALL_ORIGINAL_LANG_LESSONS: Lesson[] = [
   ...SCHOLAR_GENESIS_DEEP,
   ...SCHOLAR_PART_1,
   ...SCHOLAR_PART_2,
@@ -48,7 +67,20 @@ export const SCHOLAR_LESSONS: Lesson[] = [
   ...SCHOLAR_PART_20,
   ...SCHOLAR_PART_21,
   ...SCHOLAR_PART_22,
-].map((lesson) => ({
+]
+  .map((lesson) => ({
+    ...lesson,
+    scholarGuide: SCHOLAR_GUIDES[lesson.id] ?? lesson.scholarGuide,
+  }))
+  .map(applyScholarDeepUpgrade);
+
+export const SCHOLAR_LESSONS: Lesson[] = ALL_ORIGINAL_LANG_LESSONS.filter(
+  (lesson) => MASTER_SCHOLAR_IDS.has(lesson.id) || LEGACY_SCHOLAR_ARCHIVE_IDS.has(lesson.id)
+);
+
+export const WORD_STUDY_LESSONS: Lesson[] = ALL_ORIGINAL_LANG_LESSONS.filter(
+  (lesson) => !MASTER_SCHOLAR_IDS.has(lesson.id) && !LEGACY_SCHOLAR_ARCHIVE_IDS.has(lesson.id)
+).map((lesson) => ({
   ...lesson,
-  scholarGuide: SCHOLAR_GUIDES[lesson.id] ?? lesson.scholarGuide,
+  track: "word-study",
 }));

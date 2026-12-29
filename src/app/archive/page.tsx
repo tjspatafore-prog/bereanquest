@@ -34,6 +34,7 @@ export default function ArchivePage() {
       intermediate: 0,
       advanced: 0,
       scholar: 0,
+      "word-study": 0,
     };
     for (const l of ARCHIVED_LESSONS) {
       counts[l.track]++;
@@ -133,6 +134,7 @@ export default function ArchivePage() {
             [
               ["all", `All (${trackCounts.all})`],
               ["scholar", `Scholar (${trackCounts.scholar})`],
+              ["word-study", `Word Study (${trackCounts["word-study"]})`],
               ["advanced", `Advanced (${trackCounts.advanced})`],
               ["intermediate", `Intermediate (${trackCounts.intermediate})`],
               ["beginner", `Beginner (${trackCounts.beginner})`],

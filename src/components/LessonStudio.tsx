@@ -42,12 +42,25 @@ export interface LoadedPassageBlock {
   interlinearTokens: Record<string, InterlinearToken[]>;
 }
 
+export interface LoadedCompanionPassage {
+  ref: string;
+  bookCode: string;
+  bookName: string;
+  chapter: number;
+  startVerse: number;
+  endVerse: number;
+  role: string;
+  insight: string;
+  verses: BsbVerse[];
+}
+
 export function LessonStudio({
   lesson,
   trackColor,
   trackName,
   trackLessonCount,
   passages,
+  companionPassages = [],
   lexicon,
   nextLessonSlug,
   nextLessonTitle,
@@ -57,12 +70,14 @@ export function LessonStudio({
   trackName: string;
   trackLessonCount?: number;
   passages: LoadedPassageBlock[];
+  companionPassages?: LoadedCompanionPassage[];
   lexicon: Record<string, LexiconEntry>;
   nextLessonSlug: string | null;
   nextLessonTitle: string | null;
 }) {
   const { state, completeLesson, saveNote } = useProgress();
-  const [interlinearOn, setInterlinearOn] = useState(lesson.track === "scholar");
+  const isOriginalLangTrack = lesson.track === "scholar" || lesson.track === "word-study";
+  const [interlinearOn, setInterlinearOn] = useState(isOriginalLangTrack);
   const [selectedStrongs, setSelectedStrongs] = useState<string | null>(null);
   const [activeChip, setActiveChip] = useState<number>(0);
   const [showMeta, setShowMeta] = useState(false);
@@ -74,8 +89,12 @@ export function LessonStudio({
     lesson.track === "intermediate" && Boolean(lesson.intermediateGuide);
   const isAdvancedWorkbench =
     lesson.track === "advanced" && Boolean(lesson.advancedGuide);
-  const isScholarLab =
-    lesson.track === "scholar" && Boolean(lesson.scholarGuide);
+  const isScholarLab = isOriginalLangTrack && Boolean(lesson.scholarGuide);
+  const isDeepScholar = Boolean(
+    isScholarLab &&
+      lesson.scholarGuide?.wordUnpacking?.length &&
+      lesson.scholarGuide?.faithSignificance
+  );
   const onRefClick =
     isAdvancedWorkbench || isScholarLab
       ? (ref: ParsedScriptureRef) => setSelectedCrossRef(ref)
@@ -578,7 +597,9 @@ export function LessonStudio({
             <ScholarExegesisLab
               lesson={lesson}
               passages={passages}
+              companionPassages={companionPassages}
               lexicon={lexicon}
+              mode={lesson.track === "word-study" ? "word-study" : "scholar"}
               onSelectStrongs={setSelectedStrongs}
               onOpenRef={setSelectedCrossRef}
             />
@@ -715,7 +736,8 @@ export function LessonStudio({
             </div>
           )}
 
-          {/* Verse-by-Verse Commentary */}
+          {/* Verse-by-Verse Commentary (hidden when replaced by Deep 6-Part Word Unpacking) */}
+          {!isDeepScholar && (
           <div className="scholar-card p-6 space-y-4">
             <h3 className="font-serif-scripture text-xl font-semibold">Verse-by-Verse Commentary</h3>
             <div className="space-y-3">
@@ -731,6 +753,7 @@ export function LessonStudio({
               ))}
             </div>
           </div>
+          )}
         </div>
 
         {/* Context Sidebar */}

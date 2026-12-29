@@ -955,10 +955,23 @@ function renderLessonContent(
   const useAdvancedWorkbench =
     lesson.track === "advanced" && Boolean(lesson.advancedGuide);
   const useScholarLab =
-    lesson.track === "scholar" && Boolean(lesson.scholarGuide);
+    (lesson.track === "scholar" || lesson.track === "word-study") &&
+    Boolean(lesson.scholarGuide);
 
   if (useScholarLab && lesson.scholarGuide) {
     const sg = lesson.scholarGuide;
+    if (sg.scopeKind) {
+      const scopeTag = sg.scopeKind === "macro-context" ? "Macro-Context" : "Micro-Zoom";
+      w.drawParagraph(
+        `${scopeTag}${sg.scopeSummary ? `  ·  ${sg.scopeSummary}` : ""}`,
+        {
+          style: "bold",
+          size: opts.compact ? 7.3 : 8.2,
+          color: COLOR_MUTED,
+          spaceAfter: opts.compact ? 1.5 : 3,
+        }
+      );
+    }
     w.drawParagraph(`Exegetical Discovery: ${sg.discoveryHook}`, {
       style: "italic",
       size: opts.compact ? 7.9 : 9.4,
@@ -969,7 +982,7 @@ function renderLessonContent(
     });
 
     if (!opts.compact) {
-      // Single-lesson PDF: full focal-verse ribbon table, witness card, diagram, grammar lab & detective challenge
+      // Single-lesson PDF: full focal-verse ribbon, deep 6-part unpacking, companion BSB quotes, witness card, diagram, grammar lab & detective challenge
       const fv = sg.focalVerse;
       const inter = getChapterInterlinear(fv.bookCode, fv.chapter);
       const tks = inter?.tokens[String(fv.verse)] ?? [];
@@ -991,6 +1004,93 @@ function renderLessonContent(
           indent: 5,
           spaceAfter: 4,
         });
+      }
+
+      if (sg.wordUnpacking && sg.wordUnpacking.length > 0) {
+        w.drawSectionLabel("Deep Word & Structural Unpacking");
+        for (const wu of sg.wordUnpacking) {
+          const lensLabel =
+            wu.lens === "structure"
+              ? "Literary Structure"
+              : wu.lens === "canonical-echo"
+              ? "Canonical & Typological Echo"
+              : "Grammar & Syntax";
+          const headParts = [wu.heading];
+          if (wu.originalScript) headParts.push(wu.originalScript);
+          if (wu.translit) headParts.push(`(${wu.translit})`);
+          if (wu.strongs) headParts.push(`[${wu.strongs}]`);
+          w.drawParagraph(`${headParts.join("  ")}  ·  ${lensLabel}`, {
+            style: "bold",
+            size: 8.8,
+            color: w.accent,
+            indent: 4,
+            spaceAfter: 1,
+          });
+          w.drawParagraph(wu.body, {
+            style: "regular",
+            size: 8.8,
+            lineHeight: 12.8,
+            indent: 6,
+            spaceAfter: 3.2,
+          });
+        }
+      }
+
+      if (sg.companionScriptures && sg.companionScriptures.length > 0) {
+        w.drawSectionLabel("Scripture Interprets Scripture (BSB Companion Witnesses)");
+        for (const cs of sg.companionScriptures) {
+          const cp = getPassage(cs.bookCode, cs.chapter, cs.startVerse, cs.endVerse);
+          w.drawParagraph(`${cs.ref}  ·  ${cs.role}`, {
+            style: "bold",
+            size: 8.8,
+            color: COLOR_INK,
+            indent: 4,
+            spaceAfter: 1,
+          });
+          if (cp && cp.verses.length > 0) {
+            const qt = cp.verses.map((v) => `[${v.v}] ${v.t}`).join(" ");
+            w.drawParagraph(qt, {
+              style: "italic",
+              size: 8.4,
+              lineHeight: 12.2,
+              color: COLOR_MUTED,
+              indent: 8,
+              spaceAfter: 1.5,
+            });
+          }
+          w.drawParagraph(cs.insight, {
+            style: "regular",
+            size: 8.6,
+            lineHeight: 12.4,
+            indent: 6,
+            spaceAfter: 3.2,
+          });
+        }
+      }
+
+      if (sg.ancientWorldDepth) {
+        w.drawCalloutBox(
+          `Ancient World & Textual Depth: ${sg.ancientWorldDepth.headline}`,
+          [sg.ancientWorldDepth.body],
+          COLOR_CREAM,
+          COLOR_MUTED,
+          false
+        );
+      }
+
+      if (sg.faithSignificance) {
+        const fs = sg.faithSignificance;
+        w.drawCalloutBox(
+          `Why This Matters to Our Christian Faith: ${fs.headline}`,
+          [
+            `Christ & the Gospel: ${fs.gospelConnection}`,
+            `Why God Put This Here: ${fs.whyItMatters}`,
+            `Living It Out Today: ${fs.livingApplication}`,
+          ],
+          COLOR_SOFT_GOLD,
+          COLOR_GOLD,
+          false
+        );
       }
 
       if (sg.witnessCard) {
@@ -1081,7 +1181,23 @@ function renderLessonContent(
         spaceAfter: 3.5,
       });
     } else {
-      // Compact 448-lesson Track PDF: keep ultra-fast & concise
+      // Compact Track PDF: concise high-signal summaries
+      if (sg.wordUnpacking && sg.wordUnpacking.length > 0) {
+        const heads = sg.wordUnpacking.map((wu) => wu.heading).join("  ·  ");
+        w.drawParagraph(`Key Unpacking: ${heads}`, {
+          style: "regular",
+          size: 7.4,
+          color: COLOR_INK,
+          indent: 5,
+          spaceAfter: 1.5,
+        });
+      }
+      if (sg.faithSignificance) {
+        w.drawParagraph(
+          `Why It Matters: ${sg.faithSignificance.headline} — ${sg.faithSignificance.whyItMatters}`,
+          { style: "italic", size: 7.4, color: w.accent, indent: 5, spaceAfter: 1.5 }
+        );
+      }
       if (sg.witnessCard) {
         w.drawParagraph(
           `Witness Crux (${sg.witnessCard.verseRef} — ${sg.witnessCard.cruxTitle}): ${sg.witnessCard.verdict}`,

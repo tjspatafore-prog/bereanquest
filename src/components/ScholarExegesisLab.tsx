@@ -4,9 +4,13 @@ import React, { useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeftRight,
+  BookOpen,
   CheckCircle2,
   ChevronDown,
+  Compass,
   FlaskConical,
+  Heart,
+  Landmark,
   Languages,
   ScrollText,
   Search,
@@ -15,7 +19,7 @@ import {
 } from "lucide-react";
 import type { Lesson } from "@/data/tracks";
 import type { LexiconEntry } from "@/lib/bsb";
-import type { LoadedPassageBlock } from "./LessonStudio";
+import type { LoadedCompanionPassage, LoadedPassageBlock } from "./LessonStudio";
 import { deterministicShuffle, shortGrammarTag } from "@/lib/scholar-helpers";
 import type { ParsedScriptureRef } from "@/lib/scripture-ref";
 import { ScholarDiagramCard } from "./ScholarDiagrams";
@@ -24,24 +28,41 @@ import { RichText } from "./RichText";
 export function ScholarExegesisLab({
   lesson,
   passages,
+  companionPassages = [],
   lexicon,
+  mode = "scholar",
   onSelectStrongs,
   onOpenRef,
 }: {
   lesson: Lesson;
   passages: LoadedPassageBlock[];
+  companionPassages?: LoadedCompanionPassage[];
   lexicon: Record<string, LexiconEntry>;
+  mode?: "scholar" | "word-study";
   onSelectStrongs: (code: string) => void;
   onOpenRef: (ref: ParsedScriptureRef) => void;
 }) {
   const guide = lesson.scholarGuide!;
   const ribbonRef = useRef<HTMLDivElement | null>(null);
 
+  const totalPassageVerses = useMemo(
+    () => passages.reduce((sum, p) => sum + p.verses.length, 0),
+    [passages]
+  );
+  const hasDeepLayers = Boolean(
+    guide.wordUnpacking?.length ||
+      companionPassages.length > 0 ||
+      guide.ancientWorldDepth ||
+      guide.faithSignificance
+  );
+
   const initialVerseKey = `${guide.focalVerse.bookCode}:${guide.focalVerse.chapter}:${guide.focalVerse.verse}`;
   const [selectedVerseKey, setSelectedVerseKey] = useState(initialVerseKey);
   const [rtlRibbon, setRtlRibbon] = useState(true);
-  const [showFullPassage, setShowFullPassage] = useState(false);
-  const [grammarOpen, setGrammarOpen] = useState(true);
+  const [showFullPassage, setShowFullPassage] = useState(
+    Boolean(guide.wordUnpacking?.length && totalPassageVerses <= 10) || totalPassageVerses <= 6
+  );
+  const [grammarOpen, setGrammarOpen] = useState(!hasDeepLayers);
 
   // Detective challenge state
   const [tapModeActive, setTapModeActive] = useState(false);
@@ -175,8 +196,89 @@ export function ScholarExegesisLab({
       });
   }, [guide.detective, guide.focalVerse, lexicon, passages]);
 
+  const lensBadgeStyle = (lens: "grammar" | "structure" | "canonical-echo") => {
+    if (lens === "structure") {
+      return {
+        label: "Literary Structure",
+        cls: "border-[var(--emerald)]/45 bg-[var(--emerald-soft)]/70 text-[var(--emerald)]",
+      };
+    }
+    if (lens === "canonical-echo") {
+      return {
+        label: "Canonical & Typological Echo",
+        cls: "border-[var(--gold)]/55 bg-[var(--gold-soft)]/80 text-[var(--gold)]",
+      };
+    }
+    return {
+      label: "Grammar & Syntax",
+      cls: "border-[var(--primary)]/40 bg-[var(--primary)]/10 text-[var(--primary)] dark:text-[#93aee8]",
+    };
+  };
+
   return (
     <div className="space-y-5">
+      {/* Scope Pill (Deep Scholar) OR Focal Word Spotlight (Word Study) */}
+      {guide.scopeKind && (
+        <div className="flex flex-wrap items-center gap-2.5 text-xs">
+          <span
+            className={`inline-flex items-center gap-1.5 font-bold uppercase tracking-wider px-2.5 py-1 rounded-full border ${
+              guide.scopeKind === "macro-context"
+                ? "border-[var(--primary)]/40 bg-[var(--primary)]/10 text-[var(--primary)] dark:text-[#93aee8]"
+                : "border-[var(--gold)]/50 bg-[var(--gold-soft)]/70 text-[var(--gold)]"
+            }`}
+          >
+            <Compass className="h-3.5 w-3.5" />
+            {guide.scopeKind === "macro-context" ? "Macro-Context Study" : "Micro-Zoom Study"}
+          </span>
+          {guide.scopeSummary && (
+            <span className="text-[var(--ink-muted)] leading-snug">{guide.scopeSummary}</span>
+          )}
+        </div>
+      )}
+
+      {mode === "word-study" && lesson.featuredStrongs.length > 0 && (
+        <section className="rounded-2xl border border-[#6B4E71]/45 bg-[#6B4E71]/8 dark:bg-[#6B4E71]/15 p-4 space-y-2.5">
+          <div className="text-[11px] font-bold uppercase tracking-widest text-[#6B4E71] dark:text-[#c9a8d1] flex items-center gap-1.5">
+            <Languages className="h-3.5 w-3.5" /> Focal Word Study Spotlight · Tap Any Root for Full Dictionary Definition
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {lesson.featuredStrongs.map((code) => {
+              const lx = lexicon[code];
+              if (!lx) return null;
+              const isHeb = lx.lang === "he" || lx.lang === "arc";
+              return (
+                <button
+                  key={code}
+                  type="button"
+                  onClick={() => onSelectStrongs(code)}
+                  className="inline-flex items-center gap-2.5 px-3 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] hover:border-[var(--gold)] transition text-left"
+                >
+                  <span
+                    className={`text-xl font-semibold text-[var(--primary)] dark:text-[#93aee8] ${
+                      isHeb ? "font-hebrew" : "font-serif-scripture"
+                    }`}
+                    dir={isHeb ? "rtl" : "ltr"}
+                  >
+                    <bdi>{lx.lemma}</bdi>
+                  </span>
+                  <span className="flex flex-col leading-tight">
+                    <span className="text-[11px] italic text-[var(--ink-muted)]">
+                      {lx.translit}{" "}
+                      <span className="font-mono not-italic font-bold text-[var(--gold)]">
+                        {code}
+                      </span>
+                    </span>
+                    <span className="text-xs font-medium text-[var(--ink)] capitalize">
+                      {lx.gloss || "Inspect definition"}
+                    </span>
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
       {/* 1. The Exegetical Hook (plain-English breakthrough, zero parenthetical clutter) */}
       <section className="rounded-2xl border border-[var(--gold)]/50 bg-[var(--gold-soft)]/45 px-5 py-4 space-y-1.5">
         <div className="text-[11px] font-bold uppercase tracking-widest text-[var(--gold)] flex items-center gap-1.5">
@@ -381,7 +483,195 @@ export function ScholarExegesisLab({
         </div>
       </section>
 
-      {/* 3. Side-by-Side Manuscript Witness Card (MT | DSS | LXX | Targum) */}
+      {/* 3. Deep Word & Structural Unpacking ("Slowing Down") */}
+      {guide.wordUnpacking && guide.wordUnpacking.length > 0 && (
+        <section className="scholar-card overflow-hidden">
+          <div className="px-5 py-3.5 border-b border-[var(--border)] bg-[var(--surface)]/75 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--primary)] dark:text-[var(--gold)]">
+              <Languages className="h-4 w-4 text-[var(--gold)]" />
+              <span>Deep Word &amp; Structural Unpacking</span>
+            </div>
+            <span className="text-[11px] text-[var(--ink-muted)]">
+              {guide.wordUnpacking.length} exegetical insights
+            </span>
+          </div>
+          <div className="p-4 sm:p-5 space-y-3.5">
+            {guide.wordUnpacking.map((item, idx) => {
+              const lens = lensBadgeStyle(item.lens);
+              const isRtl = item.dir === "rtl";
+              return (
+                <article
+                  key={idx}
+                  className="rounded-xl border border-[var(--border)] bg-[var(--surface)]/45 p-4 space-y-2"
+                >
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <div className="space-y-1 min-w-0">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span
+                          className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border ${lens.cls}`}
+                        >
+                          {lens.label}
+                        </span>
+                        {item.strongs && (
+                          <button
+                            type="button"
+                            onClick={() => onSelectStrongs(item.strongs!)}
+                            className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border border-[var(--gold)]/45 bg-[var(--gold-soft)]/50 text-[var(--gold)] hover:bg-[var(--gold-soft)] transition"
+                            title="Open Strong's dictionary definition"
+                          >
+                            {item.strongs}
+                          </button>
+                        )}
+                      </div>
+                      <h3 className="font-serif-scripture text-lg font-semibold text-[var(--ink)] leading-snug">
+                        <RichText text={item.heading} onScriptureRefClick={onOpenRef} />
+                      </h3>
+                      {item.translit && (
+                        <div className="text-xs italic text-[var(--ink-muted)]">{item.translit}</div>
+                      )}
+                    </div>
+                    {item.originalScript && (
+                      <div
+                        className={`text-2xl font-semibold text-[var(--primary)] dark:text-[#93aee8] shrink-0 ${
+                          isRtl ? "font-hebrew" : "font-serif-scripture"
+                        }`}
+                        dir={isRtl ? "rtl" : "ltr"}
+                      >
+                        <bdi>{item.originalScript}</bdi>
+                      </div>
+                    )}
+                  </div>
+                  <p className="text-sm leading-relaxed text-[var(--ink)]/92">
+                    <RichText text={item.body} onScriptureRefClick={onOpenRef} />
+                  </p>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* 4. Scripture Interprets Scripture (Inline BSB Companion Witness Passages) */}
+      {companionPassages.length > 0 && (
+        <section className="scholar-card overflow-hidden">
+          <div className="px-5 py-3.5 border-b border-[var(--border)] bg-[var(--surface)]/75 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--emerald)]">
+              <BookOpen className="h-4 w-4" />
+              <span>Scripture Interprets Scripture</span>
+            </div>
+            <span className="text-[11px] text-[var(--ink-muted)]">
+              {companionPassages.length} illuminating BSB passages
+            </span>
+          </div>
+          <div className="p-4 sm:p-5 space-y-4">
+            {companionPassages.map((cp, ci) => (
+              <div
+                key={ci}
+                className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-2.5"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[var(--emerald-soft)] text-[var(--emerald)]">
+                      {cp.role}
+                    </span>
+                    <span className="font-serif-scripture font-semibold text-base text-[var(--primary)] dark:text-[var(--gold)]">
+                      {cp.ref}
+                    </span>
+                  </div>
+                  <Link
+                    href={`/bible/${cp.bookCode}/${cp.chapter}`}
+                    className="text-[11px] font-medium text-[var(--ink-muted)] hover:text-[var(--gold)]"
+                  >
+                    Read chapter →
+                  </Link>
+                </div>
+                <blockquote className="rounded-lg bg-[var(--surface)]/65 border-l-4 border-[var(--emerald)]/60 px-3.5 py-2.5 font-serif-scripture text-[0.98rem] leading-[1.75] text-[var(--ink)]">
+                  {cp.verses.map((v, vi) => (
+                    <span key={v.v}>
+                      <sup className="text-[10px] font-sans font-bold text-[var(--gold)] mr-1">
+                        {v.v}
+                      </sup>
+                      {v.t}
+                      {vi < cp.verses.length - 1 ? " " : ""}
+                    </span>
+                  ))}
+                </blockquote>
+                <p className="text-sm leading-relaxed text-[var(--ink-muted)]">
+                  <RichText text={cp.insight} onScriptureRefClick={onOpenRef} />
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* 5. Ancient World & Textual Depth */}
+      {guide.ancientWorldDepth && (
+        <section className="scholar-card p-5 space-y-2">
+          <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--terracotta)]">
+            <Landmark className="h-4 w-4" />
+            <span>Ancient World &amp; Textual Depth</span>
+          </div>
+          <h3 className="font-serif-scripture text-xl font-semibold text-[var(--ink)]">
+            <RichText text={guide.ancientWorldDepth.headline} onScriptureRefClick={onOpenRef} />
+          </h3>
+          <p className="text-sm leading-relaxed text-[var(--ink)]/92">
+            <RichText text={guide.ancientWorldDepth.body} onScriptureRefClick={onOpenRef} />
+          </p>
+        </section>
+      )}
+
+      {/* 6. Theological Significance & Christian Faith ("Why This Matters") */}
+      {guide.faithSignificance && (
+        <section className="rounded-2xl border-2 border-[var(--primary)]/35 bg-[var(--primary)]/6 dark:bg-[var(--primary)]/12 p-5 sm:p-6 space-y-4">
+          <div className="space-y-1">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[var(--primary)] dark:text-[#93aee8]">
+              <Heart className="h-4 w-4 fill-current" />
+              <span>Why This Matters to Our Christian Faith</span>
+            </div>
+            <h3 className="font-serif-scripture text-xl sm:text-2xl font-semibold text-[var(--ink)]">
+              <RichText text={guide.faithSignificance.headline} onScriptureRefClick={onOpenRef} />
+            </h3>
+          </div>
+          <div className="grid grid-cols-1 gap-3">
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-1">
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[var(--gold)]">
+                Christ &amp; the Gospel
+              </div>
+              <p className="text-sm leading-relaxed text-[var(--ink)]">
+                <RichText
+                  text={guide.faithSignificance.gospelConnection}
+                  onScriptureRefClick={onOpenRef}
+                />
+              </p>
+            </div>
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-1">
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[var(--primary)] dark:text-[#93aee8]">
+                Why God Put This Here
+              </div>
+              <p className="text-sm leading-relaxed text-[var(--ink)]">
+                <RichText
+                  text={guide.faithSignificance.whyItMatters}
+                  onScriptureRefClick={onOpenRef}
+                />
+              </p>
+            </div>
+            <div className="rounded-xl border border-[var(--border)] bg-[var(--card)] p-4 space-y-1">
+              <div className="text-[10px] font-bold uppercase tracking-wider text-[var(--emerald)]">
+                Living It Out Today
+              </div>
+              <p className="text-sm leading-relaxed text-[var(--ink)]">
+                <RichText
+                  text={guide.faithSignificance.livingApplication}
+                  onScriptureRefClick={onOpenRef}
+                />
+              </p>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* 7. Side-by-Side Manuscript Witness Card (MT | DSS | LXX | Targum) */}
       {guide.witnessCard && (
         <section className="scholar-card overflow-hidden">
           <div className="px-5 py-3 border-b border-[var(--border)] bg-[var(--surface)]/75 flex flex-wrap items-center justify-between gap-2">

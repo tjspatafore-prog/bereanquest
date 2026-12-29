@@ -1,4 +1,4 @@
-export type TrackId = "beginner" | "intermediate" | "advanced" | "scholar";
+export type TrackId = "beginner" | "intermediate" | "advanced" | "scholar" | "word-study";
 
 export type PillarId =
   | "law"

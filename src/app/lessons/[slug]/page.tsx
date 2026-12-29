@@ -6,7 +6,11 @@ import {
   getTrackMeta,
 } from "@/data/tracks";
 import { getChapterInterlinear, getLexiconEntry, getPassage, type LexiconEntry } from "@/lib/bsb";
-import { LessonStudio, type LoadedPassageBlock } from "@/components/LessonStudio";
+import {
+  LessonStudio,
+  type LoadedCompanionPassage,
+  type LoadedPassageBlock,
+} from "@/components/LessonStudio";
 
 export default async function LessonPage({
   params,
@@ -52,6 +56,31 @@ export default async function LessonPage({
     }
   }
 
+  for (const item of lesson.scholarGuide?.wordUnpacking ?? []) {
+    if (item.strongs && !lexicon[item.strongs]) {
+      const entry = getLexiconEntry(item.strongs);
+      if (entry) lexicon[item.strongs] = entry;
+    }
+  }
+
+  const companionPassages: LoadedCompanionPassage[] = [];
+  for (const c of lesson.scholarGuide?.companionScriptures ?? []) {
+    const data = getPassage(c.bookCode, c.chapter, c.startVerse, c.endVerse);
+    if (data) {
+      companionPassages.push({
+        ref: c.ref,
+        bookCode: data.meta.code,
+        bookName: data.meta.name,
+        chapter: data.chapter,
+        startVerse: c.startVerse,
+        endVerse: c.endVerse,
+        role: c.role,
+        insight: c.insight,
+        verses: data.verses,
+      });
+    }
+  }
+
   return (
     <LessonStudio
       lesson={lesson}
@@ -59,6 +88,7 @@ export default async function LessonPage({
       trackName={trackMeta?.name ?? lesson.track}
       trackLessonCount={trackLessons.length}
       passages={passages}
+      companionPassages={companionPassages}
       lexicon={lexicon}
       nextLessonSlug={nextLesson?.slug ?? null}
       nextLessonTitle={nextLesson?.title ?? null}

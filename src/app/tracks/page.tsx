@@ -21,12 +21,12 @@ export default function TracksPage() {
           Chronological Study Tracks
         </h1>
         <p className="text-[var(--ink-muted)] leading-relaxed">
-          Every single track now flows in <strong>biblical chronological order</strong> from{" "}
+          Every track flows in <strong>biblical chronological order</strong> from{" "}
           <strong>Genesis 1:1 through Revelation 22:21</strong> — scaling from surface-level stories
           and God&apos;s character (<strong>Beginner</strong>) to basic revelation (
           <strong>Intermediate</strong>), deep theology &amp; typology (<strong>Advanced</strong>),
-          and profound word-by-word Hebrew, Aramaic &amp; Greek exegesis (<strong>Scholar</strong>
-          ).
+          and our 6-part revelatory exegesis track (<strong>Scholar</strong>), plus a dedicated{" "}
+          <strong>Word Study</strong> track for focused Hebrew, Aramaic &amp; Greek root mastery.
         </p>
       </div>
 

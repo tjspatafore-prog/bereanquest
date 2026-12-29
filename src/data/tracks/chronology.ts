@@ -1,4 +1,5 @@
 import type { Lesson } from "./types";
+import { SCHOLAR_DUPLICATE_ARCHIVE_REASONS } from "./scholar-curation";
 
 export interface ChronologicalPosition {
   eraIndex: number;
@@ -64,6 +65,7 @@ const SUPERSEDED_ARCHIVE_REASONS: Record<string, string> = {
     "Merged duplicate Acts 17 Berean study (kept Eugenesteroi & Anakrinō active) — still awards full XP!",
   "sch-w7-eph-2-poiema":
     "Merged duplicate Ephesians 2 Poiēma study (kept Chariti & Poiēma active) — still awards full XP!",
+  ...SCHOLAR_DUPLICATE_ARCHIVE_REASONS,
 };
 
 /**
@@ -413,7 +415,10 @@ export function organizeTrackCurriculum(
   for (const lesson of activeCandidates) {
     const isSynthesis = SYNTHESIS_CAPSTONE_RE.test(lesson.id);
     const isDedupeTrack =
-      (lesson.track === "advanced" || lesson.track === "scholar") && !isSynthesis;
+      (lesson.track === "advanced" ||
+        lesson.track === "scholar" ||
+        lesson.track === "word-study") &&
+      !isSynthesis;
     const isProtected =
       protectedGoalIds.has(lesson.id) || lesson.id.startsWith("sch-deep-");
 

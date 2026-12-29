@@ -40,6 +40,7 @@ const counts = {
   intermediate: getLessonsByTrack("intermediate").length,
   advanced: getLessonsByTrack("advanced").length,
   scholar: getLessonsByTrack("scholar").length,
+  "word-study": getLessonsByTrack("word-study").length,
 };
 
 console.log(
@@ -52,6 +53,13 @@ console.log(
   "Grand total:",
   ALL_LESSONS.length
 );
+const deepScholarCount = getLessonsByTrack("scholar").filter(
+  (l) =>
+    Boolean(l.scholarGuide?.wordUnpacking?.length) &&
+    Boolean(l.scholarGuide?.companionScriptures?.length) &&
+    Boolean(l.scholarGuide?.faithSignificance)
+).length;
+console.log("Deep 6-Part Scholar lessons:", deepScholarCount, "/", counts.scholar);
 console.log("Levels:", LEVELS.length, "Lv2:", LEVELS[1].minXp, "Lv100:", LEVELS[99].minXp);
 console.log("Badges:", BADGES.length);
 
@@ -67,7 +75,7 @@ for (let i = 1; i < LEVELS.length; i++) {
 }
 
 // Verify strict chronological era monotonicity and quiz key balance across every active track
-for (const track of ["beginner", "intermediate", "advanced", "scholar"] as TrackId[]) {
+for (const track of ["beginner", "intermediate", "advanced", "scholar", "word-study"] as TrackId[]) {
   const ls = getLessonsByTrack(track);
   let prevEra = 0;
   const dist = [0, 0, 0, 0];
@@ -114,6 +122,33 @@ for (const l of ALL_LESSONS) {
   }
   if (!l.quiz || l.quiz.length < 2) {
     issues.push(`Short quiz: ${l.id}`);
+  }
+  if (l.scholarGuide?.wordUnpacking) {
+    for (const wu of l.scholarGuide.wordUnpacking) {
+      if (wu.strongs && !lex[wu.strongs]) {
+        issues.push(`Unknown wordUnpacking Strong's ${wu.strongs} in ${l.id}`);
+      }
+    }
+  }
+  if (l.scholarGuide?.companionScriptures) {
+    for (const cs of l.scholarGuide.companionScriptures) {
+      try {
+        const book = getBook(cs.bookCode);
+        const ch = book[String(cs.chapter)];
+        if (!ch) {
+          issues.push(`Missing companion chapter ${cs.bookCode} ${cs.chapter} in ${l.id}`);
+          continue;
+        }
+        const slice = ch.filter((v) => v.v >= cs.startVerse && v.v <= cs.endVerse);
+        if (slice.length === 0) {
+          issues.push(
+            `Empty companion range ${cs.bookCode} ${cs.chapter}:${cs.startVerse}-${cs.endVerse} in ${l.id}`
+          );
+        }
+      } catch {
+        issues.push(`Missing companion book ${cs.bookCode} in ${l.id}`);
+      }
+    }
   }
   const lessonVerseKeys: string[] = [];
   const lessonVerseTexts: string[] = [];
