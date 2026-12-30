@@ -5,11 +5,16 @@ import { SCHOLAR_DEEP_ERA_3A } from "./scholar-deep-era3a";
 import { SCHOLAR_DEEP_ERA_3B } from "./scholar-deep-era3b";
 import { SCHOLAR_DEEP_ERA_4_5A } from "./scholar-deep-era4-5a";
 import { SCHOLAR_DEEP_ERA_5B } from "./scholar-deep-era5b";
+import { SCHOLAR_DEEP_ERA_6 } from "./scholar-deep-era6";
+import { SCHOLAR_DEEP_ERA_7_8 } from "./scholar-deep-era7-8";
+import { SCHOLAR_DEEP_ERA_9A } from "./scholar-deep-era9a";
+import { SCHOLAR_DEEP_ERA_9B } from "./scholar-deep-era9b";
 
 /**
  * 6-Part Deep Scholar Upgrades (Chronological Cornerstones).
  * Wave 1: Era 1 (12) + Era 2 (13) = 25 lessons.
  * Wave A: Era 3 (20) + Era 4 (5) + Era 5 (20) = 45 lessons (70 total).
+ * Wave B: Era 6 (15) + Era 7-8 (13) + Era 9 (20) = 48 lessons (118 total).
  */
 export const SCHOLAR_DEEP_UPGRADES: Record<string, ScholarDeepUpgrade> = {
   ...SCHOLAR_DEEP_ERA_1,
@@ -18,6 +23,10 @@ export const SCHOLAR_DEEP_UPGRADES: Record<string, ScholarDeepUpgrade> = {
   ...SCHOLAR_DEEP_ERA_3B,
   ...SCHOLAR_DEEP_ERA_4_5A,
   ...SCHOLAR_DEEP_ERA_5B,
+  ...SCHOLAR_DEEP_ERA_6,
+  ...SCHOLAR_DEEP_ERA_7_8,
+  ...SCHOLAR_DEEP_ERA_9A,
+  ...SCHOLAR_DEEP_ERA_9B,
 };
 
 export function applyScholarDeepUpgrade(lesson: Lesson): Lesson {
