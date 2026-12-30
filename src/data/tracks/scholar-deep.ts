@@ -1,15 +1,23 @@
 import type { Lesson, ScholarDeepUpgrade } from "./types";
 import { SCHOLAR_DEEP_ERA_1 } from "./scholar-deep-era1";
 import { SCHOLAR_DEEP_ERA_2 } from "./scholar-deep-era2";
+import { SCHOLAR_DEEP_ERA_3A } from "./scholar-deep-era3a";
+import { SCHOLAR_DEEP_ERA_3B } from "./scholar-deep-era3b";
+import { SCHOLAR_DEEP_ERA_4_5A } from "./scholar-deep-era4-5a";
+import { SCHOLAR_DEEP_ERA_5B } from "./scholar-deep-era5b";
 
 /**
  * 6-Part Deep Scholar Upgrades (Chronological Cornerstones).
- * Wave 1: Era 1 (Creation & Primeval History, 12 lessons) +
- *         Era 2 (The Patriarchs & Job, 13 lessons) = 25 deeply crafted lessons.
+ * Wave 1: Era 1 (12) + Era 2 (13) = 25 lessons.
+ * Wave A: Era 3 (20) + Era 4 (5) + Era 5 (20) = 45 lessons (70 total).
  */
 export const SCHOLAR_DEEP_UPGRADES: Record<string, ScholarDeepUpgrade> = {
   ...SCHOLAR_DEEP_ERA_1,
   ...SCHOLAR_DEEP_ERA_2,
+  ...SCHOLAR_DEEP_ERA_3A,
+  ...SCHOLAR_DEEP_ERA_3B,
+  ...SCHOLAR_DEEP_ERA_4_5A,
+  ...SCHOLAR_DEEP_ERA_5B,
 };
 
 export function applyScholarDeepUpgrade(lesson: Lesson): Lesson {
