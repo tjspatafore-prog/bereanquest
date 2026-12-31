@@ -6,6 +6,7 @@ import { ensureDatabaseSchema, getDb, isDatabaseConfigured } from "@/db";
 import {
   goalCompletions,
   lessonCompletions,
+  prayerStones,
   studyNotes,
   unlockedFieldGuide,
   userProfiles,
@@ -19,8 +20,10 @@ import {
 import {
   computeStreakUpdate,
   evaluateNewBadges,
+  HEART_XP_REWARDS,
   INITIAL_PROGRESS_STATE,
   type BereanProgressState,
+  type LearningStyle,
   type TrackId,
 } from "@/lib/gamification";
 import { getTodayIso } from "@/lib/utils";
@@ -31,10 +34,43 @@ export const dynamic = "force-dynamic";
 
 const NO_STORE_HEADERS = { "Cache-Control": "no-store, max-age=0" };
 
+const ReadingComfortSchema = z.object({
+  fontScale: z.enum(["normal", "large", "xlarge"]).optional(),
+  lineHeight: z.enum(["normal", "relaxed"]).optional(),
+  focusMode: z.boolean().optional(),
+  autoAudio: z.boolean().optional(),
+});
+
 const ProgressActionSchema = z.discriminatedUnion("action", [
   z.object({
     action: z.literal("set_track"),
     trackId: z.enum(["beginner", "intermediate", "advanced", "scholar", "word-study"]),
+  }),
+  z.object({
+    action: z.literal("save_onboarding"),
+    trackId: z.enum(["beginner", "intermediate", "advanced", "scholar", "word-study"]),
+    learningStyle: z.enum(["listen", "read", "visual", "deep"]),
+    dailyMinutes: z.number().int().min(2).max(120),
+    readingComfort: ReadingComfortSchema.optional(),
+  }),
+  z.object({
+    action: z.literal("update_reading_comfort"),
+    readingComfort: ReadingComfortSchema,
+  }),
+  z.object({
+    action: z.literal("record_engagement_xp"),
+    lessonId: z.string().min(1).max(120),
+    kind: z.enum(["audio", "reflection", "live_it_out"]),
+  }),
+  z.object({
+    action: z.literal("complete_devotional"),
+    devotionalId: z.string().min(1).max(120),
+    dateIso: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  }),
+  z.object({
+    action: z.literal("record_mood_checkin"),
+    moodId: z.string().min(1).max(60),
+    dateIso: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
   }),
   z.object({
     action: z.literal("complete_lesson"),
@@ -93,6 +129,10 @@ async function ensureProfile(userId: string) {
     .values({
       userId,
       activeTrack: "beginner",
+      learningStyle: "read",
+      dailyMinutes: 10,
+      onboardingCompleted: false,
+      readingComfortJson: {},
       xp: 0,
       streakCount: 0,
       longestStreak: 0,
@@ -101,6 +141,11 @@ async function ensureProfile(userId: string) {
       completedErasJson: [],
       completedTopicsJson: [],
       completedCategoriesJson: [],
+      completedDevotionalsJson: [],
+      completedLiveItOutJson: [],
+      audioListenedLessonsJson: [],
+      reflectedLessonsJson: [],
+      moodCheckInsJson: [],
       earnedBadgesJson: [],
       dailyLessonCountsJson: {},
       perfectQuizzesCount: 0,
@@ -114,12 +159,13 @@ async function ensureProfile(userId: string) {
 async function loadCloudProgress(userId: string): Promise<BereanProgressState> {
   const db = getDb();
   const profile = await ensureProfile(userId);
-  const [lessons, goals, bookmarks, notes, fg] = await Promise.all([
+  const [lessons, goals, bookmarks, notes, fg, prayers] = await Promise.all([
     db.select().from(lessonCompletions).where(eq(lessonCompletions.userId, userId)),
     db.select().from(goalCompletions).where(eq(goalCompletions.userId, userId)),
     db.select().from(verseBookmarks).where(eq(verseBookmarks.userId, userId)),
     db.select().from(studyNotes).where(eq(studyNotes.userId, userId)),
     db.select().from(unlockedFieldGuide).where(eq(unlockedFieldGuide.userId, userId)),
+    db.select().from(prayerStones).where(eq(prayerStones.userId, userId)),
   ]);
 
   const completedLessons: BereanProgressState["completedLessons"] = {};
@@ -137,6 +183,16 @@ async function loadCloudProgress(userId: string): Promise<BereanProgressState> {
   return {
     mode: "cloud",
     activeTrack: (profile.activeTrack as TrackId) || "beginner",
+    learningStyle: (profile.learningStyle as LearningStyle) || "read",
+    dailyMinutes: profile.dailyMinutes ?? 10,
+    onboardingCompleted: Boolean(profile.onboardingCompleted),
+    readingComfort: {
+      fontScale: "normal",
+      lineHeight: "normal",
+      focusMode: false,
+      autoAudio: false,
+      ...(profile.readingComfortJson ?? {}),
+    },
     xp: profile.xp,
     streakCount: profile.streakCount,
     longestStreak: profile.longestStreak,
@@ -150,6 +206,23 @@ async function loadCloudProgress(userId: string): Promise<BereanProgressState> {
     completedTopics: profile.completedTopicsJson ?? [],
     completedCategories: profile.completedCategoriesJson ?? [],
     completedEras: profile.completedErasJson ?? [],
+    completedDevotionals: profile.completedDevotionalsJson ?? [],
+    completedLiveItOut: profile.completedLiveItOutJson ?? [],
+    audioListenedLessons: profile.audioListenedLessonsJson ?? [],
+    reflectedLessons: profile.reflectedLessonsJson ?? [],
+    moodCheckIns: profile.moodCheckInsJson ?? [],
+    prayerStones: prayers
+      .sort((a, b) => b.updatedAt.getTime() - a.updatedAt.getTime())
+      .map((p) => ({
+        id: p.id,
+        title: p.title,
+        requestText: p.requestText,
+        answered: p.answered,
+        answeredNote: p.answeredNote ?? null,
+        answeredAt: p.answeredAt ? p.answeredAt.toISOString() : null,
+        createdAt: p.createdAt.toISOString(),
+        updatedAt: p.updatedAt.toISOString(),
+      })),
     earnedBadges: profile.earnedBadgesJson ?? [],
     dailyLessonCounts: profile.dailyLessonCountsJson ?? {},
     perfectQuizzesCount: profile.perfectQuizzesCount ?? 0,
@@ -317,6 +390,162 @@ export async function POST(req: NextRequest) {
         .update(userProfiles)
         .set({ activeTrack: body.trackId, updatedAt: new Date() })
         .where(eq(userProfiles.userId, userId));
+    } else if (body.action === "save_onboarding") {
+      const nextComfort = {
+        fontScale: "normal" as const,
+        lineHeight: "normal" as const,
+        focusMode: false,
+        autoAudio: body.learningStyle === "listen",
+        ...(profile.readingComfortJson ?? {}),
+        ...(body.readingComfort ?? {}),
+      };
+      await db
+        .update(userProfiles)
+        .set({
+          activeTrack: body.trackId,
+          learningStyle: body.learningStyle,
+          dailyMinutes: body.dailyMinutes,
+          onboardingCompleted: true,
+          readingComfortJson: nextComfort,
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+      metric("bereanquest.onboarding.completed", 1, {
+        track: body.trackId,
+        style: body.learningStyle,
+      });
+    } else if (body.action === "update_reading_comfort") {
+      await db
+        .update(userProfiles)
+        .set({
+          readingComfortJson: {
+            ...(profile.readingComfortJson ?? {}),
+            ...body.readingComfort,
+          },
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+    } else if (body.action === "record_engagement_xp") {
+      const audioSet = new Set(profile.audioListenedLessonsJson ?? []);
+      const reflectedSet = new Set(profile.reflectedLessonsJson ?? []);
+      const liveSet = new Set(profile.completedLiveItOutJson ?? []);
+      let xpDelta = 0;
+
+      if (body.kind === "audio" && !audioSet.has(body.lessonId)) {
+        audioSet.add(body.lessonId);
+        xpDelta = HEART_XP_REWARDS.audio;
+      } else if (body.kind === "reflection" && !reflectedSet.has(body.lessonId)) {
+        reflectedSet.add(body.lessonId);
+        xpDelta = HEART_XP_REWARDS.reflection;
+      } else if (body.kind === "live_it_out" && !liveSet.has(body.lessonId)) {
+        liveSet.add(body.lessonId);
+        xpDelta = HEART_XP_REWARDS.live_it_out;
+      }
+
+      if (xpDelta > 0) {
+        const streak = computeStreakUpdate(
+          {
+            streakCount: profile.streakCount,
+            longestStreak: profile.longestStreak,
+            graceDays: profile.graceDays,
+            lastStudyDate: profile.lastStudyDate,
+            studyDays: profile.studyDaysJson ?? [],
+          },
+          today
+        );
+        const lesson = getLessonById(body.lessonId);
+        const pillarXp = { ...(profile.pillarXpJson ?? {}) };
+        const p = lesson?.pillar ?? "context";
+        pillarXp[p] = (pillarXp[p] ?? 0) + xpDelta;
+        await db
+          .update(userProfiles)
+          .set({
+            xp: profile.xp + xpDelta,
+            pillarXpJson: pillarXp,
+            streakCount: streak.streakCount,
+            longestStreak: streak.longestStreak,
+            graceDays: streak.graceDays,
+            lastStudyDate: streak.lastStudyDate,
+            studyDaysJson: streak.studyDays,
+            audioListenedLessonsJson: Array.from(audioSet),
+            reflectedLessonsJson: Array.from(reflectedSet),
+            completedLiveItOutJson: Array.from(liveSet),
+            updatedAt: new Date(),
+          })
+          .where(eq(userProfiles.userId, userId));
+      }
+      metric("bereanquest.engagement.xp", 1, {
+        kind: body.kind,
+        awarded: xpDelta > 0 ? "yes" : "repeat",
+      });
+    } else if (body.action === "complete_devotional") {
+      const dateKey = body.dateIso ?? today;
+      const entryKey = `${dateKey}:${body.devotionalId}`;
+      const devoList = new Set(profile.completedDevotionalsJson ?? []);
+      const alreadyToday = Array.from(devoList).some((k) => k.startsWith(`${dateKey}:`));
+      const xpDelta = alreadyToday ? 0 : HEART_XP_REWARDS.devotional;
+      devoList.add(entryKey);
+
+      const streak = computeStreakUpdate(
+        {
+          streakCount: profile.streakCount,
+          longestStreak: profile.longestStreak,
+          graceDays: profile.graceDays,
+          lastStudyDate: profile.lastStudyDate,
+          studyDays: profile.studyDaysJson ?? [],
+        },
+        dateKey
+      );
+      await db
+        .update(userProfiles)
+        .set({
+          xp: profile.xp + xpDelta,
+          streakCount: streak.streakCount,
+          longestStreak: streak.longestStreak,
+          graceDays: streak.graceDays,
+          lastStudyDate: streak.lastStudyDate,
+          studyDaysJson: streak.studyDays,
+          completedDevotionalsJson: Array.from(devoList).slice(-365),
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+      metric("bereanquest.devotional.completed", 1, {
+        awarded: xpDelta > 0 ? "yes" : "repeat",
+      });
+    } else if (body.action === "record_mood_checkin") {
+      const dateKey = body.dateIso ?? today;
+      const checkIns = [...(profile.moodCheckInsJson ?? [])];
+      const alreadyToday = checkIns.some((c) => c.date === dateKey);
+      const xpDelta = alreadyToday ? 0 : HEART_XP_REWARDS.mood_checkin;
+      checkIns.push({ date: dateKey, moodId: body.moodId });
+
+      const streak = computeStreakUpdate(
+        {
+          streakCount: profile.streakCount,
+          longestStreak: profile.longestStreak,
+          graceDays: profile.graceDays,
+          lastStudyDate: profile.lastStudyDate,
+          studyDays: profile.studyDaysJson ?? [],
+        },
+        dateKey
+      );
+      await db
+        .update(userProfiles)
+        .set({
+          xp: profile.xp + xpDelta,
+          streakCount: streak.streakCount,
+          longestStreak: streak.longestStreak,
+          graceDays: streak.graceDays,
+          lastStudyDate: streak.lastStudyDate,
+          studyDaysJson: streak.studyDays,
+          moodCheckInsJson: checkIns.slice(-90),
+          updatedAt: new Date(),
+        })
+        .where(eq(userProfiles.userId, userId));
+      metric("bereanquest.mood.checkin", 1, {
+        mood: body.moodId,
+        awarded: xpDelta > 0 ? "yes" : "repeat",
+      });
     } else if (body.action === "set_weekly_goal") {
       await db
         .update(userProfiles)

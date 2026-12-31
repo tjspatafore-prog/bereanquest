@@ -42,10 +42,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does John 1:1–5 echo the opening verses of Genesis 1 to reveal who Jesus is?",
       options: [
-        "By naming Jesus the descendant of Moses",
-        "By predicting the rebuilding of Solomon's temple",
-        "By beginning 'In the beginning' and calling the Word God, Creator, and Light shining in darkness",
-        "By listing all seven days of Sabbath laws",
+        "By tracing Jesus' royal line back to David's house",
+        "By presenting Jesus as the greater stone temple",
+        "By calling the Word God and Creator from the beginning",
+        "By showing Jesus fulfilling the day-seven Sabbath rest",
       ],
       correctIndex: 2,
       explanation:
@@ -86,14 +86,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Where does the New Testament proclaim the fulfillment of Genesis 3:15's promise of the woman's Seed crushing the serpent?",
       options: [
-        "In Christ's birth 'born of a woman' and His victory over Satan through the cross and resurrection",
-        "In Paul's instructions for farming in Corinth",
-        "In the appointment of seven deacons in Jerusalem",
-        "In the rebuilding of Eden's physical gate",
+        "In Christ being born of a woman and defeating Satan through the cross",
+        "In Paul's teaching that Adam's death passed to all humans",
+        "In John's vision of the dragon cast from heaven's court",
+        "In Peter's note on the gospel preached to past spirits",
       ],
       correctIndex: 0,
       explanation:
-        "Galatians 4:4 and Romans 16:20 trace Genesis 3:15 directly to the Messiah who defeats the serpent and restores what Adam lost.",
+        "Galatians 4:4 and Romans 16:20 trace Genesis 3:15 directly to the Messiah—born of a woman, defeating the serpent through His cross and resurrection to restore what Adam lost.",
       kind: "connection",
       connectionRef: "Galatians 4:4",
     },
@@ -130,9 +130,9 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament passage explicitly compares Noah's rescue through floodwaters in the ark to Christian baptism?",
       options: [
-        "Matthew 2:1–12",
-        "Acts 15:19–21",
-        "Hebrews 13:1–8",
+        "Romans 6:3–4",
+        "Acts 2:38–39",
+        "Hebrews 11:7",
         "1 Peter 3:20–21",
       ],
       correctIndex: 3,
@@ -174,10 +174,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Pentecost in Acts 2 reverse the scattering of Genesis 11 without erasing human cultures?",
       options: [
-        "It forces every nation to learn classical Hebrew",
-        "The Spirit lets diverse nations hear God's wonders in their own native languages, uniting them in Christ",
-        "It builds a taller brick tower in Jerusalem",
-        "It restricts the gospel solely to Judea",
+        "The Spirit restores Hebrew as the shared language of public Scripture reading",
+        "The Spirit lets diverse nations hear God's wonders in their own tongues",
+        "The Spirit gathers the scattered tribes back into one earthly capital city",
+        "The Spirit replaces regional synagogues with a single global temple service",
       ],
       correctIndex: 1,
       explanation:
@@ -218,10 +218,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus apply Jacob's dream of angels ascending and descending to Himself in John 1:51?",
       options: [
-        "He tells Nathanael to build a stone pillar at Luz",
-        "He declares Himself the living Son of Man on whom heaven's angels ascend and descend",
-        "He forbids traveling along the road to Haran",
-        "He says only Levites can visit Bethel",
+        "He recalls the covenant oath sworn to Jacob at the pillar of Bethel",
+        "He calls Himself the Son of Man on whom God's angels ascend and descend",
+        "He compares the Galilean hillsides to the sacred ridge of ancient Luz",
+        "He promises Nathanael that faithful believers will dream angelic visions",
       ],
       correctIndex: 1,
       explanation:
@@ -262,9 +262,9 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which prophet explicitly recalls Jacob's wrestling match at the Jabbok to teach Israel how to seek God in brokenness?",
       options: [
-        "Obadiah 1:1",
-        "Malachi 3:1",
-        "Nahum 1:7",
+        "Amos 5:4–5",
+        "Malachi 1:2–3",
+        "Micah 7:18–20",
         "Hosea 12:3–4",
       ],
       correctIndex: 3,
@@ -344,14 +344,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the New Testament letter to the Hebrews echo Job's longing for a living Redeemer and vindication?",
       options: [
-        "By proclaiming Christ as the living, risen Savior who always lives to intercede and vindicate His people",
-        "By instructing believers to chisel prayers into lead tablets",
-        "By declaring that all suffering proves secret sin",
-        "By replacing Job's hope with temple sacrifices alone",
+        "By proclaiming the risen Christ who always lives to intercede for us",
+        "By recalling Job's steadfast endurance under God's wise discipline",
+        "By affirming that suffering believers still wait for an earthly temple",
+        "By presenting Melchizedek as the eternal priest who vindicates Israel",
       ],
       correctIndex: 0,
       explanation:
-        "In Christ's bodily resurrection, Job's ancient hope ('my Redeemer lives... in my flesh I will see God') shines in full daylight.",
+        "Hebrews 7:25 points to Christ's endless life of intercession—fulfilling Job's ancient hope ('my Redeemer lives... in my flesh I will see God') in the light of the bodily resurrection.",
       kind: "connection",
       connectionRef: "Hebrews 7:25",
     },
@@ -388,14 +388,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which apostle plainly calls Jesus 'our Passover lamb' who has been sacrificed for us?",
       options: [
-        "James in his letter on trials",
-        "Jude in his warning against false teachers",
-        "Paul in 1 Corinthians 5:7",
-        "Luke in the opening of Acts",
+        "John in the opening chapter of his Gospel",
+        "Peter in his first letter to scattered believers",
+        "Paul in his first letter to the Corinthians",
+        "Luke in the closing chapter of his Gospel",
       ],
       correctIndex: 2,
       explanation:
-        "Paul links Exodus 12 straight to the cross—urging believers to live clean, unleavened lives because our true Passover Lamb has died.",
+        "In 1 Corinthians 5:7, Paul links Exodus 12 straight to the cross—urging believers to live clean, unleavened lives because Christ, our true Passover Lamb, has been sacrificed.",
       kind: "connection",
       connectionRef: "1 Corinthians 5:7",
     },
@@ -470,9 +470,9 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "What song do redeemed believers sing beside a sea of glass at the climax of the Bible in Revelation 15:3?",
       options: [
-        "Only the Song of Solomon",
-        "David's lament over Saul and Jonathan",
-        "A new psalm composed by Ezra",
+        "The Song of Hannah praising God's reversal",
+        "The Song of Deborah praising Kishon victory",
+        "The new Zion psalm of the redeemed remnant",
         "The Song of Moses and the Song of the Lamb",
       ],
       correctIndex: 3,
@@ -514,10 +514,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus connect Exodus 16's wilderness manna to Himself in John 6:31–35?",
       options: [
-        "He tells the crowd to resume measuring two liters of coriander seed",
-        "He contrasts temporary desert manna with Himself, the true Bread of Life come down from heaven",
-        "He denies Moses ever prayed for bread",
-        "He says manna only fed the tribe of Levi",
+        "He interprets the manna as a sign pointing to the coming Sabbath rest",
+        "He contrasts desert manna with Himself, the true Bread from heaven",
+        "He teaches that Moses gave Israel eternal bread for their journey",
+        "He explains that the daily omer foreshadowed the twelve baskets left over",
       ],
       correctIndex: 1,
       explanation:
@@ -558,10 +558,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Who does Paul identify as the spiritual Rock struck to give Israel water in the wilderness?",
       options: [
-        "Christ Himself, foreshadowing living water from the struck Savior",
-        "Joshua son of Nun",
-        "Aaron's golden censer",
-        "The stone tablets of the Ten Commandments",
+        "Christ Himself, providing spiritual water in the wilderness",
+        "The living promise of Sinai echoing Moses' intercession",
+        "The faithful ministry of Aaron guarding the bronze rod",
+        "The heavenly cloud guiding Israel across the dry basin",
       ],
       correctIndex: 0,
       explanation:
@@ -602,10 +602,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament scene mirrors Jethro's delegation wisdom when apostles became overwhelmed by daily care?",
       options: [
-        "Paul's solitary stay in Arabia",
-        "Peter's rooftop vision at Joppa",
-        "The apostles appointing seven trustworthy, Spirit-filled servants to handle food distribution",
-        "Judas managing the money bag alone",
+        "Paul appointing local elders across every city in southern Galatia",
+        "Paul advising Timothy to entrust sound teaching to faithful men",
+        "The Twelve choosing seven trusted servants to oversee food relief",
+        "The Jerusalem council sending two witnesses alongside Paul and Barnabas",
       ],
       correctIndex: 2,
       explanation:
@@ -652,14 +652,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "What Greek verb in John 1:14 echoes Exodus 25 and 40 to announce God moving in among humanity in person?",
       options: [
-        "'Dwelt' (eskēnōsen) — literally 'pitched His tent / tabernacled among us'",
-        "'Built' — describing Herod's stone marble porch",
-        "'Passed by' — showing God stayed distant",
-        "'Vanished' — signaling the end of worship",
+        "'Dwelt'—literally meaning He pitched His tent among us",
+        "'Appeared'—meaning His radiance briefly flashed before Israel",
+        "'Reigned'—meaning His royal throne descended onto Mount Zion",
+        "'Sanctified'—meaning His presence cleansed the earthen vessel",
       ],
       correctIndex: 0,
       explanation:
-        "John says the Word became flesh and tabernacled among us, full of glory—bringing Exodus 40 face to face with humanity.",
+        "John 1:14 uses eskēnōsen ('pitched His tent / tabernacled')—showing the Word became flesh and moved in among humanity, full of glory like Exodus 40.",
       kind: "connection",
       connectionRef: "John 1:14",
     },
@@ -696,10 +696,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Paul use the golden calf crisis in 1 Corinthians 10:7–11 to instruct the early church?",
       options: [
-        "To argue bronze is better than gold for statues",
-        "To claim ancient Israel had no written promises",
-        "As a sobering warning against idolatry and complacency—pointing believers to Christ's faithfulness",
-        "To cancel Moses' prayers for Israel",
+        "To explain why Israel's priesthood shifted from the firstborn to Levi",
+        "To show that ancient covenants lacked the power to restrain human sin",
+        "To warn believers against idolatry and trust in Christ's faithfulness",
+        "To contrast Sinai's golden image with the bronze serpent of the desert",
       ],
       correctIndex: 2,
       explanation:
@@ -746,14 +746,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which vision in Acts 10 confirms Jesus' declaration in Mark 7:19 so Jews and Gentiles can share the gospel table?",
       options: [
-        "Ananias' dream in Damascus",
-        "John's scroll in Patmos",
-        "Paul's Macedonian man calling for help",
-        "Peter's rooftop sheet of animals with the voice: 'Do not call anything impure that God has made clean'",
+        "Cornelius's vision of an angel instructing him to send for Simon Peter",
+        "Paul's vision of the Macedonian man pleading for help across the sea",
+        "Stephen's vision of the Son of Man standing at the right hand of God",
+        "Peter's rooftop sheet of animals declared clean by a heavenly voice",
       ],
       correctIndex: 3,
       explanation:
-        "God used Peter's kosher vision to break down the dividing wall and welcome Cornelius's Gentile household into the church.",
+        "In Acts 10:9–15, the voice tells Peter, 'Do not call anything impure that God has made clean'—breaking down the dividing wall and welcoming Cornelius's Gentile household into the church.",
       kind: "connection",
       connectionRef: "Acts 10:9–15",
     },
@@ -796,10 +796,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Hebrews 9:11–14 explain Jesus' superiority over Aaron's yearly Day of Atonement ritual?",
       options: [
-        "Jesus brings an extra bull each autumn",
-        "Jesus enters the heavenly Most Holy Place once for all with His own blood, securing eternal redemption",
-        "Jesus eliminates the need for loving one's neighbor",
-        "Jesus restricts access to the temple curtain forever",
+        "Jesus offers a purer earthly sacrifice that lasts for a full generation",
+        "Jesus enters the heavenly sanctuary once for all with His own blood",
+        "Jesus replaces the outer veil while keeping the annual Levitical feast",
+        "Jesus fulfills the scapegoat ritual while leaving the mercy seat unchanged",
       ],
       correctIndex: 1,
       explanation:
@@ -840,14 +840,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament book beautifully dramatizes Leviticus 19's field-edge gleaning law in action?",
       options: [
-        "Esther",
-        "Daniel",
-        "Ruth (Boaz welcoming Ruth to glean in Bethlehem's barley fields)",
-        "Jonah",
+        "Esther protecting Jewish families across the empire",
+        "Ezra leading returning exiles back to their inheritance",
+        "Ruth gleaning safely in Boaz's Bethlehem barley fields",
+        "Proverbs praising wisdom that cares for the vulnerable",
       ],
       correctIndex: 2,
       explanation:
-        "Boaz honors Leviticus 19 by safeguarding a foreign Moabite widow—a kindness that weaves Ruth straight into David and Jesus' lineage.",
+        "Ruth 2:1–16 shows Boaz honoring Leviticus 19 by safeguarding a foreign Moabite widow—a kindness that weaves Ruth straight into David and Jesus' lineage.",
       kind: "connection",
       connectionRef: "Ruth 2:1–16",
     },
@@ -890,14 +890,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus invoke Jubilee's 'proclaim liberty' theme at the launch of His ministry in Luke 4:18–21?",
       options: [
-        "He reads Isaiah 61's 'year of the Lord's favor' and declares, 'Today this Scripture is fulfilled in your hearing'",
-        "He orders Roman land deeds burned in Nazareth",
-        "He tells the synagogue to wait another fifty years",
-        "He limits Jubilee solely to priests",
+        "He reads Isaiah 61 and announces that liberty is fulfilled today",
+        "He teaches that the debt release awaits the final age of judgment",
+        "He compares the fiftieth-year horn blast to the ministry of John",
+        "He connects the Jubilee rest to the closing of the Sabbath year",
       ],
       correctIndex: 0,
       explanation:
-        "By proclaiming freedom for captives and recovery for the blind, Jesus announces Himself as the ultimate Jubilee liberation.",
+        "In Luke 4:18–21, Jesus reads Isaiah 61's 'year of the Lord's favor' and declares, 'Today this Scripture is fulfilled in your hearing'—announcing Himself as the ultimate Jubilee liberation.",
       kind: "connection",
       connectionRef: "Luke 4:18–21",
     },
@@ -934,14 +934,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament prophecy—later quoted at Pentecost in Acts 2—answers Moses' wish that 'all the LORD's people were prophets'?",
       options: [
-        "Amos 1:1–2",
-        "Joel 2:28–29 ('I will pour out My Spirit on all people')",
-        "Ezekiel 40:1",
-        "Proverbs 3:5–6",
+        "Zechariah 4:6",
+        "Joel 2:28–29",
+        "Isaiah 44:3–4",
+        "Ezekiel 36:27",
       ],
       correctIndex: 1,
       explanation:
-        "What briefly rested on 72 elders in Numbers 11 becomes the permanent birthright of every believer when the Spirit falls at Pentecost.",
+        "Joel 2:28–29 promises, 'I will pour out My Spirit on all people.' What briefly rested on 72 elders in Numbers 11 becomes the permanent birthright of every believer at Pentecost.",
       kind: "connection",
       connectionRef: "Joel 2:28–29",
     },
@@ -984,9 +984,9 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament chapter warns Christians not to harden their hearts like Israel did in the wilderness at Kadesh?",
       options: [
-        "2 John 1:1–6",
-        "Philemon 1:8–16",
-        "Galatians 2:11–14",
+        "Romans 4:16–25",
+        "Galatians 4:21–31",
+        "Colossians 2:8–15",
         "Hebrews 3:12–19",
       ],
       correctIndex: 3,
@@ -1028,10 +1028,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus Himself interpret the bronze serpent of Numbers 21 during His night talk with Nicodemus?",
       options: [
-        "As a sign of the Son of Man being lifted up on the cross so everyone who believes has eternal life",
-        "As a recipe for ancient desert medicine",
-        "As a reason to keep bronze relics in synagogues",
-        "As a symbol of Rome's army banners",
+        "As a sign of the Son of Man lifted up to give eternal life",
+        "As a reminder that Israel's camp needed a mediator before God",
+        "As a warning against turning sacred symbols into objects of worship",
+        "As a preview of the healing miracles performed by the disciples",
       ],
       correctIndex: 0,
       explanation:
@@ -1078,14 +1078,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament verse echoes Israel's Cities of Refuge when describing believers fleeing to Christ for unshakeable safety?",
       options: [
-        "1 Timothy 6:10",
-        "2 Corinthians 9:7",
-        "Acts 19:27",
-        "Hebrews 6:18 ('fled to take hold of the hope set before us')",
+        "Romans 8:1",
+        "1 Peter 2:6",
+        "John 14:2",
+        "Hebrews 6:18",
       ],
       correctIndex: 3,
       explanation:
-        "Christ is both the city we flee into for mercy and the Great High Priest whose death sets us permanently free to go home.",
+        "Hebrews 6:18 describes believers who have 'fled to take hold of the hope set before us.' Christ is both the refuge we flee to for mercy and the Great High Priest whose death sets us permanently free.",
       kind: "connection",
       connectionRef: "Hebrews 6:18",
     },
@@ -1153,14 +1153,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament apostle echoes Psalm 90:4 ('a thousand years are but a day') to explain why God seems patient in returning?",
       options: [
-        "Matthew in the genealogy of Jesus",
-        "John in 3 John",
-        "Peter in 2 Peter 3:8–9",
-        "Paul in Philemon",
+        "James in his teaching on life's mist",
+        "John in his vision of the thousand years",
+        "Peter in his second epistle",
+        "Paul in his farewell to Timothy",
       ],
       correctIndex: 2,
       explanation:
-        "Peter reminds impatient scoffers that God stands above our clocks—not being slow, but extending mercy so more people come to repentance.",
+        "In 2 Peter 3:8–9, Peter reminds impatient scoffers that God stands above our clocks—not being slow, but extending mercy so more people come to repentance.",
       kind: "connection",
       connectionRef: "2 Peter 3:8–9",
     },
@@ -1197,14 +1197,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Paul expand the Shema ('the Lord our God, the Lord is one') in 1 Corinthians 8:6?",
       options: [
-        "By including Jesus inside Israel's one-God confession: 'one God, the Father... and one Lord, Jesus Christ'",
-        "By stating there are many separate gods for each city",
-        "By reserving the Shema strictly for elders",
-        "By replacing love of God with temple architecture",
+        "By placing one Lord Jesus Christ inside Israel's one-God confession",
+        "By treating the Shema as a covenant summary reserved for Israel",
+        "By contrasting God's oneness with the many gifts given by the Spirit",
+        "By turning the confession into a hymn about the coming resurrection",
       ],
       correctIndex: 0,
       explanation:
-        "Paul places Father and Son together inside the core confession of monotheism—revealing Christ's shared divine identity.",
+        "In 1 Corinthians 8:6, Paul confesses 'one God, the Father... and one Lord, Jesus Christ'—placing Father and Son together inside the Shema to reveal Christ's shared divine identity.",
       kind: "connection",
       connectionRef: "1 Corinthians 8:6",
     },
@@ -1241,14 +1241,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Where does Jesus quote Deuteronomy 8:3 word for word—succeeding in the exact test Israel failed?",
       options: [
-        "At the pool of Bethesda in John 5",
-        "Before King Herod in Luke 23",
-        "At the wedding feast of Cana in John 2",
-        "In the wilderness temptation of Matthew 4:4, refusing to turn stones into bread",
+        "At the feeding of the five thousand beside the Galilean shore",
+        "During His final discourse on the true vine in the upper room",
+        "When answering the scribes' question about Sabbath grain plucking",
+        "In His wilderness temptation, refusing to turn stones into bread",
       ],
       correctIndex: 3,
       explanation:
-        "All three answers Jesus gives Satan in Matthew 4 come straight from Deuteronomy 6–8, proving Him the truly obedient Son.",
+        "In Matthew 4:4, all three answers Jesus gives Satan come straight from Deuteronomy 6–8—proving Him the truly obedient Son in the exact test Israel failed.",
       kind: "connection",
       connectionRef: "Matthew 4:1–4",
     },
@@ -1285,14 +1285,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which two New Testament passages praise Rahab as a living example of saving faith working through courageous action?",
       options: [
-        "1 Thessalonians 4 and 2 Thessalonians 2",
-        "Hebrews 11:31 and James 2:25 (plus her honor in Matthew 1:5's genealogy of Jesus)",
-        "Philemon and 2 John",
-        "Jude 1:9 and Revelation 2:1",
+        "Romans 4 and Galatians 3",
+        "Hebrews 11 and James 2",
+        "1 Peter 3 and Jude 1",
+        "Acts 7 and Ephesians 2",
       ],
       correctIndex: 1,
       explanation:
-        "God welcomed an outsider Canaanite woman into the Hall of Faith and placed her straight inside the royal ancestry of the Messiah.",
+        "Hebrews 11:31 and James 2:25 both praise Rahab's active, saving faith—and Matthew 1:5 honors this Canaanite outsider right inside the royal genealogy of Jesus.",
       kind: "connection",
       connectionRef: "Matthew 1:5",
     },
@@ -1329,10 +1329,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the Jordan River crossing echo the Red Sea and point forward to Jesus' own baptism?",
       options: [
-        "Jesus walked around the Jordan to avoid water",
-        "John baptized exclusively on Mount Carmel",
-        "Joshua tells Israel both dry-ground crossings prove God's mighty hand—later where Jesus enters the Jordan to begin our new Exodus",
-        "The twelve stones were carried to Rome",
+        "It marks the end of Moses' covenant law before entering the promised land",
+        "It confirms that only priestly feet could cleanse the flooded river basin",
+        "It displays God's mighty hand before Jesus' own baptism in the same river",
+        "It establishes Gilgal as the permanent sanctuary replacing the mobile tent",
       ],
       correctIndex: 2,
       explanation:
@@ -1373,14 +1373,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which future Israelite king began his reign inside Caleb's hard-won hill city of Hebron?",
       options: [
-        "King Jeroboam I",
-        "King David, who reigned in Hebron for seven and a half years before taking Jerusalem",
-        "King Josiah",
-        "King Ahab",
+        "King Saul, crowned after defeating the Ammonites",
+        "King David, who reigned there over Judah first",
+        "King Solomon, who gathered timber there for Zion",
+        "King Hezekiah, who fortified its northern wall",
       ],
       correctIndex: 1,
       explanation:
-        "Caleb's fearless obedience cleared the exact highland stronghold where God later enthroned the line of the Messiah.",
+        "In 2 Samuel 2:1–4, David reigned in Hebron for seven and a half years before taking Jerusalem. Caleb's fearless obedience cleared the exact highland stronghold where God later enthroned the line of the Messiah.",
       kind: "connection",
       connectionRef: "2 Samuel 2:1–4",
     },
@@ -1417,10 +1417,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which famous Gospel encounter happens centuries later right beside Jacob's well at ancient Shechem (Sychar)?",
       options: [
-        "Jesus offering living water to the Samaritan woman and declaring Himself the Messiah",
-        "The feeding of the 5,000 in Galilee",
-        "The raising of Jairus' daughter",
-        "Paul's debate on Mars Hill",
+        "Jesus offering living water to the Samaritan woman at the well",
+        "Jesus affirming Gerizim as a restored site of worship",
+        "Jesus renewing Joshua's stone monument with the Twelve",
+        "Jesus healing the royal official's son near the gate",
       ],
       correctIndex: 0,
       explanation:
@@ -1461,14 +1461,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament psalm celebrates God's storm victory at the Kishon River alongside Deborah and Barak?",
       options: [
-        "Psalm 23",
-        "Psalm 119",
-        "Psalm 83:9 ('Do to them as to Midian, as to Sisera and Jabin at the river Kishon')",
-        "Psalm 150",
+        "Psalm 68:7",
+        "Psalm 46:9",
+        "Psalm 83:9",
+        "Psalm 124:4",
       ],
       correctIndex: 2,
       explanation:
-        "Centuries later, Asaph invoked God's deliverance over Sisera's iron chariots as proof that no superpower can outmatch the LORD.",
+        "In Psalm 83:9, Asaph cries, 'Do to them as to Midian, as to Sisera and Jabin at the river Kishon'—invoking God's deliverance over iron chariots as proof that no superpower can outmatch the LORD.",
       kind: "connection",
       connectionRef: "Psalm 83:9",
     },
@@ -1511,10 +1511,10 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Paul echo Gideon's shattered clay jars hiding blazing torches in 2 Corinthians 4:7?",
       options: [
-        "By forbidding clay pottery in churches",
-        "By noting we carry God's treasure in fragile 'jars of clay' so the surpassing power clearly belongs to God",
-        "By urging churches to blow 300 rams' horns",
-        "By comparing Corinthian wealth to Midianite camels",
+        "He teaches that brokenness disqualifies weak believers from public service",
+        "He pictures God's treasure in clay jars so His power gets the credit",
+        "He compares the torches to the eternal radiance of the Mosaic covenant",
+        "He warns the Corinthians not to rely on numbers when judging apostles",
       ],
       correctIndex: 1,
       explanation:
@@ -1555,14 +1555,14 @@ export const INTERMEDIATE_GUIDES_PART_1: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which prophetic birth announcement shares the exact Hebrew root ('wonderful') of the Angel's name in Judges 13:18?",
       options: [
-        "Jonah 1:1",
-        "Malachi 1:6",
-        "Haggai 2:4",
-        "Isaiah 9:6 ('For to us a child is born... and He will be called Wonderful Counselor')",
+        "Micah 5:2",
+        "Jeremiah 23:5",
+        "Malachi 3:1",
+        "Isaiah 9:6",
       ],
       correctIndex: 3,
       explanation:
-        "Long before Bethlehem, the mysterious Angel of the LORD disclosed a name too glorious for mortal minds—foreshadowing Immanuel.",
+        "Isaiah 9:6 ('For to us a child is born... and He will be called Wonderful Counselor') shares the exact Hebrew root peliʾî with Judges 13:18—foreshadowing Immanuel long before Bethlehem.",
       kind: "connection",
       connectionRef: "Isaiah 9:6",
     },

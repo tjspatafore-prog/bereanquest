@@ -48,15 +48,25 @@ export const INTERMEDIATE_GENESIS_OPEN: Lesson[] = [
     quiz: [
       {
         prompt: "How do Days 1–3 and Days 4–6 of Genesis 1 pair together?",
-        options: ["They repeat the same items", "**Days 1–3 *form* the three realms (light, sky/sea, land) and Days 4–6 *fill* those exact realms!**", "Only Day 1 matters", "Days 4–6 undo Days 1–3"],
+        options: [
+          "Days 4–6 repeat the same creations with greater detail",
+          "Days 1–3 form three realms and Days 4–6 fill those realms",
+          "Days 1–3 focus on earth while Days 4–6 focus only on heaven",
+          "Days 4–6 reverse the order established on the first three days",
+        ],
         correctIndex: 1,
-        explanation: "God's careful symmetry directly answers *'formless and empty'* in Genesis 1:2!",
+        explanation: "God's symmetry directly answers 'formless and empty' in Genesis 1:2: Days 1–3 form light, sky/sea, and land, and Days 4–6 fill those exact realms with lights, birds/fish, and land creatures.",
       },
       {
         prompt: "Why did God bless and rest on the Seventh Day (Genesis 2:2–3)?",
-        options: ["He ran out of energy", "**To mark His finished creation as complete and establish a holy rhythm of joy and rest with Him!**", "Because creation was unfinished", "Only for angels"],
+        options: [
+          "Because forming humanity drained His creative power",
+          "To mark creation finished and set a holy rhythm of rest",
+          "To pause His work until Adam completed the garden",
+          "To separate heavenly worship from earthly labor",
+        ],
         correctIndex: 1,
-        explanation: "Sabbath rest invites humanity to trust the Creator's finished work.",
+        explanation: "God did not rest from exhaustion; Sabbath rest celebrates His finished work and invites humanity into a sacred weekly rhythm of joy and trust.",
       },
     ],
     reflectionPrompt: "How does knowing you are made in God's image and invited into His rest reshape how you treat your work and your week?",
@@ -103,15 +113,25 @@ export const INTERMEDIATE_GENESIS_OPEN: Lesson[] = [
     quiz: [
       {
         prompt: "What was the serpent's very first strategy to tempt Eve in Genesis 3:1?",
-        options: ["Physical force", "**Planting doubt about God's Word and generosity (*'Did God really say?'*)**", "Offering money", "Threatening Adam"],
+        options: [
+          "Threatening Eve with banishment from the garden",
+          "Casting doubt on God's spoken word and goodness",
+          "Promising Eve greater rule over Adam's household",
+          "Claiming the tree belonged to rival garden spirits",
+        ],
         correctIndex: 1,
-        explanation: "Sin always begins by questioning whether God's Word is truly good and trustworthy.",
+        explanation: "By asking 'Did God really say?', the serpent twisted God's generous permission (Gen 2:16) into suspicion that God was withholding good.",
       },
       {
         prompt: "How does God providing **garments of skin** (Genesis 3:21) point forward to the rest of the Bible?",
-        options: ["It teaches fashion", "**It foreshadows substitutionary sacrifice — God Himself providing a covering for human shame!**", "It ends all work", "It replaces prayer"],
+        options: [
+          "It marks the start of trade and weaving across Eden",
+          "It foreshadows a sacrificial covering provided by God",
+          "It cancels the requirement to till the ground daily",
+          "It establishes leather garments exclusively for priests",
+        ],
         correctIndex: 1,
-        explanation: "Fig leaves fade; God's covering lasts — pointing ahead to Leviticus and the cross of Christ!",
+        explanation: "Self-made fig leaves fade quickly; God's provision of animal skins anticipates Israel's sacrificial system and Christ's covering for human shame.",
       },
     ],
     reflectionPrompt: "When you mess up, do you run *into the bushes* like Adam and Eve, or step into the open to meet the Father's grace?",

@@ -48,15 +48,25 @@ export const ADVANCED_GENESIS_OPEN: Lesson[] = [
     quiz: [
       {
         prompt: "How does **Exodus 25–40** (building the Tabernacle) intentionally echo **Genesis 1:1–2:3**?",
-        options: ["Same animal list", "**Seven divine creative speeches climaxing in God's presence filling a finished sanctuary.**", "Same mountain", "Exact same chapter length"],
+        options: [
+          "Israel's ceremonial laws repeat the six days of agricultural seasons in order",
+          "Seven divine speeches culminate in God's glory filling a finished sanctuary",
+          "Both texts record identical measurements for the sacred courtyard and bronze altar",
+          "Moses wrote both sections as liturgical prayers for the annual Day of Atonement",
+        ],
         correctIndex: 1,
-        explanation: "The Tabernacle was a portable **mini-Eden** restoring the temple fellowship lost in Genesis 3.",
+        explanation: "Like the seven creative days of Genesis 1, the Tabernacle instructions unfold in seven divine speeches and conclude with God's glory filling the sanctuary. The Tabernacle functioned as a portable mini-Eden restoring the fellowship fractured in Genesis 3.",
       },
       {
         prompt: "What does **Day 7 lacking the closing 'evening and morning' formula** foreshadow in New Testament theology?",
-        options: ["A scribal omission", "**God's ongoing, unclosed Sabbath rest (`sabbatismos`, Hebrews 4:9) entered through Christ.**", "Night disappeared", "Only six days existed"],
+        options: [
+          "A late scribal condensation of a longer liturgical poem from Sinai",
+          "God's ongoing, unclosed Sabbath rest entered through Christ",
+          "The temporary suspension of Israel's calendar until the Temple was built",
+          "A symbolic shift from literal creation days to purely angelic worship",
+        ],
         correctIndex: 1,
-        explanation: "Redemption restores humanity straight back into Day 7's endless fellowship.",
+        explanation: "Hebrews 4:9 draws on Day 7's open-ended formula to describe God's unclosed Sabbath rest (Greek *sabbatismos*). Redemption brings believers back into that enduring fellowship with God.",
       },
     ],
     reflectionPrompt: "How does viewing the world as **God's sanctuary** (and yourself as His royal priest) elevate ordinary daily choices?",
@@ -103,15 +113,25 @@ export const ADVANCED_GENESIS_OPEN: Lesson[] = [
     quiz: [
       {
         prompt: "What recurring **geographical direction** in Genesis symbolizes drifting away from God's sanctuary presence (starting in 3:24)?",
-        options: ["North", "**Moving *East* (exiled east of Eden, Cain east, Babel east, Lot east — reversed when entering the Tabernacle westward).**", "South", "West"],
+        options: [
+          "Northward, echoing later invasions from Mesopotamian empires",
+          "Eastward, later reversed when worshipers enter the Tabernacle westward",
+          "Southward, toward the arid wilderness where Israel later wandered",
+          "Westward, away from the rivers flowing out of the original garden",
+        ],
         correctIndex: 1,
-        explanation: "Sacred geography weaves Genesis 3 directly into Exodus's Tabernacle architecture.",
+        explanation: "Genesis repeatedly uses eastward movement to mark drift from God's presence: exile east of Eden (3:24), Cain settling east (4:16), Babel built in the east (11:2), and Lot moving east toward Sodom (13:11). Tabernacle worship deliberately reverses this trajectory, entering from east to west.",
       },
       {
         prompt: "How does Genesis 3:15 establish the Bible's overarching conflict?",
-        options: ["Human vs. nature", "**Enmity between the serpent's seed and the *woman's Seed* — culminating in Christ crushing Satan through His suffering.**", "Rich vs. poor", "Kings vs. priests"],
+        options: [
+          "It pits human agriculture against a permanently hostile natural creation",
+          "It sets enmity between the serpent's seed and the woman's Seed until evil is crushed",
+          "It defines an enduring rivalry between Israel's royal court and the Levitical priesthood",
+          "It contrasts the righteous line of Seth with every nation outside the borders of Canaan",
+        ],
         correctIndex: 1,
-        explanation: "Every covenant from Noah to David carries the Genesis 3:15 promise forward to Calvary.",
+        explanation: "Known as the protoevangelium, Genesis 3:15 frames the Two-Seeds conflict traced across the covenants from Noah to David. It culminates in Christ bruising His heel in suffering while crushing the serpent's head (Gal 3:16; Rom 16:20; Rev 12).",
       },
     ],
     reflectionPrompt: "Trace how Jesus (*the Last Adam*) personally absorbed one part of Genesis 3's curse (shame, thorns, sweat, or exile) for you.",

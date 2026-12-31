@@ -13,6 +13,11 @@ import {
   Sparkles,
 } from "lucide-react";
 import { getLessonsByTrack, getTrackMeta, type Lesson } from "@/data/tracks";
+import {
+  WORD_STUDY_TOPICS,
+  getWordStudyTopics,
+  type WordStudyTopicId,
+} from "@/data/word-study-topics";
 import { useProgress } from "@/components/Providers";
 import { PdfDownloadButton } from "@/components/PdfDownloadButton";
 import { RichText } from "@/components/RichText";
@@ -23,6 +28,7 @@ export default function TrackDetailPage() {
   const track = getTrackMeta(params.track);
   const { state, setActiveTrack } = useProgress();
   const [filter, setFilter] = useState<"all" | "remaining" | "done">("all");
+  const [wsTopic, setWsTopic] = useState<WordStudyTopicId | "all">("all");
 
   const lessons = useMemo(
     () => (track ? getLessonsByTrack(track.id as TrackId) : []),
@@ -35,12 +41,19 @@ export default function TrackDetailPage() {
       const done = Boolean(state.completedLessons[l.id]);
       if (filter === "remaining" && done) continue;
       if (filter === "done" && !done) continue;
+      if (
+        track?.id === "word-study" &&
+        wsTopic !== "all" &&
+        !getWordStudyTopics(l.id).includes(wsTopic)
+      ) {
+        continue;
+      }
       const list = map.get(l.unit) ?? [];
       list.push(l);
       map.set(l.unit, list);
     }
     return Array.from(map.entries());
-  }, [lessons, filter, state.completedLessons]);
+  }, [lessons, filter, wsTopic, track?.id, state.completedLessons]);
 
   if (!track) {
     return (
@@ -118,29 +131,78 @@ export default function TrackDetailPage() {
       </div>
 
       {/* Filters */}
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex gap-1.5">
-          {(
-            [
-              ["all", `All (${lessons.length})`],
-              ["remaining", `Remaining (${lessons.length - doneCount})`],
-              ["done", `Completed (${doneCount})`],
-            ] as const
-          ).map(([id, label]) => (
+      <div className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex gap-1.5">
+            {(
+              [
+                ["all", `All (${lessons.length})`],
+                ["remaining", `Remaining (${lessons.length - doneCount})`],
+                ["done", `Completed (${doneCount})`],
+              ] as const
+            ).map(([id, label]) => (
+              <button
+                key={id}
+                onClick={() => setFilter(id)}
+                className="px-3.5 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer"
+                style={
+                  filter === id
+                    ? { backgroundColor: "var(--gold-soft)", borderColor: "var(--gold)" }
+                    : { backgroundColor: "var(--card)", borderColor: "var(--border)" }
+                }
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+          {track.id === "word-study" && wsTopic !== "all" && (
             <button
-              key={id}
-              onClick={() => setFilter(id)}
-              className="px-3.5 py-1.5 rounded-full text-xs font-semibold border transition"
+              type="button"
+              onClick={() => setWsTopic("all")}
+              className="text-xs font-semibold text-[var(--gold)] hover:underline cursor-pointer"
+            >
+              Clear topic filter
+            </button>
+          )}
+        </div>
+
+        {/* Word Study Topic Chips (282 tagged roots) */}
+        {track.id === "word-study" && (
+          <div className="flex flex-wrap gap-1.5 pt-1">
+            <button
+              type="button"
+              onClick={() => setWsTopic("all")}
+              className="px-3 py-1 rounded-full text-[11px] font-semibold border transition cursor-pointer"
               style={
-                filter === id
-                  ? { backgroundColor: "var(--gold-soft)", borderColor: "var(--gold)" }
-                  : { backgroundColor: "var(--card)", borderColor: "var(--border)" }
+                wsTopic === "all"
+                  ? { backgroundColor: "var(--primary)", borderColor: "var(--primary)", color: "var(--primary-fg)" }
+                  : { backgroundColor: "var(--surface)", borderColor: "var(--border)", color: "var(--ink-muted)" }
               }
             >
-              {label}
+              All Topics ({lessons.length})
             </button>
-          ))}
-        </div>
+            {WORD_STUDY_TOPICS.map((topic) => {
+              const count = lessons.filter((l) => getWordStudyTopics(l.id).includes(topic.id)).length;
+              const selected = wsTopic === topic.id;
+              return (
+                <button
+                  type="button"
+                  key={topic.id}
+                  onClick={() => setWsTopic(selected ? "all" : topic.id)}
+                  title={topic.description}
+                  className="px-3 py-1 rounded-full text-[11px] font-semibold border transition cursor-pointer"
+                  style={
+                    selected
+                      ? { backgroundColor: topic.color, borderColor: topic.color, color: "#fff" }
+                      : { backgroundColor: "var(--card)", borderColor: "var(--border)", color: "var(--ink)" }
+                  }
+                >
+                  {topic.label} ({count})
+                </button>
+              );
+            })}
+          </div>
+        )}
       </div>
 
       {/* Grouped Story Units */}

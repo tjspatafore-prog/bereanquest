@@ -42,15 +42,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What exact visual sound-play links the almond tree (*šāqēḏ*) to God's promise in Jeremiah 1:12?",
-        options: ["White bark", "Its exact 3 consonants match ***šōqēḏ* ('watching / wide awake')**—God actively watches His Word to perform it.", "Sweet fruit", "Deep roots"],
+        options: ["Its color echoes šāqēa, meaning bleached white linen", "Its three consonants match šōqēḏ, meaning watching or awake", "Its aroma links to qōḏēš, signifying sacred incense", "Its growth mirrors šāqāṭ, denoting silent winter rest"],
         correctIndex: 1,
-        explanation: "Every spring blossom around Anathoth became a silent sermon of God's watchfulness.",
+        explanation: "The Hebrew root š-q-d links the almond tree (šāqēḏ) with God's participle šōqēḏ ('watching / awake'), making every spring blossom around Anathoth a reminder that God actively guards His Word to perform it.",
       },
       {
         prompt: "Why did ancient Israelites dub the almond 'the wakeful tree'?",
-        options: ["Tallest trunk", "It is the **first tree to blossom each winter/early spring** across the Judean hills.", "Never drops leaves", "Grows underwater"],
+        options: ["It towers above other orchard trees before spring rains", "It is the first tree to blossom in late winter across Judah", "It keeps green foliage throughout every desert drought", "Its deep taproot reaches underground cistern springs year-round"],
         correctIndex: 1,
-        explanation: "Hope breaks first while everything else still looks asleep.",
+        explanation: "Blooming in late January across Judean ridges weeks before other trees wake, the almond became a living calendar sign that God stays awake even in deep winter.",
       },
     ],
     reflectionPrompt: "Where do you need **Jeremiah 1:12** reassuring you God stays *awake* over promises that look dormant?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Which famous Genesis patriarch's name echoes directly inside Hebrew *ʿāqōḇ* ('deceitful', Jer 17:9)?",
-        options: ["Abraham", "***Jacob* (*Yaʿăqōḇ*)**—exposing the crooked, self-justifying impulse inside fallen human hearts.", "Noah", "Joseph"],
+        options: ["Abraham, evoking the long covenant wait in Canaan", "Jacob, evoking the crooked heel-grabber impulse", "Esau, evoking the impulsive appetite of the hunter", "Ishmael, evoking the restless desert wanderer"],
         correctIndex: 1,
-        explanation: "Every heart needs the same Peniel transformation Jacob received.",
+        explanation: "Hebrew ʿāqōḇ ('crooked / deceitful') shares its exact root with Yaʿăqōḇ (Jacob, Gen 27:36), reminding every reader that human hearts need the same transformation Jacob received at Peniel.",
       },
       {
         prompt: "What happens to the trusting riverside tree when drought arrives according to Jeremiah 17:8?",
-        options: ["It escapes heat completely", "Heat *still* comes, yet its deep roots reach the stream so its leaves stay **green and never stop bearing fruit.**", "It dies quickly", "It moves north"],
+        options: ["God shields it completely from any seasonal heat or drought", "Heat still arrives, yet deep roots stay green and bear fruit", "Its leaves wither briefly before sprouting again next spring", "Its branches drop their fruit to preserve scarce trunk moisture"],
         correctIndex: 1,
-        explanation: "Resilience flows from *where your roots drink*, not avoiding hard summers.",
+        explanation: "Jeremiah 17:8 echoes Psalm 1:3: drought still comes, yet roots sunk beside the stream keep the leaves green and fruitfulness unbroken.",
       },
     ],
     reflectionPrompt: "Where do you spot a subtle *'Jacob-like'* excuse inside your own motives—ready for **Jer 17:14's** honest healing?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What vital historical setting makes Jeremiah 29:11 far deeper than a generic 'easy success' slogan?",
-        options: ["Solomon's golden palace", "Addressed to **exiles facing 70 years in Babylon**, commanding them to build homes and seek *Babylon's* peace while clinging to God's promise.", "Before Sinai", "Roman Judea"],
+        options: ["It promised Solomon's golden palace an uninterrupted dynasty", "It spoke to exiles facing seventy years inside Babylon", "It instructed wilderness campers waiting to enter Canaan", "It comforted Judeans living under heavy Roman taxation"],
         correctIndex: 1,
-        explanation: "God's *šālôm* holds firm even during long seasons you never chose.",
+        explanation: "Written to deportees after false prophets predicted a two-year return, Jeremiah 29 commands exiles to build homes and seek Babylon's šālôm while trusting God's ultimate promise.",
       },
       {
         prompt: "What recent archaeological discovery revealed real Jewish families building lives in Babylon matching Jer 29:5–6?",
-        options: ["Rosetta Stone", "The **Al-Yahudu cuneiform clay tablets**.", "Siloam Tunnel", "Dead Sea Copper Scroll"],
+        options: ["The Lachish letters written on pottery ostraca", "The Al-Yahudu cuneiform clay tablets from Babylon", "The Siloam Tunnel inscription beneath Jerusalem", "The Ketef Hinnom silver priestly blessing scroll"],
         correctIndex: 1,
-        explanation: "Faithful exiles obeyed Jeremiah—and kept YHWH's faith alive across generations.",
+        explanation: "Published in 2014–2015, the Al-Yahudu archives document exiled Jewish families buying land, farming, and thriving in Babylon just as Jeremiah 29:5–6 instructed.",
       },
     ],
     reflectionPrompt: "Where do you resist *'building houses and seeking peace'* right inside an imperfect season you hoped would end faster?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What unique literary milestone belongs to *bǝrîṯ ḥăḏāšāh* ('new covenant') in Jeremiah 31:31?",
-        options: ["Appears 90× in OT", "It is the **sole explicit occurrence of 'new covenant' in the entire Old Testament**—quoted directly in Luke 22:20 & Heb 8.", "Only in Daniel", "From Gen 1"],
+        options: ["It recurs across dozens of psalms praising the Sinai treaty", "It is the sole explicit Old Testament use of new covenant", "It appears only in Daniel's Aramaic throne-room visions", "It derives directly from Abraham's cutting of animals in Genesis"],
         correctIndex: 1,
-        explanation: "Every line of the New Testament literally gets its *name* right here.",
+        explanation: "Hebrew bǝrîṯ ḥăḏāšāh occurs uniquely in Jeremiah 31:31 in the OT and is echoed at the Last Supper (Luke 22:20) and in the NT's longest OT quotation (Hebrews 8:8–12; 10:16–17).",
       },
       {
         prompt: "What causal word (*kî*, 'for/because') in Jeremiah 31:34 unlocks all the blessings above it?",
-        options: ["Better buildings", "'**FOR I will forgive their wickedness** and will remember their sins no more.'", "Stricter priests", "Longer scrolls"],
+        options: ["For I will replace their wooden altars with grander stone", "For I will forgive their wickedness and remember sin no more", "For I will appoint stricter priests to teach the Torah daily", "For I will gather every tribe back into fortified walls"],
         correctIndex: 1,
-        explanation: "Complete forgiveness powers intimate knowing and joyful obedience from the inside.",
+        explanation: "The causal conjunction kî ('for / because') in Jeremiah 31:34 shows that God's complete pardon (sālaḥ) isn't an afterthought—it is the engine powering internal law-writing and personal knowledge of God.",
       },
     ],
     reflectionPrompt: "Where do you feel the difference between obeying *stone rules outside* vs. *God's heart written inside*?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Ezekiel pile up cautious phrases like 'appearance of the likeness of the glory' (1:26–28)?",
-        options: ["He forgot words", "Out of **reverent humility**, guarding God's uncontainable majesty from literal idolatry.", "He wore blindfolds", "Bad translation"],
+        options: ["Exilic scribes edited out his clearer earlier metaphors", "Reverent humility guards God's glory from literal idolatry", "Persian censors barred prophets from describing heavenly thrones", "Babylonian vocabulary lacked precise words for royal fire"],
         correctIndex: 1,
-        explanation: "Apocalyptic imagery points toward glory *without* ever caging God inside canvas or stone.",
+        explanation: "Stacking cautious terms like dǝmûṯ ('likeness') and marʾēh ('appearance') honors God's uncontainable majesty so no idol-maker can claim to sketch YHWH verbatim.",
       },
       {
         prompt: "What comforting Genesis 9 covenant emblem surrounds the rich glory in Ezekiel 1:28?",
-        options: ["A cedar tree", "The **rainbow (*qešeṯ*)**—guaranteeing mercy wraps even blazing judgment.", "Twelve stars", "A bronze snake"],
+        options: ["The branching cedar symbolizing royal Davidic permanence", "The rainbow signifying covenant mercy encircling blazing glory", "The bronze serpent recalling wilderness healing and rescue", "The twelve gemstones evoking Aaron's priestly breastplate"],
         correctIndex: 1,
-        explanation: "Same bow that reappears encircling the throne in **Revelation 4:3.**",
+        explanation: "Hebrew qešeṯ ('rainbow') recalls Genesis 9:13 and reappears encircling the heavenly throne in Revelation 4:3, showing mercy wrapped around judgment.",
       },
     ],
     reflectionPrompt: "Do you quietly assume God only meets you in *ideal settings*—forgetting His wheeled throne rides straight into mud?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What emphatic Hebrew construction launches God's rescue promise in Ezekiel 34:11?",
-        options: ["'Maybe later'", "'***Hinǝnî-ʾānî***' — literally '**Behold Me, I *MYSELF*.**' (taking direct personal ownership of the flock.)", "'Send Moses'", "'Wait for rain'"],
+        options: ["A cohortive call urging the priests to gather the scattered sheep", "An emphatic double pronoun meaning behold Me, I Myself", "A royal imperative commissioning Moses to renew the Sinai flock", "A rhetorical lament asking who remains to feed the pasture"],
         correctIndex: 1,
-        explanation: "Every line of **John 10 & Luke 15** claims *that exact divine promise* fulfilled in Jesus.",
+        explanation: "Hebrew hinǝnî-ʾānî stresses God's direct personal intervention after abusive leaders failed, laying the exact script Jesus claims in John 10:11 and Luke 15.",
       },
       {
         prompt: "Which twin commitments keep God's shepherding deeply just in Ezekiel 34:16?",
-        options: ["Only punishing everyone", "**Tenderly rescuing the lost, straying, injured & weak**—while **judging arrogant oppressors**.", "Ignoring flocks", "Building towers"],
+        options: ["Scattering every flock equally so all nations begin over", "Rescuing the lost and injured while judging abusive oppressors", "Replacing all human elders permanently with angelic guardians", "Withdrawing protection until the weak prove their faithfulness"],
         correctIndex: 1,
-        explanation: "Real love *always* protects vulnerable sheep from bullies.",
+        explanation: "Ezekiel 34:16 holds tender care (ḥāḇaš, bandaging the injured) together with firm justice (bǝ-mišpāṭ) against oppressive leaders who mistreated vulnerable sheep.",
       },
     ],
     reflectionPrompt: "Which of Ezek 34:16's four care actions (*lost, straying, injured, weak*) matches how your heart needs Jesus today?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Which Gospel conversation relies directly on Ezekiel 36:25–27 ('clean water' + 'Spirit')?",
-        options: ["Zacchaeus' tree", "**Jesus and Nicodemus in John 3:5–10** ('born of **water and the Spirit**').", "Rich young ruler", "Thomas' doubt"],
+        options: ["The cleansing of Zacchaeus at his dining table in Jericho", "Jesus teaching Nicodemus about water and the Spirit", "The questioning of the rich young ruler regarding eternal life", "Thomas demanding visible proof inside the locked upper room"],
         correctIndex: 1,
-        explanation: "Every line of Jesus' night talk echoed Ezekiel's New Covenant promise.",
+        explanation: "In John 3:5–10, Jesus expects Nicodemus as Israel's teacher to recognize Ezekiel 36:25–27's paired promises of sprinkled clean water (mayim ṭǝhōrîm) and a new Spirit (rûaḥ ḥăḏāšāh).",
       },
       {
         prompt: "What astonishing reason launches God's rescue in Ezekiel 36:22?",
-        options: ["Israel finally earned it", "'**It is not for your sake… but for My holy Name**'—displaying pure unmerited grace before watching nations.", "Babylon paid ransom", "No reason"],
+        options: ["Because Judah finally kept the Sabbath faithfully in Babylon", "Not for Israel's sake, but to vindicate God's holy Name", "Because Cyrus paid the full covenant ransom owed to YHWH", "Because exile had purified every idolatrous impulse completely"],
         correctIndex: 1,
-        explanation: "God stakes His *own reputation* on redeeming messy sinners.",
+        explanation: "Ezekiel 36:22 anchors restoration in God's own reputation and unmerited grace before watching nations, never in human merit.",
       },
     ],
     reflectionPrompt: "Where do you need a *stone-to-flesh* miracle rather than another layer of polite willpower?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What happens every 1,000 cubits (~1,500 ft) as Ezekiel measures the river flowing *without tributaries*?",
-        options: ["It dries up", "It deepens **miraculously on its own**: *ankle → knee → waist → too deep to cross.* (symbolizing overflowing grace.)", "It turns salty", "It stops"],
+        options: ["It gradually evaporates into dry Arabah sandbanks without rain", "It deepens from ankle to knee to waist until too deep to cross", "It turns increasingly bitter as it approaches the Dead Sea shore", "It divides into four smaller channels mirroring the rivers of Eden"],
         correctIndex: 1,
-        explanation: "God's Kingdom starts tiny like a mustard seed—and fills the entire earth.",
+        explanation: "With zero tributaries, the temple trickle swells every 1,000 cubits (~1,500 ft) from ankle-deep to uncrossable waters, picturing God's unstoppable, life-giving grace.",
       },
       {
         prompt: "Which closing Revelation image quotes Ezekiel 47:12 almost verbatim?",
-        options: ["Seven bowls", "**Trees beside the river of life bearing monthly fruit and leaves *for the healing of the nations.*** (Rev 22:1–2)", "Two witnesses", "Bronze door"],
+        options: ["The seven bowls of wrath poured over the darkened earth", "Trees yielding monthly fruit with leaves to heal the nations", "Two prophetic witnesses standing before the earthly temple", "A bronze threshold sealing the outer court against strangers"],
         correctIndex: 1,
-        explanation: "From Eden through Ezekiel straight to New Jerusalem, God's river *heals everything it touches.*",
+        explanation: "Revelation 22:1–2 echoes Ezekiel 47:12 almost verbatim, using lǝ-ṯǝrûpāh ('for healing') to trace God's life-giving river from Eden to New Jerusalem.",
       },
     ],
     reflectionPrompt: "Are you content standing *ankle-deep* near the edge—when **Ezekiel 47** invites you deeper into grace?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Daniel switch seamlessly from Hebrew into Imperial Aramaic across chapters 2:4b–7:28?",
-        options: ["He forgot Hebrew", "Aramaic was the **international language of the empires**—proclaiming God's sovereignty straight to pagan kings worldwide.", "By scribe error", "Only songs"],
+        options: ["Persian scribes translated an earlier Hebrew poem inaccurately", "Aramaic served as the empire's common tongue addressing kings", "Chapters 2–7 preserve court songs composed only in Babylon", "Daniel reserved Hebrew solely for private Levitical prayers"],
         correctIndex: 1,
-        explanation: "Every chapter addresses global nations in their own street language.",
+        explanation: "Daniel 2:4b–7:28 uses Imperial Aramaic—the international lingua franca of Babylon and Persia—to proclaim YHWH's sovereignty directly to pagan emperors and global nations.",
       },
       {
         prompt: "What does 'cut out, *not by human hands*' (Dan 2:34, 45) highlight about the Kingdom Stone?",
-        options: ["Poor quarry", "Its **supernatural, divine origin**—launched directly by God, never human politics or conquest.", "Magic dust", "Weak rock"],
+        options: ["It refers to a rough boulder shaped without mason iron tools", "It marks the Kingdom's supernatural origin apart from human power", "It echoes ancient myths of falling meteorites sent as omens", "It signals an unfinished remnant awaiting later royal armies"],
         correctIndex: 1,
-        explanation: "Fulfilled when Jesus stepped onto earth launching an unbreakable eternal Kingdom.",
+        explanation: "Aramaic ʾeḇen dî lāʾ ḇîḏayin ('not by human hands') stresses that God Himself launches this eternal Kingdom—never human diplomacy, lobbying, or military conquest.",
       },
     ],
     reflectionPrompt: "Where do you nervously treat *fragile clay-and-iron headlines* as permanent—forgetting **Dan 2:44**?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What honest nuance helps clarify Nebuchadnezzar's exact Aramaic phrase *bar-ʾĕlāhîn* (Dan 3:25)?",
-        options: ["He quoted John 1", "As a pagan king he said '**a son of the gods**' (calling Him an angel in v. 28)—canonically pointing to God's own saving presence/Christophany.", "He spoke Greek", "He saw Moses"],
+        options: ["He intentionally echoed Psalm 2's royal enthronement language", "He spoke as a polytheist saying a son of the gods", "He borrowed a Greek philosophical phrase describing cosmic logos", "He mistook the fourth figure for the prophet Daniel in disguise"],
         correctIndex: 1,
-        explanation: "Respecting historical speakers while savoring whole-Bible Christology keeps exegesis sharp.",
+        explanation: "Honest exegesis honors Nebuchadnezzar's own Aramaic speech (bar-ʾĕlāhîn, 'a son of the gods,' called an angel in v. 28) while recognizing canonical Christophany.",
       },
       {
         prompt: "What astonishing physical detail verified the miracle after the three friends walked out (Dan 3:27)?",
-        options: ["Golden helmets", "Zero burned hair, un-scorched robes—**not even the *smell of fire/smoke* remained on them.**", "Ash piles", "Singing birds"],
+        options: ["Their outer cloaks emerged miraculously plated in gleaming brass", "No hair was singed and not even smoke smell remained", "The furnace coals turned into cold ash beneath their sandals", "A cool spring of canal water burst open beside the doorway"],
         correctIndex: 1,
-        explanation: "Only the *ropes* that tied them disappeared inside the flames.",
+        explanation: "Daniel 3:27 highlights total deliverance: only the ropes binding them burned away, leaving hair, robes, and even their scent untouched by fire.",
       },
     ],
     reflectionPrompt: "What *rope* might God actually be burning *off* you right inside a hard season you wished to skip?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What unmistakable divine claim inside Daniel 7:13 made the High Priest tear his robe in Mark 14:62?",
-        options: ["Calling Himself carpenter", "He rides **'with the *clouds* of heaven'** (an exclusive YHWH image.) and receives ***pǝlaḥ* (worship.)** from all nations.", "Mentioning Egypt", "Asking for gold"],
+        options: ["He claimed royal descent from David's pre-exilic court line", "He rides the clouds of heaven and receives universal worship", "He promised to rebuild Solomon's stone altar before Passover", "He invoked Moses' authority to reinterpret the Sabbath laws"],
         correctIndex: 1,
-        explanation: "Jesus knowingly invoked His supreme Daniel 7:13 identity—sealing His death sentence.",
+        explanation: "In the OT, only YHWH rides clouds (Ps 68:4; Isa 19:1), and Aramaic pǝlaḥ ('serve/worship,' v. 14) is strictly reserved for God alone—making Jesus' quote in Mark 14:62 unmistakable.",
       },
       {
         prompt: "What sharp visual contrast separates Daniel 7's four earthly empires from the Son of Man?",
-        options: ["Tall vs. short", "Empires rise out of **chaotic seas as monstrous *beasts***; God's King comes **from heaven as a true *human***.", "Fast vs. slow", "East vs. west"],
+        options: ["The beasts build tall towers while the king descends quietly", "Empires rise as sea-beasts while God's King arrives as human", "The beasts fight in distant deserts while the king rules Zion", "The beasts receive brief silver crowns while the king wears iron"],
         correctIndex: 1,
-        explanation: "Brutal empire power vs. righteous, compassionate, God-authorized humanity.",
+        explanation: "Daniel 7 contrasts brutal pagan empires erupting out of chaotic seas as monstrous beasts with God's righteous Kingdom arriving from heaven in truly human form.",
       },
     ],
     reflectionPrompt: "How does knowing **'Son of Man' = Daniel 7's *Cloud-Riding King*** electrify your next reading of the Gospels?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What five covenant gifts replace money as God's 'bride-price' in Hosea 2:19–20?",
-        options: ["Gold, oxen, oil, wheat, wine", "**Righteousness, justice, steadfast love (*ḥesed*), compassion (*raḥămîm*), and faithfulness (*ʾĕmûnāh*).**", "Cities, ships, crowns", "Scrolls only"],
+        options: ["Gold, oxen, pressed olive oil, fine wheat, and festival wine", "Righteousness, justice, loyal love, compassion, and faithfulness", "Fortified cities, merchant ships, silver crowns, and vineyards", "Priestly scrolls, temple curtains, bronze basins, and incense"],
         correctIndex: 1,
-        explanation: "God Himself brings every virtue needed to make the marriage last *forever.*",
+        explanation: "Replacing the traditional mōhar (bride-price), God Himself brings ṣeḏeq, mišpāṭ, ḥesed, raḥămîm, and ʾĕmûnāh to make His covenant marriage endure forever.",
       },
       {
         prompt: "What intimate covenant result caps the end of Hosea 2:20?",
-        options: ["Building walls", "'**And you will *know* (*yāḏaʿ*) the LORD.**' (deep, loyal covenant intimacy.)", "Silent fear", "Moving to Moab"],
+        options: ["And you will rebuild the broken walls of ancient Samaria", "And you will know the LORD in intimate covenant loyalty", "And you will tremble silently before the approaching storm", "And you will carry sacred tribute to the distant eastern sea"],
         correctIndex: 1,
-        explanation: "Echoed centuries later inside **Jeremiah 31:34.**",
+        explanation: "Hebrew wǝyāḏaʿat ʾeṯ-YHWH denotes deep marital covenant intimacy, echoing forward into Jeremiah 31:34's new covenant promise.",
       },
     ],
     reflectionPrompt: "How does picturing God proposing *'forever'* with **five grace-rings** transform quiet shame today?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew idiom keeps Hosea 6:6 ('mercy, and not sacrifice') from outlawing God's own Torah sacrifices?",
-        options: ["Scribe typo", "**Dialectical negation**—a Semitic way of stressing priority: '**I delight in *mercy far MORE than* bare ritual sacrifice.**'", "Greek grammar", "Poetry rhyme"],
+        options: ["A scribal omission that dropped a conditional clause about priests", "Dialectical negation stressing mercy far outranks bare ritual", "A Greek rhetorical device imported by later Septuagint editors", "A strict legal decree abolishing all Levitical altar offerings"],
         correctIndex: 1,
-        explanation: "Sacrifice serves *ḥesed*; whenever it replaces *ḥesed*, God rejects the hollow smoke.",
+        explanation: "Semitic dialectical negation ('X, not Y') highlights priority: God delights in covenant mercy (ḥesed) and knowing Him far more than empty sacrifices detached from love.",
       },
       {
         prompt: "In which two Gospel scenes did Jesus directly quote Hosea 6:6?",
-        options: ["Cana & Emmaus", "**Eating with tax collectors/sinners (Matt 9:13)** and **plucking grain on Sabbath (Matt 12:7).**", "Calming storm & walking on water", "Palm Sunday"],
+        options: ["At the wedding in Cana and on the road to Emmaus", "Eating with sinners and plucking grain on the Sabbath", "Calming the Galilean storm and walking on the night sea", "Riding into Jerusalem and clearing the outer temple courts"],
         correctIndex: 1,
-        explanation: "Compassion *always* interprets God's commands accurately.",
+        explanation: "Jesus cites Hosea 6:6 twice in Matthew (9:13 and 12:7), urging religious experts to 'go and learn' that compassion rightly interprets God's commands.",
       },
     ],
     reflectionPrompt: "Where do you need **Hosea 6:6** softening sharp critique into *merciful knowing* today?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Which three human barriers does Joel 2:28–29 shatter when God 'pours out' (*šāpaḵ*) His Spirit?",
-        options: ["North, south, east", "**Gender** (sons *&* daughters), **age** (old *&* young), and **class/status** (even male *&* female servants.)", "Rich, richer, richest", "Priests only"],
+        options: ["Tribal borders dividing northern, southern, and eastern clans", "Gender, age, and social class across all flesh", "Levitical ranks restricting prophecy to priests, elders, and scribes", "Regional dialects separating Judean pilgrims from distant Gentiles"],
         correctIndex: 1,
-        explanation: "Fulfilled explosively at Pentecost (Acts 2) inside a multi-national crowd.",
+        explanation: "Using šāpaḵ ('pour out like a torrent'), Joel 2:28–29 sweeps aside barriers of gender (sons and daughters), age (old and young), and status (male and female servants).",
       },
       {
         prompt: "Which New Testament letter quotes Joel 2:32 ('everyone who calls on the Name of the LORD will be saved') directly referring to *Jesus*?",
-        options: ["3 John", "**Romans 10:13** (alongside Peter in Acts 2:21.).", "Philemon", "Jude"],
+        options: ["The third epistle of John praising faithful hospitality", "Paul's letter to the Romans applying it to Christ", "Paul's brief appeal to Philemon concerning Onesimus", "The epistle of Jude warning against ungodly teachers"],
         correctIndex: 1,
-        explanation: "Uniting OT monotheism directly onto calling upon Christ as Lord.",
+        explanation: "Romans 10:13 quotes Joel 2:32 verbatim—alongside Peter's Pentecost sermon in Acts 2:21—applying the call on YHWH's Name directly to Jesus as Lord.",
       },
     ],
     reflectionPrompt: "Who in our world might feel *too overlooked*—needing to hear **Joel 2:28** includes them completely?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial distinction separates *naḥal ʾêṯān* ('ever-flowing stream', Amos 5:24) from ordinary desert wadis?",
-        options: ["It flows uphill", "Wadis dry out every summer; a ***perennial* spring-fed stream flows steadily all 12 months.**", "It holds salt", "It freezes solid"],
+        options: ["It reverses direction when spring snowmelt arrives", "It runs year-round, unlike wadis that dry in summer", "It feeds coastal marshes rather than desert cisterns", "It freezes solid across the Judean wilderness"],
         correctIndex: 1,
-        explanation: "God prizes steady, year-round fairness over flashy occasional charity spikes.",
+        explanation: "Hebrew ʾêṯān describes a perennial, spring-fed stream flowing all twelve months—calling for steady, unfailing justice rather than seasonal charity spikes.",
       },
       {
         prompt: "What Leviticus image did God invert saying 'I cannot stand / will not smell your assemblies' (v. 21)?",
-        options: ["Altar wood", "The **'pleasing aroma' (*rêaḥ nîḥōaḥ*)**—cruel oppression turns worship foul to God.", "Silver bells", "Oil lamps"],
+        options: ["The seasoned cedar firewood fueling daily burnt offerings", "The pleasing aroma of Levitical sacrifices turned foul", "The twin silver trumpets summoning tribes to sacred assembly", "The pure olive oil feeding the golden seven-branched lampstand"],
         correctIndex: 1,
-        explanation: "Right relationship with neighbors always validates our songs to heaven.",
+        explanation: "Amos 5:21 uses lōʾ ʾārîaḥ ('I will not smell'), inverting Leviticus's rêaḥ nîḥōaḥ ('pleasing aroma'): cruelty turns sanctuary worship into stench.",
       },
     ],
     reflectionPrompt: "Where can your fairness stay *perennial*—quietly steady even during stressful, busy months?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Which 3 identical Hebrew consonants explain why Masoretic OT reads 'Edom' while LXX/Acts 15:17 reads 'mankind'?",
-        options: ["*š-l-m*", "***ʾ-d-m* (`אדם`)**—voweled either ***ʾĕḏôm* ('Edom')** or ***ʾāḏām* ('mankind/Adam').**", "*b-r-k*", "*q-d-š*"],
+        options: ["The consonants š-l-m, peace or repayment", "The unpointed consonants ʾ-d-m, meaning Edom or mankind", "The consonants b-r-k, bless or kneel down", "The consonants q-d-š, holy or set apart"],
         correctIndex: 1,
-        explanation: "Classic transparent textual science illuminating Acts 15 brilliantly.",
+        explanation: "Without vowel points, Hebrew אדם (ʾ-d-m) reads as ʾĕḏôm ('Edom,' MT) or ʾāḏām ('mankind,' LXX/Acts 15:17), illuminating how ancient readers navigated unpointed texts.",
       },
       {
         prompt: "What closing phrase in *both* Hebrew MT and Greek LXX Amos 9:12 confirms Gentile inclusion regardless?",
-        options: ["'Only Samaria'", "'**All the nations that bear My Name**'—declares the LORD who does these things.", "'Close the gates'", "'Wait 500 years'"],
+        options: ["Only the purified tribes inhabiting northern Samaria", "All the nations that are called by My Name", "Shut the outer gates until exile years expire", "Restore the former walls of David's palace alone"],
         correctIndex: 1,
-        explanation: "God's global welcome rings loud in *every* manuscript tradition.",
+        explanation: "Both the Hebrew Masoretic text and the Greek Septuagint preserve 'all the nations that bear My Name,' confirming God's global Gentile welcome across manuscript traditions.",
       },
     ],
     reflectionPrompt: "How does solving *OT-to-NT textual puzzles* honestly (never hiding them.) deepen your trust in Scripture?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What specific failure alongside looting does Obadiah 1:11 condemn in cousin Edom?",
-        options: ["Bad farming", "**Standing aloof as passive bystanders** cheering and blocking fleeing Judean refugees.", "Skipping songs", "Poor walls"],
+        options: ["Neglecting the tithes owed to Jerusalem's ruined altar", "Standing aloof as passive bystanders during Judah's ruin", "Skipping the annual mourning fasts for fallen kings", "Refusing to fortify the sandstone border watchtowers"],
         correctIndex: 1,
-        explanation: "God never overlooks cold apathy toward hurting brothers and sisters.",
+        explanation: "Hebrew ʿămāḏǝḵā minneḡeḏ ('you stood aloof,' Obadiah 1:11) indicts indifferent bystanders who watched wounded siblings suffer without helping.",
       },
       {
         prompt: "Which grand New Testament climax echoes Obadiah 1:21's very last sentence?",
-        options: ["1 Cor 13", "**Revelation 11:15** ('The kingdom of the world has become the **kingdom of our Lord**.')", "Philemon 1", "Titus 2"],
+        options: ["Paul's anthem praising enduring love in 1 Corinthians 13", "Revelation 11:15 announcing the kingdom of our Lord", "Paul's brief personal appeal opening Philemon", "The doctrinal summary of grace in Titus 2"],
         correctIndex: 1,
-        explanation: "Even the smallest book in the OT carries the biggest ending in Scripture.",
+        explanation: "The shortest OT book closes with the exact triumphant refrain of Revelation 11:15: 'And the kingdom will be the LORD's!'",
       },
     ],
     reflectionPrompt: "Where might *standing aloof quietly* tempt you when someone nearby needs visible brotherhood?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What ironic twist shocks readers in Jonah 4:2 when Jonah quotes Exodus 34:6?",
-        options: ["He praises God joyfully", "He quotes God's compassion **as a *complaint*** explaining why he tried fleeing God's mercy for Nineveh.", "He forgot the words", "He quoted Babel"],
+        options: ["He sings it gratefully as a hymn celebrating repentance", "He quotes God's compassion as a bitter complaint", "He misremembers the line as a threat against Nineveh", "He swaps Exodus 34:6 for a curse drawn from Babel"],
         correctIndex: 1,
-        explanation: "Exposing the ugly bitterness of insiders who begrudge grace to outsiders.",
+        explanation: "Jonah 4:2 turns Israel's cherished creed into an accusation—admitting he fled to Tarshish precisely because he knew God is gracious and slow to anger.",
       },
       {
         prompt: "What makes the final verse of Jonah (4:11) structurally rare across the entire Bible?",
-        options: ["Written in Latin", "It **ends on an open-ended question from God**—inviting every reader to examine their own heart.", "Ends in war", "Shortest chapter"],
+        options: ["It survives solely inside an ancient Latin translation", "It closes on an open-ended question from God", "It concludes mid-sentence during an Assyrian battle", "It consists of only one prophetic proverb line"],
         correctIndex: 1,
-        explanation: "Leaving Jonah's mirror hovering gently over every generation after him.",
+        explanation: "Only Jonah and Nahum end on a question in Scripture; Jonah 4:11 leaves readers silent before God's mercy, inviting every generation to answer.",
       },
     ],
     reflectionPrompt: "Who is *your* modern 'Nineveh'—someone you'd quietly prefer stayed outside **Exodus 34:6's** reach?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Micah specify 'Bethlehem *Ephrathah*' in Micah 5:2?",
-        options: ["To rhyme", "To pinpoint **Judean Bethlehem** (~5 mi south of Jerusalem) vs. a *second* Bethlehem up in Zebulun.", "He meant Moab", "Royal tax district"],
+        options: ["To complete a balanced poetic rhyme inside Hebrew meter", "To distinguish Judean Bethlehem from Bethlehem in Zebulun", "To locate the royal clan near the borders of Moab", "To mark a newer Roman taxation district around Jerusalem"],
         correctIndex: 1,
-        explanation: "Prophecy nails even small-town geographic precision centuries ahead.",
+        explanation: "Adding the clan name Ephrathah pinpoints Bethlehem about five miles south of Jerusalem rather than the northern town of the same name in Zebulun (Joshua 19:15).",
       },
       {
         prompt: "What awesome claim hides inside 'whose origins are from of old, from ancient times (*mîmê ʿôlām*)'?",
-        options: ["David lived twice", "The ruler born in Bethlehem actually **pre-existed from eternity past.**", "Founded by Abraham", "A long song"],
+        options: ["King David would reincarnate inside a later Judean village", "The coming ruler pre-existed from days of eternity", "The town traced its stone walls straight back to Abraham", "His reign would imitate the length of Solomon's golden age"],
         correctIndex: 1,
-        explanation: "Pre-existent deity entering real tiny-town human history.",
+        explanation: "Hebrew môṣāʾōṯāyw miqqeḏem mîmê ʿôlām ('origins from of old, from ancient/eternal days') pairs small-town birth with pre-existent divine origins.",
       },
     ],
     reflectionPrompt: "Where do you tend to overlook *small, unglamorous places*—forgetting God loves launching eternity from Bethlehem?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What unique lexical nuance attaches to the verb *ṣānaʿ* ('humbly', Mic 6:8)?",
-        options: ["Loud shouting", "It is an **OT *hapax* verb** describing **quiet, unpretentious, carefully attentive humility** walking in step with God.", "Fleeing crowds", "Selling land"],
+        options: ["Public weeping meant to draw neighbors into corporate fasting", "Quiet, unpretentious, attentive humility walking with God", "Deliberate withdrawal from crowded cities into silent caves", "Voluntary poverty requiring prophets to sell family land"],
         correctIndex: 1,
-        explanation: "True spirituality needs zero stage lights or bragging.",
+        explanation: "Hebrew ṣānaʿ occurs as a verb uniquely in Micah 6:8 (an OT hapax; adjective in Prov 11:2), portraying un-showy, careful attentiveness as one walks alongside God.",
       },
       {
         prompt: "Notice Micah 6:8 says God requires us to *'love'* which of the three virtues?",
-        options: ["Sacrifices", "**Mercy / steadfast covenant loyalty (*ḥesed*)**—not grudgingly tolerating mercy, *loving* it.", "Silver", "Fame"],
+        options: ["Burnt sacrifices offered faithfully each morning and dusk", "Steadfast covenant mercy, rather than grudgingly tolerating it", "Fine silver tribute presented annually at Zion's gates", "Public renown earned through keeping strict fasting vows"],
         correctIndex: 1,
-        explanation: "God wants transformed *delight* inside the heart, never stiff robotic duty.",
+        explanation: "Micah 6:8 calls us to do justice (mišpāṭ), love mercy (ḥesed), and walk humbly with God—asking for delighted affection rather than stiff compliance.",
       },
     ],
     reflectionPrompt: "Which of Micah's three habits—**doing** justice, **loving** mercy, or **walking** quietly—feels hardest right now?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What famous *double* echo rings in Micah 7:18 ('Who is a God like You?')?",
-        options: ["Babel & Ur", "Both **Micah's own name (*Mî-ḵāh*)** AND **Exodus 15:11 (*mî-ḵāmōḵāh*).**", "Ruth & Esther", "Ps 1 & Prov 1"],
+        options: ["The tower of Babel and the covenant departure from Ur", "Micah's own name and the song of Exodus 15:11", "The loyal vows shared by Ruth and Queen Esther", "The opening blessings of Psalm 1 and Proverbs 1"],
         correctIndex: 1,
-        explanation: "God's supreme uniqueness shines brightest in joyful forgiveness.",
+        explanation: "Mî-ʾēl kāmôḵā ('Who is a God like You?') plays on both Mî-ḵāh ('Who is like Yah?') and Moses' Red Sea hymn in Exodus 15:11 (mî-ḵāmōḵāh).",
       },
       {
         prompt: "What vivid physical action describes God dealing with our iniquities in Micah 7:19?",
-        options: ["Filing them cleanly", "**Trampling them underfoot** and **hurling *all* sins into the depths of the sea.**", "Keeping ledgers", "Lending them"],
+        options: ["Cataloging past debts neatly inside sealed royal archives", "Trampling sins underfoot and hurling them into deep seas", "Preserving old offenses as warnings posted at the gate", "Transferring unpardoned guilt across neighboring nations"],
         correctIndex: 1,
-        explanation: "Forgiven guilt doesn't merely shrink—it gets drowned forever.",
+        explanation: "Micah 7:19 stacks fierce pardon verbs: God tramples iniquities (yikbōš) like a defeated tyrant and hurls every sin into the ocean floor (tašlîḵ bimṣulōṯ yām).",
       },
     ],
     reflectionPrompt: "Do you believe God *grudgingly* tolerates forgiving you—or *ḥāpēṣ ḥeseḏ*, genuinely **DELIGHTS** in showing mercy?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "Which three New Testament epistles quote Habakkuk 2:4 ('the righteous will live by faith/faithfulness')?",
-        options: ["1–3 John", "**Romans (1:17), Galatians (3:11), and Hebrews (10:38).**", "Philemon, Titus, Jude", "James only"],
+        options: ["The three short Johannine epistles on walking in light", "Romans, Galatians, and Hebrews citing ʾĕmûnāh facets", "Paul's brief letters to Philemon, Titus, and Jude", "The single practical epistle written by James alone"],
         correctIndex: 1,
-        explanation: "Each highlights one bright facet of the *same* Hebrew jewel *ʾĕmûnāh*.",
+        explanation: "Romans 1:17, Galatians 3:11, and Hebrews 10:38 each quote Habakkuk 2:4, highlighting trusting faith and steadfast endurance inside Hebrew ʾĕmûnāh.",
       },
       {
         prompt: "What contrasting posture precedes 'the righteous will live by faith' in Habakkuk 2:4a?",
-        options: ["Quiet prayer", "The **puffed-up / swollen ego** whose desires are not upright.", "Generosity", "Fasting"],
+        options: ["Quiet watchtower prayer awaiting a distant prophetic dream", "The puffed-up ego whose desires are never upright", "Generous mercy poured evenly across prosperous city gates", "Disciplined fasting observed prior to Babylonian siege days"],
         correctIndex: 1,
-        explanation: "Faith is the humble opposite of self-inflated empire pride.",
+        explanation: "Habakkuk 2:4a contrasts the swollen, proud Babylonian ego (ʿuppǝlāh) with humble, steadfast trust (ʾĕmûnāh) that outlives empire collapse.",
       },
     ],
     reflectionPrompt: "Where does *ʾĕmûnāh* call you to stay quietly faithful even before figs appear on the branch?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What dual richness shines inside Hebrew *yaḥărîš bǝʾahăḇāṯô* (Zeph 3:17)?",
-        options: ["Shouting anger", "**Either 'quiets *you* with His love' OR 'falls hushed/silent in His love'**—zero nagging list of old wrongs.", "Leaving town", "Building walls"],
+        options: ["Thundering sharp rebukes across unrepentant city walls", "Quieting with love or falling silent in tender satisfaction", "Withdrawing silently from Israel until exile years conclude", "Building protective ramparts quietly around faithful households"],
         correctIndex: 1,
-        explanation: "Peace settles deep inside God's satisfied, un-resentful love.",
+        explanation: "Hebrew yaḥărîš bǝʾahăḇāṯô holds twin tender nuances—quieting His people in love or resting hushed with zero nagging list of old wrongs (and LXX reads 'renews you').",
       },
       {
         prompt: "What astonishing emotional switch makes Zephaniah 3:17 unforgettable?",
-        options: ["Priests weep loudly", "The **Mighty Warrior (*gibbôr*)** who saves actually **rejoices and sings joyfully over His people.**", "Silence forever", "Angels stop"],
+        options: ["Temple priests weep quietly beside empty outer courts", "The Mighty Warrior exults and sings over His people", "Exiled captives remain speechless beneath darkened skies", "Heavenly angels cease their praise in stunned silence"],
         correctIndex: 1,
-        explanation: "Our joy is always an echo of *God's own joy over us first.*",
+        explanation: "Zephaniah 3:17 reverses religious gloom: the saving Warrior (gibbôr) Himself rejoices with gladness and sings over His redeemed people (yāgîl bǝrinnāh).",
       },
     ],
     reflectionPrompt: "Sit completely still for sixty seconds simply imagining **Zeph 3:17** sung softly *over you*.",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What ancient diplomatic signal did riding a *donkey* (not a stallion) broadcast in Zechariah 9:9?",
-        options: ["He was poor only", "He arrived as a **righteous King of *PEACE*** (cf. Solomon in 1 Ki 1:33), not a conquering war-general.", "Horses were banned", "Short trip"],
+        options: ["He lacked sufficient silver tribute to buy a chariot team", "He entered as a humble King of peace, not war", "Torah legislation forbade Davidic monarchs from keeping horses", "The short ascent to Zion prevented heavy cavalry mounts"],
         correctIndex: 1,
-        explanation: "Palm Sunday boldly contrasted Jesus' meek Kingdom against Roman militarism.",
+        explanation: "War-kings rode stallions, while treaty-celebrating peace-kings rode donkeys (cf. Solomon in 1 Kings 1:33)—making Palm Sunday bold street theater against Rome.",
       },
       {
         prompt: "What remarkable global promise follows immediately in Zechariah 9:10?",
-        options: ["Expanding chariots", "Cutting off war-horses/bows and **proclaiming *peace (šālôm)* to the nations from sea to sea.**", "Closing borders", "Only Judah"],
+        options: ["Expanding fortified chariots across every rebuilt Judean border", "Cutting off war-horses and speaking peace to the nations", "Sealing Jerusalem's gates permanently against foreign envoys", "Limiting David's future jurisdiction strictly to Judah's clans"],
         correctIndex: 1,
-        explanation: "Echoing **Psalm 72:8** directly into **Ephesians 2:17.**",
+        explanation: "Zechariah 9:10 replaces weapons with words (wǝḏibber šālôm laggôyim), echoing Psalm 72:8's sea-to-sea reign straight into Ephesians 2:17.",
       },
     ],
     reflectionPrompt: "Where do you instinctively reach for *war-horse pride* when Christ rides forward on *donkey humility*?",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_16: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable pronoun in Hebrew Zechariah 12:10 unveils the deity of the pierced Messiah?",
-        options: ["'On Moses'", "'They will look on ***ME* (`ʾēlay` — 1st-person YHWH speaking.)** whom they have pierced.'", "'On Caesar'", "'On David only'"],
+        options: ["On Moses, recalling the mediator who interceded at Sinai", "On Me, a first-person pronoun spoken by YHWH Himself", "On Caesar, predicting imperial remorse after Jerusalem's siege", "On David, anticipating renewed grief over a fallen heir"],
         correctIndex: 1,
-        explanation: "Quoted directly beneath Jesus' cross in **John 19:37** and **Rev 1:7**.",
+        explanation: "Hebrew ʾēlay ('on Me') sits on YHWH's own lips alongside dāqārû ('pierced')—quoted directly beneath Christ's cross in John 19:37 and in Revelation 1:7.",
       },
       {
         prompt: "What healing promise erupts immediately in the very next paragraph (Zechariah 13:1)?",
-        options: ["A wall rebuilt", "**A cleansing fountain opened** to wash away sin and impurity forever.", "Gold found", "A war started"],
+        options: ["A doubled limestone wall securing Zion against northern raids", "A cleansing fountain opened to wash away sin forever", "Fresh veins of temple gold uncovered beneath Mount Moriah", "A final righteous war driving distant empires from Canaan"],
         correctIndex: 1,
-        explanation: "Looking at the pierced Savior never ends in hopeless shame—it opens a fountain of grace.",
+        explanation: "Zechariah 13:1 immediately follows mourning for the pierced One with an open fountain cleansing sin and impurity, turning grief into forgiving grace.",
       },
     ],
     reflectionPrompt: "After finishing **all 150 Hebrew/Aramaic OT Scholar lessons ahead**, which single verse left the deepest mark on your awe of Christ?",

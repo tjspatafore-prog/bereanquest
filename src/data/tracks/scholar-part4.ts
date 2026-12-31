@@ -42,15 +42,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What vital holistic insight corrects reading Hebrew *nepeš ḥayyāh* as a 'ghost trapped in a body'?",
-        options: ["Bodies are evil", "Dust + God's breath = one unified embodied living being (*nepeš*).", "Only thoughts matter", "No soul exists"],
+        options: ["The body is a disposable prison trapping an immortal mind", "Dust and divine breath form one unified living person", "Only rational thoughts survive after human breath fades", "Hebrew denies any inner personal life beyond chemistry"],
         correctIndex: 1,
-        explanation: "Preparing Scripture's entire theology of *bodily* resurrection.",
+        explanation: "Genesis 2:7 calls the fusion of clay and God's breath a nepeš ḥayyāh—body, breath, and soul united, preparing biblical bodily resurrection."
       },
       {
         prompt: "Which artisan verb (*yāṣar*) portrays God forming Adam in Genesis 2:7?",
-        options: ["Hammering iron", "A master potter sculpting wet clay by hand", "Sawing cedar", "Tying ropes"],
+        options: ["A blacksmith hammering molten iron on an anvil", "A master potter sculpting wet clay by hand", "A carpenter sawing cedar beams for a doorway", "A stonecutter chiseling pillars from a quarry"],
         correctIndex: 1,
-        explanation: "Warm, hands-on tenderness right from humanity's first moment.",
+        explanation: "Hebrew yāṣar (echoed in Isaiah 64:8) depicts intimate hands-on pottery work—God kneels in the dust to craft humanity tenderly."
       },
     ],
     reflectionPrompt: "How does honoring *both* your dust-frailty and God's living breath reshape how you treat your body today?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable ancient Near Eastern cognate illuminates the masculine participle *rōḇēṣ* (H7257, 'crouching')?",
-        options: ["Egyptian bread jar", "Akkadian *rābiṣu*—a lurking ambush demon/predator at a doorway.", "Persian coin", "Greek harp"],
+        options: ["Egyptian doorway jars safeguarding grain stores", "Akkadian rābiṣu, a lurking doorway ambush predator", "Persian royal seals marking forbidden palace gates", "Canaanite boundary stones honoring local rain gods"],
         correctIndex: 1,
-        explanation: "Sin is never a harmless pet—it actively hunts mastery.",
+        explanation: "Masculine participle rōḇēṣ paired with feminine ḥaṭṭāʾṯ evokes Akkadian rābiṣu—sin is a predatory ambush demon crouching for mastery."
       },
       {
         prompt: "Which earlier Genesis verse shares the exact Hebrew idiom 'its desire is for you, but you must rule over it'?",
-        options: ["Genesis 3:16", "Genesis 1:3", "Genesis 2:7", "Genesis 11:1"],
+        options: ["Genesis 3:16", "Genesis 1:26", "Genesis 2:17", "Genesis 11:4"],
         correctIndex: 0,
-        explanation: "Highlighting how fallen desire keeps seeking unhealthy dominance.",
+        explanation: "Genesis 4:7 mirrors the exact 'desire / rule' wording of Genesis 3:16, exposing how fallen desire relentlessly seeks unhealthy dominance."
       },
     ],
     reflectionPrompt: "What subtle habit crouching near your door pretends to be 'small and manageable' until it springs?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which other dramatic Genesis chapter repeats the rare Hebrew command *lek-lǝḵā* ('Go for yourself.')?",
-        options: ["Genesis 22:2 (binding of Isaac on Moriah.)", "Genesis 6:1", "Genesis 19:1", "Genesis 50:1"],
+        options: ["Genesis 22:2", "Genesis 6:14", "Genesis 19:17", "Genesis 50:24"],
         correctIndex: 0,
-        explanation: "Twin bookends framing Abraham's entire journey of leaving and trusting.",
+        explanation: "The rare command lek-lǝḵā ('Go for yourself') appears only in Genesis 12:1 and 22:2 (binding of Isaac on Moriah), framing Abraham's entire life."
       },
       {
         prompt: "Why does the Niphal verb *niḇrǝḵû* ('be blessed') matter so deeply in Genesis 12:3?",
-        options: ["Limits grace to Ur", "Signifies all families of earth genuinely *receive* covenant blessing through Abraham's Seed.", "Reverses promise", "Means 'cursed'"],
+        options: ["It restricts Abraham's blessing strictly to Ur and Haran", "All families of earth receive blessing in Abraham's Seed", "It reverses the covenant promise if nations refuse tribute", "It predicts Israel will conquer neighboring tribes by force"],
         correctIndex: 1,
-        explanation: "Directly confirmed by Paul calling it 'the Gospel in advance' (Gal 3:8).",
+        explanation: "The Niphal stem niḇrǝḵû conveys passive or middle sense—nations genuinely receive blessing, which Paul calls 'the Gospel in advance' (Gal 3:8)."
       },
     ],
     reflectionPrompt: "Where do you hear a gentle *lek-lǝḵā*—inviting you to release one safe comfort so blessing flows onward?",
@@ -198,15 +198,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What dual meaning does Hebrew *rāʾāh* (H7200) unlock across Qal and Niphal stems in Genesis 22:14?",
-        options: ["Run & hide", "Active 'God sees/provides' (*yirʾeh*) AND passive 'He will be seen/appear' (*yērāʾeh*).", "Build & break", "Sleep & wake"],
+        options: ["Commanding to climb swiftly and obeying in silence", "Active 'will provide' with passive 'will appear'", "Binding a sacrifice tightly and releasing it afterward", "Building a stone altar and returning safely downward"],
         correctIndex: 1,
-        explanation: "Prophetically pointing straight to God appearing on Jerusalem's ridge.",
+        explanation: "Genesis 22:14 pairs Qal yirʾeh ('God will see/provide') with Niphal yērāʾeh ('it will be seen / He will appear'), pointing toward Jerusalem's ridge."
       },
       {
         prompt: "What quiet pronoun in v. 8 ('yirʾeh-*lô*') highlights God providing *for Himself*?",
-        options: ["None", "The ethical dative *lô* ('for Himself'—God Himself takes full responsibility.)", "Plural 'for kings'", "Aramaic"],
+        options: ["A plural imperative summoning angelic messengers", "Ethical dative lô meaning God provides for Himself", "An Aramaic relative marker introducing a royal title", "A feminine suffix pointing back to Sarah's promise"],
         correctIndex: 1,
-        explanation: "Ultimately fulfilled when God gave His *own* Son.",
+        explanation: "Abraham's quiet phrase yirʾeh-lô ('God will see for Himself to the lamb') foreshadows God ultimately supplying His own beloved Son."
       },
     ],
     reflectionPrompt: "Where ahead on your trail do you need to trust *YHWH-Yirʾeh* already sees what you cannot yet see?",
@@ -249,15 +249,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What profound truth does repeating the *exact same verb* (*ḥāšaḇ*, H2803) for both brothers and God teach in Gen 50:20?",
-        options: ["Evil doesn't exist", "Over one identical event, human malice and God's saving good intention operated simultaneously.", "God lost control", "Plan B happened later"],
+        options: ["Evil actions lose moral guilt whenever good follows", "Human malice and God's good plan shared one event", "God hastily improvised a rescue plan after betrayal", "The brothers acted purely by accident without intent"],
         correctIndex: 1,
-        explanation: "Compatibilist providence: evil stays guilty while God stays gloriously sovereign.",
+        explanation: "Repeating the exact verb ḥāšaḇ twice teaches compatibilist providence: evil remains morally culpable while God stays sovereign over the very same deed."
       },
       {
         prompt: "What artisan metaphor enriches the verb *ḥāšaḇ* elsewhere in the Torah?",
-        options: ["Breaking clay", "Skillful weaving/designing of intricate tapestry (Exodus 31/35)", "Digging wells", "Rowing"],
+        options: ["Shaping rough quarry blocks into fortress walls", "Skillful weaving and design of intricate tapestry", "Digging deep desert cisterns before summer heat", "Forging bronze cymbals for tabernacle singers"],
         correctIndex: 1,
-        explanation: "God never wastes a single painful thread on His loom.",
+        explanation: "Exodus 31 and 35 use ḥāšaḇ for master artisans weaving royal tapestries—God never wastes a dark thread on His saving loom."
       },
     ],
     reflectionPrompt: "Where do you sense anger refusing to release someone—hearing Joseph's freeing line: *'Am I in the place of God?'*",
@@ -303,15 +303,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which prophetic verse unlocks the deeper warm meaning of *pāsaḥ* (H6452, 'pass over') as protective hovering?",
-        options: ["Isaiah 31:5 (like birds hovering to shield and spare.)", "Obadiah 1:1", "Jonah 1:3", "Haggai 1:2"],
+        options: ["Isaiah 31:5", "Obadiah 1:15", "Jonah 1:12", "Haggai 1:9"],
         correctIndex: 0,
-        explanation: "Yahweh actively protects the blood-marked doorway from harm.",
+        explanation: "Isaiah 31:5 pairs pāsaḥ with birds hovering overhead to shield and deliver, revealing God actively guarded blood-marked Passover doorways."
       },
       {
         prompt: "What single factor kept the households inside Goshen completely safe in Exodus 12:13?",
-        options: ["Their moral perfection", "'When I see the blood, I will *pāsaḥ* over you.'", "Locked bronze doors", "Egyptian guards"],
+        options: ["Their spotless obedience to prior patriarchal laws", "God seeing the Passover blood across their doorway", "Heavy bronze bars fastened across every entrance", "Egyptian neighbors interceding on their behalf"],
         correctIndex: 1,
-        explanation: "Redemption always rests squarely on the spotless Lamb's blood.",
+        explanation: "Exodus 12:13 rests safety entirely on grace: 'When I see the blood, I will pāsaḥ over you'—anticipating Christ our Passover Lamb (1 Cor 5:7)."
       },
     ],
     reflectionPrompt: "How does picturing God *standing guard at your doorway* (not merely skipping past) warm your view of Calvary?",
@@ -354,15 +354,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which two later OT verses quote Exodus 15:2 ('my strength and song.. my salvation') nearly verbatim?",
-        options: ["Job 1 & Esther 4", "Isaiah 12:2 and Psalm 118:14.", "Judges 1 & Amos 2", "Ezra 1 & Mal 1"],
+        options: ["Job 1:21 and Esther 4:14", "Isaiah 12:2 and Psalm 118:14", "Judges 1:1 and Amos 2:4", "Ezra 1:2 and Malachi 1:6"],
         correctIndex: 1,
-        explanation: "Israel sang the Exodus melody straight forward to the Messiah.",
+        explanation: "Both Isaiah 12:2 and Psalm 118:14 quote Exodus 15:2 nearly verbatim, singing the Exodus melody forward to the coming yǝšûʿāh (salvation)."
       },
       {
         prompt: "What linguistic trait convinces Hebrew scholars Exodus 15 is genuinely ancient?",
-        options: ["Latin endings", "Rare archaic Late Bronze Age Hebrew morphology and poetic cadence.", "Modern slang", "Greek meter"],
+        options: ["Loanwords borrowed from post-exilic Imperial Aramaic", "Archaic Late Bronze Age Hebrew endings and cadence", "Strict classical Greek meter adapted for liturgy", "Prose syntax typical of Chronicles-era historians"],
         correctIndex: 1,
-        explanation: "Textual fingerprints corroborate real early biblical history.",
+        explanation: "Hebrew linguists note antique suffixes (like -mô) and poetic cadence confirming Exodus 15's genuinely ancient early Exodus-era provenance."
       },
     ],
     reflectionPrompt: "What makes the difference between singing *about* God vs. knowing **'*HE* is my strength and song'**?",
@@ -405,15 +405,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which remarkable consonant link joins Exodus 25:8 (*šākan*) directly with John 1:14 (*eskēnōsen*)?",
-        options: ["Zero link", "Hebrew Š-K-N ('dwell/tent') matches Greek S-K-N ('tabernacle/pitch tent').", "Latin loan", "Aramaic"],
+        options: ["Both borrow an Egyptian noun for portable limestone shrines", "Hebrew Š-K-N 'dwell' matches Greek S-K-N 'pitch a tent'", "Both derive from a Latin root describing city marketplaces", "The Greek verb translates an unrelated Aramaic word for light"],
         correctIndex: 1,
-        explanation: "Jesus is literally the living portable sanctuary of God.",
+        explanation: "Exodus 25:8's šākan/miškān shares the exact Š-K-N consonants mirrored in John 1:14's eskēnōsen—Jesus pitches God's tent right among us."
       },
       {
         prompt: "Which earlier paradise sanctuary did the Tabernacle's cherubim, east gate, and tree-lampstand recall?",
-        options: ["Garden of Eden.", "Babylon", "Shinar", "Nineveh"],
+        options: ["The Garden of Eden", "The tower city of Babylon", "The plains of Shinar", "The walled fortress of Nineveh"],
         correctIndex: 0,
-        explanation: "Israel's tent was a miniature slice of Eden returning to earth.",
+        explanation: "With its east-facing entrance, guardian cherubim, and almond-blossom lampstand, the Tabernacle served as a miniature Eden restored to earth."
       },
     ],
     reflectionPrompt: "Trace that three-point arc: **Exodus 25:8 → John 1:14 → Revelation 21:3**. How does it ignite awe?",
@@ -456,15 +456,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What concrete Hebrew noun (*pānîm*, H6440) literally translates 'Presence' throughout Exodus 33?",
-        options: ["'Roof'", "'Face / Faces'—teaching God's presence is warmly personal.", "'Wind'", "'Crown'"],
+        options: ["Dwelling tent", "Face or faces", "Shadow cloud", "Burning flame"],
         correctIndex: 1,
-        explanation: "Where God is, His personal attentive Face turns toward His people.",
+        explanation: "Hebrew lacks an abstract word for 'presence,' using plural pānîm ('faces') to teach God's presence is always warmly personal—His face turned toward you."
       },
       {
         prompt: "Which New Testament verse announces we can finally behold God's *glory* safely in Christ's face?",
-        options: ["2 Corinthians 4:6", "Acts 1:1", "James 1:2", "Philemon 1:5"],
+        options: ["2 Corinthians 4:6", "Acts 1:11", "James 1:25", "Philemon 1:5"],
         correctIndex: 0,
-        explanation: "Jesus brings Exodus 33's longing safely into human eyes.",
+        explanation: "2 Corinthians 4:6 resolves the Exodus 33 tension: we behold the unveiled glory of God safely in the face of Jesus Christ."
       },
     ],
     reflectionPrompt: "How does thinking of God's presence as *His Face turned gently toward you* calm loneliness today?",
@@ -510,15 +510,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing repetition stamps God's personal authority onto everyday fairness across Leviticus 19?",
-        options: ["'Pay your taxes'", "'I am the LORD (your God)' repeated 16 times.", "'Silence.'", "'Build high walls'"],
+        options: ["'Remember the pillar of cloud' repeated seven times", "'I am the LORD your God' repeated sixteen times", "'Guard the courtyard curtain' repeated twelve times", "'Keep silence before the altar' repeated nine times"],
         correctIndex: 1,
-        explanation: "Ethics reflect directly the character of the One we worship.",
+        explanation: "Repeating 'I am the LORD (your God)' sixteen times across Leviticus 19 anchors everyday honesty and neighbor-love directly in God's own character."
       },
       {
         prompt: "Whom else does Leviticus 19:34 command Israel to 'love as yourself' using the exact Hebrew wording of v. 18?",
-        options: ["Only kings", "The foreigner/immigrant residing among you.", "Only priests", "Only elders"],
+        options: ["Priests serving inside the inner courtyard", "The foreigner residing among the community", "Royal judges hearing appeals at the gate", "Tribal elders preserving ancestral scrolls"],
         correctIndex: 1,
-        explanation: "Preparing Jesus' unforgettable Good Samaritan parable.",
+        explanation: "Leviticus 19:34 repeats the exact wording of v. 18 for the resident foreigner (gēr), laying the groundwork for Jesus' Good Samaritan parable."
       },
     ],
     reflectionPrompt: "Where does genuine *qādōš* holiness need to show up in concrete neighbor-love this week?",
@@ -561,15 +561,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What physical object gives the Hebrew word *yôḇēl* (H3104, 'Jubilee') its literal name?",
-        options: ["A golden crown", "The ram's horn (*shofar*) sounded to announce freedom.", "A wheat basket", "A silver coin"],
+        options: ["A bronze scale used to cancel silver debts", "The ram's horn shofar sounded for freedom", "A woven barley basket offered at harvest", "A carved boundary pillar marking clan land"],
         correctIndex: 1,
-        explanation: "Blasted straight on the Day of Atonement—linking forgiveness directly to liberation.",
+        explanation: "Hebrew yôḇēl literally means ram's horn, blown on Yom Kippur evening—freedom and debt cancellation launch straight out of atonement."
       },
       {
         prompt: "What radical economic truth prevents permanent land hoarding in Leviticus 25:23?",
-        options: ["'The land belongs to kings'", "'The land is MINE—you are merely tenants and foreigners with Me.'", "'Burn the deeds'", "'Divide evenly monthly'"],
+        options: ["'The land belongs strictly to Davidic monarchs'", "'The land is Mine; you are tenants with Me'", "'No generation may cultivate ancestral fields'", "'Tribal borders must be redrawn every decade'"],
         correctIndex: 1,
-        explanation: "Stewardship replaces selfish permanence.",
+        explanation: "Leviticus 25:23 guards against hoarding by reminding Israel that God owns the earth and His people reside as grateful stewards."
       },
     ],
     reflectionPrompt: "How does knowing *'it all belongs to God—I'm just a tenant'* calm anxiety around owning and releasing?",
@@ -612,15 +612,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What unique lexical boundary distinguishes the Hebrew verb *sālaḥ* (H5545, 'forgive') across all 46 OT uses?",
-        options: ["Only priests use it", "only God is *ever* the subject—ultimate pardon belongs solely to Him.", "Used only in Psalms", "Refers to money"],
+        options: ["It appears exclusively in priestly ordination rituals", "God alone is ever the grammatical subject of sālaḥ", "It describes financial debt cancellation between kin", "It is restricted to post-exilic poetry in the Psalms"],
         correctIndex: 1,
-        explanation: "Preparing why scribes gasped when Jesus claimed forgiving authority in Mark 2.",
+        explanation: "Across all 46 OT occurrences of sālaḥ, never once does a human forgive using this verb—preparing why scribes gasped when Jesus forgave sins in Mark 2."
       },
       {
         prompt: "How does Moses define God's 'great power' (*kōaḥ*) in vv. 17–18?",
-        options: ["Sending floods", "Being slow to anger, abounding in *ḥesed*, and forgiving rebellion.", "Raising armies", "Stopping stars"],
+        options: ["Sending cosmic floods against rebellious empires", "Slow to anger, abounding in ḥesed, and forgiving", "Raising invincible armies to secure borderlands", "Silencing thunder and halting the stars in place"],
         correctIndex: 1,
-        explanation: "Restrained mercy displays God's deepest strength.",
+        explanation: "Moses appeals to God's 'great power' (kōaḥ) not as raw destruction, but as restrained mercy forgiving rebellion."
       },
     ],
     reflectionPrompt: "Do you quietly assume *power* means hitting back—or practicing slow-to-anger *strength* like Num 14:17–18?",
@@ -663,15 +663,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What ultimate reason does Deuteronomy 7:8 give for why God chose tiny Israel?",
-        options: ["Their military discipline", "'Because the LORD loved (*ʾāhaḇ*) you and kept His oath'—pure sovereign affection.", "Their wealth", "Their music"],
+        options: ["Their disciplined loyalty during Egypt's plagues", "Solely because the LORD loved them and kept His oath", "Their skill in crafting enduring sanctuary music", "Their vast population outnumbering neighboring tribes"],
         correctIndex: 1,
-        explanation: "Election destroys pride and fuels deep humility and gratitude.",
+        explanation: "Deuteronomy 7:7–8 locates God's reason for loving tiny Israel inside Himself (ʾāhaḇ/ḥāšaq), destroying pride and fueling humility."
       },
       {
         prompt: "Which familiar worship word shares the exact root of *han-neʾĕmān* ('the faithful God', v. 9)?",
-        options: ["'Selah'", "'Amen!' (firm, rock-solid, trustworthy.)", "'Hosanna'", "'Alleluia'"],
+        options: ["Selah", "Amen", "Hosanna", "Hallelujah"],
         correctIndex: 1,
-        explanation: "God Himself stands behind every promise as the Great Amen!",
+        explanation: "Han-neʾĕmān ('the faithful God') shares the exact Hebrew root ʾāman with 'Amen'—God stands behind every promise as rock-solid reliability."
       },
     ],
     reflectionPrompt: "How does knowing God loves you *because of who HE is* lift performance pressure off your shoulders today?",
@@ -714,15 +714,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Whom does the 'God of gods and Lord of lords' immediately defend and love in Deut 10:18?",
-        options: ["Wealthy diplomats", "The fatherless, the widow, and the foreigner (*gēr*).", "Chariot builders", "Only scholars"],
+        options: ["Wealthy ambassadors brokering peace treaties", "The orphan, the widow, and the foreigner", "Royal scribes copying statutes in Jerusalem", "Tribal commanders defending southern borders"],
         correctIndex: 1,
-        explanation: "True divine majesty always stoops low toward the vulnerable.",
+        explanation: "Deuteronomy 10:17–18 pairs God's cosmic majesty directly with His unbribable passion for the fatherless, the widow, and the gēr (foreigner)."
       },
       {
         prompt: "What shared memory grounds Israel's command to love foreigners in v. 19?",
-        options: ["Rich trade deals", "'For you yourselves were foreigners in Egypt.'", "Mountain views", "Gold mining"],
+        options: ["'Because foreign trade enriches every village gate'", "'For you yourselves were foreigners in Egypt'", "'Because neighboring nations honored your patriarchs'", "'For your armies outnumber every surrounding city'"],
         correctIndex: 1,
-        explanation: "Remembering rescued vulnerability cures proud xenophobia forever.",
+        explanation: "Deuteronomy 10:19 grounds compassion for outsiders in remembered grace—Israel once stood vulnerable and rescued in Egypt."
       },
     ],
     reflectionPrompt: "How does *'for your own good'* (v. 13) soften how you view God's commands today?",
@@ -768,15 +768,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What poetic emphasis does placing *haṣ-ṣûr* ('The Rock') first with no verb achieve in Deut 32:4?",
-        options: ["Confusion", "Monolithic exclamation—declaring God's unshakeable reliability above all else.", "Past tense", "Question mark"],
+        options: ["It marks a conditional promise tied to harvest obedience", "A stark exclamation of God's unshakeable reliability", "It shifts the stanza abruptly into historical narrative", "It frames a rhetorical question challenging rival idols"],
         correctIndex: 1,
-        explanation: "Classic Hebrew nominal-clause thunder.",
+        explanation: "Fronting haṣ-ṣûr ('The Rock') in a verbless nominal clause delivers thunderous emphasis on God's steadfast, unchanging perfection."
       },
       {
         prompt: "What surprising parental imagery appears right alongside 'The Rock' in Deuteronomy 32:18?",
-        options: ["An uncle", "Both a fathering Rock AND a God giving birth in tender devotion.", "A distant landlord", "A king's tutor"],
+        options: ["A stern landlord auditing annual vineyard leases", "A fathering Rock and a mother giving birth in love", "A distant monarch sending edicts through couriers", "A seasoned tutor training princes inside a palace"],
         correctIndex: 1,
-        explanation: "God transcends human limits while uniting fierce strength with deep nurture.",
+        explanation: "Deuteronomy 32:18 pairs masculine Rock imagery with maternal birth imagery, uniting fierce strength with tender nurture."
       },
     ],
     reflectionPrompt: "When life shakes underfoot, which of Deut 32:4's four anchors (*flawless, just, faithful, upright*) steadies you quickest?",
@@ -819,15 +819,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which exact Hebrew meditation verb links Joshua 1:8 directly to Psalm 1:2?",
-        options: ["*Bārāʾ*", "*Hāgāh* (H1897 — reciting/murmuring Scripture aloud.)", "*Šîr*", "*Pāsaḥ*"],
+        options: ["bārāʾ", "hāgāh", "šîr", "pāsaḥ"],
         correctIndex: 1,
-        explanation: "Joshua is the opening of the Prophets; Psalm 1 opens the Writings—intentional canonical stitch.",
+        explanation: "Hebrew hāgāh (H1897, reciting/murmuring Scripture aloud) intentionally stitches Joshua 1:8 (opening the Prophets) to Psalm 1:2 (opening the Writings)."
       },
       {
         prompt: "What does *taśkîl* ('have good success', Jos 1:8) literally emphasize in Hebrew?",
-        options: ["Winning lotteries", "'Acting wisely with God-given insight.'", "Fast horses", "Zero trials"],
+        options: ["Securing rapid wealth through conquest spoils", "Acting wisely with God-given discernment", "Avoiding all opposition along the campaign", "Winning renown among surrounding kings"],
         correctIndex: 1,
-        explanation: "Scripture breeds practical, grounded wisdom—never shallow hype.",
+        explanation: "Hebrew taśkîl describes thoughtful, prudent wisdom grounded in Scripture—not shallow material hype or trial-free prosperity."
       },
     ],
     reflectionPrompt: "Why did God need to repeat *'Be strong and courageous.'* **three times**—and where do *you* need v. 9 today?",
@@ -873,15 +873,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What made threshing wheat inside a winepress so revealing about Gideon's state of mind?",
-        options: ["Better shade", "Winepresses were sunken pits with zero breeze—Gideon was terrified of Midianite raiders spotting him.", "No hilltops existed", "Better music"],
+        options: ["Hilltop threshing floors had been destroyed by winter rain", "Sunken winepresses lacked breeze, revealing his fear of raiders", "Priests required grain offerings prepared strictly in stone pits", "Midianite treaties forbade open-air winnowing near villages"],
         correctIndex: 1,
-        explanation: "Making the Angel's greeting 'Mighty warrior.' pure striking grace.",
+        explanation: "Threshing in a windless, sunken winepress exposes Gideon's terror of Midianite raiders—making 'Mighty warrior' pure striking grace."
       },
       {
         prompt: "What unique altar name did relieved Gideon dedicate in Judges 6:24?",
-        options: ["YHWH-Nissi", "YHWH-Šālôm ('The LORD Is Peace.')", "Bethel", "Ebenezer"],
+        options: ["YHWH-Nissi", "YHWH-Šālôm", "YHWH-Yirʾeh", "YHWH-Rāʾāh"],
         correctIndex: 1,
-        explanation: "God calmed Gideon's terror with assured *šālôm*.",
+        explanation: "Relieved after fearing death, Gideon named the altar YHWH-Šālôm ('The LORD Is Peace') in Judges 6:24."
       },
     ],
     reflectionPrompt: "Do you listen more to your *present winepress fear*—or God's future *'with you'* identity?",
@@ -924,15 +924,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What richer range sits inside Hebrew *lēḇāḇ* (H3824, 'heart') than modern English 'feelings'?",
-        options: ["Blood pump only", "The integrated control center of mind, intellect, values, and will.", "Only sorrow", "Bravery only"],
+        options: ["Transient emotional warmth divorced from reasoning", "Control center of mind, values, and will", "Hidden grief felt solely during public mourning", "Physical bravery displayed during battlefield crisis"],
         correctIndex: 1,
-        explanation: "God examines what quietly steers our real daily choices.",
+        explanation: "Hebrew lēḇāḇ encompasses thought, discernment, and decisive will—God inspects what actually steers our daily choices."
       },
       {
         prompt: "What surprising family oversight proves even Jesse misjudged God's eyes?",
-        options: ["Jesse forgot David existed out watching sheep—didn't even invite him to the feast.", "Eliab was absent", "Samuel came late", "No horn oil"],
+        options: ["He left David tending sheep without inviting him to the feast", "He sent Eliab away before Samuel entered the village gate", "He withheld the family genealogy until after the sacrifice", "He brought oil from Shiloh rather than letting Samuel pour"],
         correctIndex: 0,
-        explanation: "Human hierarchies always underestimate God's hidden shepherds.",
+        explanation: "Even Jesse overlooked his youngest son out with the sheep, underscoring how human hierarchies underestimate whom God chooses."
       },
     ],
     reflectionPrompt: "Where do you spend more time polishing *what hits eyeballs* than tending your quiet *lēḇāḇ*?",
@@ -975,15 +975,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial difference separates God's *ḥesed* toward David's line from Saul's fate (2 Sam 7:14–15)?",
-        options: ["Zero discipline for David", "Sin brings *fatherly correction*—never permanent removal of God's covenant love.", "Saul stayed king", "Same outcome"],
+        options: ["David's line would remain exempt from all consequences", "Sin brings fatherly correction, never revoked covenant love", "Saul's household regained equal share in temple tribute", "Both royal lines faced identical permanent rejection"],
         correctIndex: 1,
-        explanation: "Unconditional promise backed by loving discipline keeps the covenant alive forever.",
+        explanation: "Unlike Saul, David's descendants face loving discipline for sin without forfeiting God's unconditional ḥesed promise forever."
       },
       {
         prompt: "Which root behind 'established/made firm' in v. 16 echoes straight into Christian prayer?",
-        options: ["*ʾĀman* ('Amen!' — reliable, firm, lasting.)", "*Šîr*", "*Mālak*", "*Bārāʾ*"],
+        options: ["ʾāman", "šîr", "mālak", "bārāʾ"],
         correctIndex: 0,
-        explanation: "Jesus Himself is the ultimate faithful *Amen* of 2 Samuel 7.",
+        explanation: "The verb behind 'established/made firm' in 2 Samuel 7:16 comes from ʾāman—the root of 'Amen'—ultimately fulfilled in Christ."
       },
     ],
     reflectionPrompt: "How does knowing *fatherly correction never cancels covenant love* soften fear when God trims bad habits?",
@@ -1026,15 +1026,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What paradoxical literal nuance sits inside Hebrew *qôl dǝmāmāh daqqāh* (1 Kings 19:12)?",
-        options: ["Loud trumpet blast", "'A sound of sheer/fragile silence / delicate hush.'", "Distant thunder", "Singing choir"],
+        options: ["A piercing blast from a distant ram's horn", "A sound of sheer silence or delicate hush", "A low rumbling roll beneath the mountain cave", "A soft rhythmic chant echoed by heavenly hosts"],
         correctIndex: 1,
-        explanation: "Redirecting Elijah from spectacular fire to God's quiet enduring faithfulness.",
+        explanation: "Qôl dǝmāmāh daqqāh literally means 'a sound of thin/sheer silence,' turning Elijah from dramatic spectacle toward God's quiet faithfulness."
       },
       {
         prompt: "What comforting hidden reality did God reveal correcting Elijah's 'I am the only one left.' (v. 18)?",
-        options: ["Zero left", "God preserved 7,000 quiet faithful knees who never bowed to Baal.", "Only Jezebel repented", "Two priests"],
+        options: ["Only two hidden prophets remained near the Jordan", "Seven thousand had never bowed down to Baal", "Ahab and Jezebel secretly planned public reform", "Foreign pilgrims were converting near Mount Carmel"],
         correctIndex: 1,
-        explanation: "We are *never* as alone in faithfulness as burnout makes us feel.",
+        explanation: "God assured exhausted Elijah that 7,000 quiet, faithful people remained—we are never as alone as burnout makes us feel."
       },
     ],
     reflectionPrompt: "Where do you need to dial down loud expectations and carve out ten minutes of *qôl dǝmāmāh* stillness?",
@@ -1077,15 +1077,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What vital physical posture sits inside the Hebrew Niphal verb *kānaʿ* (H3665, 'humble themselves')?",
-        options: ["Stand taller", "Bend low / yield pride / submit the knee.", "March loudly", "Run away"],
+        options: ["Lifting both hands high above the city wall", "Bending low, yielding pride, submitting the knee", "Marching silently around the outer bronze altar", "Turning eastward toward the desert sanctuary"],
         correctIndex: 1,
-        explanation: "Humble repentance always opens the door to fresh restoration.",
+        explanation: "Niphal kānaʿ conveys physical lowering and yielding pride—humble repentance always opens the door to fresh restoration."
       },
       {
         prompt: "Who must take the *very first step* according to 2 Chronicles 7:14?",
-        options: ["Foreign armies", "'My people, who are called by My Name.'", "Wealthy merchants", "No one"],
+        options: ["Neighboring rulers governing distant trade routes", "My people who are called by My Name", "Temple priests offering morning grain libations", "City elders adjudicating civic property disputes"],
         correctIndex: 1,
-        explanation: "Revival begins inside believers' own hearts, never merely blaming culture.",
+        explanation: "2 Chronicles 7:14 places the first step of renewal squarely on God's own covenant people, never merely blaming outside culture."
       },
     ],
     reflectionPrompt: "Reading 2 Chron 7:14 personally (not politically.), which of the four verbs—*humble, pray, seek His Face, turn*—calls sharpest?",
@@ -1128,15 +1128,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which well-known Jewish Bible-interpretation term derives straight from Hebrew *dāraš* (H1875)?",
-        options: ["*Kiddush*", "*Midrash* (deep inquiry / searching out Scripture.)", "*Challah*", "*Menorah*"],
+        options: ["Kiddush", "Midrash", "Shofar", "Menorah"],
         correctIndex: 1,
-        explanation: "Ezra pioneered careful, faithful community Scripture study.",
+        explanation: "Hebrew dāraš ('seek/inquire diligently') directly gives rise to Midrash—deep, faithful community inquiry into the biblical text."
       },
       {
         prompt: "What essential posture precedes *studying, doing, AND teaching* in Ezra 7:10?",
-        options: ["Passing an exam", "Deliberately setting/devoting his *heart* (*hēḵîn lǝḇāḇô*).", "Owning leather scrolls", "Moving to Egypt"],
+        options: ["Passing a public scribal exam before the Persian court", "Deliberately setting and devoting his heart to Scripture", "Collecting intact leather scrolls from Babylonian vaults", "Memorizing every genealogical register without omission"],
         correctIndex: 1,
-        explanation: "Affection and devotion anchor lifelong learning.",
+        explanation: "Ezra 7:10 begins with hēḵîn lǝḇāḇô ('set his heart')—devoted affection anchors studying, practicing, and teaching."
       },
     ],
     reflectionPrompt: "Pause before your next Bible chapter and pray Ezra's tiny vow: *set my heart to dig, live, and share.*",
@@ -1179,15 +1179,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What practical need drove Levites to read 'making it clear' (*mǝpōrāš*, H6567) in Neh 8:8?",
-        options: ["Loud wind", "Many exiles returned speaking Aramaic daily and needed Hebrew Torah clearly explained and translated.", "Missing ink", "Short scroll"],
+        options: ["Scrolls suffered torn columns that required reconstruction", "Exiles spoke Aramaic daily and needed Hebrew explained", "Levite singers preferred chanting in quiet alternating choirs", "Persian decrees restricted reading strictly to priestly elders"],
         correctIndex: 1,
-        explanation: "Clarity is an act of love in every century.",
+        explanation: "Mǝpōrāš ('making it clear') reflects practical care: translating and explaining Hebrew Torah so Aramaic-speaking exiles truly understood."
       },
       {
         prompt: "What surprising cure did Ezra and Nehemiah speak over weeping listeners in v. 10?",
-        options: ["'Weep longer'", "'Go celebrate—for the JOY of the LORD is your strength.'", "'Pay double tithes'", "'Leave the square'"],
+        options: ["'Fast three days until every guilt offering is paid'", "'Celebrate, for the joy of the LORD is your strength'", "'Double your annual tithes before rebuilding the walls'", "'Withdraw quietly until the elders interpret the law'"],
         correctIndex: 1,
-        explanation: "Joy rooted in God's grace supplies far deeper strength than guilt.",
+        explanation: "Ezra and Nehemiah met tearful conviction with grace: joy rooted in God supplies far deeper enduring strength than lingering guilt."
       },
     ],
     reflectionPrompt: "Do your Scripture habits leave you crushed under guilt—or stepping out into *ḥedwāh* (strength-giving joy)?",
@@ -1233,15 +1233,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable scribal euphemism hides inside Job 1:5 and 1:11 where English reads 'curse God'?",
-        options: ["A missing line", "Reverent Hebrew literally wrote *bēraḵ* ('bless' God) rather than print 'curse' beside His Name.", "Aramaic slang", "Wrong verb"],
+        options: ["A copyist dropped a negative particle before the verb", "Scribes wrote bēraḵ 'bless' instead of 'curse' beside God", "An Aramaic idiom reversed praise and blame inside poetry", "Translators merged two neighboring sentences by mistake"],
         correctIndex: 1,
-        explanation: "A classic showcase of ancient Jewish textual reverence.",
+        explanation: "Out of reverence, Hebrew scribes avoided printing 'curse' next to God's Name, substituting the euphemism bēraḵ ('bless') in Job 1:5 and 1:11."
       },
       {
         prompt: "What does *tām* (H8535, 'blameless') actually signify about Job in v. 1?",
-        options: ["Never made one mistake", "Wholehearted, authentic, undivided integrity—zero hypocrisy.", "Never cried", "Rich beyond measure"],
+        options: ["Moral flawlessness free from any daily stumble", "Wholehearted, undivided integrity without hypocrisy", "Stoic restraint incapable of sorrow or lament", "Generous wealth shielding his family from hardship"],
         correctIndex: 1,
-        explanation: "Biblical blamelessness always means sincere loyalty, never robotic perfection.",
+        explanation: "Hebrew tām ('blameless') denotes sincere wholeness and loyalty rather than robotic sinlessness—Job's honesty shines throughout his grief."
       },
     ],
     reflectionPrompt: "Where do you silently equate *honest weeping* with *sin*—forgetting Job tore his robe and bowed in v. 20?",
@@ -1284,15 +1284,15 @@ export const SCHOLAR_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What richer alternative meaning do many Hebrew scholars note in *niḥam ʿal-ʿāpār wā-ʾēp̱er* (Job 42:6)?",
-        options: ["'I run away'", "'I am comforted / relinquish my grief over dust and ashes.' (mortal frailty.)", "'I accuse angels'", "'I leave Uz'"],
+        options: ["'I withdraw my vows and flee toward Uz'", "'I am comforted concerning dust and ashes'", "'I summon heaven's angels to bear witness'", "'I renounce all memory of former wealth'"],
         correctIndex: 1,
-        explanation: "Fits cleanly with God affirming Job spoke *rightly* in the very next verse (42:7).",
+        explanation: "Hebrew niḥam ʿal-ʿāpār wā-ʾēp̱er can mean 'I relinquish grief/am comforted over mortal frailty'—fitting God affirming Job spoke rightly in 42:7."
       },
       {
         prompt: "What transformative jump describes Job's relationship with God in v. 5?",
-        options: ["Wealth doubled first", "'My ears had heard of You, but now my eyes have SEEN You.'", "Stopped praying", "Read more scrolls"],
+        options: ["'My herds have been restored before the elders'", "'My ears heard of You, but now my eyes see You'", "'My friends finally admitted their faulty counsel'", "'My scrolls record every mystery of the storm'"],
         correctIndex: 1,
-        explanation: "Firsthand encounter dwarfs secondhand hearsay forever.",
+        explanation: "Job 42:5 marks the climax of suffering's transformation—firsthand encounter with God dwarfs secondhand hearsay forever."
       },
     ],
     reflectionPrompt: "Is your knowledge of God today mostly *'heard by the ear'*—or moving deeper into *'seen by the eye'*?",

@@ -65,11 +65,27 @@ export const verification = pgTable("verification", {
 // ============================================
 // BereanQuest Learning & Gamification Tables
 // ============================================
+export interface ReadingComfortDbPrefs {
+  fontScale?: "normal" | "large" | "xlarge";
+  lineHeight?: "normal" | "relaxed";
+  focusMode?: boolean;
+  autoAudio?: boolean;
+}
+
+export interface MoodCheckInDbRecord {
+  date: string;
+  moodId: string;
+}
+
 export const userProfiles = pgTable("user_profiles", {
   userId: text("user_id")
     .primaryKey()
     .references(() => user.id, { onDelete: "cascade" }),
   activeTrack: text("active_track").notNull().default("beginner"),
+  learningStyle: text("learning_style").notNull().default("read"),
+  dailyMinutes: integer("daily_minutes").notNull().default(10),
+  onboardingCompleted: boolean("onboarding_completed").notNull().default(false),
+  readingComfortJson: jsonb("reading_comfort_json").$type<ReadingComfortDbPrefs>().notNull().default({}),
   xp: integer("xp").notNull().default(0),
   streakCount: integer("streak_count").notNull().default(0),
   longestStreak: integer("longest_streak").notNull().default(0),
@@ -79,6 +95,11 @@ export const userProfiles = pgTable("user_profiles", {
   completedErasJson: jsonb("completed_eras_json").$type<string[]>().notNull().default([]),
   completedTopicsJson: jsonb("completed_topics_json").$type<string[]>().notNull().default([]),
   completedCategoriesJson: jsonb("completed_categories_json").$type<string[]>().notNull().default([]),
+  completedDevotionalsJson: jsonb("completed_devotionals_json").$type<string[]>().notNull().default([]),
+  completedLiveItOutJson: jsonb("completed_live_it_out_json").$type<string[]>().notNull().default([]),
+  audioListenedLessonsJson: jsonb("audio_listened_lessons_json").$type<string[]>().notNull().default([]),
+  reflectedLessonsJson: jsonb("reflected_lessons_json").$type<string[]>().notNull().default([]),
+  moodCheckInsJson: jsonb("mood_check_ins_json").$type<MoodCheckInDbRecord[]>().notNull().default([]),
   earnedBadgesJson: jsonb("earned_badges_json").$type<string[]>().notNull().default([]),
   dailyLessonCountsJson: jsonb("daily_lesson_counts_json").$type<Record<string, number>>().notNull().default({}),
   perfectQuizzesCount: integer("perfect_quizzes_count").notNull().default(0),
@@ -179,3 +200,63 @@ export const unlockedFieldGuide = pgTable(
     ),
   ]
 );
+
+export const prayerStones = pgTable("prayer_stones", {
+  id: text("id").primaryKey(),
+  userId: text("user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  title: text("title").notNull(),
+  requestText: text("request_text").notNull(),
+  answered: boolean("answered").notNull().default(false),
+  answeredNote: text("answered_note"),
+  answeredAt: timestamp("answered_at"),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+  updatedAt: timestamp("updated_at").notNull().defaultNow(),
+});
+
+// ============================================
+// Camp-to-Home Child-Safe Crews Tables
+// ============================================
+export const crews = pgTable("crews", {
+  id: text("id").primaryKey(),
+  name: text("name").notNull(),
+  inviteCode: text("invite_code").notNull().unique(),
+  createdByUserId: text("created_by_user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  weeklyGoalQuests: integer("weekly_goal_quests").notNull().default(15),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});
+
+export const crewMembers = pgTable(
+  "crew_members",
+  {
+    id: serial("id").primaryKey(),
+    crewId: text("crew_id")
+      .notNull()
+      .references(() => crews.id, { onDelete: "cascade" }),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    displayName: text("display_name").notNull(),
+    role: text("role").notNull().default("member"),
+    joinedAt: timestamp("joined_at").notNull().defaultNow(),
+  },
+  (table) => [
+    uniqueIndex("crew_members_crew_user_idx").on(table.crewId, table.userId),
+  ]
+);
+
+export const crewEncouragements = pgTable("crew_encouragements", {
+  id: text("id").primaryKey(),
+  crewId: text("crew_id")
+    .notNull()
+    .references(() => crews.id, { onDelete: "cascade" }),
+  fromUserId: text("from_user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  toUserId: text("to_user_id").references(() => user.id, { onDelete: "set null" }),
+  presetKey: text("preset_key").notNull(),
+  createdAt: timestamp("created_at").notNull().defaultNow(),
+});

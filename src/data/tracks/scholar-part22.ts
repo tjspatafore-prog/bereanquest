@@ -42,15 +42,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Revelation 1:4 *deliberately* keep *ho ōn* in the nominative case right after *apo* (breaking normal Greek rules)?",
-        options: ["John forgot Greek", "**To keep God's unchangeable *Exodus 3:14 Name ('I AM')* sacred and unbent—pure theological artistry.**", "Scribal slip", "Aramaic accident"],
+        options: ["John's Greek eroded after years on Patmos", "To keep God's Exodus 3:14 Name unbent and sacred", "An exhausted scribe slipped cases copying quickly", "An Aramaic dictation artifact entered unedited"],
         correctIndex: 1,
-        explanation: "Every 'oddity' in Revelation is *intentional literary dynamite.*",
+        explanation: "Preposition apo normally takes genitive, yet John freezes ho ōn ('Who Is') in nominative—even Greek grammar bows before the unchangeable Name of YHWH.",
       },
       {
         prompt: "What subtle surprise shifts the third phrase of God's title in Rev 1:4 ('who is, who was, and who ___')?",
-        options: ["'who sleeps'", "**'who IS *COMING*' (*ho erchomenos*)—highlighting His active entry into history.**", "'who forgets'", "'who stays hidden'"],
+        options: ["Who sleeps quietly beyond turbulent earthly epochs", "Who is coming, stressing active entry into history", "Who forgets past transgressions behind veil curtains", "Who stays concealed permanently outside human time"],
         correctIndex: 1,
-        explanation: "Biblical eternity isn't frozen stillness—**the Living God is *coming.***",
+        explanation: "Replacing expected 'will be' with ho erchomenos ('the One who is coming'), Revelation 1:4 proclaims the Living God marches actively toward history.",
       },
     ],
     reflectionPrompt: "How does knowing **He *is still loving* us right now (`agapōnti`)** steady you in lonely exile seasons?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable Old Testament figure shares **snow-white hair** (`Dan 7:9`) with risen Jesus in Revelation 1:14?",
-        options: ["Solomon", "**The *Ancient of Days* (YHWH Himself).**", "Elijah", "Daniel"],
+        options: ["Solomon reigning in splendor beside Jerusalem's gold", "The Ancient of Days in Daniel 7:9, YHWH Himself", "Elijah ascending swiftly inside fiery chariot winds", "Daniel interpreting royal dreams across Babylonian halls"],
         correctIndex: 1,
-        explanation: "Revelation fuses **Ancient of Days + Son of Man** straight into **one rich Person.**",
+        explanation: "Applying Daniel 7:9's snow-white wool hair directly to the risen Jesus fuses the glory of the Ancient of Days and the Son of Man into one Person.",
       },
       {
         prompt: "What does Jesus holding **'the keys of Death and Hades'** (Rev 1:18) signify?",
-        options: ["Symbolic poetry only", "**Complete, exclusive *authority* over the grave—because He conquered it from inside.**", "Angels borrow them", "Closed forever"],
+        options: ["Vivid symbolic poetry conveying no real authority", "Exclusive ownership and power over Death and Hades", "Keys temporarily loaned out to presiding gate angels", "Doors sealed permanently against future resurrection"],
         correctIndex: 1,
-        explanation: "No jailer keeps the door locked once the King holds *the master keys.*",
+        explanation: "Having died and risen alive forevermore (Rev 1:18), Jesus unlocked the grave from inside—Death cannot retain one prisoner against His word.",
       },
     ],
     reflectionPrompt: "Do you feel Jesus *walking actively* right inside the lampstand of your own local church?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What three rich Greco-Roman customs converge inside *psēphon leukēn* ('white stone', Rev 2:17)?",
-        options: ["Coin, ring, seal", "**Court *acquittal*, victory *banquet pass*, and *intimate friendship/name token*.**", "Grave marker, debt stamp, lock", "Road milepost"],
+        options: ["Trade coin, wedding signet ring, and royal wax seal", "Jury acquittal, banquet ticket, and secret name token", "Tomb marker, debt stamp, and reinforced iron padlock", "Smooth white milepost guiding travelers toward Rome"],
         correctIndex: 1,
-        explanation: "Acquitted *today*, welcomed to the *feast*, uniquely *known* forever.",
+        explanation: "Ancient psēphon leukēn ('white stone,' Rev 2:17) evoked court acquittal, a VIP banquet pass (tessera), and an intimate token bearing a name known only to Giver and receiver.",
       },
       {
         prompt: "Which lost **Genesis 3** blessing does Jesus explicitly restore to Ephesus's overcomers in Revelation 2:7?",
-        options: ["Bronze armor", "**Eating from the *Tree of Life* inside God's Paradise.**", "Tower bricks", "Gold earrings"],
+        options: ["Bronze battle armor guarding faithful coastal sentries", "Eating from the Tree of Life in God's Paradise", "Fired clay tower bricks echoing pre-flood masonry", "Hammered gold earrings recalling wilderness offerings"],
         correctIndex: 1,
-        explanation: "Revelation closes every single loop opened in Genesis 1–3.",
+        explanation: "Revelation 2:7 (and 22:2) sheathes Genesis 3's flaming sword, restoring access to the Tree of Life to every overcomer.",
       },
     ],
     reflectionPrompt: "What *small daily 'no'* to compromise feels costly today—yet shines like *hidden manna* beside Rev 2:17?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What **local geography** proves *'hot'* and *'cold'* are **both positive/useful** in Revelation 3:15–16?",
-        options: ["Desert ovens", "**Hierapolis's healing *hot springs* & Colossae's refreshing *cold springs* vs. Laodicea's mineral-choked lukewarm pipe water.**", "Wine cellars", "Ocean currents"],
+        options: ["Desert baking ovens scorching flat evening loaves", "Hot healing and cold refreshing springs vs. tepid pipes", "Subterranean wine cellars chilling autumn harvests", "Deep Aegean ocean currents brushing coastal harbors"],
         correctIndex: 1,
-        explanation: "Jesus never wished people were 'ice-cold unbelievers'—He grieved their *useless, nauseating complacency.*",
+        explanation: "Hierapolis boasted medicinal hot springs and Colossae icy cold springs; Laodicea's mineral-choked lukewarm aqueduct water sickened visitors—both hot and cold were useful.",
       },
       {
         prompt: "Which **three famous Laodicean civic boasts** does Jesus gently outclass in Revelation 3:18?",
-        options: ["Ships, fish, timber", "**Banking *gold*, glossy black *wool*, and Phrygian *eye-salve*.**", "Weapons, oil, grain", "Marble, horses, ink"],
+        options: ["Merchant ships, salted fish, and cedar timber", "Banking gold, glossy black wool, and famed eye-salve", "Iron weapons, olive oil, and stored barley grain", "Quarried marble, swift horses, and reed ink"],
         correctIndex: 1,
-        explanation: "Every single syllable landed straight in Laodicea's front yard.",
+        explanation: "Revelation 3:18 echoes Laodicea's three famed civic boasts—wealthy banks, black glossy wool, and Phrygian eye-salve—offering Christ's true riches instead.",
       },
     ],
     reflectionPrompt: "Where has *comfortable self-sufficiency* ('I need nothing') quietly crowded out *evening supper* with Jesus?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What single Greek word dominates Revelation 4 (appearing **14 times** in just 11 verses)?",
-        options: ["*Machaira* ('sword')", "***Thronos* ('throne').**", "*Pothos* ('fear')", "*Kopos* ('toil')"],
+        options: ["Machaira, naming the swift Roman execution sword", "Thronos, meaning throne, repeated fourteen times", "Pothos, describing restless yearning inside exile", "Kopos, recording exhausting labor beneath summer heat"],
         correctIndex: 1,
-        explanation: "Every single scroll, bowl, and battle unfolds *beneath* an occupied Throne.",
+        explanation: "Before one seal breaks, Revelation 4 saturates 11 verses with thronos 14 times (~47× across the book)—every earthly crisis unfolds beneath an occupied throne.",
       },
       {
         prompt: "Which Roman **emperor's** demanded slogan (*Dominus et Deus Noster*) gets deliberately reclaimed for God in Rev 4:11?",
-        options: ["Julius Caesar", "**Domitian ('Our Lord and God.')**", "Tiberius", "Augustus"],
+        options: ["Julius Caesar claiming descent from gods", "Domitian demanding the title Our Lord and God", "Tiberius restricting senate access in exile", "Augustus renaming summer months in forums"],
         correctIndex: 1,
-        explanation: "Revelation is fearless political-spiritual satire pointing straight at the true Creator.",
+        explanation: "Domitian demanded Dominus et Deus Noster; Revelation 4:11 fires that exact formula (ho kyrios kai ho theos hēmōn) straight back at the true Creator.",
       },
     ],
     reflectionPrompt: "What *small earthly crown* are you tempted to clutch—instead of flinging it joyfully at the *Thronos*?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What vital theological comfort hides inside **fourfold `edothē`** ('it was given') in Revelation 6:1–8?",
-        options: ["Luck rules earth", "**Even the Four Horsemen hold zero independent power—every step stays strictly *permitted & bounded* by God.**", "Angels lost control", "Only future years"],
+        options: ["Blind fortune governs every turbulent earthly century", "The horsemen stay strictly permitted and bounded by God", "Presiding angels lost authority over planetary orbits", "The verb restricts judgments purely to distant years"],
         correctIndex: 1,
-        explanation: "The *divine passive* keeps **sovereignty** bolted right over every scary horseman.",
+        explanation: "Fourfold divine passive edothē ('it was given,' Rev 6:2, 4, 8) shows conquest, war, famine, and death cannot ride an inch outside the Lamb's leash.",
       },
       {
         prompt: "How severe was *one quart (*choinix*) of wheat for a denarius* in Revelation 6:6?",
-        options: ["Abundance", "**Severe ~8×–12× food inflation (an entire day's wage for bare survival.), yet still capped short of total wipeout.**", "Free food", "Normal market"],
+        options: ["Overflowing abundance filling every neighborhood barn", "Harsh inflation, a day's wage for bare wheat, yet capped", "Free grain distributed daily by Roman harbor fleets", "Routine harvest pricing matching stable peaceful years"],
         correctIndex: 1,
-        explanation: "Even famine marches inside **precise limits** set by the Throne.",
+        explanation: "A denarius normally bought 8–12 quarts of wheat; one choinix (quart) marked brutal ~8×–12× inflation while sparing oil and wine—strictly limited judgment.",
       },
     ],
     reflectionPrompt: "When global news feels chaotic, how does **counting `edothē`** steady your heartbeat?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What brilliant **literary parallel** links Revelation 5:5–6 directly to Revelation 7:4–9?",
-        options: ["Same number", "**John *HEARS* one symbol (Lion / 144,000 army), then *turns & SEES* its astonishing fulfillment (slain Lamb / global multitude).**", "Same speaker", "Same color"],
+        options: ["Both scenes repeat identical numeric census counts", "John hears one symbol, then turns to see its reality", "Both chapters feature the exact same angelic herald", "Both visions emphasize matching bright crimson colors"],
         correctIndex: 1,
-        explanation: "That *Hear → See* lens unlocks Revelation's most famous puzzles cleanly.",
+        explanation: "In ch. 5 John hears 'Lion' and sees 'slain Lamb'; in ch. 7 he hears '144,000' and turns to see an uncountable global multitude from every tongue and tribe.",
       },
       {
         prompt: "Which tender Old Testament **tent** word returns in Revelation 7:15 (*skēnōsei ep' autous*)?",
-        options: ["*Kappōreṯ*", "**God's *Tabernacle / Shekinah* dwelling (*eskēnōsen*, same verb as John 1:14.)**", "*Sullām*", "*Šôpār*"],
+        options: ["Kappōreṯ, denoting the Ark's solid golden lid", "Skēnoō, God's tabernacle tenting echoing John 1:14", "Sullām, recalling Jacob's towering Bethel stairway", "Šôpār, naming the ram's horn sounded at Jubilee"],
         correctIndex: 1,
-        explanation: "Incarnation began the *tenting*; **New Creation seals it forever.**",
+        explanation: "Greek skēnōsei ('will pitch His tent/Shekinah') echoes eskēnōsen in John 1:14—Incarnation began God's tabernacling; New Creation completes it forever.",
       },
     ],
     reflectionPrompt: "Who from a *different language, background, or culture* can you pray for today—glimpsing Rev 7:9 early?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable **Christological clue** sits inside *basileusei* (**singular** 'HE shall reign') in Revelation 11:15?",
-        options: ["Typos", "**Although naming *both* 'our Lord' AND 'His Christ,' the verb stays *SINGULAR*—binding Father & Son as one King.**", "Only the Father reigns", "Angels take turns"],
+        options: ["Unedited scribal typos omitting a plural verb ending", "Singular verb binds Father and Messiah into one King", "Only the Father reigns while the Son steps aside", "Rotating angels take turns presiding across centuries"],
         correctIndex: 1,
-        explanation: "One **Kingdom**, one **Throne**, one **forever reign.**",
+        explanation: "Though naming both 'our Lord' and 'His Christ,' Revelation 11:15 uses singular basileusei ('He will reign')—binding Father and Son onto one throne.",
       },
       {
         prompt: "Why does *egeneto* ('has become') stand in the **aorist/past** tense in Revelation 11:15?",
-        options: ["Ended already in AD 70", "**Prophetic aorist—God's coming victory is so certain heaven announces it as *already accomplished*.**", "Mistake in translation", "Poetic rhyme"],
+        options: ["Christ's reign concluded completely during AD 70 events", "Prophetic aorist treats certain victory as already done", "A translation mistake flattened an original future tense", "Poetic rhyme demanded an aorist ending for meter"],
         correctIndex: 1,
-        explanation: "Read tomorrow's news through *heaven's aorist.*",
+        explanation: "Prophetic aorist egeneto ('has become,' Rev 11:15) announces God's coming coronation as already signed and settled in heaven's ledger.",
       },
     ],
     reflectionPrompt: "What headlines tempt you to forget **the *singular* crown already changed hands (`egeneto`)**?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What three concrete weapons overcame the Dragon in Revelation 12:11?",
-        options: ["Gold, swords, diplomacy", "**The Lamb's blood, the word of their testimony, and not loving their lives even unto death.**", "Secrets, wealth, pride", "Walls, ships, chariots"],
+        options: ["Accumulated gold, forged swords, and shrewd diplomacy", "Lamb's blood, word of testimony, and sacrificial love", "Secret guild ciphers, hidden wealth, and fierce pride", "Fortified stone walls, swift ships, and iron chariots"],
         correctIndex: 1,
-        explanation: "Every single weapon runs on **Calvary**, never muscle.",
+        explanation: "Ordinary mortals conquer the roaring dragon (enikēsan, aorist) solely through Calvary's weapons in Revelation 12:11—the blood, testimony, and fearless surrender.",
       },
       {
         prompt: "Why is the devil filled with fierce *fury* (*thymon megan*) in Revelation 12:12?",
-        options: ["He is winning easily", "**Because *he knows his remaining time is SHORT* (`oligon kairon`).**", "He forgot the prophecies", "God retired"],
+        options: ["He is winning effortlessly across every nation now", "He knows his remaining time is short, oligon kairon", "He forgot earlier prophetic decrees sealing his end", "Heaven withdrew its active restraint over earthly kings"],
         correctIndex: 1,
-        explanation: "A caged beast roars loudest **right before the lock turns.**",
+        explanation: "Revelation 12:12 reveals the dragon's fury (thymon megan) springs from panic—he knows his clock has nearly hit zero (oligon kairon).",
       },
     ],
     reflectionPrompt: "What *accusation* (`katēgōr`) tries to stick to your conscience that *the Lamb's blood* already overturned?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing textual variant in **Papyrus 115** (c. AD 300) confirms Hebrew *gematria* of **Nero Caesar**?",
-        options: ["777", "**`616`—the exact sum when spelling *Nero Caesar* (Latin, minus final Hebrew *n* = -50) instead of *Neron*.**", "999", "333"],
+        options: ["777, symbolizing perfected triune imperial splendor", "616, matching Latin Nero Caesar minus final nun", "999, reversing ordinary Hebrew gematria tables", "333, representing divided Roman triumvirate rule"],
         correctIndex: 1,
-        explanation: "One letter dropped (**-50**) flips **666 → 616**—explaining *why* early scribes disagreed.",
+        explanation: "Hebrew Neron Kaisar sums to 666; dropping the final Hebrew nun (-50) from Latin Nero Caesar yields 616—explaining why Papyrus 115 (c. AD 300) preserves 616.",
       },
       {
         prompt: "What **Old Testament command** does the *mark on the right hand and forehead* darkly parody?",
-        options: ["Leviticus 19:28", "**Deuteronomy 6:8 (*Shema* bound on hand & forehead = total allegiance of mind & action).**", "Numbers 1:2", "Exodus 12:7"],
+        options: ["Leviticus 19:28 forbidding ritual body incisions", "Deuteronomy 6:8 binding the Shema on hand and forehead", "Numbers 1:2 tallying each fighting clan by household", "Exodus 12:7 marking wooden lintels with Passover blood"],
         correctIndex: 1,
-        explanation: "Every evil kingdom mimics God—yet **fails short (`6-6-6`)** of His perfection.",
+        explanation: "The beast's mark (charagma) on hand and forehead darkly parodies the Shema (Deut 6:8)—representing total allegiance of thoughts and actions, not microchips.",
       },
     ],
     reflectionPrompt: "Where does modern culture tempt you to align *mind (forehead)* and *habits (hand)* with its empire?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What phrase in Revelation 14:6 appears **only here** in the entire New Testament?",
-        options: ["'Good news'", "**'Eternal Gospel' (*euangelion aiōnion*).**", "'New song'", "'Great day'"],
+        options: ["Good news, recurring frequently across Paul's letters", "Eternal Gospel, Greek euangelion aiōnion, unique here", "New song, celebrating Zion's final harp choir victory", "Great day, warning proud empires of sudden eclipse"],
         correctIndex: 1,
-        explanation: "Good News never expires—even in the final chapter of judgment.",
+        explanation: "Revelation 14:6 is the sole Bible occurrence of 'eternal Gospel' (euangelion aiōnion)—even amid judgment, God still calls every language to turn and worship.",
       },
       {
         prompt: "What crucial preposition-truth shines inside *'their deeds **follow** them'* (Rev 14:13)?",
-        options: ["Deeds pave the way", "**Deeds *follow behind* (never *precede* to buy salvation.)—God remembers every faithful act.**", "Deeds stay buried", "Only apostles' deeds"],
+        options: ["Faithful deeds march ahead to purchase heaven's gate", "Deeds follow behind as fruit, never buying salvation", "Good works lie buried forgotten beside earthly tombs", "Only commissioned apostles retain lasting rewards"],
         correctIndex: 1,
-        explanation: "Saved by **faith**, celebrated for **fruit**—grace from start to finish.",
+        explanation: "Precision prepositions preserve grace: works never go ahead to earn heaven—they follow behind (Rev 14:13) as joyful fruit remembered by God.",
       },
     ],
     reflectionPrompt: "What tiring *kopos* ('toil') can you offer happily today, trusting *Rev 14:13's* coming rest?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What awesome **redemptive-history bridge** lights up *'the song of Moses AND the song of the Lamb'* (Rev 15:3)?",
-        options: ["Two rival religions", "**Both Testaments—the *Red Sea Exodus* and *Calvary's greater Exodus*—uniting as one unbroken rescue song.**", "Only Israel sings", "Temporary chorus"],
+        options: ["Two rival religious systems competing across history", "Red Sea Exodus and Calvary united as one rescue song", "A temporary chorus sung exclusively by ethnic Israel", "An interim anthem ending before New Creation opens"],
         correctIndex: 1,
-        explanation: "Every Old Testament rescue rehearsed *the Lamb's ultimate victory.*",
+        explanation: "Pairing the song of Moses (Exodus 15) with the song of the Lamb fuses both Testaments into one unbroken melody celebrating God's redeeming victory.",
       },
       {
         prompt: "What **Old Testament event** does standing victorious beside the *sea of glass mixed with fire* deliberately echo?",
-        options: ["Flood rain", "**Israel standing safely across the *Red Sea* singing Exodus 15.**", "Jonah's boat", "Jordan dry stones"],
+        options: ["Floodwaters drying beneath Noah's branch", "Israel singing across the Red Sea in Exodus 15", "Jonah's vessel surviving Mediterranean gales", "Priests bearing the Ark across dry Jordan"],
         correctIndex: 1,
-        explanation: "Just like *Exod 15*, *the enemy sank*—and the rescued stand singing.",
+        explanation: "Just as Miriam and Israel sang on the Red Sea shore (Exodus 15), overcomers stand beside the fire-glowing sea of glass singing after their enemy falls.",
       },
     ],
     reflectionPrompt: "How does reading *Moses* and *the Lamb* together make your Old Testament feel alive and electric?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "How many times does the Hebrew exclamation *Hallēlouia* ('Praise YHWH.') appear across the **entire New Testament**?",
-        options: ["200 times", "**Exactly *FOUR* times—all clustered right inside Revelation 19:1, 3, 4, 6.**", "12 times", "Zero times"],
+        options: ["Over two hundred times across Gospels and epistles", "Exactly four times, all clustered in Revelation 19", "Twelve times corresponding to Israel's ancient tribes", "Zero times because Hebrew shouts ceased after Malachi"],
         correctIndex: 1,
-        explanation: "Heaven saved *its loudest Hebrew shout* for Babylon's fall and the Lamb's wedding.",
+        explanation: "Hebrew Halǝlû-Yāh ('Praise YHWH!') stays absent from Matthew through Jude—then bursts forth four times in Revelation 19:1, 3, 4, and 6 at Babylon's fall.",
       },
       {
         prompt: "What beautiful **grace balance** unites Rev 19:7 (*'made herself ready'*) with Rev 19:8 (*'it was **given** to her'*)?",
-        options: ["Contradiction", "**Active faithful obedience *always* wears garments *freely granted by grace* (`edothē`).**", "Two different brides", "Bought with gold"],
+        options: ["An unresolved tension contradicting grace-alone doctrine", "Faithful obedience wears linen freely granted by grace", "Two distinct wedding guests sharing one banquet hall", "Linen robes purchased with accumulated righteous merit"],
         correctIndex: 1,
-        explanation: "She *prepares*—yet He *supplies the bright linen.*",
+        explanation: "Revelation 19:7–8 balances responsibility and grace cleanly: the Bride makes herself ready, yet divine passive edothē confirms the bright linen was given to her.",
       },
     ],
     reflectionPrompt: "Do you live this week like a *weary orphan*—or a **radiant Bride waiting for the wedding toast**?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing detail marks the **Rider's armies** in Revelation 19:14?",
-        options: ["Giant iron chariots", "**Zero weapons mentioned—dressed purely in *fine white, clean linen* while the *Word* fights alone.**", "Golden catapults", "Wooden shields"],
+        options: ["Colossal iron chariots rolling across heavenly plains", "No weapons named, dressed in clean white linen only", "Gilded siege catapults guarding outer cloud ramps", "Carved wooden shields embossed with seven royal stars"],
         correctIndex: 1,
-        explanation: "The **King's spoken Word** wins cleanly—we follow simply *dressed in His righteousness.*",
+        explanation: "The Rider's armies wear zero armor and carry zero spears in Revelation 19:14—only clean white linen, because the King's spoken Word fights alone.",
       },
       {
         prompt: "Which title in Rev 19:13 ties Revelation straight back to **John 1:1**?",
-        options: ["'The Lamb'", "**'The *Word of God*' (*ho logos tou theou*).**", "'The Branch'", "'The Rock'"],
+        options: ["The Lamb, emphasizing gentle sacrificial obedience", "The Word of God, ho logos tou theou", "The Branch, recalling Isaiah's green Jesse shoot", "The Rock, evoking wilderness water from Sinai stone"],
         correctIndex: 1,
-        explanation: "The **Creator-Word** of *John 1:1* returns as **Conqueror-Word** of *Rev 19:13.*",
+        explanation: "Only John 1, 1 John 1, and Revelation 19:13 call Jesus 'the Word' (Logos)—bookending John's canon from Creator-Word to Conqueror-Word.",
       },
     ],
     reflectionPrompt: "Do you trust the quiet *spoken Word of God* more than shouting, panic, or earthly swords?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What vital distinction separates the **plural 'books'** from **singular 'another book (the Book of Life)'** in Rev 20:12?",
-        options: ["Old vs. New paper", "**Plural *books* record every person's *deeds*; the singular *Book of Life* names all redeemed by *the Lamb's grace*.**", "Languages", "Sizes"],
+        options: ["Aged papyrus versus newer polished parchment", "Plural books record deeds; singular Book holds grace", "Regional languages cataloged across nations", "Scroll dimensions reserved for royal archives"],
         correctIndex: 1,
-        explanation: "Every deed gets weighed justly—and **every saved name rests securely inside *grace.***",
+        explanation: "Revelation 20:12 opens two archives: plural books (biblia) weighing every deed justly, and the singular Book of Life holding every name redeemed by grace.",
       },
       {
         prompt: "Which **final enemy** gets thrown away permanently in Revelation 20:14?",
-        options: ["Storms", "**Death and Hades themselves.**", "Music", "Time"],
+        options: ["Raging maritime storms menacing coastal shipping lanes", "Death and Hades themselves cast into final fire", "Discordant human music echoing past fallen Babylon", "Linear earthly time measuring fleeting mortal seasons"],
         correctIndex: 1,
-        explanation: "Closing **1 Corinthians 15:26** cleanly: **Death itself dies.**",
+        explanation: "Revelation 20:14 closes 1 Corinthians 15:26 permanently: even Death and Hades are thrown into the lake of fire—no tombstone enters New Creation.",
       },
     ],
     reflectionPrompt: "Is your confidence resting in your own *plural ledger*, or in your name inked inside *the Lamb's Book of Life*?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What HUGE hope shines inside *'I am making **all things new**'* using Greek ***kainos*** (instead of *neos*) in Rev 21:5?",
-        options: ["Deleting matter", "**God *redeems & restores* His beloved creation—never scrapping it as a failed project.**", "Tiny paint job", "Pure spirits floating forever"],
+        options: ["Deleting physical matter entirely as a flawed design", "Redeeming and restoring creation rather than scrapping it", "Applying a shallow surface polish over unchanged rot", "Granting disembodied spirits endless cloud-borne rest"],
         correctIndex: 1,
-        explanation: "Good Friday & Easter rescue **physical creation**, never abandon it.",
+        explanation: "Unlike neos (brand-new replacement), kainos in Revelation 21:5 signals redeemed restoration—God makes all things new, rescuing physical creation from decay.",
       },
       {
         prompt: "Why does Revelation 21:1 symbolically say *'there was no longer any **sea**'*?",
-        options: ["God hates whales", "**In biblical imagery, the *sea* represented chaos, monsters, separation & John's exile—all banished forever.**", "Drought", "No water left"],
+        options: ["Vast ocean ecosystems no longer serve earthly climates", "The sea symbolized chaos, exile, and separation", "Severe global drought removes every salty coastal bay", "Ancient visions pictured flat land lacking liquid water"],
         correctIndex: 1,
-        explanation: "Nothing chaotic, isolating, or monstrous survives into **New Creation.**",
+        explanation: "In Hebrew imagery, the sea represented chaotic monsters, isolation, and John's Patmos exile—Revelation 21:1 banishes every force of chaos forever.",
       },
     ],
     reflectionPrompt: "What broken corner of life or creation makes you whisper *'Come, make *kainos*.'* today?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What **one other sacred room** in the Bible shares the exact **equal-cube shape** (`length = width = height`) of New Jerusalem?",
-        options: ["Noah's ark", "**Solomon's *Holy of Holies* (1 Kings 6:20: 20 × 20 × 20 cubits).**", "Herod's court", "Babel's tower"],
+        options: ["Noah's wooden ark floating above receding floodplains", "Solomon's Holy of Holies cube in 1 Kings 6:20", "Herod's expanded marble outer court in Jerusalem", "Babel's towering mud-brick ziggurat across Shinar"],
         correctIndex: 1,
-        explanation: "Every single square inch of the *New Creation* pulses with Shekinah presence.",
+        explanation: "Only Solomon's Holy of Holies (20 × 20 × 20 cubits) shares the perfect cube geometry of New Jerusalem (12,000 stadia per edge)—the whole city becomes God's sanctuary.",
       },
       {
         prompt: "Why does John write *'I saw no temple in the city'* (Revelation 21:22)?",
-        options: ["No worship happens there", "**Because *the Lord God Almighty AND the Lamb* ARE its temple—presence fills everything directly.**", "Destroyed by war", "Forgot to mention it"],
+        options: ["Corporate worship ceases permanently in the new age", "The Lord God Almighty and the Lamb are its temple", "Warfare demolished every surviving marble foundation", "John accidentally skipped mentioning the inner altar"],
         correctIndex: 1,
-        explanation: "Shadow yields to **Substance**—*face-to-face* replaces stone walls.",
+        explanation: "Revelation 21:22 reveals shadow yielding to substance: when God and the Lamb dwell directly among their people, no stone temple box is needed.",
       },
     ],
     reflectionPrompt: "How does knowing **no gate closes** and **the Lamb is the lamp** expand your imagination of eternity?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What famous Old Testament **Moses moment** (*Exod 33:20*) gets joyfully overturned in Revelation 22:4?",
-        options: ["Burning bush", "**'You cannot see My face and live' → *'AND THEY WILL SEE HIS FACE.'***", "Red Sea staff", "Bronze snake"],
+        options: ["The burning bush glowing unconsumed on Horeb slopes", "No one can see My face turned into seeing His face", "The wooden staff splitting coastal Red Sea currents", "The bronze serpent hoisted high above desert tents"],
         correctIndex: 1,
-        explanation: "Where sin once made His face fatal, **the Lamb's blood turns His face into home.**",
+        explanation: "What Moses could only glimpse from behind a cleft rock (Exodus 33:20) is joyfully granted in Revelation 22:4: 'and they will see His face.'",
       },
       {
         prompt: "What subtle **grammar diamond** glows in *'the throne of God and of the Lamb.. **His** servants will serve **Him**'* (Rev 22:3)?",
-        options: ["Typo", "**One shared throne + *singular* pronouns (*Him / His face / His name*) uniting God & the Lamb.**", "Only God sits", "Two thrones"],
+        options: ["A scribal slip flattening two matching plural nouns", "One shared throne with singular Him and His face", "Only the Father occupies the glowing sapphire throne", "Two parallel thrones divide heaven into separate courts"],
         correctIndex: 1,
-        explanation: "Revelation ends with *highest possible* clarity: **one God, one Throne, Lamb at the center.**",
+        explanation: "Revelation 22:3–4 names both God and the Lamb yet uses singular pronouns ('His servants… His face… His name')—uniting Father and Lamb on one throne.",
       },
     ],
     reflectionPrompt: "Pause silently for 15 seconds imagining *literally* looking into His face with zero shame left.",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What unique grammatical rule defines the Hebrew verb *bārāʾ* ('created') in Genesis 1:1?",
-        options: ["Only for animals", "**In the OT Qal stem, *God ALONE* is ever the subject of *bārāʾ*.**", "Only passive", "Used for baking"],
+        options: ["It describes solely biological animal species origins", "In the Qal stem, God alone is the subject of bārāʾ", "It occurs exclusively inside passive prophetic laments", "It refers to baking unleavened loaves on hot stones"],
         correctIndex: 1,
-        explanation: "Every single time *bārāʾ* fires, you are watching **raw divine creation.**",
+        explanation: "Humans shape (yāṣar) or make (ʿāśāh), yet in the OT Qal stem only God ever serves as subject of bārāʾ—unmistakable divine creation.",
       },
       {
         prompt: "What rich **Jewish background** stands right behind John 1:1's *Logos* alongside Greek philosophy?",
-        options: ["Roman senate bills", "**Genesis 1's *creative spoken Word* + Aramaic Targums' *Mēmrāʾ* ('Word of YHWH').**", "Babylonian omens", "Persian astrology"],
+        options: ["Early Roman senate decrees defining civic order", "Genesis 1's creative Word and Targum Mēmrāʾ", "Old Babylonian liver omens predicting royal wars", "Persian star charts mapping distant winter cycles"],
         correctIndex: 1,
-        explanation: "Israel's *Scriptures*—more than Athens—gave John his blazing opening chord.",
+        explanation: "Alongside Greek thought, Israel's own Scriptures—Genesis 1's spoken Word and Aramaic Targums' Mēmrāʾ ('Word of YHWH')—power John 1:1's opening chord.",
       },
     ],
     reflectionPrompt: "Do you worship Jesus *small* (merely a kind teacher)—or at **Genesis 1:1 + John 1:1** galaxy-scale?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What concrete physical Hebrew idiom sits inside *ʾereḵ ʾappayim* ('slow to anger', Exod 34:6)?",
-        options: ["Tall shoulders", "**Literally *'long of nostrils / long-nosed'*—meaning slow to burn hot with anger.**", "Heavy hands", "Quick feet"],
+        options: ["Broad royal shoulders carrying heavy burdens calmly", "Long-nosed, picturing anger slow to burn hot", "Steady heavy hands restraining hurried judgment blows", "Measured slow footsteps delaying punitive military march"],
         correctIndex: 1,
-        explanation: "Every Hebrew picture makes God's *patience* unforgettable.",
+        explanation: "In Hebrew idiom, anger flared the nostrils (ʾap); ʾereḵ ʾappayim ('long of nostrils') makes God's slow-burning patience unforgettable (Exodus 34:6).",
       },
       {
         prompt: "What **twin Old Testament phrase** from Exodus 34:6 shines straight into John 1:14's *'grace and truth'*?",
-        options: ["Gold & silver", "***Ḥesed weʾĕmeṯ* (steadfast covenant love & faithfulness/truth).**", "Fire & cloud", "Night & day"],
+        options: ["Gold and silver, symbolizing royal sanctuary wealth", "Ḥesed weʾĕmeṯ, steadfast love and faithfulness", "Fire and cloud, guiding wilderness tribes daily", "Night and day, marking ordered creation rhythms"],
         correctIndex: 1,
-        explanation: "Jesus didn't introduce a *new* God—He **incarnated Exodus 34:6.**",
+        explanation: "John 1:14 renders Exodus 34:6's signature Hebrew pair ḥesed weʾĕmeṯ as charis kai alētheia ('grace and truth')—Jesus incarnates Israel's covenant God.",
       },
     ],
     reflectionPrompt: "Where do you tend to picture God as *short-fused* instead of *ʾereḵ ʾappayim* ('long-patience')?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What famous **archaeological find** silences claims that Christians 'edited' Isaiah 53 after Jesus died?",
-        options: ["Rosetta Stone", "**The *Great Isaiah Scroll* (`1QIsaᵃ`, c. 125 BC) at Qumran—virtually identical word-for-word.**", "Code of Hammurabi", "Cyrus Cylinder"],
+        options: ["The Rosetta Stone bilingual decree of Egyptian priests", "The Great Isaiah Scroll 1QIsaᵃ dated c. 125 BC", "The Babylonian legal Code of King Hammurabi", "The Persian clay Cyrus Cylinder permitting return"],
         correctIndex: 1,
-        explanation: "Pre-Christian *scrolls* lock **Isaiah 53** squarely in the **BC era.**",
+        explanation: "Discovered at Qumran roughly 1,000 years older than medieval copies, 1QIsaᵃ preserves Isaiah 53 virtually word-for-word—centuries before Christ's birth.",
       },
       {
         prompt: "What **sacrificial temple verb** sits inside *anēnenken* ('bore our sins', 1 Peter 2:24 / Isa 53:12 LXX)?",
-        options: ["Washed", "**'Carried up' (used of carrying an offering *up onto the altar*.)**", "Hid", "Buried"],
+        options: ["Washed clean inside a bronze sanctuary courtyard basin", "Carried up, like bringing a sacrifice onto an altar", "Concealed quietly beneath thick linen veil curtains", "Buried deep outside camp beside abandoned ash heaps"],
         correctIndex: 1,
-        explanation: "Jesus became *both* **Priest** carrying the offering *and* **Sacrifice** carried up.",
+        explanation: "Echoing Isaiah 53:12 LXX, anēnenken ('carried up') pictures a priest bearing an offering up onto the altar—Jesus is both Priest and Sacrifice.",
       },
     ],
     reflectionPrompt: "Do you trace *your own* wandering feet inside **Isa 53:6**—and smile returning to the **Shepherd-Overseer**?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What strict **Old Testament barrier** did **Psalm 110:4's Melchizedek oath** shatter forever in Christ?",
-        options: ["Priests couldn't sing", "**Keeping *kingship* (Judah) & *priesthood* (Levi) permanently separated—Jesus holds both forever.**", "Kings couldn't pray", "No Gentiles allowed"],
+        options: ["Levitical priests were barred from singing psalms", "Kingship and priesthood stood permanently separate", "Davidic monarchs were forbidden to offer private prayer", "Gentile outsiders were excluded from altar blessings"],
         correctIndex: 1,
-        explanation: "*Malkî-Ṣeḏeq* (*King of Righteousness / Peace*) foreshadowed **our Priest-King.**",
+        explanation: "Torah separated Judah's throne from Levi's altar; Psalm 110:4's oath after Melchizedek ('King of Righteousness / Peace') unites both offices forever in Jesus.",
       },
       {
         prompt: "Which **Old Testament Psalm** holds the title of *#1 most quoted/alluded passage* in the New Testament?",
-        options: ["Psalm 1", "**Psalm 110.**", "Psalm 117", "Psalm 150"],
+        options: ["Psalm 1 contrasting righteous trees with chaff", "Psalm 110 uniting royal session and priesthood", "Psalm 117 calling every distant nation to praise", "Psalm 150 crowning the Psalter with instruments"],
         correctIndex: 1,
-        explanation: "Every apostle anchored Jesus' **Session & Priesthood** straight in **Psalm 110.**",
+        explanation: "Quoted or alluded to roughly 25+ times across Matthew 22, Acts 2, Romans 8, 1 Corinthians 15, Ephesians 1, and Hebrews, Psalm 110 tops every OT text in the NT.",
       },
     ],
     reflectionPrompt: "Which office of Jesus do you *lean on less*—His **sovereign King** authority, or His **tender Priest** intercession?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "What vital **academic English word** descends directly from *diermēneusen* ('explained/interpreted', Luke 24:27)?",
-        options: ["Hierarchy", "**'Hermeneutics' (the discipline of faithful Scripture interpretation).**", "Heresy", "Harmony"],
+        options: ["Hierarchy, ranking sacred authority across churches", "Hermeneutics, faithful Scripture interpretation", "Heresy, flagging divergent opinions inside councils", "Harmony, blending diverse voices into unison song"],
         correctIndex: 1,
-        explanation: "Jesus Himself taught the *gold-standard hermeneutics seminar* on a dusty 7-mile walk.",
+        explanation: "Greek diermēneusen (Luke 24:27) gives English 'hermeneutics'—Jesus Himself modeled Christ-centered interpretation across Moses and the Prophets.",
       },
       {
         prompt: "What **two guardrails** must *always* travel together in healthy biblical scholarship (Luke 24:27, 32)?",
-        options: ["Speed & guesswork", "**Faithful *original-language/historical context* AND a *humble, burning heart* centered on Christ.**", "Detached pride & trivia", "Feelings alone"],
+        options: ["Brisk reading speed paired with bold creative guesses", "Faithful historical context and a humble burning heart", "Detached scholarly pride paired with rare trivia recall", "Warm devotional feelings untethered from real grammar"],
         correctIndex: 1,
-        explanation: "Sharp minds + warm knees—*that* is the Berean spirit.",
+        explanation: "Luke 24:27 and 32 unite both rails: honest grammatical-historical exegesis keeps truth sharp, while humble Christ-centered devotion keeps the heart burning.",
       },
     ],
     reflectionPrompt: "After hundreds of lessons, is your heart *warmer and humbler*—not merely *fuller of notes*?",
@@ -1217,15 +1217,15 @@ export const SCHOLAR_PART_22: Lesson[] = [
     quiz: [
       {
         prompt: "How does Jesus' self-title **'the Root AND the Offspring of David'** (Revelation 22:16) capture both of His natures?",
-        options: ["Poetic repetition", "**As *Root*, He is David's divine *Creator/Source*; as *Offspring*, He is David's truly human *royal descendant*.**", "Only a metaphor", "Refers to Solomon"],
+        options: ["Simple poetic repetition praising Davidic ancestry", "Root means divine Source; Offspring, human descendant", "A loose metaphor pointing solely to rebuilt Zion walls", "A royal title applied strictly to King Solomon's reign"],
         correctIndex: 1,
-        explanation: "One remarkable line uniting **full deity** and **full humanity** right on the Bible's closing page.",
+        explanation: "On the canon's closing page (Rev 22:16), Jesus unites full deity (Root before David) and full humanity (Offspring born of David) inside one title.",
       },
       {
         prompt: "What precious single **gift-word** anchors the Bible's very last verse (Revelation 22:21)?",
-        options: ["Law", "**Grace (*hē charis*) — 'The grace of the Lord Jesus be with all. Amen.'**", "Silence", "Judgment"],
+        options: ["Law, summoning nations under final covenant statutes", "Grace, hē charis, closing the entire Bible in mercy", "Silence, honoring solemn awe after final trumpets", "Judgment, sealing eternal separation with stark finality"],
         correctIndex: 1,
-        explanation: "Every track, every Hebrew root, every Greek verb leads straight home to ***grace.***",
+        explanation: "Revelation 22:21 closes all 66 books not with a threat, but abiding grace: 'The grace of the Lord Jesus be with all. Amen.'",
       },
     ],
     reflectionPrompt: "Look back across *Genesis 1:1 → Revelation 22:21*: **what one attribute of God will you treasure most for the rest of your life?**",

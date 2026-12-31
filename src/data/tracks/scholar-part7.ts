@@ -42,15 +42,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What famous Hebrew consonant reversal links Noah's name (*nōaḥ*) directly to Genesis 6:8?",
-        options: ["Noah = king", "Reversed, the two letters *n-ḥ* spell ***ḥēn* ('grace/favor').**", "Noah = water", "Noah = ark"],
+        options: ["Reversed, n-ḥ echoes nāḥāš meaning serpent", "Reversed, n-ḥ spells ḥēn meaning grace", "Reversed, n-ḥ echoes nāḥal meaning valley", "Reversed, n-ḥ echoes ḥōšeḵ meaning dark"],
         correctIndex: 1,
-        explanation: "Noah's very story begins in undeserved grace before mentioning his obedience in v. 9.",
+        explanation: "Noah's name (nōaḥ, n-ḥ) reversed spells ḥēn ('grace/favor')—Genesis 6:8 grounds Noah's deliverance in undeserved grace before citing his obedience."
       },
       {
         prompt: "How does Genesis 6:5–6 contrast sharply with Babylonian flood myths like *Gilgamesh*?",
-        options: ["Genesis omits water", "Mesopotamian gods got annoyed by *human noise*; YHWH deeply *grieves* over human moral corruption and heart-evil.", "Genesis has two floods", "Babylon used stone"],
+        options: ["Babylonian gods sent drought while Genesis used floodwater", "Babylonian gods resented human noise; YHWH grieves moral evil", "Babylonian myths honored Noah while Genesis omitted survivors", "Babylonian epics lacked boats whereas Genesis required bronze"],
         correctIndex: 1,
-        explanation: "Biblical judgment flows from holy moral grief, never petty irritation.",
+        explanation: "Unlike Gilgamesh's deities irritated by clamorous sleepers, Yahweh deeply grieves human heart-corruption—biblical judgment flows from holy moral grief."
       },
     ],
     reflectionPrompt: "How does remembering *grace* (6:8) precedes *calling* (6:9) recalibrate perfectionism today?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What exact verse forms the structural pivot/center of Genesis 11:1–9's concentric chiasm?",
-        options: ["v. 1", "v. 5 ('And the LORD *came down* to see the city and the tower').", "v. 9", "v. 2"],
+        options: ["Verse 1 introducing unified human speech", "Verse 5 where the LORD came down to see", "Verse 7 scattering builders across earth", "Verse 9 naming the unfinished city Babel"],
         correctIndex: 1,
-        explanation: "Everything rises by human ambition (vv. 1–4), pivots on divine condescension (v. 5), and collapses (vv. 6–9).",
+        explanation: "Genesis 11:5 ('And the LORD came down') anchors the chiasm's pivot—human ambition rises (vv. 1–4), God stoops down (v. 5), and pride scatters (vv. 6–9)."
       },
       {
         prompt: "How does Genesis satirize Akkadian *Bāb-ilim* ('Gate of the God')?",
-        options: ["Copying it", "Linking *Bābel* directly to Hebrew *bālal* ('confused/jumbled').", "Translating it 'eden'", "Skipping the name"],
+        options: ["Translating Bāb-ilim literally as house of stars", "Linking Bābel directly to bālal meaning confused", "Renaming the plain after an earlier flood hero", "Comparing Babylon's brick gate with Sinai's stone"],
         correctIndex: 1,
-        explanation: "Scripture routinely undermines imperial propaganda with sly Hebrew wordplay.",
+        explanation: "Genesis subverts Akkadian imperial pride ('Gate of the God') through sly Hebrew sound-play connecting Bābel to bālal ('confused/jumbled')."
       },
     ],
     reflectionPrompt: "How does spotting Babel's *sound-play* transform a short story into a sharp cultural critique of self-promotion?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What grammatical rarity defines Hebrew *sullām* ('stairway/ladder') in Genesis 28:12?",
-        options: ["Aramaic verb", "It is a **hapax legomenon** occurring *only once* in the entire Old Testament, related to *sālal* ('banked ramp/stairway').", "Greek loanword", "Occurs 400×"],
+        options: ["It appears frequently across prophetic oracle warnings", "It is a hapax legomenon linked to sālal, banked stairway", "It derives directly from a late Persian imperial loanword", "It functions exclusively as a plural architectural title"],
         correctIndex: 1,
-        explanation: "Calling it a 'ramp/stairway' directly evokes monumental temple architecture.",
+        explanation: "Sullām occurs only once in the entire OT, tied to sālal ('banked up ramp/stairway')—evoking monumental ancient temple architecture."
       },
       {
         prompt: "What double translation is grammatically possible for Hebrew *ʿālāyw* in Genesis 28:13?",
-        options: ["'Under Egypt'", "'Standing *above it*' [the stairway] OR 'standing *beside him*' [Jacob].", "'Far away'", "'Inside stone'"],
+        options: ["'Far beneath the stone' or 'beyond the valley'", "'Standing above it' or 'standing beside him'", "'Hidden inside Bethel' or 'rising from Eden'", "'Speaking from Egypt' or 'calling from Haran'"],
         correctIndex: 1,
-        explanation: "Both translations display God personally revealing Himself to Jacob.",
+        explanation: "Hebrew ʿālāyw permits both 'above the stairway' and 'beside Jacob'—both affirm God's personal nearness revealing Himself."
       },
     ],
     reflectionPrompt: "How does reading *sullām* as a royal heavenly ramp—fulfilled in Jesus (John 1:51)—deepen awe during prayer?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "How does Hosea 12:4 (inner-biblical commentary.) explain how Jacob 'prevailed' at the Jabbok?",
-        options: ["Martial arts", "He *wept and begged* for the Angel's favor—winning strictly through humble desperation.", "Using a sword", "Paying gold"],
+        options: ["He overpowered his opponent through superior endurance", "He wept and begged for favor in humble desperation", "He struck first before dawn weakened his adversary", "He vowed double tithes from his returning livestock"],
         correctIndex: 1,
-        explanation: "Clinging helplessly to God's mercy is the sole way to 'win' against God.",
+        explanation: "Hosea 12:4 provides inner-biblical commentary: Jacob 'prevailed' not by muscle, but by weeping and pleading for the Angel's blessing."
       },
       {
         prompt: "Which twin Hebrew echoes resonate inside the rare verb *ʾāḇaq* ('wrestle', vv. 24–25)?",
-        options: ["Stone and rain", "*ʾĀḇāq* ('dust'—getting dusty) and *ḥāḇaq* ('embrace').", "Gold and bronze", "Fire and ash"],
+        options: ["ʾēš meaning fire and ʾēp̱er meaning ash", "ʾāḇāq meaning dust and ḥāḇaq meaning embrace", "ʾeben meaning stone and ʾāḥ meaning brother", "ʾereṣ meaning earth and ḥēn meaning favor"],
         correctIndex: 1,
-        explanation: "Struggling in the dirt with God ends transformed inside His blessing embrace.",
+        explanation: "Rare verb ʾāḇaq ('wrestle') resonates with both ʾāḇāq ('dust') and ḥāḇaq ('embrace')—wrestling in dirt ends inside God's blessing embrace."
       },
     ],
     reflectionPrompt: "How does *Hosea 12:4's* lens reshape your toughest seasons of wrestling honestly in prayer?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What reading of Hebrew *šîlōh / šellōh* in Genesis 49:10 is backed by both Ezekiel 21:27 and the Septuagint (LXX)?",
-        options: ["'Move to Shiloh'", "'**Until He comes to whom it belongs**' (parsing *še-llōh* = relative + 'to him').", "'A desert vine'", "'End of Judah'"],
+        options: ["'Until the tribes assemble permanently at Shiloh'", "'Until He comes to whom it belongs,' parsing še-llōh", "'Until a desert vineyard yields royal harvest wine'", "'Until Judah surrenders authority to northern tribes'"],
         correctIndex: 1,
-        explanation: "Every ancient version agrees this verse anticipates the rightful royal Messiah.",
+        explanation: "Both Ezekiel 21:27 and the Septuagint support parsing šellōh as 'to whom it belongs'—anticipating the rightful royal Messiah."
       },
       {
         prompt: "What does tying a donkey to a choice grapevine (v. 11) poetically signify?",
-        options: ["Carelessness", "Overwhelming Messianic abundance—so much harvest joy nobody fears losing grapes.", "Famine", "War preparation"],
+        options: ["Foolish neglect wasting valuable village crops", "Overflowing Messianic abundance with plenty to spare", "Emergency retreat during sudden border raids", "Covenant mourning after a season of drought"],
         correctIndex: 1,
-        explanation: "Prophets regularly picture Messiah's era as overflowing Edenic plenty (cf. Amos 9:13).",
+        explanation: "Tying a donkey to a choice grapevine pictures overflowing Edenic plenty (cf. Amos 9:13)—so much harvest nobody fears losing grapes."
       },
     ],
     reflectionPrompt: "How does appreciating unpointed Hebrew consonantal tradition strengthen—rather than rattle—your confidence in Scripture?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which of the four redemption verbs in Exodus 6:6 corresponds to *Cup #3* of Passover—lifted by Jesus after supper (Luke 22:20)?",
-        options: ["*Yāṣāʾ* (bring out)", "*Gāʾal* ('**I will redeem you** with an outstretched arm.' — Cup of Redemption.)", "*Bārāʾ* (create)", "*Šāmaʿ* (hear)"],
+        options: ["yāṣāʾ, I will bring you out", "gāʾal, I will redeem you", "nāṣal, I will deliver you", "lāqaḥ, I will take you"],
         correctIndex: 1,
-        explanation: "Understanding Exodus 6 illuminates the very heartbeat of the Lord's Supper.",
+        explanation: "At Passover, gāʾal ('I will redeem you with an outstretched arm') corresponds to Cup #3—the Cup of Redemption lifted by Jesus after supper (Luke 22:20)."
       },
       {
         prompt: "What does the Hebrew idiom *qōṣer rûaḥ* ('discouragement', Exod 6:9) literally translate to?",
-        options: ["Broken shoes", "**'Shortness of spirit/breath'**—crushed, anxious exhaustion from brutal labor.", "Loud anger", "Deafness"],
+        options: ["Hardness of heart refusing prophetic warning", "Shortness of breath from crushing exhaustion", "Quickness of temper flaring against taskmasters", "Sharpness of tongue condemning Israel's elders"],
         correctIndex: 1,
-        explanation: "God never scolds crushed sufferers when their lungs feel too tight to cheer right away.",
+        explanation: "Hebrew qōṣer rûaḥ literally means 'shortness of spirit/breath'—God never scolds crushed sufferers when their lungs feel too tight to cheer."
       },
     ],
     reflectionPrompt: "When life leaves you *short of breath* (v. 9), which of God's four verbs brings the deepest relief today?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which Genesis chapter deliberately echoes through Exodus 14:21's wind splitting water to expose dry ground?",
-        options: ["Genesis 11", "**Genesis 1** (*rûaḥ* over the deep revealing dry ground on Day 3.)—marking Exodus as *New Creation*.", "Genesis 38", "Genesis 24"],
+        options: ["Genesis 11 scattering proud builders across plains", "Genesis 1 where rûaḥ reveals dry ground", "Genesis 19 destroying cities with sulfur fire", "Genesis 24 guiding Abraham's servant near wells"],
         correctIndex: 1,
-        explanation: "Every major biblical redemption sounds like God hitting 're-create.'",
+        explanation: "Exodus 14:21 echoes Genesis 1 Day 3—rûaḥ pushing back waters to expose dry ground—framing the Exodus as New Creation."
       },
       {
         prompt: "What does the Hebrew phrase *yam sûp* ('Red Sea') literally mean?",
-        options: ["Boiling water", "**Sea of Reeds** (incorporating an authentic Egyptian loanword for papyrus reeds.)", "Deep trench", "Black lake"],
+        options: ["Sea of Deep Trenches near Sinai's southern edge", "Sea of Reeds using an Egyptian loanword", "Sea of Crimson Coral lining the gulf shore", "Sea of Boiling Springs beyond desert hills"],
         correctIndex: 1,
-        explanation: "Even minor vocabulary footprints testify to Exodus' deep Egyptian cultural context.",
+        explanation: "Hebrew yam sûp literally means 'Sea of Reeds,' preserving an authentic Egyptian loanword for papyrus reeds."
       },
     ],
     reflectionPrompt: "Where are you frantically spinning wheels instead of praying Exodus 14:13–14's quiet Hithpael stillness?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What does the primary Hebrew verb *nāśāʾ* in Exodus 20:7 ('take' the LORD's name) literally mean?",
-        options: ["Forget", "**'Lift up / carry / bear'**—like a priest or ambassador wearing God's official name.", "Write softly", "Whisper"],
+        options: ["Pronounce softly inside sacred assemblies", "Lift up, carry, or bear as a representative", "Inscribe carefully onto priestly breastplates", "Conceal reverently from neighboring nations"],
         correctIndex: 1,
-        explanation: "Commandment #3 forbids *misrepresenting God's character* while claiming His name.",
+        explanation: "Hebrew nāśāʾ literally means 'lift up/carry/bear'—Commandment #3 forbids misrepresenting God's character while wearing His name."
       },
       {
         prompt: "What core meaning attaches to Hebrew *šāwʾ* ('in vain') in Exodus 20:7?",
-        options: ["Too loudly", "Emptiness, falsehood, deceit, or hypocrisy—treating God's reputation as cheap.", "Only on Sabbath", "In Greek"],
+        options: ["Whispering God's title hastily during morning prayers", "Emptiness, falsehood, deceit, or hollow hypocrisy", "Speaking Hebrew titles outside Sabbath gatherings", "Translating divine epithets into neighboring Aramaic"],
         correctIndex: 1,
-        explanation: "Living honestly makes the Lord's prayer ('hallowed be Your name.') visibly real.",
+        explanation: "Hebrew šāwʾ denotes emptiness, fraud, or hypocrisy—treating God's sacred reputation lightly or falsely."
       },
     ],
     reflectionPrompt: "In what corner of your week do people *read* God's reputation directly off how you *wear* His name?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which phrase from Exodus 24:8 did Jesus quote directly while lifting the cup at the Last Supper (Matt 26:28)?",
-        options: ["'Sapphire stone'", "'**The blood of the covenant**' (*dam hab-bǝrîṯ*).", "'Twelve pillars'", "'Burn the incense'"],
+        options: ["'The pavement of sapphire stone'", "'The blood of the covenant'", "'The twelve memorial pillars'", "'The elders ate and drank'"],
         correctIndex: 1,
-        explanation: "Jesus knowingly inaugurated the greater New Covenant echoing Sinai's founding meal.",
+        explanation: "At the Last Supper (Matt 26:28), Jesus quotes dam hab-bǝrîṯ ('the blood of the covenant') directly from Exodus 24:8."
       },
       {
         prompt: "What precious ancient stone did Hebrew *sappîr* (Exod 24:10) actually describe?",
-        options: ["Clear quartz", "Deep-blue **lapis lazuli** flecked with gold pyrite—evoking the starry sky beneath God's throne.", "White marble", "Clay tile"],
+        options: ["Translucent white quartz polished with river sand", "Deep-blue lapis lazuli flecked with gold pyrite", "Dark volcanic obsidian cut for royal pavements", "Pale green alabaster imported from southern Egypt"],
         correctIndex: 1,
-        explanation: "Later Ezekiel 1:26 reprises this exact luminous blue throne imagery.",
+        explanation: "Hebrew sappîr referred to deep-blue lapis lazuli flecked with golden pyrite, evoking the starry sky beneath God's throne (cf. Ezek 1:26)."
       },
     ],
     reflectionPrompt: "How does thinking of *the Lord's Supper* as Exodus 24's peaceful banquet transform how you approach communion?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Hebrew noun *ʿōlāh* ('burnt offering', Lev 1:3) literally mean?",
-        options: ["Ash pile", "'**That which ascends / goes up**'—symbolizing 100% wholehearted devotion rising to God.", "Smoke cloud", "Tax gift"],
+        options: ["That which pays penalty for civic debt", "That which ascends wholly up to God", "That which gathers smoke above the camp", "That which seals fellowship around a meal"],
         correctIndex: 1,
-        explanation: "Unlike other offerings shared as meals, the entire *ʿōlāh* ascended wholly to God.",
+        explanation: "Unlike shared peace offerings, the entire ʿōlāh ('that which ascends') rose wholly to God, symbolizing complete devotion."
       },
       {
         prompt: "How does Ephesians 5:2 directly borrow the Hebrew concept *rêaḥ nîḥōaḥ* ('soothing/pleasing aroma')?",
-        options: ["Describing incense booths", "Applying it straight to **Christ's self-giving love on the Cross** as a fragrant sacrifice to God.", "Condemning food", "Describing roses"],
+        options: ["Commanding churches to burn literal cedar incense", "Describing Christ's cross-love as a fragrant offering", "Replacing annual fasting with shared harvest banquets", "Limiting temple offerings solely to floral perfumes"],
         correctIndex: 1,
-        explanation: "Jesus fulfills Leviticus 1's total ascension offering completely.",
+        explanation: "Ephesians 5:2 borrows rêaḥ nîḥōaḥ ('soothing/pleasing aroma') directly for Christ's self-giving love on the cross."
       },
     ],
     reflectionPrompt: "Do you lightly *tap* Jesus with religious habits—or *sāmak* (lean your full weight.) onto His finished sacrifice?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What significant literary position does Leviticus 16 (Yom Kippur) occupy in the Pentateuch?",
-        options: ["Appendix", "It sits right at the **exact structural/theological heart of the entire five-book Torah**.", "Closing footnote", "First chapter"],
+        options: ["A late appendix added after Deuteronomy's farewell", "The structural and theological center of the Torah", "An introductory summary preceding Genesis creation", "A closing footnote dedicated solely to Levite guards"],
         correctIndex: 1,
-        explanation: "Every Genesis–Deuteronomy promise depends on atonement making God's dwelling possible.",
+        explanation: "Leviticus 16 (Yom Kippur) sits right at the heart of the five-book Pentateuch—atonement enables God's holy dwelling among people."
       },
       {
         prompt: "What vivid phrase describes where the live goat carries Israel's confessed sins in Leviticus 16:22?",
-        options: ["Egypt's palace", "'A **remote / cut-off land**' (*ʾereṣ gǝzērāh*)—symbolizing total severance of guilt from God's people.", "Bethel's altar", "The sea floor"],
+        options: ["A walled fortress along Egypt's eastern border", "A remote, cut-off land severing guilt completely", "A sheltered pasture reserved for priestly flocks", "A high ridge overlooking Bethel's ancient altar"],
         correctIndex: 1,
-        explanation: "Echoed later by Ps 103:12: 'as far as the east is from the west.'",
+        explanation: "Hebrew ʾereṣ gǝzērāh ('cut-off land') pictures total severance of confessed sin from God's camp (cf. Psalm 103:12)."
       },
     ],
     reflectionPrompt: "How does knowing **Leviticus 16** sits right at the heart of Torah challenge any view of the OT as 'grace-free'?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable 2-word Hebrew alliteration sits in Numbers 21:9 ('bronze serpent')?",
-        options: ["*Šālôm ʿôlām*", "*Nǝḥaš nǝḥōšeṯ* ('snake of bronze')—highlighting how God put the *exact emblem of the curse* onto a lifted pole.", "*Bārāʾ ʾereṣ*", "*Lēḇ ṭāhôr*"],
+        options: ["šālôm ʿôlām, everlasting peace", "nǝḥaš nǝḥōšeṯ, snake of bronze", "bārāʾ ʾereṣ, creator of earth", "lēḇ ṭāhôr, purified heart"],
         correctIndex: 1,
-        explanation: "Pointing directly forward to Christ 'made sin for us' lifted up on the Cross.",
+        explanation: "Numbers 21:9 puns nǝḥaš nǝḥōšeṯ ('serpent of bronze')—lifting the very emblem of the curse, foreshadowing Christ made sin for us."
       },
       {
         prompt: "Why did godly King Hezekiah smash Moses' historic bronze serpent 700 years later (2 Ki 18:4)?",
-        options: ["He needed copper coins", "Israelites turned a past pointer of grace into an *idol* burning incense to it ('Nehushtan').", "Assyria asked him to", "By mistake"],
+        options: ["Assyrian treaties demanded dismantling ancient shrines", "People turned a grace relic into an idol burning incense", "Priests needed recycled bronze for new temple trumpets", "He mistook it for a Canaanite monument from Bethel"],
         correctIndex: 1,
-        explanation: "Even sacred relics must never replace direct trust in the living God.",
+        explanation: "In 2 Kings 18:4, Hezekiah smashed Moses' serpent ('Nehushtan') because people worshiped the relic instead of trusting the living God."
       },
     ],
     reflectionPrompt: "Where do you try *scrubbing venom out yourself* instead of simply *looking up* at the lifted Son of John 3:14?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What unique table practice is explicitly commanded in Deuteronomy 8:10?",
-        options: ["Fasting Mondays", "Blessing/praising God *AFTER* eating and becoming satisfied—preventing prosperity amnesia.", "Eating standing up", "No meat"],
+        options: ["Fasting strictly before each Sabbath meal", "Praising God after eating and being satisfied", "Standing upright while breaking harvest bread", "Sharing every meal outdoors beneath olive trees"],
         correctIndex: 1,
-        explanation: "Anyone remembers God when hungry; gratitude *after* full plates proves mature loyalty.",
+        explanation: "Deuteronomy 8:10 uniquely commands blessing God after eating and feeling full—guarding prospering hearts against amnesia."
       },
       {
         prompt: "How does Deuteronomy 8:5 interpret the 40-year wilderness hardship?",
-        options: ["Random bad luck", "Like a loving *father disciplining/training his child* to shape humble trust.", "Egypt's victory", "Forgotten oath"],
+        options: ["Random calamity delaying entrance through poor luck", "A father lovingly disciplining and training his child", "A strategic retreat forced by stronger desert tribes", "A temporary suspension of the covenant with Abraham"],
         correctIndex: 1,
-        explanation: "Trials are rarely punishments when we belong to a coaching Father.",
+        explanation: "Deuteronomy 8:5 reframes 40 years of hardship as fatherly coaching designed to cultivate humble, lasting trust."
       },
     ],
     reflectionPrompt: "What happens if we add *ten seconds of grateful 'Deut 8:10' praise* right *after* good days as well as before?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which Gospel event explicitly echoes Deuteronomy 18:15's command 'You must listen to him.'?",
-        options: ["Feeding the 4,000", "The **Transfiguration** (Matt 17:5 / Mark 9:7)—right beside Moses himself.", "Coin in the fish", "Calming the storm"],
+        options: ["The feeding of the four thousand", "The Transfiguration beside Moses", "The calming of the Galilean storm", "The healing at the pool of Bethesda"],
         correctIndex: 1,
-        explanation: "Moses literally steps aside as the Father says: 'This is My Son—*listen to Him.*'.",
+        explanation: "At the Transfiguration (Matt 17:5 / Mark 9:7), Moses stands aside as the Father echoes Deut 18:15: 'This is My Son—listen to Him.'"
       },
       {
         prompt: "What Canaanite practices does Israel's prophetic office cleanly replace in Deuteronomy 18?",
-        options: ["Farming and music", "Occult divination, sorcery, omen-reading, and consulting the dead—replaced by God's living moral Word.", "Baking bread", "Building wells"],
+        options: ["Seasonal agricultural rites celebrating spring rains", "Divination, sorcery, omens, and consulting the dead", "Formal diplomatic treaties sealed by royal scribes", "Choral temple laments honoring fallen village elders"],
         correctIndex: 1,
-        explanation: "God speaks plainly in relational truth—never manipulative magic tricks.",
+        explanation: "Israel's prophetic office replaces occult manipulation with God's clear, living moral Word."
       },
     ],
     reflectionPrompt: "Where might modern anxieties tempt you to chase 'omens or certainty hacks' instead of simply listening to Jesus' voice?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What vital grace promise precedes Deuteronomy 30:11–14's assurance that obedience isn't 'too hard'?",
-        options: ["Better crops", "Deuteronomy 30:6—**God Himself promises to circumcise/renew their hearts** so they can love Him.", "Bigger swords", "No exile"],
+        options: ["Doubled harvest yields across every tribal valley", "God promising to circumcise and renew their hearts", "Stronger bronze weapons guarding eastern borders", "Immunity from drought throughout future generations"],
         correctIndex: 1,
-        explanation: "God never demands new heart-fruit without gifting new heart-power first.",
+        explanation: "Deuteronomy 30:6 precedes v. 11–14: God Himself supplies renewed heart-power before commanding heartfelt love."
       },
       {
         prompt: "How does Paul re-apply 'who will ascend into heaven / cross the sea?' in Romans 10:6–8?",
-        options: ["Ignoring Moses", "Saying faith doesn't try bringing Christ *down* (Incarnation) or *up* (Resurrection)—He already did both; simply trust and confess.", "Requiring pilgrimage", "Dropping grace"],
+        options: ["Arguing that pilgrims must first journey to Mount Sinai", "Christ already came down and rose, so faith simply trusts", "Claiming Moses rescinded earlier covenant obligations", "Limiting salvation strictly to written scroll memorizers"],
         correctIndex: 1,
-        explanation: "The Gospel puts finished salvation right inside your mouth and heart.",
+        explanation: "In Romans 10:6–8, Paul insists faith doesn't try fetching Christ down (Incarnation) or raising Him up (Resurrection)—He accomplished both."
       },
     ],
     reflectionPrompt: "Do you quietly treat God's will like a riddle locked on Mount Olympus—instead of trusting Deut 30:14's joyful nearness?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What three English concepts unite inside the single Hebrew verb *ʿāḇaḏ* repeated throughout Joshua 24?",
-        options: ["Run, hide, sleep", "**Work, serve, and worship**—proving everyday labor and covenant devotion are inseparable.", "Buy, sell, trade", "Read, sing, clap"],
+        options: ["Run, hide, and endure silently", "Work, serve, and worship together", "Buy, sell, and trade honestly", "Read, sing, and march boldly"],
         correctIndex: 1,
-        explanation: "Every task becomes worship when offered to the true Master.",
+        explanation: "Hebrew ʿāḇaḏ unites ordinary labor, loyal service, and sacred worship—every faithful task becomes worship offered to the true Master."
       },
       {
         prompt: "What sharp contrast defines the choice offered in Joshua 24:15?",
-        options: ["Worship vs. zero worship", "Not *whether* you will serve, but *which master* you will serve—foreign idols OR the liberating LORD.", "Rich vs. poor", "Fast vs. slow"],
+        options: ["Religious devotion versus neutral freedom from masters", "Which master to serve: rival idols or liberating YHWH", "Economic prosperity versus austere desert poverty", "Rapid military conquest versus patient settlement"],
         correctIndex: 1,
-        explanation: "Humans inevitably become like whatever they give their highest loyalty to.",
+        explanation: "Joshua 24:15 assumes every heart serves something—the real choice is between hollow idols and the liberating LORD."
       },
     ],
     reflectionPrompt: "If someone inspected your calendar and bank statement, *which master* would appear to get your daily *ʿāḇaḏ*?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew *inclusio* (opening & closing bookend) frames Hannah's entire prayer in 1 Samuel 2:1–10?",
-        options: ["'Sword'", "**'Horn' (*qeren*)**—opening with Hannah's lifted dignity (v. 1) and closing with the Messiah's exalted strength (v. 10).", "'Silver'", "'Ship'"],
+        options: ["Sword framing battlefield judgment", "Horn, qeren, opening and closing", "Silver honoring temple generosity", "Crown marking future tribal unity"],
         correctIndex: 1,
-        explanation: "Zechariah reuses that exact phrase in Luke 1:69 ('raised up a horn of salvation').",
+        explanation: "Qeren ('horn') forms an inclusio around Hannah's prayer—personal vindication (v. 1) rising into Messiah's exalted horn (v. 10; cf. Luke 1:69)."
       },
       {
         prompt: "Which remarkable future hope peeks out early in 1 Samuel 2:6?",
-        options: ["Rebuilding Egypt", "The LORD 'brings down to the grave (*Sheol*) and **raises up**'—foreshadowing resurrection power.", "Only earthly rain", "Leaving Shiloh"],
+        options: ["A promise that Israel would rebuild Memphis in Egypt", "God brings down to Sheol and raises up to life", "Assurance that seasonal rains would never cease", "Prophecy predicting Shiloh's walls would never fall"],
         correctIndex: 1,
-        explanation: "Nothing—not even death—holds the final veto under God's sovereignty.",
+        explanation: "1 Samuel 2:6 glimpses resurrection hope early—even death does not hold final veto under God's sovereignty."
       },
     ],
     reflectionPrompt: "Where has God lifted *your* 'horn' out of humiliation—and how could you turn that story into a Hannah-style song?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What ironic foreshadowing lies inside Samuel calling rebellion 'divination' (*qesem*, 1 Sam 15:23)?",
-        options: ["Saul became a priest", "Thirteen chapters later (1 Sam 28), desperate Saul literally seeks out an *illegal medium/diviner at Endor*.", "He moved to Moab", "No foreshadowing"],
+        options: ["Saul later abandoned battle plans to serve as high priest", "In 1 Samuel 28 Saul literally seeks a medium at Endor", "Saul migrated across the Jordan to worship Moab's gods", "The word qesem describes routine wartime scout reports"],
         correctIndex: 1,
-        explanation: "The author connects Saul's heart-rebellion straight to his tragic midnight downfall.",
+        explanation: "Calling rebellion 'divination' (qesem) grimly foreshadows Saul's desperate midnight visit to the medium at Endor thirteen chapters later."
       },
       {
         prompt: "How does Hebrew *māʾas* create exact poetic justice at the end of 1 Samuel 15:23?",
-        options: ["Double praise", "Because Saul *rejected* (*māʾas*) the Word of the LORD, the LORD *rejected* (*māʾas*) him as king.", "It mentions Samuel's sons", "Refers to fat rams"],
+        options: ["It shifts praise repeatedly onto Samuel's loyal sons", "Saul rejected God's Word, so God rejected him as king", "It refers strictly to rejecting the fattened Amalekite rams", "It contrasts royal robes against simple prophetic garments"],
         correctIndex: 1,
-        explanation: "Ignoring God's voice always forfeits true authority.",
+        explanation: "Repeating māʾas ('reject') twice delivers exact poetic justice—ignoring God's voice forfeits true authority."
       },
     ],
     reflectionPrompt: "Do you catch yourself *hearing* a clear biblical conviction—yet delaying the *active half* of *šāmaʿ*?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What deeply honest confession anchors David's dying comfort in 2 Samuel 23:5?",
-        options: ["His sons were sinless", "Although his own house was *not* flawlessly right with God, God made an **everlasting covenant, arranged in all things and secured.**", "He wanted a bigger palace", "Solomon wrote it"],
+        options: ["His household maintained spotless loyalty across decades", "Though his house faltered, God's covenant stands secured", "His final ambition was expanding Zion's cedar palace", "Solomon composed these lines to defend royal taxation"],
         correctIndex: 1,
-        explanation: "Every believer's lasting peace rests on *God's* faithfulness, never flawless family resumes.",
+        explanation: "2 Samuel 23:5 finds dying peace not in flawless family resumes, but in God's everlasting, ordered, and secured covenant."
       },
       {
         prompt: "What refreshing natural picture describes a righteous ruler in 2 Samuel 23:4?",
-        options: ["A volcano", "Sunlight on a cloudless morning shining after rain, making fresh green grass sprout.", "A winter hailstorm", "A dry sand dune"],
+        options: ["A towering volcano erupting above hostile valleys", "Morning sunlight after rain sprouting fresh grass", "A fierce winter hailstorm flattening enemy camps", "A steady desert dune shielding weary travelers"],
         correctIndex: 1,
-        explanation: "Jesus brings gentle, life-giving brightness everywhere He reigns.",
+        explanation: "2 Samuel 23:4 compares righteous rule to cloudless morning sunshine after rain—gentle, life-giving brightness fulfilled in Christ."
       },
     ],
     reflectionPrompt: "How does **2 Samuel 23:5** comfort parents, siblings, or believers carrying painful family imperfections?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew grammatical construction is *šǝmê haš-šāmayim* ('highest heaven', 1 Ki 8:27)?",
-        options: ["A dual plural", "A **superlative construct chain** ('heaven of heavens'—like *Song of Songs* or *King of kings*.)", "Aramaic slang", "A feminine command"],
+        options: ["A dual plural restricted to day and night skies", "A superlative construct meaning heaven of heavens", "An Aramaic idiom borrowed from Phoenician builders", "A feminine command calling clouds to descend"],
         correctIndex: 1,
-        explanation: "Even the loftiest conceivable realm is too small to cage the Creator.",
+        explanation: "Šǝmê haš-šāmayim ('heaven of heavens') uses the Hebrew superlative construct—like Song of Songs or King of kings—no realm can cage God."
       },
       {
         prompt: "What striking lexical fact characterizes the Hebrew verb *sālaḥ* ('forgive', v. 30) across the entire OT?",
-        options: ["Humans do it often", "It is reserved *exclusively* with **God as its subject**—only YHWH can grant covenant forgiveness.", "Used for debts", "Only in Job"],
+        options: ["Humans routinely invoke it during village reconciliations", "It takes God exclusively as subject across the OT", "It applies primarily to forgiving financial grain loans", "It appears solely inside the poetic speeches of Job"],
         correctIndex: 1,
-        explanation: "That explains why scribes gasped when Jesus forgave sins in Mark 2:7.",
+        explanation: "Across the entire OT, only YHWH is ever the subject of sālaḥ ('forgive')—explaining why scribes gasped when Jesus forgave sins in Mark 2:7."
       },
     ],
     reflectionPrompt: "Do you feel closer right now to God's *uncontainable vastness*—or His *eyes-open-day-and-night* attentiveness?",

@@ -120,39 +120,39 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
           "Why does Paul's shift from aorist verbs ('died', 'buried') to the Greek perfect passive egēgertai ('has been raised', v. 4) matter?",
         options: [
           "It marks the resurrection as a past historical event whose living effect continues unbroken right now",
-          "It treats the resurrection as a purely future hope that has not yet occurred",
-          "It indicates Jesus was raised temporarily before returning to the grave",
-          "It signals Paul is speaking metaphorically about courage rather than an empty tomb",
+          "It signals an eschatological event awaiting the parousia rather than present reality",
+          "It characterizes the raising of Jesus as a completed episode parallel to temporary resuscitations recorded in the Gospels",
+          "It softens bodily claims into a figurative statement about courage enduring after Calvary",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "1 Cor 15:4",
         explanation:
-          "The Greek perfect passive links a completed past action (third-day rising) with an ongoing present reality: Christ remains risen and reigning today.",
+          "The Greek perfect passive egēgertai (G1453) links a completed past action (third-day rising) with an ongoing present reality: Christ remains risen and reigning today.",
       },
       {
         prompt:
           "What historical significance attaches to the verbs parelabon ('received') and paredōka ('passed on') combined with naming Cephas and James?",
         options: [
-          "They prove Paul invented the resurrection story alone in Corinth around AD 55",
-          "They show Paul relied solely on Roman legal archives rather than apostles",
-          "They indicate the creed originated inside Greek mystery religions during the second century",
-          "They are formal tradition-preservation verbs echoing Jerusalem testimony Paul received shortly after conversion (Gal 1:18–19)",
+          "They mark a personal revelation Paul composed independently in Ephesus before consulting the Jerusalem pillars",
+          "They mirror Hellenistic administrative formulas confirming Paul verified his gospel through official imperial archives",
+          "They echo initiation phrases borrowed from Corinthian mystery cults promising symbolic rebirth to select devotees",
+          "They are formal tradition-preservation verbs echoing Jerusalem testimony Paul received shortly after conversion",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Gal 1:18–19",
         explanation:
-          "Paralambanō and paradidōmi mirror rabbinic hand-off language, confirming the creed dates back within two to five years of Calvary rather than late legend.",
+          "Paralambanō (G3880) and paradidōmi (G3860) mirror rabbinic hand-off language (māsar/qibbēl), confirming the creed dates back within two to five years of Calvary (cf. Gal 1:18–19) rather than late legend.",
       },
       {
         prompt:
           "Why does the parenthetical comment 'most of whom are still living' (v. 6) strengthen Paul's argument to skeptical Corinthians?",
         options: [
-          "It guarantees that five hundred people would never disagree on minor details of geography",
-          "It frames the resurrection inside testable, living memory—unlike legends set in a distant untraceable past",
-          "It warns readers that eyewitnesses were already banned from entering Corinth",
-          "It substitutes numerical polling for Old Testament Scripture fulfillment",
+          "It ensures uniformity across every narrative detail in the four Gospel accounts",
+          "It frames the resurrection inside testable, living memory, unlike legends set in a distant untraceable past",
+          "It suggests surviving delegates traveled to Corinth to oversee doctrinal disputes",
+          "It replaces Old Testament prophetic confirmation with majority statistical consensus among Galilean disciples",
         ],
         correctIndex: 1,
         kind: "connection",
@@ -275,46 +275,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Greek -ikos morphology resolve the common misunderstanding of sōma pneumatikon ('spiritual body') in 1 Cor 15:44?",
         options: [
-          "It proves the resurrection body dissolves into pure thought without physical shape",
-          "It implies believers receive an unrelated body with zero continuity to the mortal one",
-          "It limits resurrection strictly to immaterial angels rather than human believers",
+          "It depicts the resurrection state as disembodied light echoing Platonic dualism in Greek thought",
+          "It implies believers receive an unrelated substance lacking organic continuity with mortal life",
+          "It classifies resurrection alongside angelic beings who never inhabited created physical matter",
           "It describes a real physical body powered and animated forever by God's Spirit rather than mortal soul-life",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Luke 24:39–43",
         explanation:
-          "In Greek, -ikos adjectives name the animating power source (analogous to 'diesel ship'), so sōma pneumatikon names an embodied life energized eternally by the Spirit.",
+          "In Greek, -ikos adjectives name the animating power source (analogous to 'diesel ship'), so sōma pneumatikon (G4152) names an embodied life energized eternally by the Spirit, just as the risen Jesus ate fish in Luke 24:39–43.",
       },
       {
         prompt:
           "Which textual reading of 1 Corinthians 15:51 is best supported by Vaticanus (B), Byzantine witnesses, and 1 Thessalonians 4:15–17?",
         options: [
-          "We will all sleep, and none of us will be changed",
-          "We will not all sleep, and not all will be changed",
-          "We will not all sleep, but we will all be changed",
-          "Only apostles will sleep while others vanish immediately",
+          "We will all die, and none of our mortal frames will undergo transformation",
+          "We will not all stay awake, and only a remnant will receive bodily change",
+          "We will not all sleep, but we will all be changed at the final trumpet",
+          "We will all sleep briefly before living apostles enter the age ahead",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "1 Cor 15:51",
         explanation:
-          "Some believers remain alive at Christ's return while others have died, yet every single believer shares the instantaneous transformation into imperishable life.",
+          "Supported by Vaticanus (B), D2, the Byzantine line, and 1 Thessalonians 4:15–17, the reading confirms that some believers remain alive at Christ's return while others have died, yet every single believer shares the instantaneous transformation into imperishable life.",
       },
       {
         prompt:
           "Why does Paul close a soaring doctrinal chapter on Isaiah 25:8 and Hosea 13:14 with the word 'kopos' (exhausting labor) in v. 58?",
         options: [
-          "Because physical resurrection guarantees faithful obedience in the Lord is permanently meaningful, never futile (kenos)",
-          "Because believers must earn their resurrection bodies through overtime manual labor",
-          "Because only full-time preachers qualify for immortality",
-          "Because creation will soon be erased and only private meditation survives",
+          "Because physical resurrection guarantees faithful obedience in the Lord is permanently meaningful, never futile",
+          "Because sustained ascetical toil prepares the mortal frame to inherit incorruptibility on its own merit",
+          "Because Paul limits lasting eternal significance strictly to full-time apostolic proclamation and church planting",
+          "Because earthly creation faces total dissolution, making inward contemplation the sole labor preserved forever",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Isa 25:8; Hos 13:14",
         explanation:
-          "Defeating death secures history itself—turning quiet, weary acts of service into lasting investments inside God's coming kingdom.",
+          "Defeating death secures history itself—turning quiet, weary acts of service (kopos, G2873) into lasting investments inside God's coming kingdom rather than empty futility (kenos, G2756).",
       },
     ],
     reflectionPrompt:
@@ -431,46 +431,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Paul choose the adjective kainē (G2537) rather than neos in 'new creation' (2 Cor 5:17)?",
         options: [
-          "To emphasize qualitative, transformative newness—the dawn of God's promised new world—rather than merely something recently manufactured",
-          "To suggest believers are temporarily renovated before returning to the old age",
-          "To contrast Greek philosophy with Hebrew agriculture",
-          "To limit salvation strictly to a future universe with zero present change",
+          "To emphasize qualitative, transformative newness, marking the dawn of God's promised new world rather than mere recent origin",
+          "To indicate a provisional moral renovation that temporarily improves believers while the old cosmos remains fully intact",
+          "To contrast classical Hellenic cosmology of cyclic return against chronological progression inside Hebrew agriculture",
+          "To postpone every dimension of renewal solely to a distant future cosmos with zero present ethical transformation",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Isa 43:18–19",
         explanation:
-          "Kainē marks a qualitatively fresh order echoing Isaiah's promised new creation—already begun inside anyone united to Christ.",
+          "Kainē (G2537) marks a qualitatively fresh order echoing Isaiah 43:18–19 and 65:17's promised new creation—already begun inside anyone united to Christ.",
       },
       {
         prompt:
           "How does the LXX rendering of Hebrew ḥaṭṭāʾṯ (Lev 4:29) illuminate 'He made Him to be sin' in 2 Corinthians 5:21?",
         options: [
-          "It proves Jesus lost His sinlessness and committed sins on the cross",
-          "It argues that sin is merely an illusion erased by good intentions",
-          "It shows hamartia can denote a 'sin offering' / sin-bearer—Christ legally took our guilt without becoming morally corrupt",
-          "It limits the cross strictly to ritual mistakes rather than moral rebellion",
+          "It implies the incarnate Son actually absorbed personal moral corruption in order to share fully in human alienation",
+          "It suggests human sin functions primarily as an accounting fiction dismissed once God accepts sincere repentance",
+          "It shows hamartia can denote a sin offering, so Christ legally bore our guilt without becoming morally corrupt",
+          "It narrows the atonement strictly to unintentional ritual impurities while leaving moral rebellion unaddressed",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Lev 4:29–31; Isa 53:10",
         explanation:
-          "Just as the unblemished Levitical sacrifice carried the worshiper's guilt, the sinless Son bore our sin-record so we might receive God's righteousness in Him.",
+          "Just as the unblemished Levitical sacrifice (ḥaṭṭāʾṯ, H2403, rendered hamartia, G266, in LXX) carried the worshiper's guilt, the sinless Son bore our sin-record so we might receive God's righteousness in Him.",
       },
       {
         prompt:
           "What makes Paul's diplomatic metaphor presbeuomen ('we are ambassadors', v. 20) culturally startling?",
         options: [
-          "Ambassadors in Rome were never permitted to cross the sea",
-          "The term belonged exclusively to private fishing guilds",
-          "Paul uses the word to demand financial tribute from Corinth",
+          "Imperial legates normally avoided provincial cities, whereas Paul asserts permanent jurisdiction over Corinth's courts",
+          "The term belonged chiefly to local civic patronage guilds collecting voluntary funds for annual religious banquets",
+          "Paul invokes diplomatic immunity primarily to demand financial support and rhetorical deference from skeptical critics",
           "Rather than barking harsh ultimatums from a throne, God's envoy humbly implores former enemies to accept free peace",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "2 Cor 5:19–20",
         explanation:
-          "A Roman legate projected intimidating imperial power; God's ambassador brings the sovereign's own heartfelt plea to be reconciled.",
+          "A Roman legate projected intimidating imperial power; God's ambassador (presbeuomen, G4243) brings the sovereign's own heartfelt plea (parakalountos) to be reconciled.",
       },
     ],
     reflectionPrompt:
@@ -587,46 +587,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How did the Priene Calendar Inscription (9 BC) and Isaiah 52:7 combine to charge Paul's word euangelion ('gospel') in Rome?",
         options: [
-          "It functioned strictly as a private Greek farming metaphor unrelated to politics",
-          "It echoed Isaiah's herald of YHWH's reign while confronting Rome's use of euangelion for Caesar's birth and imperial victories",
-          "It borrowed Egyptian funeral rituals intended only for priests",
-          "It served as a coded phrase avoiding any mention of a reigning King",
+          "It drew mainly on private philosophical ethics detached from royal politics or Israel's prophetic hopes",
+          "It echoed Isaiah's herald of YHWH's reign while confronting Rome's imperial euangelion celebrating Caesar",
+          "It replicated Hellenistic mystery-cult terminology signaling secret spiritual initiation beyond civic life",
+          "It functioned as a cautious euphemism designed to avoid announcing a reigning King before Roman authorities",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Isa 52:7–10",
         explanation:
-          "Both Jewish Scripture and Roman civic propaganda defined euangelion as royal victory news—making Jesus' gospel a bold kingdom announcement in Caesar's capital.",
+          "Both Jewish Scripture (Isa 52:7) and Roman civic propaganda (Priene, 9 BC) defined euangelion (G2098) as royal victory news—making Jesus' gospel a bold kingdom announcement in Caesar's capital.",
       },
       {
         prompt:
           "Why does external manuscript evidence (P46, ℵ, A, B, C) favor 'the gospel' over 'the gospel of Christ' in Romans 1:16?",
         options: [
-          "Because later scribes never edited Pauline letters",
-          "Because Paul denied Christ's central role in salvation",
-          "Because the earliest and strongest papyrus and uncial witnesses preserve the shorter reading, likely expanded later to match Rom 15:19",
-          "Because the Byzantine text predates P46 by two centuries",
+          "Byzantine scribes trimmed titles out of reverence, leaving the shorter text later",
+          "Paul occasionally omitted references to Christ in introductory theses to emphasize Israel's prior covenant promises alone",
+          "Earliest papyrus and uncial witnesses preserve the shorter reading, likely expanded later to match Romans 15:19",
+          "The shorter reading reflects a Latin back-translation dropping the qualifier",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Rom 1:16",
         explanation:
-          "Scribal expansion from familiar parallel phrases explains 'of Christ,' leaving the crisp earlier phrase 'the gospel' firmly anchored in P46 and the great uncials.",
+          "Scribal expansion from familiar parallel phrases explains 'of Christ,' leaving the crisp earlier phrase 'the gospel' firmly anchored in P46, ℵ, A, B, and C.",
       },
       {
         prompt:
           "What insight from Psalm 98:2 and Habakkuk 2:4 reshapes how we read dikaiosynē theou ('righteousness of God') in Romans 1:17?",
         options: [
-          "It names God's saving, covenant-faithful righteousness freely revealed and received through steadfast faith, rather than solely a crushing demand",
-          "It describes an impossible wage scale that rewards only sinless elites",
-          "It denies that God cares about justice or covenant faithfulness",
-          "It restricts salvation to outward ceremonial observance",
+          "God's saving, covenant-faithful righteousness freely revealed and received by faith, not solely a crushing demand",
+          "God's impartial judicial standard rewarding strictly those whose covenant obedience remains unblemished over time",
+          "An abstract moral equilibrium within cosmic order operating independently of Israel's historical deliverance",
+          "A temporary boundary distinction marking ceremonial fidelity among first-century diaspora synagogue members",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Ps 98:1–3; Hab 2:4",
         explanation:
-          "Reading Romans 1:17 alongside Psalm 98 and Habakkuk 2 unveils righteousness as God's saving power entering human life 'from faith to faith.'",
+          "Reading Romans 1:17 alongside Psalm 98:2 and Habakkuk 2:4 unveils dikaiosynē theou (G1343) as God's saving power entering human life 'from faith to faith.'",
       },
     ],
     reflectionPrompt:
@@ -743,46 +743,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Hebrews 9:5 and Leviticus 16:14–16 clarify the deep Old Testament image packed into hilastērion (Rom 3:25)?",
         options: [
-          "It identifies the trumpet blown to summon pilgrims to Jerusalem",
-          "It refers to the golden mercy seat (Hebrew kappōreṯ) atop the Ark sprinkled with blood on Yom Kippur, now displayed publicly in Christ",
-          "It describes a secular Roman coin minted by Augustus",
-          "It names the stone boundary separating priests from Gentiles",
+          "It points to silver trumpets announcing the start of the autumn festival",
+          "It names the golden mercy seat atop the Ark sprinkled on Yom Kippur, now displayed publicly in Christ",
+          "It refers to a Roman monument appeasing deities after provincial unrest",
+          "It designates the carved limestone balustrade restricting uncircumcised foreigners to the outer temple precinct",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Lev 16:14–16; Heb 9:5",
         explanation:
-          "In both LXX Leviticus and Hebrews 9:5, hilastērion names the Ark's mercy seat—meaning Jesus fulfills both the blood-sprinkled atonement and God's meeting place.",
+          "In both LXX Leviticus (rendering Hebrew kappōreṯ, H3727) and Hebrews 9:5, hilastērion (G2435) names the Ark's mercy seat—meaning Jesus fulfills both the blood-sprinkled atonement and God's meeting place.",
       },
       {
         prompt:
           "What does the rare NT hapax paresin ('passing over', v. 25) explain about God's actions before the cross?",
         options: [
-          "That God permanently forgot Old Testament sins without ever addressing them",
-          "That God never judged evil prior to the first century",
-          "That God patiently held back final penalty for earlier sins—demonstrating His full righteousness decisively at Calvary",
-          "That Israel's sacrifices saved souls permanently apart from Messiah",
+          "That God permanently erased earlier transgressions from memory without ever requiring covenant satisfaction",
+          "That divine wrath remained wholly dormant across Israel's history until the Roman occupation of Judea began",
+          "That God patiently suspended final penalty for earlier sins, demonstrating full righteousness decisively at Calvary",
+          "That Levitical offerings secured complete, irreversible pardon independently of the Messiah's later self-giving",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Exod 34:6–7",
         explanation:
-          "Paresis describes patient forbearance awaiting Calvary's payment, resolving the Exodus 34 tension so God stands both just and justifier.",
+          "Paresis (G3929, NT hapax) describes patient forbearance awaiting Calvary's payment, resolving the Exodus 34:6–7 tension so God stands both just and justifier.",
       },
       {
         prompt:
           "Which three metaphors combine inside Romans 3:24–25 to announce salvation delivered dōrean ('freely')?",
         options: [
-          "Athletics, music, and architecture",
-          "Shipbuilding, warfare, and farming",
-          "Banquets, weddings, and travel",
-          "Law court (justified), slave market (redemption), and temple sanctuary (mercy seat)",
+          "Athletic stadium, civic Senate, and royal banquet hall celebrating victorious patronage and civic honor",
+          "Maritime harbor, agricultural harvest, and fortified garrison expressing covenant security and steady provision",
+          "Domestic household, wedding procession, and scribal academy portraying intimacy, loyalty, and shared wisdom",
+          "Law court justification, slave-market redemption, and sanctuary mercy seat answering guilt from every angle",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Rom 3:24–25",
         explanation:
-          "Paul layers forensic acquittal, ransom release, and Yom Kippur atonement to leave zero angle of guilt unaddressed.",
+          "Paul layers forensic acquittal (dikaioō, G1344), ransom release (apolytrōsis, G629), and Yom Kippur atonement (hilastērion, G2435) to deliver salvation dōrean ('freely') with zero angle of guilt unaddressed.",
       },
     ],
     reflectionPrompt:
@@ -899,46 +899,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which rabbinic interpretation method enables Paul to link Genesis 15:6 and Psalm 32:2 inside Romans 4?",
         options: [
-          "Gezerah shavah—connecting two texts that share the exact same key verb (ḥāšaḇ / logizomai)",
-          "Allegorical replacement of historical patriarchs with Stoic virtues",
-          "Chronological rearrangement placing David before Abraham",
-          "Replacing the Hebrew text with unrelated Greco-Roman poetry",
+          "Gezerah shavah, linking two distinct texts that share the exact same key verb for crediting or reckoning",
+          "Pesher reading, replacing historical patriarchs with veiled forecasts of Roman imperial crises",
+          "Typological inversion, overturning Moses' earlier verdict through David's later royal kingship",
+          "Hellenistic allegory, detaching Abraham and David to illustrate abstract Stoic moral virtues",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Gen 15:6; Ps 32:1–2",
         explanation:
-          "Sharing LXX logizomai ('credit/reckon') ties Genesis 15:6's positive crediting of righteousness to Psalm 32:2's non-crediting of sin into one unified double ledger.",
+          "Sharing Hebrew ḥāšaḇ (H2803) / LXX logizomai (G3049, 'credit/reckon') ties Genesis 15:6's positive crediting of righteousness to Psalm 32:2's non-crediting of sin into one unified double ledger.",
       },
       {
         prompt:
           "Why does Romans 4:4–5 pit misthos ('wages') directly against charis ('gift')?",
         options: [
-          "To prove workers should refuse financial compensation in secular trades",
-          "To establish that merit earns an owed paycheck, whereas justification arrives strictly as an unmerited gift credited to 'the ungodly'",
-          "To show Abraham received half of his standing by works and half by mercy",
-          "To restrict forgiveness to people who had never violated the Mosaic Law",
+          "To counsel early church artisans to decline secular paychecks when serving within local house-church communities",
+          "To establish that merit earns an owed paycheck, whereas justification comes as an unmerited gift to the ungodly",
+          "To show Abraham earned half his righteous standing through obedience and received the remaining portion by mercy",
+          "To restrict free divine pardon exclusively to seekers who maintained blameless fidelity under the Mosaic Law",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Rom 4:4–5",
         explanation:
-          "The moment you try to earn approval as an owed wage, grace ceases to be grace; God freely credits righteousness to empty-handed sinners.",
+          "The moment you try to earn approval as an owed wage (misthos, G3408), grace (charis, G5485) ceases to be grace; God freely credits righteousness to empty-handed sinners (ton asebē, G765).",
       },
       {
         prompt:
           "How does Romans 4:25 frame Jesus' resurrection inside the chapter's accounting metaphor?",
         options: [
-          "As an optional spiritual appendix unrelated to Friday's cross",
-          "As proof that Adam never truly broke God's command",
-          "As the public divine receipt confirming our justification cleared completely after He was delivered over for our trespasses",
-          "As a private lesson restricted solely to Abraham's biological descendants",
+          "As a secondary confirmation largely separate from the transaction settled on Friday's cross",
+          "As a symbolic reversal suggesting Adam's trespass lacked consequence for later nations",
+          "As the public divine receipt confirming our justification cleared completely after Christ bore our trespasses",
+          "As a covenant sign directed strictly to Abraham's lineage prior to Gentile inclusion",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Rom 4:22–25",
         explanation:
-          "Just as a stamped receipt validates a settled bill, raising Jesus declares the cross's payment accepted once for all.",
+          "Just as a stamped receipt validates a settled bill, raising Jesus (dia tēn dikaiōsin hēmōn, Rom 4:25) declares the cross's payment accepted once for all.",
       },
     ],
     reflectionPrompt:
@@ -1055,10 +1055,10 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do modern Greek lexicons generally distinguish Koine eph' hō (Rom 5:12) from the Latin Vulgate rendering in quo?",
         options: [
-          "Koine eph' hō normally operates causally ('because'), whereas Vulgate in quo translated it as a relative pronoun ('in whom') pointing back to Adam",
-          "Koine eph' hō means 'nevertheless', denying any connection between Adam and death",
-          "Vulgate in quo proved Paul rejected Genesis 3 completely",
-          "Both phrases refer exclusively to Moses receiving the Law at Sinai",
+          "Koine eph' hō usually works causally as because, whereas Vulgate in quo rendered it as a relative pronoun in whom",
+          "Koine eph' hō functions concessively as nevertheless, severing Adam's trespass from the spread of human death",
+          "Vulgate in quo mirrors a lost Semitic idiom instructing readers to treat Genesis 3 solely as poetic legend",
+          "Both expressions operate strictly as temporal markers locating human sin inside the Sinai covenant era",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
@@ -1070,31 +1070,31 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Paul call Adam a typos ('pattern/type', v. 14) yet immediately reject treating him and Jesus as equal 50/50 rivals?",
         options: [
-          "Because Adam never actually existed in Genesis",
-          "Because rabbinic pollō mallon ('how much more') escalation proves Christ's free gift overwhelmingly surpasses Adam's trespass",
-          "Because sin only impacts bodies while Christ only impacts thoughts",
-          "Because the Law permanently neutralized both Adam and Christ",
+          "Because Paul considers Adam mainly an ahistorical cipher introduced to mirror Hellenistic stories of human origins",
+          "Because rabbinic how-much-more escalation proves Christ's free gift overwhelmingly surpasses Adam's trespass",
+          "Because Adam's single transgression affects physical mortality alone while Christ redeems immaterial thoughts alone",
+          "Because the Mosaic Law temporarily equalized both corporate heads before grace resumed priority at Pentecost",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "1 Cor 15:21–22",
         explanation:
-          "Real biblical typology moves from lesser shadow to far greater fulfillment; Adam's ruin is dwarfed by Christ's life-giving reign.",
+          "Real biblical typology (typos, G5179) moves from lesser shadow to far greater fulfillment via pollō mallon ('how much more,' qal wa-ḥōmer); Adam's ruin is dwarfed by Christ's life-giving reign.",
       },
       {
         prompt:
           "What does Paul's compound verb hypereperisseusen (G5248, v. 20) celebrate—and what future outcome crowns v. 17?",
         options: [
-          "Grace cautiously equals sin; believers barely escape judgment",
-          "Law eliminates grace; Israel alone survives the flood",
-          "Grace super-overflows past every boundary of sin; receivers will reign in life through Christ",
-          "Death remains king until human morality defeats it",
+          "Grace cautiously balances the scale of sin, enabling fragile believers to escape condemnation with minimal margin",
+          "Law eclipses grace whenever transgressions multiply, preserving Israel alone above the rising flood of judgment",
+          "Grace super-overflows past every boundary of sin, lifting receivers to reign in life through Christ",
+          "Death retains equal authority alongside grace until perfected human obedience dismantles sin's reign",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Rom 5:17, 20",
         explanation:
-          "Hypereperisseusen pictures overflowing grace bursting every rim, lifting redeemed sinners from condemnation to reigning in life.",
+          "Hypereperisseusen (G5248) pictures overflowing grace bursting every rim, lifting redeemed sinners from condemnation to reigning in life (basileusousin, v. 17).",
       },
     ],
     reflectionPrompt:
@@ -1211,46 +1211,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the sphere phrase en toutois pasin ('in all these things', v. 37) clarify the meaning of hypernikōmen (G5245)?",
         options: [
-          "Believers escape all famine, distress, and hardship once they develop enough faith",
-          "Victory occurs through the middle of real suffering—not by skipping trials—anchored in Christ's finished love on the cross",
-          "Only physical military armies experience God's conquering love",
-          "Suffering permanently cancels a believer's status in Christ",
+          "Mature believers bypass famine and distress once faith removes outward peril",
+          "Victory unfolds inside real suffering rather than skipping it, anchored in Christ's finished love on the cross",
+          "The metaphor primarily characterizes physical military vindication promised to faithful assemblies under imperial rule",
+          "Affliction signals a suspension of victory until believers renew devotion",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Ps 44:22; Rom 8:36–37",
         explanation:
-          "Quoting Psalm 44:22 alongside hypernikōmen proves Christ's triumph shines inside genuine hardship rather than pretending pain disappears.",
+          "Quoting Psalm 44:22 alongside hypernikōmen (G5245, NT hapax) proves Christ's triumph shines inside genuine hardship (en toutois pasin) rather than pretending pain disappears.",
       },
       {
         prompt:
           "Which Old Testament moment echoes loudly inside Paul's phrase 'did not spare His own Son' (v. 32)?",
         options: [
-          "Jonah sleeping inside the ship during the storm",
-          "David numbering the tribes of Israel",
-          "Solomon dedicating the cedar temple in Jerusalem",
-          "Mount Moriah (Gen 22:12), where LXX uses the exact verb 'spare' for Abraham offering Isaac",
+          "Hannah dedicating young Samuel to lifelong sanctuary service after God answered her vow at Shiloh",
+          "David interceding over the threshing floor of Araunah to turn back the plague afflicting Jerusalem",
+          "Israel withholding the tenth portion during Solomon's lavish dedication of the cedar temple sanctuary",
+          "Mount Moriah, where LXX uses the exact verb spare for Abraham offering his beloved son Isaac",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Gen 22:12",
         explanation:
-          "Where heaven stayed Abraham's hand and supplied a ram, the Father did not withhold His own beloved Son—making every lesser mercy certain.",
+          "Using ouk epheisato (from pheidomai, G5339), Paul echoes Genesis 22:12, 16 LXX: where heaven stayed Abraham's hand and supplied a ram, the Father did not withhold His own beloved Son—making every lesser mercy certain.",
       },
       {
         prompt:
           "Which two 'no' bookends lock all of Romans 8 tightly around the cross of v. 32?",
         options: [
-          "No condemnation (8:1) and no separation (8:39)",
-          "No law (8:1) and no obedience (8:39)",
-          "No sorrow (8:1) and no death (8:39)",
-          "No silence (8:1) and no prayer (8:39)",
+          "No condemnation and no separation",
+          "No law and no enduring obligation",
+          "No sorrow and no earthly affliction",
+          "No silence and no unanswered petition",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Rom 8:1, 39",
         explanation:
-          "Justified acquittal answers every accusation inside, while Christ's interceding love answers every threat outside.",
+          "Justified acquittal (Rom 8:1, 'no condemnation') answers every accusation inside, while Christ's interceding love (Rom 8:39, 'no separation') answers every threat outside.",
       },
     ],
     reflectionPrompt:
@@ -1367,46 +1367,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does tracing the phrase 'calls on the name of the Lord' from MT Joel 3:5 (Eng 2:32) through LXX into Romans 10:13 illuminate early Christology?",
         options: [
-          "It shows Paul thought Jesus was merely an angelic messenger sent by Joel",
-          "It reveals Paul applied the Septuagint title Kyrios (translating YHWH) directly to Jesus—identifying Him within Israel's one divine Name",
-          "It proves Paul stopped citing the Hebrew Scriptures after reaching Rome",
-          "It restricts Joel's salvation promise strictly to ancient Judean kings",
+          "It portrays Jesus as an angelic vicegerent exercising authority from heaven",
+          "It applies the Septuagint title Kyrios directly to Jesus, placing Him within Israel's one divine Name",
+          "It indicates Paul distanced Gentile promises from Hebrew Scripture in Rome",
+          "It restricts Joel's deliverance oracle to historical Judean monarchs who sought refuge inside Jerusalem's temple",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Joel 2:32; Phil 2:9–11",
         explanation:
-          "Quoting a YHWH-salvation text directly of Jesus (vv. 9, 12–13) confirms high, explicit YHWH-Christology thrived inside Paul's earliest letters.",
+          "Quoting a YHWH-salvation text (MT Joel 3:5 / Eng 2:32) directly of Jesus (vv. 9, 12–13) confirms high, explicit YHWH-Christology thrived inside Paul's earliest letters.",
       },
       {
         prompt:
           "What political tension stood directly behind the earliest confession 'Kyrios Iēsous' ('Jesus is Lord') in Romans 10:9?",
         options: [
-          "Philosophical disputes over pottery trade routes",
-          "Taxation policies among Galilean fishermen",
-          "A direct clash with Roman imperial allegiance expressed in 'Kyrios Kaisar' ('Caesar is Lord')",
-          "Rivalry between rival athletic stadiums in Greece",
+          "Internal friction among Greek philosophical schools debating whether divine titles suited transcendent intellect",
+          "Synagogue disputes concerning whether Gentiles could speak Israel's sacred Name aloud during Sabbath liturgy",
+          "A direct clash with Roman imperial allegiance expressed in the loyalty oath proclaiming Caesar as Lord",
+          "Civic rivalries between competing trade guilds arguing over honorary inscriptions placed on regional coins",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Rom 10:9",
         explanation:
-          "Declaring Jesus as sovereign Kyrios carried real civic cost because Rome expected ultimate loyalty under Caesar's divine titles.",
+          "Declaring Jesus as sovereign Kyrios (G2962) carried real civic cost because Rome expected ultimate loyalty under Caesar's divine titles (Kyrios Kaisar).",
       },
       {
         prompt:
           "What does the participle ploutōn ('abounding in wealth', v. 12) guarantee alongside 'no distinction' (diastolē)?",
         options: [
-          "Earthly financial prosperity for every baptized believer",
-          "Exclusive temple treasuries reserved solely for Jerusalem leaders",
-          "Higher spiritual rank for Greek speakers over Hebrew speakers",
-          "An inexhaustible treasury of saving grace that never runs dry no matter how many Jew or Greek callers cry out",
+          "Material abundance assured to house churches welcoming traveling apostles",
+          "Exclusive privilege reserved for leaders keeping ancestral traditions",
+          "Deeper contemplative wisdom granted progressively to Greek-speaking converts over Aramaic-speaking peers",
+          "An inexhaustible treasury of saving grace that never runs dry no matter how many callers cry out",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Rom 10:11–13",
         explanation:
-          "Unlike limited human funds, the risen Lord supplies overflowing mercy simultaneously to every single person who invokes His Name.",
+          "Unlike limited human funds, the risen Lord (ploutōn, G4147, 'being rich') supplies overflowing mercy simultaneously to every single Jew or Greek who invokes His Name without distinction (diastolē, G1293).",
       },
     ],
     reflectionPrompt:
@@ -1523,46 +1523,46 @@ export const SCHOLAR_DEEP_ERA_10B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How did Paul transform a familiar Stoic triad ('from / through / unto') in Romans 11:36?",
         options: [
-          "He taught that nature itself is an impersonal, self-creating god",
-          "He redirected the three prepositions—Source (ex), Sustainer (dia), and Goal (eis)—away from impersonal cosmic matter to Israel's personal, merciful God",
-          "He argued that humans serve as the ultimate goal (eis) of creation",
-          "He used the prepositions solely to summarize the three journeys to Corinth",
+          "He endorsed Stoic pantheism by identifying visible nature itself as the self-creating source of human redemption",
+          "He redirected source, sustainer, and goal away from impersonal cosmic matter to Israel's personal, merciful God",
+          "He adapted the triad to portray enlightened humanity as the ultimate destination guiding cosmic providence",
+          "He limited the three prepositions to summarize the chronological stages of his three missionary journeys eastward",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "1 Cor 8:6; Col 1:16–17",
         explanation:
-          "Rather than affirming pantheism, Paul honors a personal Creator-Redeemer who precedes, sustains, and crowns all things.",
+          "Rather than affirming pantheism, Paul honors a personal Creator-Redeemer who precedes (ex), sustains (dia), and crowns (eis) all things.",
       },
       {
         prompt:
           "What textual observation stands out in Romans 11:35 compared to LXX Job 41:3 (Eng 41:11)?",
         options: [
-          "Paul closely tracks the Hebrew MT meaning ('Who has given to Me first that I should repay him?') rather than the divergent LXX wording",
-          "Paul misattributed a Roman proverb to the Book of Job",
-          "Paul copied LXX Job word for word without consulting Hebrew thought",
-          "Paul quoted Genesis 11 rather than Job 41",
+          "Paul closely tracks the Hebrew Masoretic meaning rather than the divergent Septuagint wording of Job 41",
+          "Paul blends Job 41 loosely with an unattested Aramaic proverb circulating among diaspora synagogue preachers",
+          "Paul reproduces Septuagint Job 41 verbatim while relying exclusively on Greek manuscript authority alone",
+          "Paul draws primarily from Isaiah 45's potter-and-clay debate while echoing Job's wisdom tone only indirectly",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Job 41:11",
         explanation:
-          "Using the NT hapax proedōken ('gave in advance') matches MT Job 41:3 cleanly, proving God owes zero unpaid debts to human pride.",
+          "Using the NT hapax proedōken (G4272, 'gave in advance') matches MT Job 41:3 / Eng 41:11 ('Who has given to Me first that I should repay him?') rather than LXX ('Who will withstand Me?'), proving God owes zero unpaid debts to human pride.",
       },
       {
         prompt:
           "What role does Romans 11:33–36 perform inside the overall architecture of Paul's Letter to the Romans?",
         options: [
-          "It appends an unrelated poem copied from another scribe",
-          "It closes the letter completely before greetings begin",
-          "It cancels the moral teaching contained in Romans 12–15",
-          "It serves as a liturgical hinge—turning eleven chapters of gospel mercy into doxology that fuels chapter 12's living sacrifice",
+          "It appends a standalone liturgical hymn likely inserted later by early Roman congregations during public reading",
+          "It brings the epistle's formal instruction to a close prior to personal travel plans and household greetings",
+          "It redirects readers away from ethical imperatives by arguing mystery alone supersedes practical church discipline",
+          "It serves as a liturgical hinge, turning eleven chapters of mercy into doxology that fuels chapter 12's sacrifice",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Rom 11:33–36",
         explanation:
-          "Deep theology is never meant to terminate in pride; adoration of God's unsearchable mercy becomes the fuel for surrendered obedience.",
+          "Deep theology is never meant to terminate in pride; adoration of God's unsearchable mercy becomes the fuel for surrendered obedience ('Therefore... offer your bodies as a living sacrifice,' Rom 12:1).",
       },
     ],
     reflectionPrompt:

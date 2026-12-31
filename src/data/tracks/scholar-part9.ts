@@ -42,15 +42,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Old Testament book-title echo rings in Matthew 1:18 (*genesis*)?",
-        options: ["Leviticus", "The Septuagint name of ***Genesis*** (cf. Gen 2:4; 5:1)—signaling **New Creation** arriving in Christ.", "Deuteronomy", "Daniel"],
+        options: ["The Greek title of Exodus signaling a second departure from bondage", "The Septuagint title of Genesis signaling new creation in Christ", "The Septuagint title of Chronicles framing a restored royal dynasty", "The Greek title of Numbers introducing Israel's gathered tribes"],
         correctIndex: 1,
-        explanation: "Every Gospel frames Jesus as restarting and completing God's creation project.",
+        explanation: "Genesis echoes the LXX title of the first book (cf. Gen 2:4; 5:1). Every Gospel frames Jesus as restarting and completing God's creation project.",
       },
       {
         prompt: "Why is Matthew's explicit Greek pronoun *autos* ('**HE Himself** will save', v. 21) so weighty?",
-        options: ["Grammar habit only", "It stresses Jesus *personally* performs **YHWH's exclusive OT role** (Ps 130:8: redeeming Israel from *sins*.).", "Points to Joseph", "Points to John"],
+        options: ["It clarifies that Joseph rather than the angel will bestow the name", "It stresses that Jesus personally fulfills YHWH's role of saving from sin", "It functions only as standard Koine style with no added emphasis", "It distinguishes the newborn Messiah from John the Baptist's ministry"],
         correctIndex: 1,
-        explanation: "Not an ordinary king fighting Rome—God Himself stepping in to rescue sinners.",
+        explanation: "In Greek, an explicit subject pronoun carries strong emphasis. Echoing Ps 130:8, where YHWH alone redeems Israel from all sins, Jesus steps in personally to rescue sinners—not merely to fight Rome.",
       },
     ],
     reflectionPrompt: "Where do you still try to *be your own savior* instead of letting **emphatic *autos*** save you from your sins?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What real-world scribal mark does Greek *keraia* ('stroke/dot', Matt 5:18) refer to?",
-        options: ["A whole scroll", "The tiny corner **horn/hook** separating look-alike Hebrew letters like *dāleṯ* (`ד`) and *rēš* (`ר`).", "A verse number", "Leather bindings"],
+        options: ["A marginal paragraph break dividing major Torah reading sections", "The tiny serif hook separating look-alike Hebrew letters", "A vowel-pointing dot indicating pronunciation beneath a consonant", "A decorative flourish painted at the close of a parchment scroll"],
         correctIndex: 1,
-        explanation: "A single tiny corner stroke literally differentiates 'one' from 'another' in Deut 6:4.",
+        explanation: "A keraia is the tiny corner horn or hook distinguishing look-alike Hebrew consonants such as dāleṯ (ד) and rēš (ר). A single stroke flips 'one' (ʾeḥāḏ) into 'another' (ʾaḥēr) in Deut 6:4.",
       },
       {
         prompt: "How does Jesus relate to the Law and Prophets through *plēroō* ('fulfill', v. 17)?",
-        options: ["Erasing them", "Bringing them to their *full, intended goal and completion*—like an acorn blossoming into an oak.", "Ignoring poetry", "Adding 1,000 rules"],
+        options: ["Setting aside the ceremonial statutes while preserving only moral maxims", "Bringing the Scriptures to their full, intended goal and completion", "Replacing the older prophets with a stricter roster of oral rulings", "Reinterpreting legal commands as purely symbolic allegories of virtue"],
         correctIndex: 1,
-        explanation: "Christ isn't Moses' enemy—He is Moses' long-awaited target.",
+        explanation: "Plēroō ('fulfill') carries the sense of filling to the brim—like an acorn blossoming into an oak. Christ is not Moses' enemy, but Moses' long-awaited target.",
       },
     ],
     reflectionPrompt: "Do you handle Scripture with *Jesus' reverence for every tiny word* AND *His joy in seeing its goal fulfilled in love*?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Why do scholars nickname Matthew 11:27 the 'Johannine thunderbolt'?",
-        options: ["It mentions rain", "Its soaring expression of mutual, exclusive **Father–Son deity/knowledge (*epiginōskō*)** sounds just like the Gospel of John—inside early Matthew.", "It quotes John 21", "It occurred at night"],
+        options: ["It borrows phrasing from John's later epilogue about the beloved disciple", "It voices high, mutual Father–Son knowledge sounding like John's Gospel", "It introduces the apocalyptic thunder motif unique to John's Revelation", "It shifts abruptly from Galilean parables into an extended temple speech"],
         correctIndex: 1,
-        explanation: "High Christology isn't a late invention—it blazes right inside the earliest Synoptic tradition.",
+        explanation: "Using the intensive compound epiginōskō ('know deeply, exhaustively'), Matt 11:27 shows high Christology is not a late invention—it blazes right inside the earliest Synoptic tradition.",
       },
       {
         prompt: "What does Greek *chrēstos* ('my yoke is *easy*', v. 30) convey more richly than 'effortless'?",
-        options: ["Broken", "**'Well-fitted, kindly, smooth'**—like a custom-carved yoke fitting cleanly without splinters.", "Invisible", "Small"],
+        options: ["Weightless and free from any demanding obedience or daily cost", "Well-fitted, kindly, and smooth without chafing or harsh burden", "Lighter in legal penalties than the decrees enforced by Roman courts", "Temporary and intended only for the initial stage of discipleship"],
         correctIndex: 1,
-        explanation: "Walking beside Jesus still takes steps—yet His fit brings *deep rest* instead of burnout.",
+        explanation: "Chrēstos conveys 'well-fitted, kindly, smooth'—like a custom-carved yoke sanded clean of splinters. Walking beside Jesus still takes steps, yet His fit brings deep rest instead of burnout.",
       },
     ],
     reflectionPrompt: "Do you feel invited *into* Father–Son friendship today—or still standing outside assuming it's only for elite insiders?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Which Isaiah 53 phrase lies behind Jesus' Greek words *peri pollōn* ('for many', Matt 26:28)?",
-        options: ["'By his stripes'", "Isaiah 53:12 ('bore the sin of **many**' — inclusive Semitic idiom meaning vast multitudes.)", "'Silent sheep'", "'No beauty'"],
+        options: ["Isaiah 53:5 declaring that His wounds secure healing for His followers", "Isaiah 53:12 speaking of bearing the sin of many as an inclusive idiom", "Isaiah 53:7 depicting the quiet submission of the sacrificial lamb", "Isaiah 53:11 describing a righteous remnant vindicated before kings"],
         correctIndex: 1,
-        explanation: "Jesus consciously viewed His death as the exact fulfillment of Isaiah's Suffering Servant.",
+        explanation: "Peri pollōn ('for many') echoes Isa 53:12 (lā-rabbîm)—an inclusive Semitic idiom for vast multitudes, not a tiny club. Jesus consciously viewed His death as the fulfillment of Isaiah's Suffering Servant.",
       },
       {
         prompt: "Why did Matthew use *kainos* rather than *neos* for the 'new' wine in Matthew 26:29?",
-        options: ["Random synonym", "*Kainos* denotes **qualitatively brand-new** (New Creation.), not merely freshly harvested grapes.", "Means sour wine", "Means red"],
+        options: ["Neos describes bitter fermented wine reserved for fasting observances", "Kainos denotes qualitatively brand-new wine fitting the coming age", "Kainos refers strictly to freshly harvested vintage pressed that spring", "Neos was restricted exclusively to pagan libations in classical Greek"],
         correctIndex: 1,
-        explanation: "Communion rehearses the glorious wedding banquet of New Creation.",
+        explanation: "Rather than neos (freshly harvested), kainos signals qualitatively brand-new New Creation wine. Communion rehearses the glorious wedding banquet of the Father's Kingdom.",
       },
     ],
     reflectionPrompt: "Next time you take communion, how will glancing *forward* to Matthew 26:29's banquet fill your heart with hope?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What distinct nuance separates Greek *exousia* (Mark 2:10) from *dynamis*?",
-        options: ["Zero difference", "*Dynamis* means raw power/capability; ***exousia* means rightful, legitimate *authority/jurisdiction*.**", "*Exousia* means weakness", "Only military"],
+        options: ["Dynamis denotes political influence while exousia means bodily strength", "Dynamis means raw capability while exousia means rightful authority", "Dynamis describes miraculous power while exousia restricts legal claims", "The two nouns operate interchangeably with no distinct semantic range"],
         correctIndex: 1,
-        explanation: "Jesus didn't sneak mercy under the table—He exercised God's *lawful jurisdiction* on earth.",
+        explanation: "Exousia highlights legitimate authority and jurisdiction, not merely raw force (dynamis). Jesus did not sneak mercy under the table—He exercised God's lawful jurisdiction on earth.",
       },
       {
         prompt: "What grammatical feature explains why scribes gasped at Jesus' present-passive *aphientai* ('are forgiven', v. 5)?",
-        options: ["Wrong spelling", "It functioned as a **divine passive** announcing *God's own present pardon* on Jesus' lips.", "Future rumor", "Quoted Homer"],
+        options: ["The passive voice implied the paralyzed man earned pardon by suffering", "It worked as a divine passive announcing God's own present pardon", "The present tense postponed final absolution until the coming temple rite", "The irregular form blurred the speaker's claim into a vague wish"],
         correctIndex: 1,
-        explanation: "Only God has jurisdiction to cancel sins—and Jesus proved He bears that very authority.",
+        explanation: "Aphientai ('are forgiven', present passive) functions as a classic Jewish divine passive—'God right now cancels your sins.' Only God has jurisdiction to cancel sins, and Jesus proved He bears that authority.",
       },
     ],
     reflectionPrompt: "Do you live leaning on **present-tense forgiveness** (*aphientai*, cleared *right now.*), or nervously hoping someday it might stick?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What three escalating *megas* ('great') phrases drive Mark's Greek climax in 4:37–41?",
-        options: ["Wind, boat, shore", "**Great storm** (*lailaps megalē*) → **great calm** (*galēnē megalē*) → **great fear** (*phobon megan*).", "Fish, net, bread", "Night, dawn, noon"],
+        options: ["Great crowd, great wind, and great astonishment echoing across the shore", "Great storm, great calm, and great fear escalating through the scene", "Great wave, great silence, and great joy uniting the fearful disciples", "Great darkness, great rebuke, and great praise directed toward Capernaum"],
         correctIndex: 1,
-        explanation: "Every step raises the awe straight to one verdict: *Who IS this?*",
+        explanation: "Mark stacks lailaps megalē (great storm) → galēnē megalē (great calm) → phobon megan (great fear, cognate accusative). Every step drives the awe straight to one verdict: Who IS this?",
       },
       {
         prompt: "Which Old Testament narrative does Mark 4:35–41 intentionally parallel—while out-shining it?",
-        options: ["Noah's ark", "**Jonah 1** (sleeping amid storm, panicked crew, sudden calm, awe of God.)—yet Jesus *commands* the sea.", "Joshua crossing Jordan", "Naaman in Jordan"],
+        options: ["Noah riding out the rising floodwaters sealed safely inside the ark", "Jonah sleeping in a storm until God's power stills the panicked sea", "Joshua halting the flooded Jordan river while priests carried the ark", "Elijah calling rain across Carmel to end three years of barren drought"],
         correctIndex: 1,
-        explanation: "Greater than Jonah sits inside the stern.",
+        explanation: "Mark 4 deliberately parallels Jonah 1—sleeping amid the storm, terrified sailors crying out, sudden calm, and fear of YHWH—yet Jesus is not thrown overboard; He commands the sea. Greater than Jonah sits inside the stern.",
       },
     ],
     reflectionPrompt: "When a storm shakes your boat, which grows louder—fear of the *waves* or awe of *Who sleeps calmly beside you*?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Which two pivotal scenes are linked by the rare Greek verb *schizō* ('violently torn') in Mark?",
-        options: ["Feeding 5,000 & storm", "**Jesus' Baptism** (1:10, heavens torn.) and **Jesus' Death** (15:38, Temple curtain torn top-to-bottom.)", "Cana & Emmaus", "Bethel & Sinai"],
+        options: ["The transfiguration cloud dividing and the calming of the Galilean gale", "Jesus' baptismal sky opening and the Temple veil ripping at His death", "The feeding of the multitude and the breaking of bread at the supper", "The rending of the high priest's robe and the splitting of the tomb rock"],
         correctIndex: 1,
-        explanation: "God personally tears away every veil between Himself and humanity.",
+        explanation: "Schizō ('violently torn') appears only twice in Mark: 1:10 (heavens torn at Jesus' baptism) and 15:38 (Temple curtain torn top-to-bottom at His death). God personally tears away every veil between Himself and humanity.",
       },
       {
         prompt: "Why does *huios theou* lacking a definite article before the verb (*ēn*) in Mark 15:39 still rightly translate 'THE Son of God'?",
-        options: ["Greek typo", "Under **Colwell's Rule**, a definite predicate nominative preceding a linking verb normally omits the article.", "It means 'angel'", "Pagan error"],
+        options: ["Koine Greek abandoned definite articles whenever writing Roman titles", "Colwell's Rule lets a pre-verbal predicate noun omit the article", "Anarthrous nouns before linking verbs always indicate generic heroes", "Mark purposely kept the noun indefinite to match pagan emperor cults"],
         correctIndex: 1,
-        explanation: "Mark closes his entire Messianic Secret with a soaring confession from the most unlikely lips.",
+        explanation: "Under Colwell's Rule, a definite predicate nominative (huios theou) preceding a linking verb (ēn) normally omits the definite article. Mark closes his entire Messianic Secret with a soaring confession from the most unlikely lips.",
       },
     ],
     reflectionPrompt: "How does knowing *God ripped the veil top-to-bottom* give you fearless warmth stepping into prayer right now?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What English medical/investigative word derives directly from Luke's Greek word *autoptai* ('eyewitnesses', v. 2)?",
-        options: ["Symptom", "**Autopsy** (*auto-optēs* = 'seeing for oneself'.).", "Pharmacy", "Therapy"],
+        options: ["Diagnosis describing careful analysis of conflicting oral testimonies", "Autopsy rooted in seeing events directly with one's own eyes", "Optics referring to lenses crafted for studying distant manuscripts", "Synchrony indicating events compiled in matching calendar order"],
         correctIndex: 1,
-        explanation: "Luke interviewed first-hand eyewitnesses carefully while they were still alive.",
+        explanation: "Autoptai (auto-optēs, 'seeing for oneself') is the root of English 'autopsy'. Luke interviewed first-hand eyewitnesses carefully while they were still alive.",
       },
       {
         prompt: "What final goal motivates Luke's entire historical investigation (Luke 1:4)?",
-        options: ["Winning prize money", "So Theophilus may know the **certainty / reliability (*asphaleia*)** of the truths taught to him.", "Replacing Mark", "Teaching Greek syntax"],
+        options: ["To secure imperial patronage matching Roman court biographies", "To confirm the reliability and certainty of truths already taught", "To supplant earlier Gospel accounts that lacked polished style", "To preserve a stylistic textbook for Hellenistic rhetoric students"],
         correctIndex: 1,
-        explanation: "Rigorous honesty serves joyful, grounded faith.",
+        explanation: "Luke 1:4 aims at asphaleia—unshakeable certainty and reliability—showing that rigorous historical honesty serves joyful, grounded faith.",
       },
     ],
     reflectionPrompt: "How does Luke's scholarly care invite you to bring *honest questions* right into Scripture study rather than hiding them?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Which two passages of Isaiah did Jesus seamlessly weave together in Luke 4:18–19 using the shared catchword *aphesis*?",
-        options: ["Isaiah 1 & 2", "**Isaiah 61:1–2 and Isaiah 58:6** (linking Jubilee release & freeing the oppressed via *gezerah shavah*.)", "Isaiah 53 & 66", "Isaiah 7 & 9"],
+        options: ["Isaiah 40:1–2 and Isaiah 42:6–7 announcing comfort to weary exiles", "Isaiah 61:1–2 and Isaiah 58:6 linked by the shared release catchword", "Isaiah 53:4–6 and Isaiah 55:1–3 proclaiming pardon without payment", "Isaiah 11:1–2 and Isaiah 35:5–6 promising Spirit-led healing signs"],
         correctIndex: 1,
-        explanation: "Jesus demonstrated rich rabbinic mastery of the Hebrew and Greek Scriptures.",
+        explanation: "Following the Jewish interpretive technique gezerah shavah, Jesus linked Isa 61:1–2 and Isa 58:6 via the shared LXX catchword aphesis ('release/forgiveness'). He demonstrated rich rabbinic mastery of the Hebrew and Greek Scriptures.",
       },
       {
         prompt: "What dual richness does Greek *aphesis* carry throughout the Gospel of Luke?",
-        options: ["War and peace", "Both **release/liberation from bondage (Jubilee.)** *and* **forgiveness of sins**.", "Rain and harvest", "Gold and silver"],
+        options: ["Legal acquittal in Roman courts combined with ritual temple fasting", "Both Jubilee liberation from bondage and full forgiveness of sins", "Restorative land redistribution paired with quiet monastic withdrawal", "Political revolt against taxation balanced with inward heart peace"],
         correctIndex: 1,
-        explanation: "Jesus heals *whole* human lives—spiritual guilt *and* crushing captivity.",
+        explanation: "Aphesis unites physical Jubilee release (Lev 25:10) and spiritual forgiveness of sins (Luke 1:77; 24:47). Jesus heals whole human lives—spiritual guilt and crushing captivity.",
       },
     ],
     reflectionPrompt: "What captive habit or heavy guilt still needs Jesus' *aphesis*—'Jubilee release'—spoken over it today?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What full scope does Luke's Greek noun *analēmpsis* ('taken up to heaven', 9:51) encompass?",
-        options: ["Moving to Galilee", "Not merely Jesus' death, but His **complete exaltation package—Cross, Resurrection, AND Ascension**.", "Building a tomb", "A festival"],
+        options: ["A routine administrative transfer from Galilean towns to Jerusalem", "His complete exaltation spanning Cross, Resurrection, and Ascension", "An impending private retreat spent fasting near the Samaritan border", "His tragic political downfall ending abruptly at a Roman cross"],
         correctIndex: 1,
-        explanation: "Luke connects his Gospel straight into Acts 1:9's Ascension triumph.",
+        explanation: "Analēmpsis ('taken up') is the exact root of Acts 1:2, 11, and 22. Luke views the Cross, Empty Tomb, and Ascension as one single victory package.",
       },
       {
         prompt: "How did Jesus respond when James and John asked to call fire down on a rejecting Samaritan village?",
-        options: ["He praised their zeal", "He turned and **rebuked them**—refusing vengeance against unbelievers.", "He waited till night", "He blamed Peter"],
+        options: ["He praised their Elijah-like zeal while deferring judgment until Passover", "He turned and rebuked them, refusing vengeance against unbelievers", "He withdrew quietly without answering so crowds would judge the village", "He commissioned Peter to pronounce a solemn covenant warning outside"],
         correctIndex: 1,
-        explanation: "Later those very Samaritans welcomed the Gospel joyfully in **Acts 8.**",
+        explanation: "Jesus rejected Elijah-style fire-from-heaven retaliation against skeptics (2 Ki 1). Later those very Samaritans welcomed the Gospel joyfully in Acts 8.",
       },
     ],
     reflectionPrompt: "Do you feel tempted toward *'fire-from-heaven'* impatience with critics—instead of Jesus' resolute, patient grace?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What richer biblical meaning does Greek *anamnēsis* ('remembrance', Luke 22:19) carry from OT Hebrew *zikkārôn*?",
-        options: ["Faint daydreaming", "Active **covenant remembrance** bringing God's past saving act vividly into present faith and reality.", "Signing a lease", "Silent fasting"],
+        options: ["Quiet nostalgic reflection on a distant historical milestone long past", "Active covenant memory bringing past rescue into present reality", "A solemn oath pledging strict repayment for future temple sacrifices", "Personal journaling of moral failures before taking Passover bread"],
         correctIndex: 1,
-        explanation: "Every Lord's Supper pulls Calvary's triumph straight into *today's* worship.",
+        explanation: "In LXX Greek, anamnēsis translates Hebrew zikkārôn (Exod 12:14; Num 10:10)—active covenant remembrance pulling Calvary's triumph straight into today's worship.",
       },
       {
         prompt: "Which major Old Testament prophecy does Greek *kainē diathēkē* ('new covenant', v. 20) quote verbatim from the LXX?",
-        options: ["Proverbs 3:5", "**Jeremiah 31:31** ('I will make a **new covenant**… I will forgive their wickedness.')", "Genesis 10:1", "Judges 5:1"],
+        options: ["Ezekiel 36:25 promising clean water poured over hard stone hearts", "Jeremiah 31:31 announcing a new covenant and forgiven wickedness", "Exodus 24:8 sealing the Sinai pact with sprinkled altar blood", "Zechariah 9:11 freeing captives through covenant blood from a pit"],
         correctIndex: 1,
-        explanation: "Jesus knowingly announced Jeremiah's long-awaited New Covenant in His own blood.",
+        explanation: "Kainē diathēkē ('new covenant') quotes LXX Jer 31:31 verbatim—'I will make a new covenant… I will forgive their wickedness.' Jesus knowingly announced Jeremiah's long-awaited covenant in His own blood.",
       },
     ],
     reflectionPrompt: "How does hearing **'given *for you*'** shift communion from quiet routine straight into personal gratitude?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew sanctuary term echoes audibly in John's Greek verb *eskēnōsen* ('dwelt among us', John 1:14)?",
-        options: ["Babel", "***Šākan / Miškān*** ('tabernacle / dwell' — source of *Shekinah* glory.)", "Gehenna", "Shofar"],
+        options: ["Sinnî denoting the wilderness mountain where Moses received stone laws", "Šākan and Miškān meaning tabernacle or dwelling of Shekinah glory", "Qōḏeš signifying the sacred golden curtain inside the inner room", "Māqôm expressing the cosmic spaciousness of God's hidden presence"],
         correctIndex: 1,
-        explanation: "Every Exodus tent symbol now walks down dusty roads wearing human skin.",
+        explanation: "Greek consonants s-k-n in eskēnōsen echo Hebrew š-k-n (šākan / Miškān, source of Shekinah glory). Every Exodus tent symbol now walks down dusty roads wearing human skin.",
       },
       {
         prompt: "What Hebrew covenant pair from Exodus 34:6 stands behind John 1:14's phrase 'grace and truth'?",
-        options: ["*Tōhū wā-bōhū*", "***Ḥesed we-ʾĕmeṯ*** ('steadfast love and faithfulness'.)", "*Šālôm ʿôlām*", "*Mišpāṭ ṣeḏeq*"],
+        options: ["Mišpāṭ and ṣeḏeq emphasizing impartial courtroom justice and equity", "Ḥesed and ʾĕmeṯ naming steadfast covenant love and faithful truth", "Šālôm and ʿôlām celebrating uninterrupted peace through every age", "Kāḇôḏ and hāḏār reflecting radiant royal splendor over creation"],
         correctIndex: 1,
-        explanation: "John declares the exact character God showed Moses on Sinai walked visibly in Jesus.",
+        explanation: "John's 'grace and truth' (charitos kai alētheias) echoes Exodus 34:6's Hebrew pair ḥesed we-ʾĕmeṯ ('steadfast love and faithfulness'). The exact character God showed Moses on Sinai walked visibly in Jesus.",
       },
     ],
     reflectionPrompt: "Where do you need to trust *wave #2 of grace* stepping cleanly in place of yesterday's spent grace today?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Greek grammar feature binds 'Spirit' and 'truth' together in John 4:23–24?",
-        options: ["Separate sentences", "A **single preposition (*en*)** governing both nouns—fusing them into *one unified worship reality*.", "Two verbs", "Future tense"],
+        options: ["Two contrasting conjunctions separating emotion from doctrinal study", "One shared preposition binding both nouns into a single reality", "A pair of imperative verbs shifting focus from temples to songs", "A neuter pronoun replacing the plural nouns used in earlier chapters"],
         correctIndex: 1,
-        explanation: "Worship empowered by the Spirit *and* shaped by the truth of Christ can never be divorced.",
+        explanation: "A single preposition en governs both pneuma and alētheia (hendiadys). Worship empowered by the Spirit and shaped by the truth of Christ (John 14:6) can never be divorced.",
       },
       {
         prompt: "What heartwarming action verb describes the Father in John 4:23?",
-        options: ["Tests harshly", "**'Seeks' (*zētei*)**—actively hunting for sincere worshippers, not hiding away.", "Waits passively", "Judges locations"],
+        options: ["Evaluates worshipers strictly by the purity of their sacred lineage", "Actively seeks sincere worshipers rather than staying distant", "Waits passively inside Jerusalem until pilgrims fulfill vows", "Compares rival mountain liturgies to decide which chant prevails"],
         correctIndex: 1,
-        explanation: "Our devotion responds to a Father who came looking for us first.",
+        explanation: "Zētei ('is seeking') presents the Father pursuing worshipers first—even a wounded Samaritan outcast. Our devotion responds to a Father who came looking for us.",
       },
     ],
     reflectionPrompt: "Do you sometimes split worship into *either* cold facts *or* raw emotion—and how does John 4:24 reunite both?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What ongoing certainty does the Greek *perfect tense* verb *metabebēken* ('has crossed over', John 5:24) convey?",
-        options: ["A future possibility", "A **completed crossing** from death into life with **permanent continuing results right now**.", "A temporary pass", "A repeated ritual"],
+        options: ["A tentative future hope realized only after the final trumpet sounds", "A completed crossing from death to life with lasting present results", "A temporary reprieve revoked whenever a believer commits fresh sin", "A recurring liturgical passage repeated during annual Passover feasts"],
         correctIndex: 1,
-        explanation: "Believers don't merely *hope* to cross after death—they already stand on Life's shore.",
+        explanation: "Greek perfect active metabebēken denotes a completed past crossing with permanent ongoing residence in life. Believers already stand on Life's shore right now.",
       },
       {
         prompt: "How does Jesus respond to the accusation of 'making Himself equal with God' in John 5:18?",
-        options: ["He apologizes immediately", "He deepens the claim—stating *everyone must honor the Son **just as** they honor the Father.* (v. 23)", "He leaves Jerusalem", "He blames Pilate"],
+        options: ["He softens the phrasing and insists His role is strictly prophetic", "He deepens the claim, requiring honor equal to the Father's", "He redirects the charge toward John the Baptist's earlier witness", "He defers the verdict until Pilate examines His royal pedigree"],
         correctIndex: 1,
-        explanation: "If Jesus weren't truly divine, v. 23 would shatter Israel's Shema.",
+        explanation: "In John 5:23, Jesus declares everyone must honor the Son kathōs ('just as') they honor the Father. If Jesus were not truly divine, v. 23 would shatter Israel's Shema.",
       },
     ],
     reflectionPrompt: "How does waking up believing *'I already crossed out of death into life.'* change anxious striving today?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What raw emotional force sits inside the Greek verb *enebrimēsato* ('deeply moved', John 11:33, 38)?",
-        options: ["Mild curiosity", "**Righteous anger/indignation** (originally describing a snorting warhorse.)—directed furiously at death's tyranny.", "Sleepiness", "Shyness"],
+        options: ["Quiet melancholy typical of Greco-Roman stoic mourning customs", "Righteous outrage directed fiercely against the intruder death", "Brief surprise upon noticing how loudly the hired mourners wept", "Physical exhaustion after walking uphill from Judea to Bethany"],
         correctIndex: 1,
-        explanation: "Jesus never shrugs coolly at funerals—He came to destroy the last enemy.",
+        explanation: "Outside the NT, enebrimēsato describes a warhorse snorting in furious outrage. Jesus never shrugs coolly at funerals—He hates death even more than we do and came to destroy the last enemy (1 Cor 15:26).",
       },
       {
         prompt: "How does Jesus' statement in John 11:25 reframe resurrection?",
-        options: ["A delayed coupon", "Not merely a distant future *event*, but **a living *Person*: 'I AM the Resurrection and the Life.'**", "A proverb", "Only for Bethany"],
+        options: ["As a distant calendar decree scheduled solely for the final age", "As a living Person embodied directly in Jesus standing before Martha", "As an abstract metaphor celebrating the endurance of family memory", "As a regional miracle restricted exclusively to devout families"],
         correctIndex: 1,
-        explanation: "Wherever Jesus steps, death loses its monopoly immediately.",
+        explanation: "Jesus redefines resurrection not merely as a distant event, but as Himself—'I AM the Resurrection and the Life.' Wherever Jesus steps, death loses its monopoly immediately.",
       },
     ],
     reflectionPrompt: "How does seeing Jesus *angry at death* (never coldly approving it.) comfort your deepest losses?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable double meaning sits inside John 13:1's Greek phrase *eis telos* ('loved them *to the end*')?",
-        options: ["Slowly vs. quickly", "**Both 'until the very end' (chronologically) *and* 'to the fullest, uttermost degree' (intensity).**", "Only for Peter", "Only at Passover"],
+        options: ["Both slowly in patience and hastily before Judas departed the room", "Both until the end chronologically and to the uttermost in degree", "Both strictly for the Twelve and symbolically for future rulers", "Both as a Passover rite and as a permanent priestly coronation"],
         correctIndex: 1,
-        explanation: "Every stroke of the towel and cross proves love held nothing back.",
+        explanation: "John's double-entendre eis telos holds both 'to the very end of His life' and 'to the fullest, uttermost extent.' Every stroke of the towel and cross proves love held nothing back.",
       },
       {
         prompt: "What distinction separates Greek *louō* and *niptō* in John 13:10?",
-        options: ["Hot vs. cold water", "*Louō* = **complete body bath** (initial salvation.); *niptō* = **washing dusty feet** (daily cleansing/confession.)", "River vs. pool", "No difference"],
+        options: ["Louō specifies warm ceremonial water while niptō implies cold basin rinses", "Louō means a full body bath while niptō means washing dusty feet", "Louō describes baptismal immersion while niptō forbids further washing", "The two verbs carry identical meaning repeated purely for rhythm"],
         correctIndex: 1,
-        explanation: "Daily stumbling never erases the permanent bath—we just let Jesus rinse today's road dust.",
+        explanation: "Louō (complete body bath) pictures initial cleansing/salvation; niptō (washing dusty feet) pictures daily confession and renewal. Daily stumbling never erases the permanent bath.",
       },
     ],
     reflectionPrompt: "Where does *knowing who you are in Christ* (v. 3) free you to pick up an unglamorous towel this week?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What vital nuance attaches to *allos* ('another') in John 14:16 ('*another* Advocate')?",
-        options: ["A lesser replacement", "'Another **of the exact same kind**' (confirming the Holy Spirit shares Jesus' full divine nature and heart.)", "An angel", "A book"],
+        options: ["A distinct, lesser substitute assigned after Jesus' earthly work ceased", "Another Advocate sharing the exact same divine kind and heart", "A created angelic courier dispatched only for apostolic miracles", "A written collection of teachings preserving Jesus' ethical ideals"],
         correctIndex: 1,
-        explanation: "The Spirit isn't a downgrade—He continues Jesus' exact loving advocacy.",
+        explanation: "Unlike heteros ('another of a different kind'), allos means 'another of the exact same kind.' Jesus is Paraklētos #1 (1 John 2:1), and the Spirit shares His full divine nature and loving advocacy.",
       },
       {
         prompt: "What preposition shift in John 14:17 unveils the thrilling upgrade of Pentecost?",
-        options: ["Above → below", "'He lives **with** (*para*) you, and will be **in** (*en*) you.'—intimate permanent indwelling.", "Far → near only", "East → west"],
+        options: ["From hovering above the temple roof to resting beside the altar", "From staying alongside the disciples to dwelling inside them", "From appearing briefly at feasts to traveling ahead on journeys", "From guarding Jerusalem's borders to watching over distant cities"],
         correctIndex: 1,
-        explanation: "Closer than even standing physically beside Jesus in Galilee.",
+        explanation: "John 14:17 shifts prepositions from para ('with') to en ('in')—the thrilling Pentecost upgrade of intimate, permanent indwelling, closer than standing beside Jesus in Galilee.",
       },
     ],
     reflectionPrompt: "Do you quietly wish you could walk beside Jesus in Galilee—forgetting **John 14:17** says His Spirit lives even *closer* right now?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Greek sound-play links the Father's two actions in John 15:2?",
-        options: ["*Pistis / charis*", "***Airei*** ('lifts up / takes away') paired directly with ***kathairei*** ('prunes / cleanses'—same root as *clean* in v. 3.)", "*Agapē / zōē*", "*Logos / pneuma*"],
+        options: ["Pistis and charis linking human trust directly with divine favor", "Airei and kathairei linking lifting up with cleansing pruning", "Agapē and zōē connecting sacrificial love with enduring harvest", "Logos and pneuma joining spoken instruction with inner vitality"],
         correctIndex: 1,
-        explanation: "Every snip of the Vinedresser aims at health and richer harvest, never cruelty.",
+        explanation: "John 15:2 pairs airei ('lifts up / takes away') with kathairei ('prunes / cleanses'—same root as katharos, 'clean', in v. 3). Every snip of the Vinedresser aims at health and richer harvest, never cruelty.",
       },
       {
         prompt: "Which Old Testament vine portrait does Jesus intentionally fulfill calling Himself the '*true* Vine' (15:1)?",
-        options: ["Samson's grapes", "**Isaiah 5 & Psalm 80** (Israel failing to bear sweet fruit.)—Jesus succeeds completely as the true Israel.", "Babel's trees", "Solomon's cedar"],
+        options: ["The flourishing vineyard planted by Noah right after the flood", "Isaiah 5 and Psalm 80 portraying Israel as God's unfruitful vine", "Solomon's prized Lebanon cedars shading the outer palace court", "Nebuchadnezzar's towering dream tree sheltering the known earth"],
         correctIndex: 1,
-        explanation: "United to the *True* Vine, believers finally bear the justice and love God always longed for.",
+        explanation: "Calling Himself the true Vine fulfills Isaiah 5 and Psalm 80 where Israel failed to bear sweet fruit. United to Jesus, believers finally bear the justice and love God always longed for.",
       },
     ],
     reflectionPrompt: "Where do you *strain like a factory* trying to manufacture fruit—instead of simply practicing *menō* (abiding)?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Which two Old Testament promises are explicitly fulfilled right after Jesus' death in John 19:36–37?",
-        options: ["Gen 1 & Mal 4", "**Exodus 12:46 / Ps 34:20** ('not one bone broken' — Passover Lamb.) AND **Zechariah 12:10** ('look on the one they pierced').", "Ruth 4 & Amos 9", "Ps 1 & Prov 3"],
+        options: ["Psalm 22:18 on divided garments and Isaiah 53:9 on a rich tomb", "Unbroken Passover bones and looking on the one they pierced", "Malachi 3:1 on the messenger and Amos 8:9 on sudden midday dark", "Genesis 3:15 on the bruised heel and Joel 2:31 on the dark sun"],
         correctIndex: 1,
-        explanation: "Every tiny detail on Golgotha clicked into God's ancient blueprint seamlessly.",
+        explanation: "John 19:36–37 cites Exodus 12:46 / Ps 34:20 ('not one bone broken', Passover Lamb) and Zechariah 12:10 ('look on the one they pierced'). Every detail on Golgotha clicked into God's blueprint.",
       },
       {
         prompt: "How does John's verb *paredōken* ('gave up / handed over', v. 30) highlight Jesus' sovereignty on the Cross?",
-        options: ["He passed out unexpectedly", "It portrays Jesus *voluntarily yielding* His spirit in full royal control—no one tore His life from Him.", "Soldiers dragged Him down", "An angel forced it"],
+        options: ["It implies sudden collapse triggered by physical blood loss alone", "It shows Jesus voluntarily yielding His spirit in sovereign control", "It indicates Roman guards hastened death by breaking His ribs", "It portrays an angelic summons ending His suffering early"],
         correctIndex: 1,
-        explanation: "Echoing John 10:18: 'No one takes it from Me; I lay it down of My own accord.'",
+        explanation: "Paredōken ('handed over') is an intentional regal gift—echoing John 10:18: 'No one takes it from Me; I lay it down of My own accord.' It also subtly foreshadows pouring out the Spirit.",
       },
     ],
     reflectionPrompt: "Where do you sense the tug to add *just a little more self-effort* onto Jesus' finished ***tetelestai***?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial political contrast sharpened Thomas' confession 'My Lord and my God.' in John's ~AD 90 Ephesus audience?",
-        options: ["Greek theater", "Roman Emperor **Domitian** demanded to be hailed *'Dominus et Deus'* ('Lord and God')—Thomas crowns *Jesus* instead.", "Herod's coins", "Corinthian games"],
+        options: ["Stoic philosophers warned disciples never to personalize divine titles", "Emperor Domitian claimed the imperial title Lord and God in Rome", "Herod's temple coins inscribed that exact pair beneath golden eagles", "Ephesian theater guilds reserved the motto strictly for Artemis feasts"],
         correctIndex: 1,
-        explanation: "Every line of John speaks fearless allegiance to the true risen King.",
+        explanation: "Rome's Emperor Domitian demanded to be hailed 'Dominus et Deus' ('Lord and God'). Writing ~AD 90, John hands that fearless title directly to Jesus' scarred hands—quoting LXX Psalm 35:23 verbatim.",
       },
       {
         prompt: "How does Jesus' response in John 20:29 prove Thomas wasn't merely blurting an exclamation?",
-        options: ["Jesus corrected him harshly", "Jesus *accepted* his worship warmly as genuine belief—unlike angels who refuse worship (Rev 22:9).", "Jesus walked out", "John deleted it"],
+        options: ["Jesus gently redirected the praise strictly toward His Father", "Jesus welcomed the confession as genuine faith and blessed believers", "Jesus remained silent while John inserted an apologetic footnote", "Jesus asked Thomas to reserve such language until after Ascension"],
         correctIndex: 1,
-        explanation: "Thomas went from demand-proof skeptic straight to Christianity's highest confession.",
+        explanation: "Unlike Paul (Acts 14) or angels (Rev 22:9) who refuse worship, Jesus accepts Thomas' double-articled title ('THE Lord of me, and THE God of me') warmly. Thomas moved from skeptic to Christianity's highest confession.",
       },
     ],
     reflectionPrompt: "Do you feel Jesus smiling warmly on *your* honest doubts—inviting you straight toward **'MY Lord and MY God'**?",

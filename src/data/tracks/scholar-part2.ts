@@ -44,15 +44,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle grammatical clue in the LXX (Greek OT) of Gen 3:15 signals a single masculine Deliverer?",
-        options: ["Neuter verb", "Masculine pronoun 'autos' ('HE') modifying neuter noun 'sperma' ('seed')", "No pronoun", "Plural subject"],
+        options: ["A plural verb attached to the collective noun for humanity", "Masculine pronoun autos modifying the neuter noun sperma", "A feminine participle referring back to Eve's descendants", "An active infinitive replacing the Hebrew imperfect verb"],
         correctIndex: 1,
-        explanation: "Translators deliberately broke neuter agreement to point to an individual victorious Seed.",
+        explanation: "The Greek LXX renders 'seed' with neuter sperma yet switches to masculine autos ('HE'), pointing intentionally toward an individual Deliverer."
       },
       {
         prompt: "What asymmetry separates the two strikes described by Hebrew *šûp* in Gen 3:15?",
-        options: ["None", "Crushing a serpent's head is fatal, whereas striking a heel wounds without ending victory", "Both miss", "Only the heel matters"],
+        options: ["Both blows represent equal, mutually fatal strikes ending both lineages", "A head blow is fatal whereas a heel strike wounds without ending victory", "The heel strike comes last and reverses the earlier bruising of the head", "The verb šûp shifts from a literal serpent bite to a purely agricultural curse"],
         correctIndex: 1,
-        explanation: "Calvary wounds the King's heel while permanently shattering the serpent's power.",
+        explanation: "Although Hebrew repeats šûp twice, the anatomy is asymmetric: Calvary wounds the King's heel while fatally shattering the serpent's authority."
       },
     ],
     reflectionPrompt: "Compare Genesis 3:15 with Romans 16:20 ('crush Satan under your feet'). How does the promise widen to the church?",
@@ -95,15 +95,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Which familiar worship word shares the exact Hebrew root of *heʾĕmîn* ('believed') in Gen 15:6?",
-        options: ["'Selah'", "'Amen!' (firm, trustworthy, reliable)", "'Hallelujah'", "'Hosanna'"],
+        options: ["Selah", "Amen", "Hallelujah", "Hosanna"],
         correctIndex: 1,
-        explanation: "Faith means resting your full weight on God's rock-solid reliability.",
+        explanation: "Heʾĕmîn is the Hiphil stem of ʾāman, the root of 'Amen'—resting one's full weight solidly on God's rock-solid, reliable promise."
       },
       {
         prompt: "Which Greek verb translates *ḥāšaḇ* ('credited') in the LXX and Romans 4:3?",
-        options: ["Logizomai (elogisthē — legal/accounting 'credited')", "Baptizō", "Graphō", "Akouō"],
+        options: ["logizomai", "paradidōmi", "apolyō", "charizomai"],
         correctIndex: 0,
-        explanation: "Righteousness is freely reckoned to faith rather than paid as wages.",
+        explanation: "Both the LXX and Romans 4:3 translate ḥāšaḇ with logizomai (elogisthē), an accounting verb meaning 'credited' or 'reckoned' freely to faith."
       },
     ],
     reflectionPrompt: "Where are you tempted to 'work off' an account God already offered to credit freely through trust?",
@@ -146,15 +146,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What verb shift connects God's phrase 'ʾEhyeh' ('I AM') to the covenant Name 'YHWH'?",
-        options: ["First-person ('I AM') to third-person ('HE IS') of Hebrew hāyāh", "Hebrew to Latin", "Past to noun", "Unrelated roots"],
+        options: ["First-person to third-person of hāyāh", "Active participle to passive imperative", "Plural noun to singular construct state", "Perfective past to Aramaic cohortative"],
         correctIndex: 0,
-        explanation: "The Name itself celebrates God's active, faithful presence across generations.",
+        explanation: "God's 'ʾEhyeh' (1st person, 'I AM') corresponds to YHWH (3rd person, 'HE IS') from hāyāh, highlighting active, faithful presence across generations."
       },
       {
         prompt: "Why do most English Bibles print 'LORD' in small caps in the Old Testament?",
-        options: ["Typographic whim", "To distinguish the personal covenant Name YHWH from Adonai ('Lord')", "Emphasis only", "Printing error"],
+        options: ["To mark poetic parallel lines inherited from Sinai liturgy", "To distinguish the covenant Name YHWH from Adonai", "To indicate words originally preserved in Imperial Aramaic", "To highlight verses cited directly by New Testament authors"],
         correctIndex: 1,
-        explanation: "Reflects deep ancient reverence for the Tetragrammaton.",
+        explanation: "Small-caps LORD reflects ancient Jewish Qere reverence for the Tetragrammaton YHWH, distinguishing the personal covenant Name from the title Adonai ('Lord')."
       },
     ],
     reflectionPrompt: "How does shifting 'I AM' from abstract philosophy to 'I will faithfully BE with you' comfort Moses—and us?",
@@ -197,15 +197,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What is grammatically unusual about the Hebrew word 'mǝʾōd' (translated 'strength/might') in Deut 6:5?",
-        options: ["It is Aramaic", "It is normally an adverb ('very/exceedingly') used here as a noun—your whole 'muchness'.", "It means silence", "It refers only to biceps"],
+        options: ["It is a dual noun reserved strictly for covenant treaties", "Normally an adverb, here used as a noun for capacity", "It is an archaic infinitive meaning silence before the sanctuary", "It is an Egyptian loanword describing physical endurance alone"],
         correctIndex: 1,
-        explanation: "Every ounce of capacity, influence, time, and energy belongs in joyful devotion.",
+        explanation: "Hebrew mǝʾōd normally functions as an adverb ('very' or 'exceedingly'), turned here into a noun—loving God with all your 'muchness' and resources."
       },
       {
         prompt: "Where else in Genesis does *ʾeḥād* ('one') express unity-in-diversity?",
-        options: ["Gen 2:24 ('one flesh' — husband and wife)", "Gen 11:9", "Gen 19:1", "None"],
+        options: ["Genesis 2:24", "Genesis 11:9", "Genesis 19:1", "Genesis 28:12"],
         correctIndex: 0,
-        explanation: "Monotheism in Scripture harmonizes seamlessly with NT Trinitarian fullness.",
+        explanation: "Genesis 2:24 uses ʾeḥād for husband and wife becoming 'one flesh,' showing compound unity that harmonizes seamlessly with NT Trinitarian fullness."
       },
     ],
     reflectionPrompt: "What does loving God with all your *mǝʾōd* ('very-ness') look like in one ordinary habit tomorrow?",
@@ -248,15 +248,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle pronoun change happens right at the exact center of Psalm 23 (v. 4)?",
-        options: ["'I' shifts to 'they'", "'He' (3rd person) shifts intimately to 'You are with me.' (2nd person)", "No change", "'You' shifts to 'it'"],
+        options: ["First-person 'I' shifts to communal first-person plural 'we'", "Third-person 'He' shifts intimately to second-person 'You'", "Second-person address shifts outward to third-person warning", "Singular shepherd shifts abruptly to royal plural majesty"],
         correctIndex: 1,
-        explanation: "Trial turns talking *about* God into talking *with* God.",
+        explanation: "At the exact center of Psalm 23 (v. 4), dark valleys turn third-person theology ('He leads') into intimate second-person prayer ('You are with me')."
       },
       {
         prompt: "What intensity sits inside Hebrew 'rādap' ('follow' in v. 6)?",
-        options: ["Drift far behind", "Actively pursue / chase down relentlessly", "Wait quietly", "Turn back"],
+        options: ["Trail cautiously at a respectful distance", "Pursue vigorously and chase down relentlessly", "Stand watch quietly outside the sheepfold gate", "Return steadily along a familiar mountain trail"],
         correctIndex: 1,
-        explanation: "God's goodness and *ḥesed* tirelessly track down His sheep.",
+        explanation: "Hebrew rādap is an energetic pursuit verb (used elsewhere of armies chasing enemies), portraying goodness and ḥesed actively tracking God's sheep."
       },
     ],
     reflectionPrompt: "Read Psalm 23 aloud pausing on 'You are with me' and 'pursue me.' Which phrase lands freshest today?",
@@ -299,15 +299,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Which Genesis 1:1 verb does David invoke in Psalm 51:10 ('Create in me a clean heart')?",
-        options: ["Bārāʾ (divine creation out of nothing)", "ʾĀmar (speak)", "Hālak (walk)", "Šāmaʿ (hear)"],
+        options: ["bārāʾ", "ʾāmar", "yāṣar", "bānāh"],
         correctIndex: 0,
-        explanation: "True spiritual renewal requires divine creative power—never mere self-improvement.",
+        explanation: "David invokes bārāʾ—the Genesis 1:1 verb reserved solely for God—confessing that a clean heart requires divine creative power, not mere self-reform."
       },
       {
         prompt: "What distinct nuance does Hebrew *pešaʿ* (H6588) emphasize among sin words?",
-        options: ["Minor typo", "Willful breach of trust / rebellion", "Forgetfulness", "Tiredness"],
+        options: ["Unintentional error in ceremonial detail", "Willful breach of covenant trust or rebellion", "Twisted inner guilt lingering from past folly", "Careless arrow falling just short of its target"],
         correctIndex: 1,
-        explanation: "Honest repentance names betrayal plainly without dodging blame.",
+        explanation: "Alongside ḥaṭṭāʾṯ ('missing the mark') and ʿāwōn ('twisted guilt'), pešaʿ specifically names deliberate rebellion and breach of relationship."
       },
     ],
     reflectionPrompt: "Why is asking God to *create* (*bārāʾ*) a clean heart far more freeing than promising to 'do better alone'?",
@@ -350,15 +350,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing archaeological discovery preserves Isaiah 53 ~125 years before Christ?",
-        options: ["The Great Isaiah Scroll (1QIsaᵃ) from Qumran Cave 1", "Rosetta Stone", "Behistun Inscription", "Tel Dan Stele"],
+        options: ["Great Isaiah Scroll 1QIsaᵃ", "Nash Papyrus Decalogue sheet", "Codex Leningradensis folio", "Silver Ketef Hinnom amulet"],
         correctIndex: 0,
-        explanation: "Word-for-word faithfulness confirmed across two millennia.",
+        explanation: "Discovered in Qumran Cave 1 (1947), the 24-foot Great Isaiah Scroll (1QIsaᵃ, c. 125 BC) confirms Isaiah 53 circulated intact over a century before Christ."
       },
       {
         prompt: "What Levitical sacrifice term sits behind 'guilt offering' in Isaiah 53:10?",
-        options: ["ʾĀšām (reparation offering paying debt in full)", "Tithe of mint", "Lamp oil", "Salt covenant"],
+        options: ["ʾāšām", "ʿōlāh", "šəlāmîm", "minḥāh"],
         correctIndex: 0,
-        explanation: "The Servant restores what humanity broke and pays the full price.",
+        explanation: "Levitical ʾāšām denotes the guilt or reparation offering paying full debt and restitution—the Servant restores what humanity broke."
       },
     ],
     reflectionPrompt: "Read Isaiah 53:5 inserting your own name in 'our/we.' How does *ʾāšām* deepen gratitude for the cross?",
@@ -401,15 +401,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Hebrew use the verb *kāraṯ* ('to cut') alongside *bǝrîṯ* ('covenant')?",
-        options: ["Paper cutting", "From the solemn ceremony of cutting sacrificial animals in half to seal oaths", "Carving wood", "Cutting grain"],
+        options: ["From inscribing treaty clauses into soft clay tablets", "From halving sacrificial animals to seal an oath", "From dividing inherited land evenly between covenant tribes", "From pruning olive branches during the annual harvest rite"],
         correctIndex: 1,
-        explanation: "It visually declared: 'May I become like this sacrifice if I break this oath.'",
+        explanation: "Hebrew kāraṯ bǝrîṯ ('cut a covenant') recalls halved sacrifices (Gen 15:10; Jer 34:18), dramatizing: 'May I become like this sacrifice if I break this oath.'"
       },
       {
         prompt: "What Hebrew legal promise underpins 'I will remember their sins no more'?",
-        options: ["God loses memory", "A binding commitment never to hold forgiven sin against His people again", "Sin didn't happen", "Delayed trial"],
+        options: ["Divine omniscience voluntarily erases historical awareness", "A binding vow never to prosecute forgiven sin again", "The legal record is deferred until the final harvest", "Earlier violations are downgraded to unintentional faults"],
         correctIndex: 1,
-        explanation: "Total legal acquittal and restored fellowship.",
+        explanation: "'Remember their sin no more' implies legal commitment, not amnesia—God pledges never to reopen charges against pardoned covenant people."
       },
     ],
     reflectionPrompt: "How does knowing Torah moves from *external stone* to *internal heart* reframe obedience as freedom?",
@@ -452,15 +452,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "In what ancient language were Daniel 2:4b through 7:28 originally composed?",
-        options: ["Imperial Aramaic", "Classical Latin", "Koine Greek", "Egyptian hieratic"],
+        options: ["Imperial Aramaic", "Biblical Hebrew", "Classical Syriac", "Koine Greek"],
         correctIndex: 0,
-        explanation: "The international language of the Babylonian & Persian empires.",
+        explanation: "Daniel 2:4b–7:28 switches into Imperial Aramaic, the international trade language of the Babylonian and Persian empires, addressing global nations."
       },
       {
         prompt: "Why did the High Priest tear his robes in Mark 14:62–64 when Jesus quoted Daniel 7:13?",
-        options: ["Because cloud-riding and universal worship (*pǝlaḥ*) belong exclusively to God", "He hated Aramaic", "It was a proverb", "No reason"],
+        options: ["Cloud-riding and pǝlaḥ worship belong to God alone", "Using Aramaic in the temple violated oral tradition", "Claiming the title bypassed the Davidic genealogy", "Daniel 7 was restricted to priestly fast readings"],
         correctIndex: 0,
-        explanation: "Jesus openly claimed divine royal authority right in front of the Sanhedrin.",
+        explanation: "In Scripture, riding the clouds and receiving pǝlaḥ worship belong exclusively to Almighty God, so Jesus' Mark 14:62 claim stunned the Sanhedrin."
       },
     ],
     reflectionPrompt: "Why was 'Son of Man' Jesus' single favorite self-title across the four Gospels?",
@@ -503,15 +503,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What does Micah 6:6–7 satirize with '10,000 rivers of oil' and 'my firstborn'?",
-        options: ["Smart budgeting", "The folly of trying to bribe God with grand rituals while ignoring justice & mercy", "Temple architecture", "Harvest taxes"],
+        options: ["Extravagant temple budgets required under later monarchy", "Trying to bribe God with rituals instead of justice", "Pagan festival recipes imported from neighboring Phoenicia", "Annual tithe quotas assigned to wealthy Judean landowners"],
         correctIndex: 1,
-        explanation: "God desires faithful covenant character, not transactional appeasement.",
+        explanation: "Micah uses hyperbolic exaggeration—1,000 rams, 10,000 rivers of oil, even a firstborn—to expose transactional attempts to buy off a holy God."
       },
       {
         prompt: "What nuance distinguishes *love mercy* (*ʾăhaḇat ḥesed*) in Micah 6:8?",
-        options: ["Cold compliance", "Cherishing loyal covenant kindness eagerly, not reluctantly", "Avoiding neighbors", "Strict silence"],
+        options: ["Performing duty with solemn, restrained reluctance", "Cherishing loyal covenant kindness eagerly and warmly", "Reserving mercy exclusively for observant insiders", "Replacing courtroom justice with private forgiveness"],
         correctIndex: 1,
-        explanation: "God invites our affections, not merely external checkboxes.",
+        explanation: "Micah asks worshipers to love ḥesed rather than merely tolerate or check off kindness—engaging affection as well as external conduct."
       },
     ],
     reflectionPrompt: "Where do you sense the difference between *tolerating* mercy and genuinely *loving* it?",
@@ -556,15 +556,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What contrast sits between Greek *katalyō* and *plēroō* in Matthew 5:17?",
-        options: ["Tear down/demolish vs. fill full/bring to intended completion", "Hide vs. erase", "Shout vs. whisper", "No contrast"],
+        options: ["Dismantle vs. bring to intended completion", "Conceal vs. publish openly in the synagogues", "Translate literally vs. adapt for Gentiles", "Suspend temporarily vs. enforce permanently"],
         correctIndex: 0,
-        explanation: "Jesus brings the Law and Prophets to their God-intended destination.",
+        explanation: "Katalyō means demolish stone from stone, whereas plēroō means fill to the brim—Jesus brings the Law and Prophets to their God-intended goal."
       },
       {
         prompt: "Which tiny Hebrew letter corresponds to 'smallest letter' (*iota*) in Matt 5:18?",
         options: ["Yod (י)", "Aleph (א)", "Shin (ש)", "Mem (מ)"],
         correctIndex: 0,
-        explanation: "A vivid hyperbole affirming absolute scriptural trustworthiness.",
+        explanation: "Greek iota corresponds to Hebrew yod (י), the smallest consonant in the square script, affirming Scripture's enduring precision."
       },
     ],
     reflectionPrompt: "How does viewing the OT as an *acorn blooming into Jesus' oak* clarify difficult Torah passages?",
@@ -607,15 +607,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What dual meaning powers Jesus' use of *anōthen* in John 3:3?",
-        options: ["'Fast' and 'slow'", "'Again' and 'from above'", "'Near' and 'far'", "'Inside' and 'outside'"],
+        options: ["Inside and outside", "Again and from above", "Quickly and patiently", "Publicly and in secret"],
         correctIndex: 1,
-        explanation: "Spiritual rebirth is simultaneously a fresh start AND a supernatural gift from heaven.",
+        explanation: "John uses anōthen intentionally for both 'again' and 'from above': spiritual rebirth is a fresh start bestowed supernaturally from heaven."
       },
       {
         prompt: "Which Old Testament promise combines 'clean water' and 'new Spirit' (explaining John 3:5)?",
-        options: ["Ezekiel 36:25–27", "Judges 16", "Esther 2", "Amos 1"],
+        options: ["Ezekiel 36:25–27", "Isaiah 55:1–3", "Jeremiah 2:13", "Zechariah 13:1"],
         correctIndex: 0,
-        explanation: "Jesus expects Israel's teacher to recognize the promised New Covenant cleansing.",
+        explanation: "Ezekiel 36:25–27 unites cleansing water and a new Spirit, explaining why Jesus expected Nicodemus—Israel's teacher—to grasp His meaning."
       },
     ],
     reflectionPrompt: "How does knowing *anōthen* means 'from above' free you from trying to manufacture spiritual growth alone?",
@@ -658,15 +658,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What unique nuance does the **Greek Perfect Tense** carry in *Tetelestai* (John 19:30)?",
-        options: ["Ongoing struggle", "A past completed action with permanent, abiding results today", "Future possibility", "Hypothetical wish"],
+        options: ["A continuous past effort that gradually fades over time", "A completed past act with permanent abiding results", "A near-future guarantee awaiting confirmation at judgment", "A repeated liturgical cycle renewed at each annual feast"],
         correctIndex: 1,
-        explanation: "Finished once at the cross—effective forever without repeat payment.",
+        explanation: "Greek perfect passive tetelestai means 'It stands finished'—accomplished once at Calvary with abiding, permanent effect."
       },
       {
         prompt: "Which Passover detail from Exodus 12:22 reappears right in John 19:29?",
-        options: ["Bitter bread", "A hyssop branch", "A brass bell", "Sandals"],
+        options: ["A cedar pole", "A hyssop branch", "A linen sash", "A bronze basin"],
         correctIndex: 1,
-        explanation: "John subtly frames Jesus as the ultimate Passover Lamb.",
+        explanation: "The hyssop branch lifting the sponge in John 19:29 echoes Exodus 12:22, subtly framing Jesus as the ultimate Passover Lamb."
       },
     ],
     reflectionPrompt: "Where in your conscience are you still making 'installment payments' on a debt Jesus stamped *Tetelestai*?",
@@ -709,15 +709,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What does the comparative Greek adjective *eugenesteroi* (G2104) normally denote outside Acts 17?",
-        options: ["Physically taller", "More noble-born / of finer character and openness", "Older", "Quieter"],
+        options: ["Wealthier by inherited land and civic rank", "More noble-born and open-hearted in character", "More rigorously trained in Greek rhetoric", "Older and senior in local synagogue office"],
         correctIndex: 1,
-        explanation: "Luke elevates thoughtful Bible students to true spiritual nobility.",
+        explanation: "Outside Acts 17, eugenesteroi denotes noble birth or finer character; Luke redefines true nobility as teachable openness paired with verification."
       },
       {
         prompt: "What legal nuance sits inside the present participle *anakrinontes* (G350)?",
-        options: ["Skimming quickly", "Careful, ongoing courtroom-style cross-examination", "Closing the scroll", "Memorizing poetry"],
+        options: ["Scanning scrolls rapidly during Sabbath worship", "Careful, ongoing courtroom-style cross-examination", "Debating philosophical allegories with outsiders", "Memorizing prophetic chapters verbatim each week"],
         correctIndex: 1,
-        explanation: "Every claim gets weighed patiently beside the written text.",
+        explanation: "Luke uses the forensic participle anakrinontes—also applied when governors examined Paul—describing patient, daily verification against Scripture."
       },
     ],
     reflectionPrompt: "Do you tend more toward uncritical acceptance or defensive skepticism—and how does Berean study balance both?",
@@ -760,15 +760,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What political context made *euangelion* ('gospel') bold in first-century Rome?",
-        options: ["It meant 'fish market'", "Rome used *euangelion* for Caesar's birth, accession, and military victories", "It was a secret cipher", "Only farmers spoke it"],
+        options: ["Stoic philosophers coined it for detachment from civic duty", "Rome used it for Caesar's birth, accession, and victories", "Synagogue elders restricted it to priestly temple decrees", "Tax collectors stamped it on imperial census receipts"],
         correctIndex: 1,
-        explanation: "Every sermon declared Jesus—not Caesar—is the true world-rescuing Lord.",
+        explanation: "As the Priene Inscription (9 BC) confirms, euangelion was Roman imperial propaganda for Caesar—making Paul's proclamation of King Jesus remarkably bold."
       },
       {
         prompt: "Which Old Testament prophet does Paul quote to anchor Romans 1:17?",
-        options: ["Habakkuk 2:4 ('The righteous will live by faith')", "Obadiah 1", "Jonah 3", "Esther 4"],
+        options: ["Habakkuk 2:4", "Obadiah 1:17", "Joel 2:32", "Malachi 3:1"],
         correctIndex: 0,
-        explanation: "Trusting God's faithfulness sustains life in dark chapters.",
+        explanation: "Paul quotes Habakkuk 2:4 ('The righteous will live by faith') to anchor his thesis statement launching the entire epistle to the Romans."
       },
     ],
     reflectionPrompt: "Why does Paul say 'I am not ashamed'—where does modern culture subtly tempt us to apologize for the Gospel?",
@@ -811,15 +811,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What does placing *Ouden* ('NONE/ZERO') as the very first Greek word of Romans 8:1 achieve?",
-        options: ["Confusion", "Maximum dramatic emphasis—not a shred of verdict remains.", "Poetic rhyme", "Future tense"],
+        options: ["It softens the verdict by placing the verb near the end", "It fronts the denial for maximum rhetorical emphasis", "It echoes a standard Hellenistic courtroom greeting", "It signals a conditional future promise for the faithful"],
         correctIndex: 1,
-        explanation: "Greek fronts the most crucial word in the clause like bold underline.",
+        explanation: "Placing ouden ('none/zero') first in Greek clause order acts like heavy underline—not a shred of condemning verdict remains in Christ."
       },
       {
         prompt: "What Old Testament sacrificial phrase translates *peri hamartias* in Romans 8:3?",
-        options: ["Peace offering", "Sin offering (LXX Leviticus terminology)", "Drink offering", "Firstfruits"],
+        options: ["Peace fellowship offering", "Levitical sin offering", "Annual grain firstfruits", "Evening drink libation"],
         correctIndex: 1,
-        explanation: "Paul packs temple atonement squarely inside his legal argument.",
+        explanation: "In the Greek Septuagint of Leviticus, peri hamartias ('for sin') is the technical term for the sin offering, embedding temple atonement inside Paul's argument."
       },
     ],
     reflectionPrompt: "Speak Romans 8:1 slowly aloud replacing 'those' with 'me'—what anxious inner voice does *ouden* quiet?",
@@ -862,15 +862,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What grammatical surprise appears in Greek throughout 1 Corinthians 13:4–7?",
-        options: ["Zero nouns", "All 15 traits are expressed as active **verbs**, not passive adjectives.", "Only imperatives", "Latin loans"],
+        options: ["Every trait is framed as a passive feeling or inner mood", "All fifteen traits are active verbs, not adjectives", "Every clause shifts into second-person plural imperatives", "Every sentence relies on Latin loanwords from Corinth"],
         correctIndex: 1,
-        explanation: "Agapē is concrete, chosen, costly action rather than vague mood.",
+        explanation: "Paul describes agapē using fifteen active verbs rather than passive adjectives, presenting love as concrete, chosen, costly action."
       },
       {
         prompt: "Which accounting metaphor lies behind 'keeps no record of wrongs' (v. 5)?",
-        options: ["Logizomai—not entering offenses into a ledger spreadsheet.", "Burning books", "Buying grain", "Paying taxes"],
+        options: ["Refusing to enter debts in a ledger", "Destroying public civic tax archives", "Transferring land titles to creditors", "Weighing silver coins before witnesses"],
         correctIndex: 0,
-        explanation: "Love refuses to rehearse paid debts over and over.",
+        explanation: "The verb logizomai is the same bookkeeping term used in Romans 4: love refuses to record paid offenses in a running resentment ledger."
       },
     ],
     reflectionPrompt: "Which of the 15 active verbs in 1 Corinthians 13:4–7 stretches your daily habits most right now?",
@@ -913,15 +913,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Greek **Perfect Passive** verb *synestaurōmai* (G4957) communicate?",
-        options: ["I will someday die alone", "I have been crucified with Christ in the past—with ongoing life-changing results right now.", "It is merely advice", "I crucify myself daily alone"],
+        options: ["A future martyrdom awaiting every faithful apostle", "A past union with Christ yielding ongoing present results", "A daily moral discipline achieved by individual willpower", "A temporary symbolic vow enacted only during baptism"],
         correctIndex: 1,
-        explanation: "Union with Christ's finished death sets us free from legalism permanently.",
+        explanation: "The Greek perfect passive synestaurōmai expresses a completed co-crucifixion with Christ whose liberating effect continues permanently right now."
       },
       {
         prompt: "According to Galatians 2:21, what happens if righteousness comes through keeping the Law?",
-        options: ["Both systems combine", "Christ died needlessly / for nothing.", "Grace doubles", "Law disappears"],
+        options: ["Law and grace cooperate equally in justification", "Christ died needlessly and without purpose", "Faith supplements the remaining legal requirements", "Mosaic rituals remain valid strictly for Gentile converts"],
         correctIndex: 1,
-        explanation: "Free grace stands alone—adding works insults the sufficiency of the cross.",
+        explanation: "Paul argues starkly in Galatians 2:21 that if righteousness could come through the Law, free grace would be nullified and Christ died for nothing."
       },
     ],
     reflectionPrompt: "Pause over 'who loved *me* and gave Himself for *me*.' Where do you doubt that personal focus?",
@@ -964,15 +964,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Which English literary word descends directly from Greek *poiēma* (G4161) in Eph 2:10?",
-        options: ["Novel", "'Poem' (handcrafted masterpiece / work of art)", "Footnote", "Thesis"],
+        options: ["Prologue", "Poem", "Parable", "Chronicle"],
         correctIndex: 1,
-        explanation: "God treats every redeemed believer as His bespoke creative work.",
+        explanation: "English 'poem' descends directly from Greek poiēma, denoting a handcrafted work of art or bespoke masterpiece shaped by God's design."
       },
       {
         prompt: "What exact relationship separates 'good works' in vv. 8–9 vs. v. 10?",
-        options: ["Good works buy salvation", "We are saved *not by* works, yet created *for* good works as grace's joyful fruit.", "Works don't exist", "Same verse"],
+        options: ["Good works purchase salvation before grace completes it", "Believers are saved apart from works yet created for good works", "Good works apply to Israel while grace applies to Gentiles", "Good works are optional disciplines disconnected from new life"],
         correctIndex: 1,
-        explanation: "Grace is always the root; good works are always the natural fruit.",
+        explanation: "Verses 8–10 reverse cause and effect: we are never saved by works, yet we are recreated in Christ for good works as grace's natural fruit."
       },
     ],
     reflectionPrompt: "How does thinking of yourself as God's *poiēma* ('poem') replace frantic striving with joyful craft?",
@@ -1015,15 +1015,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What does the compound *theopneustos* (G2315) literally convey more accurately than modern 'inspired'?",
-        options: ["Poetically admired", "'God-breathed' (breathed *out* from God Himself)", "Humanly edited", "Partially helpful"],
+        options: ["Humanly elevated by insight", "God-breathed out from Himself", "Angelic dictation in visions", "Historically curated by scribes"],
         correctIndex: 1,
-        explanation: "It points straight to divine origin and enduring authority.",
+        explanation: "Compound theopneustos literally means 'God-breathed' (breathed out by God), locating Scripture's origin and enduring authority in Him rather than human genius."
       },
       {
         prompt: "What real-world image informs *exērtismenos* ('thoroughly equipped') in v. 17?",
-        options: ["A fully stocked ship outfitted for its voyage", "An empty jar", "A broken wheel", "A locked door"],
+        options: ["A ship fully outfitted for voyage", "A scribe's desk stocked with ink", "A cistern sealed against drought", "A soldier resting beside his shield"],
         correctIndex: 0,
-        explanation: "Scripture completely equips God's people for faithful living.",
+        explanation: "In Koine usage, exērtismenos could describe a fully rigged, provisioned ship—picturesquely showing Scripture completely equips believers for every good work."
       },
     ],
     reflectionPrompt: "Where do you want to rely more directly on God's *theopneustos* breath instead of secondary opinions?",
@@ -1066,15 +1066,15 @@ export const SCHOLAR_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "How does 1 John 4:10 shatter pagan assumptions about sacrifice?",
-        options: ["By banning love", "In paganism humans appease a reluctant god; here God Himself *initiates* and sends His Son out of love.", "By raising animal prices", "No difference"],
+        options: ["It argues that animal offerings always appeased God automatically", "Instead of humans placating a reluctant deity, God Himself initiates the sacrifice", "It replaces love for God with strict observance of temple purity rituals", "It teaches that sacrifice was merely a civic tribute owed to local rulers"],
         correctIndex: 1,
-        explanation: "The cross is the blazing *proof* of God's love, never what bribes Him into loving.",
+        explanation: "In pagan religion, mortals bribed hesitant gods; in 1 John 4:10, God initiates out of love and sends His own Son as the hilasmos (atoning sacrifice)."
       },
       {
         prompt: "Why does Greek grammar forbid reversing 'God is love' (1 Jn 4:8) into 'love is God'?",
-        options: ["Only 'God' (*ho Theos*) takes the definite article, keeping God as subject and love as His attribute", "No verb exists", "Love is plural", "Tradition only"],
+        options: ["Only ho Theos carries the definite article, keeping God as subject", "Greek forbids abstract nouns from standing before finite verbs", "Agapē appears in a rare plural form marking divine attributes", "The sentence omits a linking verb, leaving love as a direct object"],
         correctIndex: 0,
-        explanation: "God remains the sovereign Creator who defines authentic love.",
+        explanation: "Because only 'God' (ho Theos) takes the article, 'God' remains the subject and 'love' the predicate—defining God's character rather than reducing God to an abstraction."
       },
     ],
     reflectionPrompt: "How does reading 'not that we loved God, but that He loved us first' lift pressure off your heart today?",

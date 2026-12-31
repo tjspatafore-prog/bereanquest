@@ -5,8 +5,12 @@ import {
   computeStreakUpdate,
   evaluateNewBadges,
   getLevelInfo,
+  HEART_XP_REWARDS,
   INITIAL_PROGRESS_STATE,
   type BereanProgressState,
+  type LearningStyle,
+  type PrayerStoneRecord,
+  type ReadingComfortPrefs,
   type TrackId,
 } from "@/lib/gamification";
 import { getLessonById } from "@/data/tracks";
@@ -52,6 +56,26 @@ interface ProgressCtx {
   user: AuthUserInfo | null;
   refreshFromServer: () => Promise<void>;
   setActiveTrack: (trackId: TrackId) => Promise<void>;
+  saveOnboarding: (
+    trackId: TrackId,
+    learningStyle: LearningStyle,
+    dailyMinutes: number,
+    readingComfort?: ReadingComfortPrefs
+  ) => Promise<void>;
+  updateReadingComfort: (prefs: ReadingComfortPrefs) => Promise<void>;
+  recordEngagementXp: (
+    lessonId: string,
+    kind: "audio" | "reflection" | "live_it_out"
+  ) => Promise<void>;
+  completeDevotional: (devotionalId: string) => Promise<void>;
+  recordMoodCheckIn: (moodId: string) => Promise<void>;
+  savePrayerStone: (title: string, requestText: string, id?: string) => Promise<void>;
+  togglePrayerAnswered: (
+    id: string,
+    answered: boolean,
+    answeredNote?: string | null
+  ) => Promise<void>;
+  deletePrayerStone: (id: string) => Promise<void>;
   completeLesson: (lessonId: string, quizScore: number, quizTotal: number) => Promise<void>;
   claimGoal: (goalId: string) => Promise<void>;
   toggleTopicComplete: (topicId: string, xpReward: number, pillar: string) => Promise<void>;
@@ -84,7 +108,20 @@ function loadGuestState(): BereanProgressState {
       ...INITIAL_PROGRESS_STATE,
       ...parsed,
       mode: "guest",
+      learningStyle: parsed.learningStyle ?? "read",
+      dailyMinutes: parsed.dailyMinutes ?? 10,
+      onboardingCompleted: Boolean(parsed.onboardingCompleted),
+      readingComfort: {
+        ...INITIAL_PROGRESS_STATE.readingComfort,
+        ...(parsed.readingComfort ?? {}),
+      },
       completedCategories: parsed.completedCategories ?? [],
+      completedDevotionals: parsed.completedDevotionals ?? [],
+      completedLiveItOut: parsed.completedLiveItOut ?? [],
+      audioListenedLessons: parsed.audioListenedLessons ?? [],
+      reflectedLessons: parsed.reflectedLessons ?? [],
+      moodCheckIns: parsed.moodCheckIns ?? [],
+      prayerStones: parsed.prayerStones ?? [],
       earnedBadges: parsed.earnedBadges ?? [],
       dailyLessonCounts: parsed.dailyLessonCounts ?? {},
       perfectQuizzesCount: parsed.perfectQuizzesCount ?? 0,
@@ -248,6 +285,340 @@ export function Providers({ children }: { children: React.ReactNode }) {
         }
       }
       applyGuestUpdate((prev) => ({ ...prev, activeTrack: trackId }), false);
+    },
+    [user, applyGuestUpdate]
+  );
+
+  const saveOnboarding = useCallback(
+    async (
+      trackId: TrackId,
+      learningStyle: LearningStyle,
+      dailyMinutes: number,
+      readingComfort?: ReadingComfortPrefs
+    ) => {
+      const mergedComfort: ReadingComfortPrefs = {
+        ...state.readingComfort,
+        autoAudio: learningStyle === "listen",
+        ...(readingComfort ?? {}),
+      };
+      if (user) {
+        const res = await fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            action: "save_onboarding",
+            trackId,
+            learningStyle,
+            dailyMinutes,
+            readingComfort: mergedComfort,
+          }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.state) setState(d.state);
+          pushToast({ kind: "info", title: "Your path is ready!", subtitle: "Jump into Today's Quest anytime." });
+          return;
+        }
+      }
+      applyGuestUpdate(
+        (prev) => ({
+          ...prev,
+          activeTrack: trackId,
+          learningStyle,
+          dailyMinutes,
+          onboardingCompleted: true,
+          readingComfort: {
+            ...prev.readingComfort,
+            autoAudio: learningStyle === "listen",
+            ...(readingComfort ?? {}),
+          },
+        }),
+        false
+      );
+      pushToast({ kind: "info", title: "Your path is ready!", subtitle: "Jump into Today's Quest anytime." });
+    },
+    [user, state.readingComfort, applyGuestUpdate, pushToast]
+  );
+
+  const updateReadingComfort = useCallback(
+    async (prefs: ReadingComfortPrefs) => {
+      if (user) {
+        const res = await fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "update_reading_comfort", readingComfort: prefs }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.state) setState(d.state);
+          return;
+        }
+      }
+      applyGuestUpdate(
+        (prev) => ({ ...prev, readingComfort: { ...prev.readingComfort, ...prefs } }),
+        false
+      );
+    },
+    [user, applyGuestUpdate]
+  );
+
+  const recordEngagementXp = useCallback(
+    async (lessonId: string, kind: "audio" | "reflection" | "live_it_out") => {
+      const reward = HEART_XP_REWARDS[kind];
+      const alreadyDone =
+        (kind === "audio" && state.audioListenedLessons.includes(lessonId)) ||
+        (kind === "reflection" && state.reflectedLessons.includes(lessonId)) ||
+        (kind === "live_it_out" && state.completedLiveItOut.includes(lessonId));
+      if (alreadyDone) return;
+
+      const labelMap = {
+        audio: "Listening XP earned!",
+        reflection: "Reflection XP earned!",
+        live_it_out: "Living It Out XP earned!",
+      } as const;
+
+      if (user) {
+        const res = await fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "record_engagement_xp", lessonId, kind }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.state) setState(d.state);
+          pushToast({ kind: "xp", title: `+${reward} XP · ${labelMap[kind]}` });
+          announceNewBadges(d.newBadges);
+          return;
+        }
+      }
+
+      const today = getTodayIso();
+      const lesson = getLessonById(lessonId);
+      applyGuestUpdate((prev) => {
+        const streak = computeStreakUpdate(prev, today);
+        const pillarXp = { ...prev.pillarXp };
+        const p = lesson?.pillar ?? "context";
+        pillarXp[p] = (pillarXp[p] ?? 0) + reward;
+        return {
+          ...prev,
+          ...streak,
+          xp: prev.xp + reward,
+          pillarXp,
+          audioListenedLessons:
+            kind === "audio"
+              ? Array.from(new Set([...prev.audioListenedLessons, lessonId]))
+              : prev.audioListenedLessons,
+          reflectedLessons:
+            kind === "reflection"
+              ? Array.from(new Set([...prev.reflectedLessons, lessonId]))
+              : prev.reflectedLessons,
+          completedLiveItOut:
+            kind === "live_it_out"
+              ? Array.from(new Set([...prev.completedLiveItOut, lessonId]))
+              : prev.completedLiveItOut,
+        };
+      });
+      pushToast({ kind: "xp", title: `+${reward} XP · ${labelMap[kind]}` });
+    },
+    [
+      user,
+      state.audioListenedLessons,
+      state.reflectedLessons,
+      state.completedLiveItOut,
+      applyGuestUpdate,
+      pushToast,
+      announceNewBadges,
+    ]
+  );
+
+  const completeDevotional = useCallback(
+    async (devotionalId: string) => {
+      const today = getTodayIso();
+      const alreadyToday = state.completedDevotionals.some((k) => k.startsWith(`${today}:`));
+      const reward = alreadyToday ? 0 : HEART_XP_REWARDS.devotional;
+
+      if (user) {
+        const res = await fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "complete_devotional", devotionalId, dateIso: today }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.state) setState(d.state);
+          pushToast({
+            kind: "xp",
+            title: reward > 0 ? `Amen! +${reward} XP earned` : "Morning Spark revisited",
+            subtitle: "Your daily rhythm is protected today.",
+          });
+          announceNewBadges(d.newBadges);
+          return;
+        }
+      }
+
+      applyGuestUpdate((prev) => {
+        const streak = computeStreakUpdate(prev, today);
+        const entryKey = `${today}:${devotionalId}`;
+        return {
+          ...prev,
+          ...streak,
+          xp: prev.xp + reward,
+          completedDevotionals: Array.from(new Set([...prev.completedDevotionals, entryKey])).slice(-365),
+        };
+      });
+      pushToast({
+        kind: "xp",
+        title: reward > 0 ? `Amen! +${reward} XP earned` : "Morning Spark revisited",
+        subtitle: "Your daily rhythm is protected today.",
+      });
+    },
+    [user, state.completedDevotionals, applyGuestUpdate, pushToast, announceNewBadges]
+  );
+
+  const recordMoodCheckIn = useCallback(
+    async (moodId: string) => {
+      const today = getTodayIso();
+      const alreadyToday = state.moodCheckIns.some((c) => c.date === today);
+      const reward = alreadyToday ? 0 : HEART_XP_REWARDS.mood_checkin;
+
+      if (user) {
+        const res = await fetch("/api/progress", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ action: "record_mood_checkin", moodId, dateIso: today }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.state) setState(d.state);
+          if (reward > 0) {
+            pushToast({
+              kind: "xp",
+              title: `+${reward} XP · Checked in with God`,
+              subtitle: "Thanks for showing up honestly today.",
+            });
+          }
+          announceNewBadges(d.newBadges);
+          return;
+        }
+      }
+
+      applyGuestUpdate((prev) => {
+        const streak = computeStreakUpdate(prev, today);
+        return {
+          ...prev,
+          ...streak,
+          xp: prev.xp + reward,
+          moodCheckIns: [...prev.moodCheckIns, { date: today, moodId }].slice(-90),
+        };
+      });
+      if (reward > 0) {
+        pushToast({
+          kind: "xp",
+          title: `+${reward} XP · Checked in with God`,
+          subtitle: "Thanks for showing up honestly today.",
+        });
+      }
+    },
+    [user, state.moodCheckIns, applyGuestUpdate, pushToast, announceNewBadges]
+  );
+
+  const savePrayerStone = useCallback(
+    async (title: string, requestText: string, id?: string) => {
+      const nowIso = new Date().toISOString();
+      if (user) {
+        const res = await fetch("/api/prayers", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id, title, requestText }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.prayer) {
+            setState((prev) => ({
+              ...prev,
+              prayerStones: [d.prayer as PrayerStoneRecord, ...prev.prayerStones.filter((p) => p.id !== d.prayer.id)],
+            }));
+          }
+          pushToast({ kind: "info", title: "Added to My Stones", subtitle: title });
+          return;
+        }
+      }
+      const stoneId = id || `prayer-${Date.now()}`;
+      const stone: PrayerStoneRecord = {
+        id: stoneId,
+        title,
+        requestText,
+        answered: false,
+        answeredNote: null,
+        answeredAt: null,
+        createdAt: nowIso,
+        updatedAt: nowIso,
+      };
+      applyGuestUpdate((prev) => ({
+        ...prev,
+        prayerStones: [stone, ...prev.prayerStones.filter((p) => p.id !== stoneId)],
+      }), false);
+      pushToast({ kind: "info", title: "Added to My Stones", subtitle: title });
+    },
+    [user, applyGuestUpdate, pushToast]
+  );
+
+  const togglePrayerAnswered = useCallback(
+    async (id: string, answered: boolean, answeredNote?: string | null) => {
+      if (user) {
+        const res = await fetch("/api/prayers", {
+          method: "PATCH",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ id, answered, answeredNote }),
+        });
+        if (res.ok) {
+          const d = await res.json();
+          if (d.prayer) {
+            setState((prev) => ({
+              ...prev,
+              prayerStones: prev.prayerStones.map((p) => (p.id === id ? (d.prayer as PrayerStoneRecord) : p)),
+            }));
+          }
+          if (answered) {
+            pushToast({ kind: "goal", title: "Stone of Remembrance placed!", subtitle: "Prayer marked answered." });
+          }
+          announceNewBadges(d.newBadges);
+          return;
+        }
+      }
+      const nowIso = new Date().toISOString();
+      applyGuestUpdate((prev) => ({
+        ...prev,
+        prayerStones: prev.prayerStones.map((p) =>
+          p.id === id
+            ? {
+                ...p,
+                answered,
+                answeredNote: answeredNote !== undefined ? answeredNote : p.answeredNote,
+                answeredAt: answered ? p.answeredAt ?? nowIso : null,
+                updatedAt: nowIso,
+              }
+            : p
+        ),
+      }));
+      if (answered) {
+        pushToast({ kind: "goal", title: "Stone of Remembrance placed!", subtitle: "Prayer marked answered." });
+      }
+    },
+    [user, applyGuestUpdate, pushToast, announceNewBadges]
+  );
+
+  const deletePrayerStone = useCallback(
+    async (id: string) => {
+      if (user) {
+        await fetch(`/api/prayers?id=${encodeURIComponent(id)}`, { method: "DELETE" });
+        setState((prev) => ({ ...prev, prayerStones: prev.prayerStones.filter((p) => p.id !== id) }));
+        return;
+      }
+      applyGuestUpdate(
+        (prev) => ({ ...prev, prayerStones: prev.prayerStones.filter((p) => p.id !== id) }),
+        false
+      );
     },
     [user, applyGuestUpdate]
   );
@@ -709,6 +1080,14 @@ export function Providers({ children }: { children: React.ReactNode }) {
           user,
           refreshFromServer,
           setActiveTrack,
+          saveOnboarding,
+          updateReadingComfort,
+          recordEngagementXp,
+          completeDevotional,
+          recordMoodCheckIn,
+          savePrayerStone,
+          togglePrayerAnswered,
+          deletePrayerStone,
           completeLesson,
           claimGoal,
           toggleTopicComplete,

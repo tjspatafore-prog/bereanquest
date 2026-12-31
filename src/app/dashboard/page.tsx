@@ -19,7 +19,7 @@ import { useProgress } from "@/components/Providers";
 import { BADGES, getLevelInfo, getPillarLevel, PILLARS } from "@/lib/gamification";
 import { evaluateGoalProgress, GOAL_PATHS } from "@/data/goals";
 import { LESSONS, TRACKS } from "@/data/tracks";
-import { FIELD_GUIDE_ENTRIES } from "@/data/reference";
+import { computeCodexProgress } from "@/data/god-codex";
 
 export default function DashboardPage() {
   const {
@@ -34,6 +34,8 @@ export default function DashboardPage() {
 
   const level = getLevelInfo(state.xp);
   const completedLessonsCount = Object.keys(state.completedLessons).length;
+  const codex = computeCodexProgress(LESSONS, Object.keys(state.completedLessons));
+  const answeredPrayersCount = state.prayerStones.filter((p) => p.answered).length;
   const last7Days = Array.from({ length: 7 }, (_, i) => {
     const d = new Date();
     d.setDate(d.getDate() - (6 - i));
@@ -125,24 +127,31 @@ export default function DashboardPage() {
                 {completedLessonsCount}/{LESSONS.length}
               </div>
             </div>
-            <div className="scholar-surface p-3">
-              <div className="text-[11px] text-[var(--ink-muted)]">Badges Earned</div>
-              <div className="text-xl font-bold">
-                {state.earnedBadges.length}/{BADGES.length}
+            <Link href="/codex" className="scholar-surface p-3 hover:border-[var(--gold)] transition block">
+              <div className="text-[11px] text-[var(--ink-muted)]">Who God Is</div>
+              <div className="text-xl font-bold text-[var(--gold)]">
+                {codex.unlockedCount}/{codex.totalCount}
               </div>
-            </div>
-            <div className="scholar-surface p-3">
-              <div className="text-[11px] text-[var(--ink-muted)]">Topics / Cats</div>
-              <div className="text-xl font-bold">
-                {state.completedTopics.length + state.completedCategories.length}
-              </div>
-            </div>
-            <div className="scholar-surface p-3">
-              <div className="text-[11px] text-[var(--ink-muted)]">Field Guide</div>
-              <div className="text-xl font-bold">
-                {state.unlockedFieldGuide.length}/{FIELD_GUIDE_ENTRIES.length + 2}
-              </div>
-            </div>
+            </Link>
+            <Link href="/devotional" className="scholar-surface p-3 hover:border-[var(--gold)] transition block">
+              <div className="text-[11px] text-[var(--ink-muted)]">Morning Sparks</div>
+              <div className="text-xl font-bold">{state.completedDevotionals.length}</div>
+            </Link>
+            <Link href="/journal?tab=prayers" className="scholar-surface p-3 hover:border-[var(--gold)] transition block">
+              <div className="text-[11px] text-[var(--ink-muted)]">Answered Prayers</div>
+              <div className="text-xl font-bold">{answeredPrayersCount}</div>
+            </Link>
+          </div>
+          <div className="flex flex-wrap gap-2 pt-1">
+            <Link href="/codex" className="btn-outline px-3 py-1.5 text-xs font-semibold">
+              Open Who God Is Codex →
+            </Link>
+            <Link href="/crews" className="btn-outline px-3 py-1.5 text-xs font-semibold">
+              Camp Crews →
+            </Link>
+            <Link href="/phanerosis" className="btn-outline px-3 py-1.5 text-xs font-semibold">
+              Phanerosis Live →
+            </Link>
           </div>
         </div>
 
@@ -150,8 +159,8 @@ export default function DashboardPage() {
         <div className="lg:col-span-5 scholar-card p-6 space-y-5">
           <div className="flex items-start justify-between">
             <div>
-              <p className="text-xs uppercase tracking-wider font-semibold text-[var(--terracotta)]">
-                Grace-Friendly Rhythm
+              <p className="text-xs uppercase tracking-wider font-semibold text-[var(--emerald)]">
+                Sabbath Shields · Genesis 2:3
               </p>
               <div className="flex items-baseline gap-2 mt-1">
                 <Flame className="h-6 w-6 text-[var(--terracotta)]" />
@@ -159,7 +168,10 @@ export default function DashboardPage() {
                 <span className="text-sm text-[var(--ink-muted)]">day streak</span>
               </div>
               <p className="text-xs text-[var(--ink-muted)] mt-1">
-                Longest: {state.longestStreak} days · {state.graceDays} Grace Days left
+                Longest: {state.longestStreak} days · <strong>{state.graceDays} Sabbath {state.graceDays === 1 ? "Shield" : "Shields"}</strong>
+              </p>
+              <p className="text-[11px] text-[var(--ink-muted)] mt-1 leading-snug">
+                Even God built rest into the week—missing a day never erases your journey.
               </p>
             </div>
             <ShieldCheck className="h-8 w-8 text-[var(--emerald)] opacity-80" />

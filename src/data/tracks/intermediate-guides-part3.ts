@@ -37,10 +37,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus Himself apply the story of Elijah and the widow of Zarephath in Luke 4:25–26?",
       options: [
-        "To argue that drought was only a symbolic myth",
-        "To instruct the disciples to build upper rooms in Galilee",
-        "To show that God's rescuing grace overflows even to outsiders outside Israel",
-        "To warn that Gentile widows cannot enter the synagogue",
+        "To show that famine signals a season of covenant renewal inside Israel",
+        "To explain why prophets relied on hospitality during their travels",
+        "To show that God's rescuing grace reaches outsiders beyond Israel",
+        "To contrast Israel's temple offerings with faithful private devotion",
       ],
       correctIndex: 2,
       explanation:
@@ -81,10 +81,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Luke 1:17 connect Elijah's Mount Carmel plea ('turned their hearts back again') to the New Testament?",
       options: [
-        "John the Baptist comes in the spirit and power of Elijah to turn hearts back to God",
-        "Jesus rebuilds a stone altar of twelve rocks inside Herod's temple",
-        "Paul confronts four hundred fifty prophets of Baal in Corinth",
-        "Fire falls from heaven to destroy Samaria during Pentecost",
+        "John the Baptist comes in Elijah's spirit to turn hearts back",
+        "Peter echoes Elijah's prayer calling Judea to repent",
+        "Paul confronts false teachers in Ephesus like Carmel",
+        "Fire falls at Pentecost restoring the twelve-tribe altar",
       ],
       correctIndex: 0,
       explanation:
@@ -125,10 +125,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the apostle Paul use God's promise of seven thousand faithful Israelites (1 Kings 19:18) in Romans 11:2–5?",
       options: [
-        "To argue that prophets should always flee from opposition",
-        "To insist that Mount Sinai replaces Jerusalem as the temple site",
-        "To prove that God abandoned Israel permanently after Carmel",
-        "To show that God always preserves a faithful remnant chosen by grace",
+        "To teach that prophetic solitude restores zeal after public conflict",
+        "To argue that Mount Sinai remained the center of covenant worship",
+        "To show that national rejection ended Israel's historic election",
+        "To prove that God keeps a faithful remnant chosen by His grace",
       ],
       correctIndex: 3,
       explanation:
@@ -169,10 +169,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament miracle echoes Elisha's multiplication of oil until no empty jars remained?",
       options: [
-        "Peter catching a coin inside a fish's mouth",
-        "Jesus multiplying loaves and fish until everyone ate with twelve baskets left over",
-        "Paul shaking a viper off his hand on Malta",
-        "The disciples casting lots to replace Judas",
+        "Jesus turning stone water jars into choice wine at Cana's wedding",
+        "Jesus multiplying loaves and fish until twelve baskets remained",
+        "Peter and John healing the lame beggar at the Beautiful Gate",
+        "The disciples drawing in a bursting net of fish after sunrise",
       ],
       correctIndex: 1,
       explanation:
@@ -213,10 +213,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Gospel passage directly cites Naaman's cleansing alongside the widow of Zarephath to announce God's welcome to outsiders?",
       options: [
-        "Mark 16:1–8 at the empty tomb",
-        "Matthew 24:1–2 outside the temple",
+        "Mark 1:40–45 healing the man with leprosy",
+        "Matthew 8:5–13 honoring the centurion's faith",
         "Luke 4:27 in Nazareth's synagogue",
-        "John 19:25–27 beside the cross",
+        "John 9:1–11 washing in the pool of Siloam",
       ],
       correctIndex: 2,
       explanation:
@@ -257,14 +257,14 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament ethical command echoes Elisha's order to feed the captured Aramean soldiers and send them home?",
       options: [
-        "Romans 12:20 — 'If your enemy is hungry, feed him; if he is thirsty, give him something to drink'",
-        "Acts 5:1–11 — Ananias and Sapphira selling property",
-        "1 Corinthians 11:23–26 — observing the Lord's Supper",
-        "Revelation 6:1–2 — the rider on a white horse",
+        "Romans 12:20 on feeding a hungry enemy",
+        "Ephesians 6:12 on unseen spiritual struggle",
+        "Matthew 5:39 on turning the other cheek",
+        "2 Corinthians 4:18 on fixing eyes on the unseen",
       ],
       correctIndex: 0,
       explanation:
-        "Elisha overcame evil with good at Samaria's banquet table, anticipating Jesus' enemy-love teaching and Paul's citation in Romans 12:20.",
+        "Romans 12:20 declares, 'If your enemy is hungry, feed him; if he is thirsty, give him something to drink.' Elisha overcame evil with good at Samaria's banquet table, anticipating Jesus' enemy-love teaching.",
       kind: "connection",
       connectionRef: "Romans 12:20",
     },
@@ -307,10 +307,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament prayer mirrors Hezekiah's exact move—bringing powerful threats before the Creator God who made heaven and earth?",
       options: [
-        "The Pharisee boasting at the temple in Luke 18:11",
-        "Jonah fleeing toward Tarshish in the ship's hold",
-        "Pilate asking 'What is truth?' in John 18:38",
-        "The early Church praying after Sanhedrin threats in Acts 4:24–30",
+        "Jesus praying in Gethsemane before His arrest by the soldiers",
+        "Stephen appealing to the God of glory before the Sanhedrin",
+        "Paul kneeling with the Ephesian elders on the shore of Miletus",
+        "The early church praying after Sanhedrin threats in Acts 4",
       ],
       correctIndex: 3,
       explanation:
@@ -351,10 +351,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "What earlier Torah instruction explains why discovering the forgotten Book of the Law struck King Josiah's conscience so deeply?",
       options: [
-        "Exodus 12 commanding unleavened bread during Passover",
-        "Deuteronomy 17:18–20 requiring every king to copy and read the Law daily so his heart stays humble",
-        "Genesis 11 scattering the builders of Babel",
-        "Judges 16 outlining the Nazirite vow",
+        "Leviticus 26 outlining covenant blessings tied to the Sabbath year",
+        "Deuteronomy 17 requiring kings to copy and read the Law daily",
+        "Exodus 24 describing the covenant scroll read aloud at Sinai",
+        "Numbers 35 assigning Levitical cities to teach the tribes Torah",
       ],
       correctIndex: 1,
       explanation:
@@ -395,10 +395,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament scene echoes Jehoshaphat's choir singing praise before deliverance arrived?",
       options: [
-        "Judas bargaining for thirty silver coins",
-        "Demas abandoning Paul for the present world",
-        "Paul and Silas singing hymns in a Philippian prison before the earthquake struck",
-        "Peter warming himself by a courtyard fire",
+        "The disciples singing a hymn before departing for Gethsemane",
+        "The crowd shouting hosanna as Jesus entered Jerusalem's gate",
+        "Paul and Silas singing hymns in prison before the earthquake",
+        "The Jerusalem believers lifting united praise after Peter's release",
       ],
       correctIndex: 2,
       explanation:
@@ -470,10 +470,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus echo Amos 5:21–24 when confronting religious leaders in Matthew 23:23?",
       options: [
-        "He rebukes meticulous religious displays that neglect 'justice, mercy, and faithfulness'",
-        "He tells the crowds to stop singing psalms forever",
-        "He abolishes giving to the poor across Judea",
-        "He moves the temple altar from Jerusalem to Bethel",
+        "He rebukes religious displays neglecting justice and mercy",
+        "He claims outward sacrifices end under the new covenant",
+        "He limits true fasting strictly to private devotion",
+        "He ranks temple duties below loyalty to Roman rulers",
       ],
       correctIndex: 0,
       explanation:
@@ -538,10 +538,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which parable told by Jesus beautifully mirrors the heartbroken yet compassionate Father of Hosea 11:8?",
       options: [
-        "The vineyard owner sending armies to burn a city",
-        "The rich fool building bigger barns",
-        "The servant who buries his single talent",
-        "The father filled with compassion who runs to embrace his returning prodigal son",
+        "The king auditing a debtor owing ten thousand talents",
+        "The master entrusting varied sums to three servants",
+        "The shepherd leaving ninety-nine sheep to search",
+        "The father rushing with compassion to embrace his prodigal son",
       ],
       correctIndex: 3,
       explanation:
@@ -613,10 +613,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does a thoughtful teacher in Mark 12:33 echo Micah 6:6–8 when conversing with Jesus?",
       options: [
-        "By proposing ten thousand animal offerings on Passover",
-        "By affirming that loving God and neighbor is worth more than all burnt offerings and sacrifices",
-        "By asking whether Gentiles may live in the Judean foothills",
-        "By demanding that Moses' writings be sealed in the temple",
+        "By comparing Israel's temple rituals to the daily offerings of Sinai",
+        "By affirming that love for God and neighbor outweighs sacrifices",
+        "By asking whether the prophetic scrolls outrank the Law of Moses",
+        "By arguing that humble repentance replaces every covenant festival",
       ],
       correctIndex: 1,
       explanation:
@@ -681,10 +681,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which foundational Old Testament self-revelation of God does Nahum 1:3 quote directly even while pronouncing judgment on Nineveh?",
       options: [
-        "Genesis 6:14 — instructions to coat the ark with pitch",
-        "Leviticus 11:3 — rules for distinguishing clean animals",
-        "Exodus 34:6–7 — 'slow to anger,' yet not leaving the guilty unpunished",
-        "Proverbs 31:10 — praising a noble wife",
+        "Deuteronomy 6:4–5 on love for the one Lord",
+        "Numbers 6:24–26 on the priestly peace blessing",
+        "Exodus 34:6–7 on the Lord who is slow to anger yet just",
+        "Genesis 15:6 on righteousness credited by faith",
       ],
       correctIndex: 2,
       explanation:
@@ -749,10 +749,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which final vision of the New Testament expands Zephaniah's promise that God Himself dwells among His people without fear or sorrow?",
       options: [
-        "Revelation 21:3–4 — God's dwelling is now among humanity, wiping away every tear",
-        "Acts 19:28 — the riot inside the theater of Ephesus",
-        "Galatians 2:11 — Paul opposing Cephas at Antioch",
-        "Matthew 2:1 — Magi arriving from the east",
+        "Revelation 21:3–4 with God dwelling among us in joy",
+        "John 14:2–3 promising prepared rooms in the Father's house",
+        "Romans 8:18–21 freeing creation from its present groaning",
+        "Hebrews 12:22–24 showing worship on the heavenly Zion",
       ],
       correctIndex: 0,
       explanation:
@@ -793,10 +793,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament letter applies Jeremiah's exile posture to Christians scattered across the Roman Empire?",
       options: [
-        "Philemon asking welcome for Onesimus",
-        "3 John commending faithful hospitality to Gaius",
-        "Matthew 21 cursing the barren fig tree",
-        "1 Peter 2:11–12 calling believers 'exiles' who bless society through good conduct",
+        "Romans 13:1–7 instructing believers to pay taxes and honor rulers",
+        "Hebrews 11:13–16 picturing pilgrims longing for a heavenly country",
+        "James 1:1–4 greeting the twelve scattered tribes with steadfast joy",
+        "1 Peter 2:11–12 calling believers exiles who bless society by good",
       ],
       correctIndex: 3,
       explanation:
@@ -837,14 +837,14 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament book quotes Jeremiah 31:31–34 in full—making it the longest Old Testament quotation in the New Testament?",
       options: [
-        "Jude in his short warning against false teachers",
-        "Hebrews 8:8–12 celebrating Jesus as mediator of a better covenant",
-        "Mark in his opening account of John the Baptist",
-        "Acts in Stephen's trial speech before the council",
+        "Romans 11 explaining God's enduring mercy toward His people Israel",
+        "Hebrews 8 presenting Jesus as mediator of a better covenant",
+        "2 Corinthians 3 contrasting stone tablets with the living Spirit",
+        "Galatians 4 comparing Sinai's covenant with the heavenly Jerusalem",
       ],
       correctIndex: 1,
       explanation:
-        "Hebrews 8 cites all four verses verbatim to demonstrate that Christ's finished work inaugurates the very inner transformation and lasting forgiveness Jeremiah foresaw.",
+        "Hebrews 8:8–12 quotes all four verses of Jeremiah 31:31–34 verbatim—the longest OT quotation in the NT—to show Christ's finished work brings inner renewal and lasting forgiveness.",
       kind: "connection",
       connectionRef: "Hebrews 8:8–12",
     },
@@ -919,10 +919,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament testimony reflects Lamentations 3:22's endurance ('we are not consumed') in the middle of crushing suffering?",
       options: [
-        "1 Corinthians 14:1–5 discussing tongues and prophecy",
-        "Luke 12:16–21 warning against storing grain in larger barns",
-        "2 Corinthians 4:8–9 — 'hard pressed on every side, yet not crushed... struck down, yet not destroyed'",
-        "Acts 17:16–21 debating philosophers on Mars Hill",
+        "Romans 8:35–39 naming sword and famine unable to separate us",
+        "Philippians 4:11–13 learning steady contentment in need and plenty",
+        "2 Corinthians 4:8–9 hard pressed on every side yet not crushed",
+        "James 5:10–11 recalling the prophets' patience amid hard suffering",
       ],
       correctIndex: 2,
       explanation:
@@ -963,10 +963,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Romans 8:11 carry Ezekiel 37:14 ('I will put My Spirit in you and you will live') into its full New Testament promise?",
       options: [
-        "God's indwelling Spirit who raised Jesus from the dead gives life to our mortal bodies",
-        "The temple priesthood returns permanently to Babylon's canals",
-        "Angels physically transport believers back to Mount Sinai",
-        "Resurrection applies only to the twelve apostles",
+        "The Spirit who raised Jesus gives life to our mortal bodies",
+        "The Spirit teaches believers to pray amid present groaning",
+        "The Spirit marks adopted children crying out to the Father",
+        "The Spirit frees believers from the condemnation of the law",
       ],
       correctIndex: 0,
       explanation:
@@ -1007,10 +1007,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament passage honors Shadrach, Meshach, and Abednego inside its famous gallery of courageous faith?",
       options: [
-        "Revelation 2:1–7 commending Ephesus' hard work",
-        "James 3:1–5 comparing the tongue to a ship's rudder",
-        "Acts 27:27–38 describing Paul's shipwreck off Malta",
-        "Hebrews 11:34 remembering those who 'quenched the fury of the flames'",
+        "James 5:10 honoring prophets who spoke faithfully amid suffering",
+        "1 Peter 4:12 encouraging saints tested by fiery trials of faith",
+        "Revelation 12:11 celebrating witnesses loyal even unto death",
+        "Hebrews 11:34 recalling those who quenched the fury of flames",
       ],
       correctIndex: 3,
       explanation:
@@ -1051,10 +1051,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament promise mirrors Daniel's confidence that honest confession meets a forgiving, righteous God?",
       options: [
-        "Matthew 7:15 warning about wolves in sheep's clothing",
-        "1 John 1:9 — 'If we confess our sins, He is faithful and just to forgive us'",
-        "Acts 8:18–20 rebuking Simon for trying to buy the Spirit",
-        "Luke 19:1–4 Zacchaeus climbing the sycamore tree",
+        "James 5:16 praising the strength of earnest prayer",
+        "1 John 1:9 promising God faithfully forgives confessing sins",
+        "Romans 12:12 urging steady patience through trial",
+        "Hebrews 4:16 inviting bold approach to grace",
       ],
       correctIndex: 1,
       explanation:
@@ -1095,10 +1095,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament instruction captures Ezra's essential middle step—practicing God's Word before teaching it to others?",
       options: [
-        "Luke 14:28 counting the cost of building a tower",
-        "Acts 1:12 walking a Sabbath day's journey from Olivet",
-        "James 1:22 — 'Be doers of the word, and not hearers only, deceiving yourselves'",
-        "1 Corinthians 16:1 collecting gifts for Jerusalem's saints",
+        "1 Timothy 4:13 urging public Scripture reading",
+        "2 Timothy 2:15 handling the truth accurately",
+        "James 1:22 urging believers to do the word",
+        "Titus 2:1 teaching what fits sound doctrine",
       ],
       correctIndex: 2,
       explanation:
@@ -1145,10 +1145,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament letter quotes Haggai 2:6 ('Once more I will shake the heavens and the earth') to point toward an unshakeable kingdom?",
       options: [
-        "Hebrews 12:26–27 contrasting shaking creation with the eternal kingdom believers receive",
-        "2 John 1:1 greeting the chosen lady and her children",
-        "Matthew 1:1–17 tracing Jesus' royal genealogy",
-        "Acts 12:6–10 an angel releasing Peter from prison",
+        "Hebrews 12:26–27 contrasting shaking earth with an unshakeable kingdom",
+        "1 Peter 2:5 describing believers as living stones built into a house",
+        "Revelation 21:22 declaring the Lord and Lamb are the eternal temple",
+        "Ephesians 2:20–22 portraying the church growing into God's dwelling",
       ],
       correctIndex: 0,
       explanation:
@@ -1189,10 +1189,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which apocalyptic vision in the New Testament reuses Zechariah 4's image of two olive trees standing beside lampstands?",
       options: [
-        "Acts 10:11–16 Peter's vision of a descending sheet",
-        "Luke 2:8–14 angels appearing to Bethlehem shepherds",
-        "2 Corinthians 12:2–4 Paul describing a third heaven",
-        "Revelation 11:4 depicting Spirit-empowered witnesses before the Lord of the earth",
+        "Revelation 1:12–13 showing Christ walking among seven golden lampstands",
+        "Romans 11:17–18 picturing wild branches grafted into an olive tree",
+        "Acts 2:3–4 showing tongues of fire resting on Spirit-filled believers",
+        "Revelation 11:4 picturing two olive trees beside the lampstands",
       ],
       correctIndex: 3,
       explanation:
@@ -1233,10 +1233,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Hebrews 4:16 offer a breathtaking contrast to the terrifying golden-scepter law of Xerxes' palace in Esther 4:11?",
       options: [
-        "It commands believers to fast three days before praying",
-        "It invites believers to approach God's throne of grace with confidence, finding mercy anytime",
-        "It teaches that only queens may intercede for a nation",
-        "It warns that uninvited prayer brings immediate death",
+        "It teaches that corporate fasting always precedes bold intercession",
+        "It invites believers boldly to God's throne of grace for mercy",
+        "It shows that Jesus intercedes as a mediator outside our reach",
+        "It reminds the church that royal authority still checks approach",
       ],
       correctIndex: 1,
       explanation:
@@ -1283,10 +1283,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Paul echo Nehemiah 4's 'work with one hand, hold a weapon with the other' mindset in Ephesians 6:10–18?",
       options: [
-        "He orders churches to surround cities with stone walls",
-        "He advises retiring from public life during opposition",
-        "He calls believers to stand firm in spiritual armor while staying alert in continual prayer",
-        "He sends timber letters to Roman governors in Ephesus",
+        "He urges believers to rebuild local synagogues before public witness",
+        "He counsels withdrawing from civic life until opposition subsides",
+        "He calls believers to wear spiritual armor and pray persistently",
+        "He compares the finished Jerusalem wall to the armor of salvation",
       ],
       correctIndex: 2,
       explanation:
@@ -1327,10 +1327,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which resurrection-day moment echoes the Levites explaining Scripture plainly until sorrow gave way to overflowing joy?",
       options: [
-        "The risen Jesus opening the Scriptures on the Emmaus road so disciples' hearts burned with joy",
-        "Judas returning silver coins inside the temple",
-        "Herod mocking Jesus with a purple robe",
-        "Pilate washing his hands before the crowd",
+        "Jesus opening the Scriptures on the Emmaus road until hearts burned",
+        "Jesus reading from the scroll of Isaiah in Nazareth's synagogue",
+        "Philip explaining Isaiah 53 beside the Ethiopian's desert chariot",
+        "Peter quoting Joel 2 at Pentecost to explain the Spirit's outpouring",
       ],
       correctIndex: 0,
       explanation:
@@ -1371,10 +1371,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament verse applies Malachi's purifying-fire image to God refining believers' faith like precious metal?",
       options: [
-        "Matthew 8:28 describing two men among the tombs",
-        "Acts 14:11 crowds calling Barnabas Zeus",
-        "John 11:35 weeping outside Lazarus' grave",
-        "1 Peter 1:7 — genuine faith tested by fire proving worthier than gold",
+        "Romans 8:28 shaping all things for our good",
+        "Hebrews 12:29 calling God a consuming fire",
+        "James 1:17 naming the Father of heavenly lights",
+        "1 Peter 1:7 showing tested faith proves worthier than gold",
       ],
       correctIndex: 3,
       explanation:
@@ -1421,14 +1421,14 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament sermon captures the exact lesson of Daniel 8—that God steers the rise, spread, and boundaries of every empire on schedule?",
       options: [
-        "Peter rebuking Simon Magus in Samaria",
-        "Paul at Athens (Acts 17:26) declaring God determined the exact times and boundaries of every nation",
-        "Stephen listing Abraham's purchase of Machpelah",
-        "James urging patience during early rain and late rain",
+        "Peter preaching at Pentecost on the Spirit poured out on all",
+        "Paul at Athens saying God sets every nation's times and borders",
+        "Stephen reciting Israel's history from Abraham to Solomon's house",
+        "Paul at Pisidian Antioch tracing salvation from Egypt to David",
       ],
       correctIndex: 1,
       explanation:
-        "Across Persia, Greece, and Rome, God ruled history's clock—setting languages, translations, and borders right where people could seek and find Christ.",
+        "In Acts 17:26, Paul declares God determined the exact times and boundaries of every nation. Across Persia, Greece, and Rome, God ruled history's clock—setting languages, translations, and borders right where people could seek and find Christ.",
       kind: "connection",
       connectionRef: "Acts 17:26",
     },
@@ -1471,10 +1471,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Gospel passage directly quotes Malachi 4:6 as the 400-year intertestamental wait comes to a close?",
       options: [
-        "Matthew 27:46 citing Psalm 22 from the cross",
-        "John 12:15 citing Zechariah 9 on Palm Sunday",
-        "Luke 1:17 announcing John the Baptist will turn hearts of fathers to their children",
-        "Mark 14:27 citing Zechariah 13 at Gethsemane",
+        "Matthew 1:23 announcing the child named Immanuel, God with us",
+        "John 1:19–23 identifying John as the voice crying in the desert",
+        "Luke 1:17 announcing John turns fathers' hearts to children",
+        "Mark 1:2 quoting the messenger sent ahead to prepare the way",
       ],
       correctIndex: 2,
       explanation:
@@ -1515,10 +1515,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament prophecy of a joyful end-times banquet overflowing with finest aged wine stands behind Jesus' sign at Cana?",
       options: [
-        "Isaiah 25:6 promising a feast of rich food and aged, well-refined wine for all peoples",
-        "Leviticus 10:9 forbidding priests from drinking inside the tent",
-        "Judges 9:13 Jotham's parable about vines and thornbushes",
-        "Proverbs 20:1 warning against noisy drunkenness",
+        "Isaiah 25:6 promising a feast of rich food and aged wine",
+        "Joel 3:18 picturing the mountains dripping with sweet new wine",
+        "Amos 9:13 foretelling harvests overtaking the plowman's pace",
+        "Zechariah 9:17 celebrating grain and new wine bringing renewal",
       ],
       correctIndex: 0,
       explanation:
@@ -1559,10 +1559,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "What Old Testament title in Jeremiah 2:13 illuminates the astonishing claim Jesus makes when offering 'living water'?",
       options: [
-        "Jacob stacking stones into a pillar at Bethel",
-        "Elijah mocking Baal's silent prophets at noon",
-        "Noah sending a dove across receding floodwaters",
-        "God calling Himself 'the fountain of living water' that Israel had forsaken",
+        "The shepherd guiding Israel beside quiet pastures",
+        "The cornerstone laid firmly inside Mount Zion",
+        "The consuming fire burning atop Mount Sinai",
+        "The fountain of living water Israel had forsaken",
       ],
       correctIndex: 3,
       explanation:
@@ -1603,10 +1603,10 @@ export const INTERMEDIATE_GUIDES_PART_3: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament psalm does Jesus quote almost word for word in the Beatitude 'Blessed are the meek, for they will inherit the earth'?",
       options: [
-        "Psalm 137:1 weeping beside the rivers of Babylon",
-        "Psalm 37:11 promising the humble will inherit the land and delight in great peace",
-        "Psalm 51:10 asking God to create a clean heart",
-        "Psalm 110:1 declaring the LORD says to my Lord, sit at My right hand",
+        "Psalm 24:4 praising those with clean hands and a pure heart",
+        "Psalm 37:11 promising the meek will inherit the land in peace",
+        "Psalm 126:5 assuring those who sow in tears will reap with joy",
+        "Psalm 40:1 celebrating patient waiting answered by the Lord",
       ],
       correctIndex: 1,
       explanation:

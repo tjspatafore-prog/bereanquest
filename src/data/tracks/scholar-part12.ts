@@ -42,15 +42,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What symbolic contrast explains why Leviticus 2 banned yeast/honey while *requiring* salt on grain offerings?",
-        options: ["Salt tasted cheaper", "Yeast/honey ferment and spoil; **salt preserves**—symbolizing an **enduring, incorruptible covenant.**", "Egypt loved honey", "No bees existed"],
+        options: ["Salt stayed affordable while mountain bees declined in dry heat", "Yeast and honey spoil while salt preserves an enduring covenant", "Egypt prized honeyed loaves exclusively for royal tomb offerings", "Fermentation violated strict harvest timing across the spring"],
         correctIndex: 1,
-        explanation: "Calling it 'a covenant of salt' (Num 18:19) meant *permanent, unbreakable loyalty.*",
+        explanation: "Yeast and honey ferment and decay, whereas salt preserves incorruptibility. Calling it a 'covenant of salt' (Num 18:19) symbolized permanent, unbreakable loyalty.",
       },
       {
         prompt: "Which Gospel echoes Leviticus 2:13 encouraging salty harmony among disciples?",
-        options: ["John 1", "**Mark 9:49–50** ('Everyone will be salted with fire… have salt among yourselves and live in peace.')", "Luke 2", "Acts 1"],
+        options: ["John 1 introducing grace and truth stepping onto dusty roads", "Mark 9:49–50 urging salted harmony and peace among disciples", "Luke 2 describing shepherds returning home praising God aloud", "Acts 1 instructing apostles to await the promised Spirit gift"],
         correctIndex: 1,
-        explanation: "Believers season culture with uncorrupted loyalty and peace.",
+        explanation: "Mark 9:49–50 echoes Lev 2:13: 'Everyone will be salted with fire… have salt among yourselves and live in peace'—seasoning culture with uncorrupted loyalty.",
       },
     ],
     reflectionPrompt: "Where can your quiet loyalty bring *preserving salt* instead of cynical decay into a tense relationship?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What unique feature makes the *šǝlāmîm* (peace/fellowship offering, Lev 3) stand out among Israel's sacrifices?",
-        options: ["Burned completely outside camp", "It was a **joyful shared meal**—God, priest, and the worshipper's family all feasting together in peace.", "Offered only once", "Only water"],
+        options: ["It was burned wholly to ash outside camp on unhewn stones", "It was a shared feast uniting God, priest, and worshipper family", "It was permitted strictly once per decade during Jubilee years", "It substituted spring water whenever flocks grew scarce nearby"],
         correctIndex: 1,
-        explanation: "Fellowship with God is the ultimate destination of all forgiveness.",
+        explanation: "Unlike wholly burned offerings, the zeḇaḥ šǝlāmîm was a joyful 3-way meal—God got the rich fat, the priest got breast and thigh, and the family feasted in God's courtyard.",
       },
       {
         prompt: "Why were both blood and the richest fat permanently reserved exclusively for God (Lev 3:16–17)?",
-        options: ["Priests disliked them", "They symbolized **life and the choicest richness**—belonging solely to the Creator.", "For trade", "To save salt"],
+        options: ["Priests disliked rich portions during hot summer feast days", "They represented life and choicest richness belonging to God", "Merchant guilds taxed those parts heavily along caravan routes", "Preserving them dried excess salt stored inside side rooms"],
         correctIndex: 1,
-        explanation: "Giving God the *best* keeps grateful hearts anchored.",
+        explanation: "Leviticus 3:16–17 reserves blood (life) and richest fat (best portion) solely for the Creator. Giving God the best keeps grateful hearts anchored.",
       },
     ],
     reflectionPrompt: "How does picturing communion as *a peaceful family barbecue with God* warm your heart toward worship?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Why do scholars prefer calling *ḥaṭṭāʾṯ* (Lev 4) a 'purification offering' rather than merely 'sin offering'?",
-        options: ["Sin wasn't real", "Its blood was applied *to the sanctuary furnishings* to **scrub/decontaminate God's dwelling** from sin's stain.", "It used water only", "No blood appeared"],
+        options: ["It treated moral guilt as harmless misunderstanding needing advice", "Its blood decontaminated sanctuary furnishings stained by sin", "It relied strictly on washed linen cloths instead of altar fire", "It postponed atonement cleanly until the autumn feast arrived"],
         correctIndex: 1,
-        explanation: "Purifying the sanctuary ensured the Holy God could keep dwelling safely among His people.",
+        explanation: "Scholars like Jacob Milgrom note ḥaṭṭāʾṯ blood was applied to the sanctuary, not the sinner—scrubbing sin's invisible stain off God's house so the Holy God could keep dwelling safely among His people.",
       },
       {
         prompt: "Which Hebrews chapter applies Leviticus 4:12 ('outside the camp') directly to Jesus' crucifixion?",
-        options: ["Hebrews 1", "**Hebrews 13:11–12** ('Jesus also suffered outside the city gate to make the people holy through His own blood.')", "Hebrews 4", "Hebrews 11"],
+        options: ["Hebrews 1 exalting the Son above angelic throne messengers", "Hebrews 13:11–12 linking outside the camp to Jesus' cross", "Hebrews 4 inviting weary hearers into unending Sabbath rest", "Hebrews 11 honoring ancient exiles seeking a better country"],
         correctIndex: 1,
-        explanation: "No chapter in Leviticus gets wasted in the New Testament.",
+        explanation: "Hebrews 13:11–12 cites Lev 4:12 directly: Jesus also suffered outside the city gate to make the people holy through His own blood. No chapter in Leviticus gets wasted.",
       },
     ],
     reflectionPrompt: "How does viewing sin as *staining God's shared home* deepen healthy hatred of compromise—and awe of cleansing blood?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What penalty percentage above 100% restitution did the *ʾāšām* (guilt/reparation offering) require (Lev 5:16)?",
-        options: ["Zero", "**One-fifth (20% bonus restitution.)** plus a spotless ram.", "10%", "1,000%"],
+        options: ["Zero extra penalty once full market value returned intact", "One-fifth bonus restitution plus a spotless sacrificial ram", "One-tenth temple tithe delivered before the next new moon", "Double repayment matching civil theft penalties in Exodus"],
         correctIndex: 1,
-        explanation: "Repentance seeks to leave the harmed party *better off*, not merely bruised.",
+        explanation: "The ʾāšām (reparation offering, Lev 5:16) required 100% restitution plus 20% (one-fifth) bonus and a spotless ram—leaving the harmed party genuinely better off.",
       },
       {
         prompt: "Which crowning Messianic prophecy applies the exact Hebrew noun *ʾāšām* directly to the Messiah's death?",
-        options: ["Malachi 1", "**Isaiah 53:10** ('makes His life an offering for guilt / *ʾāšām*.')", "Daniel 2", "Amos 5"],
+        options: ["Malachi 1 rebuking blemished animals brought to lazy altars", "Isaiah 53:10 naming the Servant's life an offering for guilt", "Daniel 2 unveiling a stone smashing proud pagan empires", "Amos 5 calling empty feast music back toward rolling justice"],
         correctIndex: 1,
-        explanation: "Jesus pays every single moral debt down to the last fraction—and overflows it.",
+        explanation: "Isaiah 53:10 applies the exact noun ʾāšām to the Messiah ('makes His life an offering for guilt'). Jesus pays every moral debt down to the last fraction—and overflows it.",
       },
     ],
     reflectionPrompt: "Is there any small broken promise where *making concrete restitution* would honor **Leviticus 5** this week?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising archaeological clue reflects Israel's loyalty to Leviticus 11 in early hill-country villages?",
-        options: ["Gold plates", "Excavated trash pits show **almost zero pig bones (<0.5%)** compared to ~20% in nearby Philistine cities.", "Fish hooks", "Wine jars"],
+        options: ["Intact silver dinnerware stamped with kosher temple seals", "Trash pits holding almost zero pig bones under half a percent", "Massive stone cisterns separating olive oils from river fish", "Imported pottery jars labeled exclusively for grain offerings"],
         correctIndex: 1,
-        explanation: "Daily obedience literally leaves footprints in the soil.",
+        explanation: "Early Israelite hill-country trash pits show <0.5% pig bones versus ~20% in nearby Philistine cities. Daily obedience literally leaves footprints in the soil.",
       },
       {
         prompt: "How does Leviticus 11:45 ground Israel's call 'Be holy' in *grace* rather than self-merit?",
-        options: ["Threatening starvation", "'**For I am the LORD who brought you up out of Egypt** to be your God.'", "Promising palaces", "Comparing to Moab"],
+        options: ["By warning defiant households of sudden drought and exile", "By recalling I brought you up out of Egypt to be your God", "By promising walled palaces matching Egypt's grand estates", "By ranking Israel's virtue above Moab's rival feast laws"],
         correctIndex: 1,
-        explanation: "Rescue *always* comes first—holiness simply resembles the Rescuer.",
+        explanation: "Leviticus 11:45 anchors holiness in prior grace: 'For I am the LORD who brought you up out of Egypt.' Rescue always comes first—holiness simply resembles the Rescuer.",
       },
     ],
     reflectionPrompt: "What everyday 'ordinary table' habit reminds you that you belong distinctly to a holy, rescuing God?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Hebrew preposition makes Leviticus 19:18 ('love *to/for* your neighbor') deeply action-oriented?",
-        options: ["*Min* ('from')", "***Lǝ-*** ('**toward / for the benefit of**')—emphasizing concrete loyal action, not merely warm feelings.", "*ʿAl* ('over')", "*Ba* ('against')"],
+        options: ["Min meaning away from, warning against impulsive emotional ties", "Lǝ- meaning toward or for the good of, stressing active care", "ʿAl meaning over, highlighting supervisory authority in clans", "Bǝ- meaning within, restricting loyalty inside local towns"],
         correctIndex: 1,
-        explanation: "You can act lovingly *toward* someone's good even on days emotions feel flat.",
+        explanation: "Rather than direct object ʾēṯ, Lev 19:18 uses lǝ- ('toward / for the benefit of')—calling for concrete loyal action even on days warm feelings feel flat.",
       },
       {
         prompt: "To whom does Leviticus 19:34 extend the *exact same* 'love as yourself' command?",
-        options: ["Only elders", "The **foreigner / resident alien (*gēr*)** living among you.", "Only wealthy neighbors", "Only family"],
+        options: ["Strictly to ordained elders serving inside the inner court", "To the foreigner and resident alien dwelling within Israel", "Only to prosperous neighbors able to repay generous gifts", "Exclusively to immediate blood kin sharing ancestral plots"],
         correctIndex: 1,
-        explanation: "Jesus didn't invent love for outsiders—He simply unveiled Moses' own heart.",
+        explanation: "Sixteen verses later (Lev 19:34), the exact same 'love as yourself' grammar extends to the gēr (foreigner / resident alien). Jesus simply unveiled Moses' own heart.",
       },
     ],
     reflectionPrompt: "Who is one nearby 'neighbor' or 'outsider' who needs *concrete `lǝ-` action*—not just silent goodwill—this week?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Which spring feast in Leviticus 23:11 fell specifically 'on the day after the Sabbath' (Sunday)—fulfilled on Easter morning?",
-        options: ["Purim", "**Firstfruits** (*aparchē*, cited verbatim by Paul in 1 Cor 15:20.).", "Day of Trumpets", "Sukkot"],
+        options: ["Purim remembering sudden deliverance inside Persian provinces", "Firstfruits waved on Sunday and fulfilled on Easter morning", "Trumpets calling scattered elders back for autumn fasting", "Sukkot celebrating starry wilderness tents under palm boughs"],
         correctIndex: 1,
-        explanation: "Christ's empty tomb landed literally on the exact day Israel waved the first barley sheaf.",
+        explanation: "Firstfruits fell on 'the day after the Sabbath' (Sunday)—fulfilled on Easter morning as Paul cites directly in 1 Cor 15:20 (aparchē). Christ rose on the exact barley-sheaf day.",
       },
       {
         prompt: "Why is it striking that Leviticus 23:22 embeds gleaning laws for the poor right inside the Pentecost harvest?",
-        options: ["By editing accident", "True celebration of God's abundance *always* overflows generously to the vulnerable and foreigner.", "Because priests left town", "To shrink crops"],
+        options: ["An editorial splice merging unrelated rural harvest codes", "Abundance celebrations must overflow generously to the poor", "Priests vacated fields leaving crops unclaimed by townsfolk", "Small landholders cut output to keep grain prices steady"],
         correctIndex: 1,
-        explanation: "God never separates liturgical joy from compassionate generosity.",
+        explanation: "Embedding gleaning rights (Lev 23:22) right inside Pentecost joy proves God never separates liturgical celebration from compassionate generosity to the vulnerable and foreigner.",
       },
     ],
     reflectionPrompt: "How does seeing Jesus fulfill **4 out of 4 spring feasts *on the exact date*** build awe for His autumn return?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Which autumn festival required Israelites to live in temporary leafy shelters for seven joyful days (Lev 23:40–42)?",
-        options: ["Passover", "**Sukkot / Feast of Booths (Tabernacles)**—echoed by palm branches in John 12 and Rev 7:9.", "Purim", "Pentecost"],
+        options: ["Passover recalling unleavened bread baked before midnight", "Sukkot living seven joyful days inside temporary leafy booths", "Purim casting lots to commemorate Persian court reversals", "Shavuot waving fresh loaves seventy days after barley harvest"],
         correctIndex: 1,
-        explanation: "Celebrating both God's wilderness shelter AND our future forever home.",
+        explanation: "Feast of Booths (Sukkot / Tabernacles) placed Israel under palm-branch booths for seven days—echoed by palms in John 12 and Revelation 7:9 celebrating God dwelling with us.",
       },
       {
         prompt: "What surprising emotional duty does Leviticus 23:40 command for the entire week of Sukkot?",
-        options: ["Silence", "**Rejoice (*śāmaḥ*) before the LORD your God for seven days.**", "Weeping only", "Selling land"],
+        options: ["Unbroken silence honoring the solemn majesty of Mount Sinai", "Joyful rejoicing before the LORD throughout all seven days", "Continual mourning until every harvest tithe cleared storage", "Selling ancestral plots to fund foreign pilgrimage caravans"],
         correctIndex: 1,
-        explanation: "Joy isn't optional icing—it is wholehearted biblical obedience.",
+        explanation: "Leviticus 23:40 explicitly commands śāmaḥ ('rejoice before the LORD your God for seven days'). Joy is not optional icing—it is wholehearted biblical obedience.",
       },
     ],
     reflectionPrompt: "What reminds you—like sleeping beneath leafy branches—that your earthly house is only a joyful *camp* heading home?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Which Genesis scene shares the exact Hithpael verb *hithallēḵ* ('walk around/among') used in Leviticus 26:12?",
-        options: ["Babel's tower", "**Genesis 3:8** (God walking in the Garden of Eden.)—proving redemption restores Eden fellowship.", "Noah's raven", "Lot's flight"],
+        options: ["Genesis 11 portraying bricklayers scattered across Shinar", "Genesis 3:8 picturing God walking inside the Garden of Eden", "Genesis 8 recounting Noah's raven soaring across floodwaters", "Genesis 19 describing Lot hurrying southward away from fire"],
         correctIndex: 1,
-        explanation: "Quoted directly later in 2 Corinthians 6:16.",
+        explanation: "Hithallēḵ ('walk around/among') links Eden (Gen 3:8) straight to Lev 26:12 and Paul's quote in 2 Cor 6:16—redemption restores the exact strolling friendship lost in Eden.",
       },
       {
         prompt: "What physical image sits inside the unique Hebrew word *qômemiyyûṯ* ('heads held high', v. 13)?",
-        options: ["Carrying shields", "**Standing tall and upright** after God snapped the crushing wooden slave-yoke off their necks.", "Climbing ladders", "Bowing to Pharaoh"],
+        options: ["Carrying tall shields neatly locked across battle lines", "Standing tall and upright after God snapped the slave yoke", "Climbing steep cedar ladders to inspect outer watchtowers", "Bowing low before visiting monarchs entering Sinai camps"],
         correctIndex: 1,
-        explanation: "God never frees people only to keep them groveling—He restores dignified posture.",
+        explanation: "OT hapax qômemiyyûṯ ('heads held high', v. 13) paints ex-slaves standing straight and upright once the crushing yoke broke. God restores dignified posture.",
       },
     ],
     reflectionPrompt: "Where do you still walk hunched beneath an *old snapped yoke*—instead of standing tall under **Lev 26:13**?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What striking numerical pattern expands through the three lines of the Priestly Blessing (Num 6:24–26)?",
-        options: ["5 → 4 → 3 words", "**3 → 5 → 7 Hebrew words** (and **15 → 20 → 25 consonants**.), climaxing in ***šālôm***.", "All 10 words", "12 → 6 → 3"],
+        options: ["Descending lines moving steadily from five down to three words", "Expanding lines of three, five, and seven words into shalom", "Balanced stanzas holding exactly ten syllables in each verse", "Mirror counts shrinking cleanly from twelve down to three words"],
         correctIndex: 1,
-        explanation: "Even the word-count physically enacts expanding grace.",
+        explanation: "The Priestly Blessing expands 3 → 5 → 7 words (and 15 → 20 → 25 consonants), physically enacting expanding grace climaxing in šālôm.",
       },
       {
         prompt: "What does the Hebrew idiom 'make His face shine upon you' (*yāʾēr pānāyw*) communicate?",
-        options: ["Blinding anger", "**Warm smiling favor and parental delight**—the opposite of hiding His face.", "Total darkness", "Silent warning"],
+        options: ["Blinding sovereign anger unmasking secret sins inside the camp", "Warm smiling favor and parental delight toward His people", "Total nocturnal stillness guarding borders from enemy scouts", "Solemn warning silencing hasty vows spoken before the altar"],
         correctIndex: 1,
-        explanation: "Notice **Paul** greets almost every letter with those exact twin gifts: **'Grace and peace.'**",
+        explanation: "Yāʾēr pānāyw ('make His face shine upon you') pictures radiant parental delight—the exact opposite of hiding His face. Paul echoes both gifts: 'Grace and peace.'",
       },
     ],
     reflectionPrompt: "Read **Numbers 6:24–26** aloud picturing God *smiling* over you—not tolerating you reluctantly.",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What unusual scribal feature brackets Numbers 10:35–36 inside traditional Hebrew Masoretic Bibles?",
-        options: ["Blue ink", "Two **inverted Hebrew *nûn* letters (`׆`)** acting as ancient sacred brackets.", "A star diagram", "Missing spaces"],
+        options: ["Crimson marginal ink setting poetic battles apart from prose", "Two inverted Hebrew nûn letters framing the verses as brackets", "Tiny star diagrams marking camp positions around the Tent", "Expanded blank margins separating Levites from civil tribes"],
         correctIndex: 1,
-        explanation: "A fascinating glimpse into the careful manuscript preservation of Torah.",
+        explanation: "Masoretic Bibles frame Num 10:35–36 with two backwards nûn letters (׆) like ancient quotation brackets—preserving a sacred mini-scroll later echoing in Psalm 68:1.",
       },
       {
         prompt: "Why did the Ark travel *three days ahead* of Israel according to Numbers 10:33?",
-        options: ["To hide from Moses", "**To scout out and find a place of *rest* (*mǝnûḥāh*) for His people.**", "To hunt birds", "To skip Sinai"],
+        options: ["To outpace Moses so priests reached the river crossing first", "To scout ahead and find a place of rest for His people", "To gather migrating quail flocks prior to evening hunger", "To chart shorter mountain shortcuts bypassing Sinai's ridge"],
         correctIndex: 1,
-        explanation: "God never drags us into chaos blindly—He goes ahead preparing rest.",
+        explanation: "Numbers 10:33 explains the Ark went three days ahead to scout out mǝnûḥāh ('rest') for Israel. God never drags us blindly into chaos—He prepares rest ahead.",
       },
     ],
     reflectionPrompt: "How does picturing God scouting **'three days ahead'** searching for *rest* calm worry about next week?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable distinction separates God's communication with Moses from ordinary prophets (Num 12:6–8)?",
-        options: ["Moses used stone", "Others received visions/dreams/riddles; Moses spoke with God **'mouth to mouth' (*peh ʾel-peh*), plainly and clearly.**", "Moses read stars", "Zero difference"],
+        options: ["Moses carved permanent stone tablets while others sang hymns", "Others got dreams or riddles; Moses spoke mouth to mouth plainly", "Moses consulted stars at night while others interpreted lots", "The two offices differed only in seniority rather than clarity"],
         correctIndex: 1,
-        explanation: "Quoted directly in Hebrews 3 honoring Moses' faithful stewardship.",
+        explanation: "Numbers 12:6–8 contrasts dreams and riddles (ḥîḏāh) with Moses' face-to-face clarity: peh ʾel-peh ('mouth to mouth')—quoted in Hebrews 3 honoring Moses' faithful stewardship.",
       },
       {
         prompt: "How many crisp Hebrew words make up Moses' instant forgiving prayer for Miriam in Numbers 12:13?",
-        options: ["50 words", "**Just five words.** (*ʾĒl nāʾ rǝpāʾ nāʾ lāh* — 'O God, please heal her.')", "Two chapters", "A psalm"],
+        options: ["Fifty solemn petition words echoing Sinai's covenant oath", "Just five concise Hebrew words pleading please heal her now", "Two extended chapters reciting every promise made to Jacob", "A lengthy processional psalm chanted around the outer court"],
         correctIndex: 1,
-        explanation: "True meekness wastes zero breath holding grudges.",
+        explanation: "ʾĒl nāʾ rǝpāʾ nāʾ lāh ('O God, please heal her')—just five tender Hebrew words, proving true meekness (ʿānāw) wastes zero breath holding grudges.",
       },
     ],
     reflectionPrompt: "Who deserves a *5-word forgiving prayer* from you right now—even after hurting you unfairly?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What vividly physical Hebrew idiom underlies 'slow to anger' (*ʾereḵ ʾappayim*, Num 14:18)?",
-        options: ["Tall shoulders", "**'Long of nostrils / slow to flare'**—taking deep patient breaths before anger ever rises.", "Soft hands", "Closed ears"],
+        options: ["Broad steadfast shoulders bearing heavy burdens without fatigue", "Long of nostrils, taking slow deep breaths before anger flares", "Soft open palms welcoming repentant outsiders back to camp", "Unflinching closed eyes overlooking trivial covenant slips"],
         correctIndex: 1,
-        explanation: "Priceless Hebrew imagery capturing divine patience.",
+        explanation: "ʾEreḵ ʾappayim literally means 'long of nostrils' (ʾap = nose/anger)—a vivid image of God breathing long and slow before flaring hot, echoing Exodus 34:6–7.",
       },
       {
         prompt: "What ultimate guarantee does God swear right after forgiving Israel in Numbers 14:21?",
-        options: ["Return to Goshen", "'**The whole earth WILL be filled with the glory of the LORD.**' (echoed in Ps 72 & Hab 2.)", "No more prophets", "Gold from Moab"],
+        options: ["Israel would return briefly to Goshen before restarting north", "The whole earth will be filled with the glory of the LORD", "No future prophets would confront stubborn elders in Judah", "Moab's tribute silver would rebuild the wilderness sanctuary"],
         correctIndex: 1,
-        explanation: "Human unbelief delays one generation—never God's global mission.",
+        explanation: "Right after forgiving Israel, God swears an unbreakable vow in Num 14:21 (echoed in Ps 72 and Hab 2): human unbelief delays one generation, never God's global mission.",
       },
     ],
     reflectionPrompt: "What single verse about God's heart could you *quote straight back to Him* in prayer today?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What famous 1967 archaeological discovery in Jordan explicitly named 'Balaam son of Beor'?",
-        options: ["The Cyrus Cylinder", "The **Deir Alla plaster inscriptions**.", "Ketef Hinnom", "Rosetta Stone"],
+        options: ["The Cyrus Cylinder detailing proclamations freeing captive towns", "The Deir Alla plaster inscriptions naming Balaam son of Beor", "The Ketef Hinnom silver amulets preserving priestly blessings", "The Rosetta Stone unlocking royal Egyptian temple decrees"],
         correctIndex: 1,
-        explanation: "Outside biblical records remember the very same famed Transjordanian seer.",
+        explanation: "Discovered in Jordan in 1967, the Deir Alla plaster inscriptions explicitly preserve the name of the famed Transjordanian seer 'Balaam son of Beor'.",
       },
       {
         prompt: "What irony makes Numbers 23:21 ('no misfortune/iniquity seen in Jacob') shock attentive readers?",
-        options: ["Israel was in Egypt", "Israel had just been *grumbling and rebelling*—yet God spoke **grace and protection** over His covenant people.", "Balaam lied", "No tents stood there"],
+        options: ["Israel had just remained spotless during the Sinai sojourn", "Israel had been grumbling, yet God spoke grace over His people", "Balaam intentionally misreported sights hoping to gain silver", "No Israelite campfires appeared visible from Moab's high ridge"],
         correctIndex: 1,
-        explanation: "Previewing justification: God chooses to bless rather than hand over His children to enemies' curses.",
+        explanation: "Looking down on chronic grumblers, God still says 'no misfortune/iniquity seen in Jacob' (Num 23:21)—previewing justification: God blesses rather than handing His children over to curses.",
       },
     ],
     reflectionPrompt: "Where do you secretly project *human fickleness* onto God—instead of trusting **Numbers 23:19**?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Which two parallel royal images unite in Balaam's prophecy of Numbers 24:17?",
-        options: ["Sword and chariot", "**A Star (*kôḵāḇ*)** from Jacob and **a Scepter (*šēḇeṭ*)** from Israel.", "Fire and cloud", "Lion and tree"],
+        options: ["A drawn sword and an iron chariot riding eastward past Moab", "A Star rising from Jacob and a Scepter ruling out of Israel", "A towering fire and a glowing cloud hovering over the border", "A crouched lion and a mighty cedar sheltering desert flocks"],
         correctIndex: 1,
-        explanation: "Connecting Genesis 49:10 straight to Matthew 2:2 and Revelation 22:16.",
+        explanation: "Numbers 24:17 unites celestial kôḵāḇ ('star') and royal šēḇeṭ ('scepter', echoing Gen 49:10)—pointing straight to Matthew 2:2 and Revelation 22:16.",
       },
       {
         prompt: "Which ancient Jewish manuscript collection confirms Numbers 24:17 was widely understood as Messianic *before* Jesus?",
-        options: ["Roman tax scrolls", "The **Dead Sea Scrolls** (e.g, Damascus Document & War Scroll).", "Egyptian medical papyri", "Greek comedies"],
+        options: ["Roman tax scrolls cataloging eastern provincial rebellions", "The Dead Sea Scrolls citing this oracle for the coming Messiah", "Egyptian medical papyri preserving starry healing incantations", "Classical Greek comedies mocking rival desert astrologers"],
         correctIndex: 1,
-        explanation: "Christian interpretation stood squarely inside mainstream 1st-century Jewish expectation.",
+        explanation: "Qumran texts such as the Damascus Document and War Scroll explicitly read Num 24:17 messianically before Jesus—confirming mainstream 1st-century Jewish expectation.",
       },
     ],
     reflectionPrompt: "How does watching Eastern Magi chase a 1,400-year-old oracle stir confidence that *God's long promises never miss*?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What tender family image summarizes Israel's entire 40-year journey in Deuteronomy 1:31?",
-        options: ["A stern general", "A **father carrying his young son** all along the way.", "A merchant selling wool", "A judge fining debts"],
+        options: ["A stern commander drilling foot soldiers across rocky passes", "A father carrying his young son tenderly all along the road", "A shrewd merchant trading wool patiently through lean seasons", "An impartial magistrate canceling minor debts after forty years"],
         correctIndex: 1,
-        explanation: "God carries weary children far more often than we even notice.",
+        explanation: "Deuteronomy 1:31 uses nāśāʾ (shoulder-carrying heavy burdens): 'just as a father carries his little son.' God carries weary children far more often than we even notice.",
       },
       {
         prompt: "What two Greek readings (differing by one single letter.) exist in Acts 13:18 echoing Deuteronomy 1:31?",
-        options: ["Love vs. hate", "*'Put up with'* (*etropophorēsen*) vs. ***'carried/nursed tenderly'*** (*etrophophorēsen* — matching Deut 1:31.).", "Walk vs. run", "Fast vs. slow"],
+        options: ["Forgave eagerly versus judged severely beside the Red Sea", "Put up with them versus carried and nursed them tenderly", "Walked slowly beside camp versus raced ahead over dry ridges", "Spoke softly in dreams versus thundered loudly over peaks"],
         correctIndex: 1,
-        explanation: "Greek textual criticism illuminates Paul's loving echo of Moses.",
+        explanation: "Early Greek MSS of Acts 13:18 differ by one letter: etropophorēsen ('put up with') vs. etrophophorēsen ('carried/nursed tenderly', matching Deut 1:31).",
       },
     ],
     reflectionPrompt: "Glancing backward over one tough year, where can you spot *invisible fatherly carrying* you missed in the moment?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew declaration in Deuteronomy 4:35 & 39 establishes absolute, exclusive monotheism?",
-        options: ["'Many gods rule skies'", "'**The LORD is God; there is no other (*ʾên ʿôḏ*) besides Him**—in heaven above or earth below.'", "'God lives only in Sinai'", "'Baal serves Israel'"],
+        options: ["Many lesser gods share heavenly rule under Israel's patronage", "The LORD is God and there is no other in heaven or on earth", "Israel's God governs Sinai exclusively beyond coastal valleys", "Baal serves quietly as regional deputy beneath YHWH's throne"],
         correctIndex: 1,
-        explanation: "Overturned directly by *no* pagan empire before or since.",
+        explanation: "ʾÊn ʿôḏ ('there is no other', Deut 4:35, 39) declares absolute cosmic monotheism—not local tribal henotheism—echoed later in Isa 45:5, 22 and Mark 12:32.",
       },
       {
         prompt: "Which Canaanite outsider astonishingly echoed Deuteronomy 4:39 verbatim at Jericho?",
-        options: ["Delilah", "**Rahab** in Joshua 2:11 ('for the LORD your God is God in heaven above and on earth below.')", "Jezebel", "Goliath"],
+        options: ["Delilah while questioning Samson beside Sorek's vineyards", "Rahab in Jericho affirming God in heaven above and earth below", "Jezebel when welcoming Tyrian prophets inside Samaria's court", "Orpah upon turning back peacefully toward Moab's hill towns"],
         correctIndex: 1,
-        explanation: "A pagan woman voiced Israel's highest creed cleanly and joined Messiah's lineage.",
+        explanation: "In Joshua 2:11, Canaanite Rahab echoed Deut 4:39 verbatim—voicing Israel's highest creed cleanly and joining the Messiah's own lineage.",
       },
     ],
     reflectionPrompt: "Where do you hold *Deut 4:39* in your head—yet need to pull it **'back into your heart'** today?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What ordinary part of speech is Hebrew *mǝʾōḏ* ('strength', Deut 6:5), dramatically transformed into a noun?",
-        options: ["A verb for run", "An adverb meaning **'very / exceedingly'**—literally calling us to love God with **all our 'much-ness.'**", "A place name", "A color"],
+        options: ["A rare verb denoting urgent running across rocky hills", "An adverb meaning very, turned into a noun for all our much-ness", "A proper place name honoring an ancient desert spring oasis", "A poetic color describing bright crimson altar curtains"],
         correctIndex: 1,
-        explanation: "Every ounce of energy, resource, and passion belongs inside love for God.",
+        explanation: "Normally an adverb meaning 'very/exceedingly', mǝʾōḏ becomes a noun in Deut 6:5—calling us to love God with every ounce of our 'much-ness', energy, and resources.",
       },
       {
         prompt: "What does the intense Piel verb *šānan* ('impress them', v. 7) literally mean in Hebrew?",
-        options: ["Hide them", "**Sharpen / engrave / repeat deeply** (like whetting a blade.)", "Sell them", "Sing quietly"],
+        options: ["Conceal discreetly inside leather cases during quiet fasts", "Sharpen, engrave, and repeat deeply like whetting a sharp blade", "Distribute widely among passing caravans trading silver ink", "Chant melodically once yearly beneath temple courtyard arches"],
         correctIndex: 1,
-        explanation: "Loving repetition turns truth sharp and natural during everyday rhythms.",
+        explanation: "The intense Piel verb šānan (from 'whet a sword') means to sharpen or engrave deeply through loving daily repetition—sitting at home, walking, lying down, and rising.",
       },
     ],
     reflectionPrompt: "Which of Deut 6:7's four daily rhythms (*home, road, bedtime, waking*) could carry one more grateful thought of God?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What ultimate reason does Deuteronomy 7:7–8 give for why God chose Israel out of all nations?",
-        options: ["They had largest armies", "Not their size at all—simply **'because the LORD *loved* you'** and kept His oath to the ancestors.", "They built best temples", "They knew Greek"],
+        options: ["They fielded larger chariot forces than surrounding empires", "Simply because the LORD loved them and kept His solemn oath", "They erected finer limestone temples than coastal Phoenicians", "They mastered foreign scripts earlier than competing neighbors"],
         correctIndex: 1,
-        explanation: "Pure uncaused affection kills *both* proud boasting *and* desperate insecurity.",
+        explanation: "Deuteronomy 7:7–8 destroys boasting and insecurity together: the sole reason sits inside God's own heart—uncaused affection (ḥāšaq) and covenant oath-keeping.",
       },
       {
         prompt: "What royal meaning attaches to Hebrew *sǝgullāh* ('treasured possession', v. 6) and its Ugaritic cognate *sikiltu*?",
-        options: ["State tax", "A monarch's **private, specially cherished crown jewel**.", "War horses", "Outer wall"],
+        options: ["Annual provincial revenue remitted into royal grain vaults", "A monarch's private, specially cherished crown jewel treasure", "Elite cavalry horses reserved solely for border skirmishes", "Fortified outer bastions protecting lowland farming towns"],
         correctIndex: 1,
-        explanation: "Echoed right into **1 Peter 2:9** for every believer in Christ.",
+        explanation: "Hebrew sǝgullāh (cognate to Ugaritic sikiltu) denotes a king's personal crown-jewel hoard distinct from state taxes—echoed straight into 1 Peter 2:9 for every believer.",
       },
     ],
     reflectionPrompt: "How does trading *'God loves me because I perform'* for *Deut 7:8* dissolve anxious striving?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Right after crowning God 'God of gods and Lord of lords' (Deut 10:17), what action immediately showcases His greatness (v. 18)?",
-        options: ["Building golden palaces", "Defending **the fatherless and widow**, and **loving the foreigner** with food and clothing.", "Crushing small tribes", "Levying silver"],
+        options: ["Erecting gilded palaces gleaming above every highland ridge", "Defending orphan and widow and feeding and clothing the foreigner", "Subduing rival coastal tribes demanding tribute across trade roads", "Collecting silver weights to expand temple courtyard chambers"],
         correctIndex: 1,
-        explanation: "True greatness in Scripture always bends *downward* to protect the vulnerable.",
+        explanation: "True greatness in Scripture bends downward: Deut 10:17 crowns God 'Lord of lords', and v. 18 immediately proves it through care for the yāṯôm (orphan), ʾalmānāh (widow), and gēr (immigrant).",
       },
       {
         prompt: "What surprising 'inward' command appears already inside Deuteronomy 10:16?",
-        options: ["Buy new robes", "**'Circumcise your hearts'** (no longer stiff-necked.)—proving Moses always cared about *inner* transformation.", "Fast 7 days", "Build statues"],
+        options: ["Replace woven tunics yearly before entering central shrines", "Circumcise your hearts, proving Moses prized inward renewal", "Observe seven silent days prior to each autumn wheat feast", "Inscribe family lineages upon limestone slabs outside gates"],
         correctIndex: 1,
-        explanation: "Paul quotes Moses' exact heart theology directly inside Romans 2:29.",
+        explanation: "Deuteronomy 10:16 preached inward heart renewal 1,400+ years before Paul echoed Moses' exact theology inside Romans 2:29.",
       },
     ],
     reflectionPrompt: "How does remembering *'we too were once rescued outsiders'* soften cold assumptions toward strangers today?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "Which three royal temptations did Deuteronomy 17:16–17 explicitly restrict for Israel's future king?",
-        options: ["Fish, sheep, wine", "**Multiplying horses (Egypt), multiplying wives, and accumulating excessive silver and gold.**", "Songs, books, tents", "Olive trees"],
+        options: ["Expanding vineyards, coastal ports, and cedar palace roofs", "Multiplying horses, multiplying wives, and amassing gold and silver", "Collecting poetry scrolls, bronze harps, and foreign garments", "Planting olive groves, storing grain, and digging desert wells"],
         correctIndex: 1,
-        explanation: "Tragically, **1 Kings 10–11** documents Solomon breaking all three exact limits.",
+        explanation: "Deuteronomy 17:16–17 capped horses (Egypt), wives, and excessive silver/gold. Tragically, 1 Kings 10–11 documents Solomon breaking all three exact limits.",
       },
       {
         prompt: "What unique daily habit was every Israelite king commanded to perform using his *own hand-written* scroll (v. 18–19)?",
-        options: ["Seal it in bronze", "Keep it with him and **read it all the days of his life** so his heart wouldn't turn proud over his brothers.", "Hide it in Egypt", "Only read at age 60"],
+        options: ["Seal it safely inside bronze chests beneath the palace floor", "Keep and read it daily so pride would not rise over his brothers", "Dispatch copies northward to warn foreign vassal princes", "Recite it aloud strictly once upon reaching age sixty"],
         correctIndex: 1,
-        explanation: "Genuine leaders are always humble learners *under* God's Word.",
+        explanation: "Every Israelite king hand-wrote his own copy of mišneh hat-tôrāh (source of LXX 'Deuteronomion') to read all the days of his life—a humble learner under God's Word.",
       },
     ],
     reflectionPrompt: "Do you carry *Deuteronomy 17:19's* daily rhythm—never treating yourself as 'graduated' past simple Scripture reading?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What practical detail on Good Friday (John 19:31) directly obeyed Deuteronomy 21:23?",
-        options: ["Casting lots", "Removing bodies from the cross **before sundown / Sabbath** so the land would not be defiled overnight.", "Offering incense", "Using silver nails"],
+        options: ["Dividing executed prisoners' linen garments by casting lots", "Removing bodies before sundown so the land stayed undefiled", "Burning fragrant temple incense beside hill execution posts", "Using iron nails rather than hemp cords along Roman roads"],
         correctIndex: 1,
-        explanation: "Every nuance of the Passion narrative unfolded inside authentic Torah culture.",
+        explanation: "Joseph of Arimathea rushed Jesus off the cross before sundown/Sabbath (John 19:31) directly obeying Deut 21:23. Every Passion detail unfolded inside authentic Torah culture.",
       },
       {
         prompt: "How does Paul turn the seeming 'scandal' of Deuteronomy 21:23 into the Gospel's centerpiece in Galatians 3:13?",
-        options: ["Ignoring Deut 21", "Declaring **Christ redeemed us from the curse *by becoming a curse for us*** when hung on a tree.", "Blaming Rome only", "Editing Moses"],
+        options: ["Treating Deuteronomy 21 as repealed once Roman law took over", "Declaring Christ redeemed us by becoming a curse for us", "Shifting all legal responsibility strictly onto Pilate's court", "Editing Moses' phrasing to soften the phrase hung on a tree"],
         correctIndex: 1,
-        explanation: "He bore the full curse so Abraham's blessing could flood out to all nations.",
+        explanation: "Galatians 3:13 transforms qilǝlaṯ ʾĕlōhîm tālûy into the Gospel's centerpiece: instead of running from the curse, Jesus hung beneath it in our place so blessing floods to all nations.",
       },
     ],
     reflectionPrompt: "How does seeing Jesus *willingly step into Deut 21:23's shame* silence lingering fear that God holds back curses over you?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What healthy boundary does Deuteronomy 29:29 draw between God's domain and ours?",
-        options: ["Zero mysteries exist", "The **secret/hidden things (*han-nistārōṯ*)** belong to God; the **revealed things (*han-niglōṯ*)** belong to us and our children *to obey.*", "Hide all scrolls", "Guess secret dates"],
+        options: ["No genuine divine mysteries remain concealed from faithful scribes", "Hidden things belong to God; revealed things belong to us to obey", "Sacred scrolls stay locked away from unordained village readers", "Wise prophets should calculate hidden dates before trials hit"],
         correctIndex: 1,
-        explanation: "Humble faith leaves unanswered mysteries in trustworthy hands.",
+        explanation: "Deuteronomy 29:29 separates han-nistārōṯ (hidden providence belonging to God) from han-niglōṯ (clear revealed truths belonging to us and our children to practice).",
       },
       {
         prompt: "What is the practical *purpose* of the 'revealed things' according to the end of Deuteronomy 29:29?",
-        options: ["Winning trivia", "**Doing/living out** all the words of God's Law.", "Selling books", "Judging others"],
+        options: ["Outsmarting skeptical philosophers inside public gate debates", "Faithfully doing and living out every word of God's Law", "Archiving ornate manuscripts exclusively for royal libraries", "Exposing hidden flaws among rival tribes beyond the Jordan"],
         correctIndex: 1,
-        explanation: "Revelation always serves loving obedience, never arrogant curiosity.",
+        explanation: "The closing clause of Deut 29:29 grounds revelation in obedience: 'that we may do all the words of this law.' Revelation never serves arrogant curiosity.",
       },
     ],
     reflectionPrompt: "What nagging *'hidden thing'* can you hand back to God today—turning energy toward one *clear revealed* step?",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What tender anatomical idiom in Deuteronomy 32:10 pictures God fiercely guarding Israel in the wasteland?",
-        options: ["His ring finger", "'**The apple/pupil of His eye**' (*ʾîšôn ʿênô*)—the sensitive spot protected reflexively.", "His shoulder", "His heel"],
+        options: ["The golden signet sealed firmly upon His mighty right hand", "The apple or pupil of His eye guarded by instant reflex", "The braided hem sweeping across His royal mountain garment", "The broad steady shoulder lifting travelers above dry rock"],
         correctIndex: 1,
-        explanation: "Every attack against His children touches the very pupil of God's eye.",
+        explanation: "Hebrew ʾîšôn ʿênô ('little person inside the pupil') pictures God protecting Israel as reflexively as His own cornea. Every attack on His children touches the pupil of His eye.",
       },
       {
         prompt: "Why does the eagle in Deuteronomy 32:11 'stir up her nest' and flutter over her young?",
-        options: ["To abandon them", "To nudge them out to fly—**spreading her wings underneath to catch them** safely.", "To chase other birds", "Winter warmth"],
+        options: ["To compel weaker chicks to abandon crowded coastal ridges", "To nudge them to fly while spreading wings underneath to catch", "To drive rival falcons far away from sheltered cliff ledges", "To insulate fragile nests evenly before winter winds arrive"],
         correctIndex: 1,
-        explanation: "Uncomfortable seasons often train us to discover *His* wings holding us aloft.",
+        explanation: "Deuteronomy 32:11 paints a mother eagle (nešer) stirring up her nest and hovering underneath to catch falling chicks. Uncomfortable seasons often train us to discover His wings.",
       },
     ],
     reflectionPrompt: "If God is gently *stirring up your nest* right now, how does trusting the wings underneath shift panic into courage?",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_12: Lesson[] = [
     quiz: [
       {
         prompt: "What striking spatial pairing unites Deuteronomy 33:26 and 33:27?",
-        options: ["East and west", "He **rides across the *heavens* above** in majesty—AND holds **everlasting arms *underneath*** as unbreakable refuge.", "Desert and sea", "Day and night"],
+        options: ["Guiding caravans eastward while closing waters along the west", "Riding across the heavens above and holding arms underneath", "Shaking desert dunes flat while calming coastal Mediterranean seas", "Guarding dawn's light first while retreating gently past dusk"],
         correctIndex: 1,
-        explanation: "Whether climbing high or falling low, you stay surrounded completely by God.",
+        explanation: "Moses pairs infinite height (v. 26: riding across the heavens) with intimate refuge (v. 27: everlasting arms underneath). High or low, you remain surrounded completely by God.",
       },
       {
         prompt: "What affectionate grace-nickname does Moses give flawed Israel in Deuteronomy 33:26?",
-        options: ["Rebels", "**Jeshurun** (*'Upright One.'*)—seeing them through covenant mercy.", "Wandering sheep", "Slaves"],
+        options: ["Wandering Rebels recalling forty stubborn years of complaints", "Jeshurun meaning Upright One, seen through covenant mercy", "Captive Exiles foreshadowing future days spent past Babylon", "Silent Pilgrims honoring quiet endurance across Moab's plain"],
         correctIndex: 1,
-        explanation: "Even before crossing Jordan, grace speaks over Israel their true identity.",
+        explanation: "Even knowing Israel's flaws, Moses affectionately nicknames them Jeshurun ('Upright One') in Deut 33:26—grace speaks over them their true covenant identity.",
       },
     ],
     reflectionPrompt: "Where do you feel yourself falling—needing to rest weight squarely into *underneath everlasting arms* tonight?",

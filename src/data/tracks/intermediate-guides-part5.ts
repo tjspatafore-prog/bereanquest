@@ -31,10 +31,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which foundational Old Testament promise reaches a turning point when Peter says God welcomes 'every nation' (Acts 10:35)?",
       options: [
-        "God's covenant pledge that all families of the earth would be blessed through Abraham's line",
-        "Solomon's treaty importing cedar logs from Tyre",
-        "Moses' instruction for building the bronze laver",
-        "Nehemiah's decree reorganizing the gatekeepers of Jerusalem",
+        "God's promise to bless all families through Abraham's line",
+        "Moses' rule welcoming converts who keep the Passover",
+        "David's oath bringing Mephibosheth to the royal table",
+        "Cyrus's edict letting exiles rebuild Jerusalem's house",
       ],
       correctIndex: 0,
       explanation: "Cornelius's household marks the gospel stepping decisively into Abraham's worldwide blessing promised in Genesis 12:3.",
@@ -70,10 +70,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "How does Antioch's unnamed believers preaching to Greeks fulfill the Servant mission announced in Isaiah 49:6?",
       options: [
-        "By restricting salvation strictly to residents of Jerusalem",
-        "By extending God's salvation beyond Israel as a light to the nations",
-        "By rebuilding the Solomonic temple inside Syria",
-        "By replacing Greek language worship with Aramaic chants",
+        "By establishing Antioch as the center of Israel's tribes",
+        "By extending salvation as a light to all nations",
+        "By making Greek the required language of public worship",
+        "By replacing Jerusalem's apostles with local elders",
       ],
       correctIndex: 1,
       explanation: "Isaiah declared Israel's Servant was too great to restore Jacob alone; Antioch puts that 'light for the Gentiles' on display.",
@@ -109,10 +109,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Pauline letter offers a firsthand companion account of this crucial Jerusalem meeting defending Gentile freedom?",
       options: [
-        "Philemon's private appeal for Onesimus",
-        "Jude's warning against ungodly scoffers",
-        "Galatians 2, where the apostles extend the right hand of fellowship",
-        "Titus 1, organizing elders across the island of Crete",
+        "Romans 14, guiding food conscience between the weak and strong",
+        "1 Corinthians 8, addressing meat offered to pagan temple idols",
+        "Galatians 2, recalling the apostles' handshake of fellowship",
+        "Ephesians 2, celebrating one household built on the cornerstone",
       ],
       correctIndex: 2,
       explanation: "Galatians 2:1–10 records Paul's own perspective on meeting James, Peter, and John to protect the gospel's purity for Gentiles.",
@@ -148,10 +148,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "How does Paul's later letter to Philippi echo the extraordinary partnership born beside Lydia's riverbank and the jailer's table?",
       options: [
-        "He rebukes them for refusing to host traveling missionaries",
-        "He forgets the names of everyone he baptized in Macedonia",
-        "He instructs them to sell their homes and move back to Judea",
-        "He thanks them for partnering in the gospel from the very first day",
+        "He reminds them of Roman law guarding their church",
+        "He urges steady financial aid for Jerusalem's poor",
+        "He cautions against trusting local judges in court",
+        "He thanks them for partnering in the gospel",
       ],
       correctIndex: 3,
       explanation: "In Philippians 1:3–5, Paul overflows with gratitude for the church's steadfast partnership that began right here in Acts 16.",
@@ -187,10 +187,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Old Testament call to Joshua mirrors the Bereans' daily habit of inspecting the Scriptures?",
       options: [
-        "Meditating on the Book of the Law day and night to act faithfully",
-        "Blowing seven ram's horns around the walls of Jericho",
-        "Setting up twelve memorial stones inside the Jordan River",
-        "Dividing Canaan's tribal territories by casting sacred lots",
+        "Meditating on the Book of the Law day and night for wisdom",
+        "Copying the sacred Torah scroll upon ascending the royal throne",
+        "Reading the whole covenant aloud every seventh year at Sukkot",
+        "Binding Scripture's reminders upon the doorposts of every home",
       ],
       correctIndex: 0,
       explanation: "Joshua 1:8 teaches that steady, daily engagement with God's Word guards discernment and guides courageous faithfulness.",
@@ -226,10 +226,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which earlier speech in Acts mirrors Paul's Areopagus strategy of opening with God's creation and common human experience?",
       options: [
-        "Peter's rooftop reply defending unclean animals in Joppa",
-        "Paul and Barnabas's appeal to the living Creator in Lystra",
-        "Stephen's detailed recital of Abraham's purchase at Shechem",
-        "James's ruling citing Amos 9 at the Jerusalem Council",
+        "Peter's sermon in Solomon's portico explaining the lame man's healing",
+        "Paul and Barnabas appealing to the living Creator in Lystra",
+        "Stephen's trial speech surveying God's covenant promises in history",
+        "Paul's synagogue message in Pisidian Antioch tracing King David's line",
       ],
       correctIndex: 1,
       explanation: "In Acts 14:15–17, facing pagan crowds in Lystra with no synagogue background, Paul likewise starts with the Creator who gives rain and harvests.",
@@ -265,10 +265,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "What do we learn about Aquila and Priscilla later in Romans 16:3–5?",
       options: [
-        "They abandoned the faith and returned permanently to Pontus",
-        "They retired quietly and closed their doors to Christians",
-        "They risked their own necks for Paul and hosted a church back in Rome",
-        "They became traveling judges assisting Proconsul Gallio",
+        "They settled permanently in Ephesus to manage the city's guild",
+        "They sailed with Paul to Jerusalem to deliver the famine gift",
+        "They risked their necks for Paul and hosted a church in Rome",
+        "They joined Apollos in Corinth to oversee the local synagogue",
       ],
       correctIndex: 2,
       explanation: "After Claudius's edict lapsed, this faithful couple returned to Rome, opening their home as a vibrant church and risking their lives for Paul.",
@@ -304,10 +304,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Old Testament command stands behind the Ephesian converts burning their magic scrolls instead of reselling them?",
       options: [
-        "Abraham's instruction to purchase Machpelah with weighed silver",
-        "Jeremiah's advice to plant vineyards inside Babylonian exile",
-        "Solomon's tariff collecting chariots from Egyptian merchants",
-        "Deuteronomy's clear rejection of sorcery, spells, and divination",
+        "Leviticus 19, forbidding blood rituals and tattoos for mourning",
+        "Exodus 20, banning carved images representing anything in heaven",
+        "Isaiah 47, mocking Babylon's astrologers unable to save the city",
+        "Deuteronomy 18, rejecting sorcery, spells, and divination",
       ],
       correctIndex: 3,
       explanation: "Deuteronomy 18:10–12 forbids magic and occult arts, so genuine allegiance to Jesus meant destroying the scrolls completely.",
@@ -343,13 +343,13 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which earlier promise from the Lord in Acts 23:11 anchored Paul's calm confidence in the middle of the hurricane?",
       options: [
-        "'Take courage! You must also testify in Rome.'",
-        "'Turn back immediately and winter in Jerusalem.'",
-        "'Build a smaller wooden vessel upon reaching Crete.'",
-        "'Leave the other prisoners behind in Caesarea.'",
+        "\"Take courage; you must also testify in Rome.\"",
+        "\"Hold firm; fair winds will clear Crete soon.\"",
+        "\"Stay aboard; the captain trusts your counsel.\"",
+        "\"Greet the believers waiting in every port.\"",
       ],
       correctIndex: 0,
-      explanation: "Jesus Himself guaranteed Paul would stand before Rome (Acts 23:11), turning a deadly Mediterranean storm into a sure voyage.",
+      explanation: "In Acts 23:11, Jesus Himself told Paul, 'Take courage! You must also testify in Rome.' That promise turned a deadly Mediterranean storm into a sure voyage.",
       kind: "connection",
       connectionRef: "Acts 23:11",
     },
@@ -382,10 +382,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Old Testament book shapes James 1:5's promise that God freely grants wisdom to those who ask?",
       options: [
-        "Joshua's allotment of Levitical pasture towns",
-        "Proverbs 2, calling seekers to cry out for insight because the Lord gives wisdom",
-        "Obadiah's short oracle against Edom's pride",
-        "Leviticus 11's classification of clean birds and fish",
+        "Ecclesiastes 7, weighing sorrow as better than fleeting laughter",
+        "Proverbs 2, promising the Lord gives wisdom to those who ask",
+        "Job 28, declaring hidden wisdom far beyond human mining",
+        "Psalm 119, celebrating Torah statutes wiser than every foe",
       ],
       correctIndex: 1,
       explanation: "Proverbs 2:3–6 promises the Lord Himself grants wisdom from His mouth—making James the quintessential 'Proverbs of the New Testament.'",
@@ -421,10 +421,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which opening truth from Genesis 1 makes cursing fellow human beings unthinkable for someone who blesses God?",
       options: [
-        "God placed stars in the dome to govern seasons",
-        "Noah loaded pairs of clean and unclean animals onto the ark",
-        "Every human being is created in God's own image and likeness",
-        "Jacob dreamed of a stairway reaching up to heaven",
+        "Every person is a living neighbor covered by Sinai's law",
+        "Every believer shares the single breath of God's Spirit",
+        "Every human being is created in God's own image",
+        "Every tongue was formed to join creation's song of praise",
       ],
       correctIndex: 2,
       explanation: "Because every person bears God's image (Genesis 1:27), James 3:9 insists praising the Creator forbids tearing down His living likeness.",
@@ -460,10 +460,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Old Testament portrait echoes Paul's organic contrast between barren self-effort and thriving Spirit-grown fruit?",
       options: [
-        "The golden lampstand's seven oil bowls in Exodus 25",
-        "Samson's vow never to touch a razor in Judges 13",
-        "Elijah's confrontation with prophets on Mount Carmel",
-        "Jeremiah 17's tree planted by water whose leaves stay green and bear fruit",
+        "Psalm 1, praising delight in the Lord's law day and night",
+        "Isaiah 5, depicting a tended vineyard expected to yield fruit",
+        "Hosea 14, comparing Israel's renewal to a blooming lily",
+        "Jeremiah 17, contrasting a desert bush with a riverside tree",
       ],
       correctIndex: 3,
       explanation: "Jeremiah 17:7–8 contrasts trust in human flesh (a parched bush) with trusting the Lord (a riverside tree never failing to bear fruit).",
@@ -499,10 +499,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which other Pauline passage pairs the last trumpet with the instant transformation of believers at Christ's return?",
       options: [
-        "1 Corinthians 15:51–52, describing the dead raised imperishable",
-        "Philemon 1:18, offering to repay Onesimus's household debt",
-        "2 Timothy 4:13, asking for Paul's cloak left in Troas",
-        "Galatians 2:11, confronting Peter during mealtime in Antioch",
+        "1 Corinthians 15:51–52, the dead raised at the last trumpet",
+        "2 Thessalonians 2:1–3, clarifying the day of the Lord",
+        "Philippians 3:20–21, transforming lowly bodies into glory",
+        "Romans 8:22–23, awaiting the redemption of our bodies",
       ],
       correctIndex: 0,
       explanation: "1 Corinthians 15:51–52 shares the exact same trumpet-and-resurrection choreography—celebrating victory over death's final sting.",
@@ -538,10 +538,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Where else does Paul reuse this exact 'many members, one body' illustration to guide practical community gifts?",
       options: [
-        "Philemon's closing personal greetings from Luke and Demas",
-        "Romans 12:4–5, right after urging believers to use sober judgment",
-        "1 Thessalonians 4:13–18, comforting believers who mourn",
-        "2 Timothy 3:16, describing God-breathed Scripture",
+        "1 Corinthians 13:4–7, describing patient, enduring love",
+        "Romans 12:4–5, many members belonging to one another",
+        "Philippians 2:3–4, valuing others above selfish pride",
+        "2 Corinthians 9:7, encouraging glad, unforced generosity",
       ],
       correctIndex: 1,
       explanation: "About two years later in Romans 12:4–5, Paul teaches the same humble unity: every member belongs to the others and serves with distinct grace.",
@@ -577,10 +577,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Psalm does Paul directly quote in 2 Corinthians 9:9 to show cheerful generosity reflects God's own enduring character?",
       options: [
-        "Psalm 23, praising the Shepherd beside still waters",
-        "Psalm 51, pleading for a clean heart after failure",
-        "Psalm 112:9, honoring the righteous who scatter gifts freely to the poor",
-        "Psalm 137, weeping beside the rivers of Babylon",
+        "Proverbs 11:24–25, assuring generous souls will always prosper",
+        "Deuteronomy 15:10, urging open hands without a grudging heart",
+        "Psalm 112:9, honoring the righteous who give to the poor",
+        "Proverbs 19:17, viewing kindness to the needy as lending to God",
       ],
       correctIndex: 2,
       explanation: "Psalm 112 describes someone whose generous hands imitate God's own steady kindness—whose righteousness endures forever.",
@@ -616,10 +616,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Gospel opening uses the same tent-dwelling imagery ('tabernacled among us') as Christ's power resting on Paul?",
       options: [
-        "Matthew 1, tracing Abraham's royal genealogy to Joseph",
-        "Mark 1, opening with John crying out in the wilderness",
-        "Luke 2, recording Caesar Augustus's empire-wide census",
-        "John 1:14, declaring the Word became flesh and dwelt among us",
+        "Revelation 21:3, declaring God's dwelling is now with humanity",
+        "Hebrews 9:11, picturing Christ entering the greater heavenly tent",
+        "Luke 9:33, recalling Peter wanting to build three shelters",
+        "John 1:14, declaring the Word dwelt among us in flesh",
       ],
       correctIndex: 3,
       explanation: "Both John 1:14 and 2 Corinthians 12:9 draw on the verb for pitching a sacred tent—God's glorious presence moving right into human frailty.",
@@ -655,10 +655,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "How does Paul's call to present your body as a 'living sacrifice, holy and pleasing' (Rom 12:1) reinterpret Leviticus 1?",
       options: [
-        "Whole-burnt offerings consecrated entirely to God now take shape in whole-life obedience",
-        "Believers must now build personal stone altars in their kitchens",
-        "Only priests descending from Aaron may offer spiritual worship",
-        "Mercy toward God replaces gratitude for Christ's sacrifice",
+        "Whole-burnt offerings become whole-life obedience to God",
+        "Daily temple rites become weekly lessons in Scripture",
+        "Annual atonement vows become regular times of fasting",
+        "Grain offerings become gifts reserved for local elders",
       ],
       correctIndex: 0,
       explanation: "Leviticus 1:3–9 required an unblemished burnt offering given wholly to the Lord as a pleasing aroma; in Christ, our entire living body becomes that joyful offering.",
@@ -694,10 +694,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which prophetic era did Paul cite in Romans 15:12 ('Root of Jesse') to prove Gentiles were destined to hope in Israel's King?",
       options: [
-        "Ezra's post-exilic list of returning temple singers",
-        "Isaiah 11's vision of a global peaceful kingdom under David's shoot",
-        "Jonah's reluctant message predicting Nineveh's forty-day countdown",
-        "Judges 5's victory song praising Deborah and Barak",
+        "Jeremiah 23, promising a righteous Branch who rules wisely",
+        "Isaiah 11, picturing nations rallying to David's shoot",
+        "Micah 5, naming Bethlehem as the birthplace of Israel's ruler",
+        "Zechariah 6, crowning the Branch who builds the Lord's house",
       ],
       correctIndex: 1,
       explanation: "Isaiah 11:10 foretold a Davidic King standing as a rallying banner sought by the nations—fulfilled as Jew and Gentile praise side by side.",
@@ -733,10 +733,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "How does Ephesians 2's 'one new man' uniting Jew and Gentile resolve a story opened way back in Genesis 12:3?",
       options: [
-        "It erases Israel's history so God starts over with Rome",
-        "It confines God's dwelling permanently inside Jerusalem's stone courts",
-        "It brings formerly distant nations into Abraham's promised family blessing through Christ",
-        "It creates two separate sanctuaries with different prayers",
+        "It unites regional churches under one shared Greek liturgy",
+        "It confirms Israel's covenant promises remain strictly national",
+        "It brings distant nations into Abraham's promised blessing",
+        "It opens a second courtyard beside the restored stone temple",
       ],
       correctIndex: 2,
       explanation: "Through the cross, distant Gentiles are brought near (Gen 12:3; cf. Col 3:11) as co-heirs in God's single household temple.",
@@ -772,9 +772,9 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Old Testament poem similarly uses height, depth, length, and width to describe God's unfathomable wisdom?",
       options: [
-        "Numbers 2, arranging tribal camp tents by compass side",
-        "Exodus 26, specifying linen curtain lengths for the tabernacle",
-        "1 Kings 6, measuring Solomon's inner cedar sanctuary",
+        "Psalm 139:7–10, God's presence spanning heaven and the deep",
+        "Isaiah 55:8–9, God's thoughts higher than the distant skies",
+        "Romans 11:33, marveling at God's unsearchable wisdom and ways",
         "Job 11:7–9, higher than heaven and deeper than the grave",
       ],
       correctIndex: 3,
@@ -811,10 +811,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which other letter from Paul uses the exact same Greek games imagery of running purposefully for an imperishable prize?",
       options: [
-        "1 Corinthians 9:24–25, contrasting fading wreaths with an eternal crown",
-        "2 John 1:7, warning house churches about traveling deceivers",
-        "James 3:4, showing tiny rudders steering huge vessels",
-        "Romans 15:10, quoting Deuteronomy on Gentile rejoicing",
+        "1 Corinthians 9:24–25, running for an unfading crown",
+        "Ephesians 6:11–13, putting on full armor to stand firm",
+        "Colossians 3:1–2, setting hearts on things held above",
+        "Romans 12:1–2, renewing minds for faithful daily worship",
       ],
       correctIndex: 0,
       explanation: "Corinth hosted the famed Isthmian Games; in 1 Corinthians 9:24–25, Paul compares disciplined faith to athletes training for an unfading wreath.",
@@ -850,10 +850,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Isaiah promise echoes Paul's assurance that trusting prayer brings steadying, protective peace?",
       options: [
-        "Isaiah 5:1–7, portraying Israel as an unyielding hillside vineyard",
-        "Isaiah 26:3, promising perfect peace to minds stayed in steadfast trust",
-        "Isaiah 13:1, pronouncing judgment over proud ancient Babylon",
-        "Isaiah 45:1, naming Persian king Cyrus to release exiles",
+        "Isaiah 40:31, renewing strength to wait on the Lord",
+        "Isaiah 26:3, promising steady peace to minds trusting God",
+        "Isaiah 55:8, declaring God's thoughts higher than ours",
+        "Isaiah 12:2, trusting God for strength without fear",
       ],
       correctIndex: 1,
       explanation: "Isaiah 26:3 pairs a focused mind with unshakable shalom—the exact heart-guarding peace Paul promises in Philippians 4:6–7.",
@@ -889,10 +889,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which companion prison letter shares this exact 'take off the old self / put on the new self' ethical teaching?",
       options: [
-        "2 Timothy 3, reminding Timothy of his childhood Scriptures",
-        "1 Peter 1, praising a living hope refined like gold",
-        "Ephesians 4:22–24, renewing the mind in true righteousness and holiness",
-        "Jude 1:24, closing with a triumphant doxology",
+        "Romans 13:14, urging believers to clothe themselves with Christ",
+        "Galatians 3:27, baptizing believers who have put on Christ",
+        "Ephesians 4:22–24, putting off the old self for the new",
+        "1 Peter 5:5, clothing every believer in shared humility",
       ],
       correctIndex: 2,
       explanation: "Dispatched together from Roman imprisonment, Colossians 3 and Ephesians 4:22–24 both portray Christian character as stepping into a brand-new wardrobe.",
@@ -928,10 +928,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which sweeping gospel declaration in Galatians 3:28 is put directly into real-life action when Paul calls Onesimus 'no longer as a slave'?",
       options: [
-        "Abraham's descendants will outnumber the sand on the seashore",
-        "The righteous will live by faith instead of the law's curse",
-        "A little leaven eventually works through the entire batch of dough",
-        "In Christ there is neither slave nor free, for all are one in Him",
+        "We are all justified by faith apart from works of the law",
+        "The fruit of the Spirit includes kindness and gentleness",
+        "Bear one another's burdens and fulfill the law of Christ",
+        "In Christ there is neither slave nor free; all are one",
       ],
       correctIndex: 3,
       explanation: "Philemon turns Galatians 3:28 from stirring slogan into costly daily obedience inside a real first-century living room.",
@@ -967,10 +967,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Old Testament wisdom book mirrors Paul's reminder that we enter and leave this world empty-handed (1 Tim 6:7)?",
       options: [
-        "Ecclesiastes 5, observing that whoever loves money never has enough and leaves naked",
-        "Deuteronomy 16, regulating the annual Feast of Tabernacles",
-        "Song of Songs 2, celebrating spring blossoms in the hills",
-        "Ezra 1, documenting Cyrus's return of golden temple bowls",
+        "Ecclesiastes 5, noting we leave empty-handed like we came",
+        "Deuteronomy 8, warning wealth can stir forgetful pride",
+        "Psalm 49, showing riches cannot ransom a single soul",
+        "Proverbs 23, noting wealth sprouts wings and flies away",
       ],
       correctIndex: 0,
       explanation: "Ecclesiastes 5:10–15 exposes greed's hollow thirst and reminds us we carry nothing from our labor when departing—echoing 1 Timothy 6:6–10.",
@@ -1006,10 +1006,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Sinai covenant passage does Paul intentionally echo when calling redeemed believers 'a people for His own possession' (Titus 2:14)?",
       options: [
-        "Genesis 11:4, naming Babel's tower built to make a human name",
-        "Exodus 19:5–6, calling Israel God's treasured possession and kingdom of priests",
-        "Joshua 7:19, confronting Achan over stolen silver at Jericho",
-        "1 Samuel 8:5, demanding a human king like surrounding nations",
+        "Genesis 15:6, crediting Abraham's trust as righteousness",
+        "Exodus 19:5–6, calling Israel God's treasured possession",
+        "Deuteronomy 6:4, confessing the Lord our God is one",
+        "Leviticus 19:2, calling Israel to reflect God's holiness",
       ],
       correctIndex: 1,
       explanation: "Exodus 19:5–6 calls freed slaves God's cherished possession (sǝgullāh); Titus 2:14 extends that covenant identity to Christ's redeemed church.",
@@ -1045,10 +1045,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which opening act of creation illuminates Paul's bold phrase 'God-breathed' (theopneustos) in 2 Timothy 3:16?",
       options: [
-        "God placing the rainbow across storm clouds in Genesis 9",
-        "God measuring Noah's three-deck wooden ark in Genesis 6",
-        "God breathing the breath of life into humanity in Genesis 2:7",
-        "God confusing languages across Babel's plains in Genesis 11",
+        "God speaking light into darkness on creation's first day",
+        "The Spirit hovering gently over the unformed deep waters",
+        "God breathing life into humanity's dust in Genesis 2:7",
+        "God resting joyfully on day seven after completing work",
       ],
       correctIndex: 2,
       explanation: "Just as God's living breath animated Adam's dust in Genesis 2:7, Scripture carries God's own life-giving breath to equip believers today.",
@@ -1084,9 +1084,9 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Psalm cry does Paul directly echo when testifying 'I was delivered from the mouth of the lion' (2 Tim 4:17)?",
       options: [
-        "Psalm 133, celebrating brothers dwelling in unity",
-        "Psalm 42, panting like a deer for flowing streams",
-        "Psalm 100, entering God's gates with joyful thanksgiving",
+        "Psalm 121:7, keeping God's children safe from all harm",
+        "Psalm 34:7, describing God's angel guarding the fearful",
+        "Psalm 46:1, calling God a present help inside trouble",
         "Psalm 22:21, pleading for rescue from the lion's mouth",
       ],
       correctIndex: 3,
@@ -1123,10 +1123,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which Old Testament prophecy shares Peter's refining-fire image showing trials purify rather than destroy genuine faith?",
       options: [
-        "Zechariah 13:9, testing a remnant like refined silver and gold",
-        "Jonah 1:17, sending a great fish across the Mediterranean",
-        "Genesis 19:24, judging Sodom and Gomorrah with burning sulfur",
-        "Judges 7:20, shattering clay jars around Midian's sleeping camp",
+        "Zechariah 13:9, refining a remnant like silver and gold",
+        "Ezekiel 37:5, breathing fresh life into sun-dry bones",
+        "Jeremiah 31:33, writing covenant law on human hearts",
+        "Hosea 11:4, drawing Israel with cords of gentle love",
       ],
       correctIndex: 0,
       explanation: "Zechariah 13:9 promises God puts His people through fire like gold to refine them so they cry, 'The Lord is my God!'",
@@ -1168,10 +1168,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which New Testament exhortation echoes 3 John's praise for warmly welcoming 'strangers' traveling in Christ's name?",
       options: [
-        "1 Corinthians 6:1, discouraging trivial lawsuits between believers",
-        "Hebrews 13:2, urging believers never to neglect showing hospitality to strangers",
-        "Romans 13:1, instructing citizens to respect governing authorities",
-        "2 Timothy 4:10, noting Demas's departure toward Thessalonica",
+        "Ephesians 4:32, forgiving others just as Christ forgave us",
+        "Hebrews 13:2, welcoming strangers with warm hospitality",
+        "James 1:27, visiting orphans and widows in their distress",
+        "Galatians 6:2, carrying one another's burdens with grace",
       ],
       correctIndex: 1,
       explanation: "Hebrews 13:2 celebrates open-door hospitality—reminding believers that welcoming traveling strangers reflects God's generous welcome.",
@@ -1207,10 +1207,10 @@ export const INTERMEDIATE_GUIDES_PART_5: Record<string, IntermediateStudyGuide> 
     connectionQuestion: {
       prompt: "Which majestic Pauline benediction shares Jude's 'to Him who is able' closing praise for eternal glory through Jesus Christ?",
       options: [
-        "Galatians 1:6, expressing astonishment over a distorted gospel",
-        "Philemon 1:11, playfully punning on Onesimus's former uselessness",
-        "Acts 15:1, debating circumcision inside Antioch's early church",
-        "Romans 16:25–27, praising the only wise God who strengthens believers forever",
+        "2 Corinthians 13:14, blessing saints with triune grace",
+        "1 Timothy 1:17, honoring the eternal, invisible God",
+        "Philippians 4:20, offering glory to our God forever",
+        "Romans 16:25–27, praising God able to strengthen forever",
       ],
       correctIndex: 3,
       explanation: "Both Romans 16:25–27 and Jude 1:24–25 crown the apostolic letters with unstoppable praise to the only God able to keep and establish His people forever.",

@@ -45,15 +45,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why did God make the Passover month the 'first month' of Israel's year?",
-        options: ["To match Roman taxes", "Because redemption defines their brand-new identity", "Because Egypt had no calendar", "To avoid heat"],
+        options: [
+          "To match Egyptian harvest cycles",
+          "Because redemption defined their new national identity",
+          "Because Sinai law mandated a spring festival calendar",
+          "To mark when Abraham first left Ur",
+        ],
         correctIndex: 1,
-        explanation: "Israel's whole story is anchored in the night God redeemed them.",
+        explanation: "Israel's whole calendar restarts around redemption, anchoring their identity in the night God delivered them from slavery.",
       },
       {
         prompt: "Which New Testament practice grew directly out of Passover?",
-        options: ["Communion / The Lord's Supper", "Circumcision", "Temple incense", "Synagogue walls"],
+        options: [
+          "Communion and the Lord's Supper",
+          "Weekly Torah scroll readings",
+          "Water baptism for new disciples",
+          "Appointing deacons over widows",
+        ],
         correctIndex: 0,
-        explanation: "At the Last Supper, Jesus revealed Himself as the true Passover Lamb.",
+        explanation: "At the Last Supper during Passover week, Jesus revealed Himself as the true Passover Lamb whose sacrifice rescues His people.",
       },
     ],
     reflectionPrompt: "How does viewing Communion as fulfilled Passover deepen what happens at the Lord's Table?",
@@ -100,15 +110,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What garden does the Tabernacle's cherubim, lampstand blossoms, and eastward entrance deliberately echo?",
-        options: ["Hanging Gardens of Babylon", "The Garden of Eden", "Canaan vineyards", "Egyptian reed pools"],
+        options: [
+          "The terraced palace gardens of ancient Babylon",
+          "The Garden of Eden",
+          "The cedar courtyards of Egypt's Nile temples",
+          "The hillside olive groves overlooking Canaan",
+        ],
         correctIndex: 1,
-        explanation: "The Tabernacle is a portable mini-Eden where heaven and earth meet again.",
+        explanation: "With golden cherubim, almond-blossom lampstands, and an eastward entrance, the Tabernacle functioned as a portable mini-Eden where heaven and earth met.",
       },
       {
         prompt: "How were materials for building the Tabernacle collected?",
-        options: ["Forced Egyptian labor", "Voluntary offerings from willing hearts", "Captured taxes", "Sold loans"],
+        options: [
+          "Mandatory annual tribe taxes",
+          "Through voluntary offerings from willing hearts",
+          "Tribute collected from defeated desert kingdoms",
+          "Tithes owed solely by the Levites",
+        ],
         correctIndex: 1,
-        explanation: "Exodus 25:2 celebrates willing generosity rather than coerced tribute.",
+        explanation: "Unlike state empires built by coerced labor, Exodus 25:2 celebrates freewill generosity from people eager for God to dwell among them.",
       },
     ],
     reflectionPrompt: "If God loves moving right into the center of ordinary camp life, where can you invite Him closer today?",
@@ -150,15 +170,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle error made Aaron's golden calf so spiritually dangerous?",
-        options: ["Mixing Egypt's controllable bull imagery with worship of the true God", "Using silver instead of wood", "Dancing too early", "Forgetting trumpets"],
+        options: [
+          "Blending Egypt's bull image with worship of God",
+          "Using melted jewelry over acacia wood",
+          "Holding a feast without Moses' approval",
+          "Offering sacrifices away from the altar",
+        ],
         correctIndex: 0,
-        explanation: "Remaking God in a manageable image breaks the heart of the covenant.",
+        explanation: "Aaron did not urge pure atheism; he proclaimed a 'festival to the LORD' using a pagan bull pedestal—shrinking the invisible God into a controllable image.",
       },
       {
         prompt: "How did Moses respond when God offered to make a great nation out of Moses alone?",
-        options: ["Accepted gladly", "Humbly refused and interceded for Israel's mercy", "Left Sinai", "Blamed Joshua"],
+        options: [
+          "He accepted if Aaron stayed priest",
+          "He refused and interceded for Israel's mercy",
+          "He asked Joshua to mediate with God for the camp",
+          "He proposed starting with loyal Levites",
+        ],
         correctIndex: 1,
-        explanation: "True shepherds stand in the gap for struggling people.",
+        explanation: "Resisting flattery, Moses stood in the gap and pleaded God's own covenant oath and mercy—foreshadowing Christ our greater Mediator.",
       },
     ],
     reflectionPrompt: "Where do we subtly try to make God 'easier to manage' instead of patiently trusting His unseen timing?",
@@ -205,15 +235,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What was the single most sacred annual day described in Leviticus 16?",
-        options: ["Purim", "Day of Atonement (Yom Kippur)", "Hanukkah", "Feast of Lots"],
+        options: [
+          "The Festival of Booths in autumn",
+          "The Day of Atonement for national cleansing",
+          "The Feast of Weeks grain harvest",
+          "The Festival of Trumpets opening fall",
+        ],
         correctIndex: 1,
-        explanation: "On Yom Kippur the High Priest entered the Holy of Holies to make atonement for all Israel.",
+        explanation: "Yom Kippur (the Day of Atonement) was the single day each year the High Priest entered the Holy of Holies to make atonement for all Israel (Lev 16).",
       },
       {
         prompt: "Which famous command quoted by Jesus comes directly from Leviticus 19:18?",
-        options: ["Love your neighbor as yourself", "Turn the other cheek", "Walk two miles", "Build on rock"],
+        options: [
+          "Love your neighbor as yourself",
+          "Honor your father and mother in the land",
+          "Pray silently for those who mistreat you",
+          "Keep the Sabbath day completely separate and holy",
+        ],
         correctIndex: 0,
-        explanation: "Leviticus unites sacred worship with practical everyday neighbor-love.",
+        explanation: "Leviticus 19:18 unites temple holiness with practical neighbor-love, which Jesus named the second greatest commandment.",
       },
     ],
     reflectionPrompt: "Why is it helpful to see Leviticus as God's guide for living *near a holy God* rather than a dry rulebook?",
@@ -260,15 +300,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What archaeological clue distinguishes ancient Israelite villages from nearby Philistine cities?",
-        options: ["Absence of pig bones in Israelite refuse pits", "Glass roofs", "Marble fountains", "Gold coins"],
+        options: [
+          "Absence of pig bones in refuse pits",
+          "Clay idols stamped with Sinai laws",
+          "Walls built solely from river gravel",
+          "Tombs lined with imported fine linen",
+        ],
         correctIndex: 0,
-        explanation: "Dietary obedience left an unmistakable physical footprint in the soil!",
+        explanation: "Archaeologists routinely distinguish early Israelite settlements from neighboring Philistine cities by the striking absence of pork bones.",
       },
       {
         prompt: "According to Jesus in Mark 7:15–19, where does true spiritual defilement originate?",
-        options: ["Certain seafood", "From within the human heart", "Dusty sandals", "Clay pots"],
+        options: [
+          "Unwashed bowls from local markets",
+          "Within the human heart and its desires",
+          "Foods declared unclean in the desert law",
+          "Contact with traveling outsiders",
+        ],
         correctIndex: 1,
-        explanation: "Jesus fulfilled kosher symbols and aimed straight at heart transformation.",
+        explanation: "Jesus fulfilled the temporary dietary boundary markers and directed attention to inner heart transformation (Mark 7:18–19).",
       },
     ],
     reflectionPrompt: "How does reading Leviticus 11 alongside Mark 7 clear up why Christians eat differently while honoring the OT?",
@@ -313,15 +363,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What occurred every 50th year during Israel's Year of Jubilee?",
-        options: ["Taxes doubled", "Debts released, ancestral land returned, and captives freed", "Temples closed", "Fasting only"],
+        options: [
+          "Priests rotated their temple duties across new tribes",
+          "Debts were canceled, land returned, and captives freed",
+          "Tithes were doubled to replenish the national treasury",
+          "Every family traveled to Shiloh to renew Sinai vows",
+        ],
         correctIndex: 1,
-        explanation: "Jubilee pressed a radical reset button of mercy across society.",
+        explanation: "The Year of Jubilee sounded the ram's horn every 50th year to prevent generational poverty and remind Israel that all land belongs to God.",
       },
       {
         prompt: "Where did Jesus announce Himself as the fulfillment of Jubilee's 'year of the LORD's favor'?",
-        options: ["Synagogue in Nazareth (Luke 4)", "Rome", "Jericho", "Nineveh"],
+        options: [
+          "The synagogue in Nazareth",
+          "Herod's outer temple courtyard",
+          "A hillside above Lake Galilee",
+          "The public square by Jericho's gate",
+        ],
         correctIndex: 0,
-        explanation: "Jesus brings spiritual and restorative freedom to the brokenhearted.",
+        explanation: "In Luke 4:18–21, Jesus read Isaiah 61 inside Nazareth's synagogue and declared that Scripture fulfilled in Himself.",
       },
     ],
     reflectionPrompt: "Where in your budget or schedule do you sense God inviting a spirit of Jubilee generosity or rest?",
@@ -366,15 +426,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which two spies urged Israel to trust God and enter Canaan?",
-        options: ["Aaron & Miriam", "Caleb & Joshua", "Eli & Samuel", "Korah & Dathan"],
+        options: [
+          "Aaron and Miriam from Levi",
+          "Caleb and Joshua from Judah and Ephraim",
+          "Eleazar and Ithamar the priests",
+          "Korah and Dathan from the camp",
+        ],
         correctIndex: 1,
-        explanation: "Joshua and Caleb measured Canaan's walls against God's faithfulness.",
+        explanation: "Only Joshua and Caleb urged Israel to trust God's faithfulness rather than shrink back in fear before Canaan's fortified cities.",
       },
       {
         prompt: "What ironic twist later disproved the ten spies' 'grasshopper' fear (Joshua 2:9)?",
-        options: ["Rahab revealed Canaanites were actually terrified of Israel's God!", "The walls crumbled early", "No people lived there", "Rain washed them out"],
+        options: [
+          "Rahab revealed Canaanites were terrified of Israel's God",
+          "The walled cities had already been abandoned during famine",
+          "Rival Moabite armies had already breached Jericho's gates",
+          "Canaanite elders sent peace envoys to Kadesh before Israel marched",
+        ],
         correctIndex: 0,
-        explanation: "Fear often exaggerates the enemy and blinds us to what God is already doing.",
+        explanation: "The spies guessed how enemies saw them; Rahab later confessed that fear of the LORD had already melted Canaanite hearts.",
       },
     ],
     reflectionPrompt: "Where are you measuring an obstacle against *your* strength instead of God's?",
@@ -416,15 +486,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What simple act healed a bitten Israelite in Numbers 21:8–9?",
-        options: ["Paying 5 shekels", "Looking up in faith at the lifted bronze serpent", "Running to Egypt", "Fasting 7 days"],
+        options: [
+          "Offering a spotless lamb at Moses' tent door",
+          "Looking up in faith at the lifted bronze serpent",
+          "Bathing twice in the desert spring at Kadesh",
+          "Repeating the Sinai commandments before the elders",
+        ],
         correctIndex: 1,
-        explanation: "Faith simply receives God's provided healing.",
+        explanation: "God did not demand medicine, penance, or payment—simply looking up in trusting faith toward the remedy He provided brought healing.",
       },
       {
         prompt: "Why did Jesus mention Numbers 21:9 during His conversation with Nicodemus (John 3:14)?",
-        options: ["To foreshadow His own being 'lifted up' on the cross for eternal life", "To talk about metallurgy", "To warn about deserts", "To praise snakes"],
+        options: [
+          "To foreshadow His being lifted up on the cross",
+          "To illustrate how ritual relics eventually became idols",
+          "To contrast wilderness judgment with Sinai's covenant",
+          "To explain why prophets spoke in symbolic parables",
+        ],
         correctIndex: 0,
-        explanation: "Just as looking at the pole saved physically, trusting the lifted Christ saves eternally.",
+        explanation: "Just as looking at the lifted bronze serpent saved physically, trusting the lifted Christ on the cross brings eternal life (John 3:14–15).",
       },
     ],
     reflectionPrompt: "Are you staring down at the 'snakebite' problem—or lifting your eyes up to Jesus?",
@@ -469,15 +549,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What event legally allowed someone living inside a City of Refuge to return safely home?",
-        options: ["Paying 100 talents", "The death of the High Priest", "A solar eclipse", "Winning a race"],
+        options: [
+          "Paying a fixed silver fine to the victim's elders",
+          "The death of the serving High Priest",
+          "Completing seven full years of service in the city",
+          "A formal pardon issued during the Year of Jubilee",
+        ],
         correctIndex: 1,
-        explanation: "A stunning OT foreshadowing of liberation through Christ's death!",
+        explanation: "Remaining inside the sanctuary until the High Priest's death safeguarded fair justice while foreshadowing liberation through Christ's death.",
       },
       {
         prompt: "Who could access Israel's Cities of Refuge according to Numbers 35:15?",
-        options: ["Only kings", "Israelites AND resident foreigners equally", "Only Levites", "Only soldiers"],
+        options: [
+          "Only native-born men registered within the twelve tribes",
+          "Israelites and resident foreigners on equal terms",
+          "Only Levites serving near the tabernacle courtyard",
+          "Only elders cleared by the local gate court first",
+        ],
         correctIndex: 1,
-        explanation: "Equal protection under the law reflected God's impartial justice.",
+        explanation: "Equal protection for both native Israelites and resident foreigners reflected God's impartial justice against mob revenge.",
       },
     ],
     reflectionPrompt: "How does picturing Jesus as your City of Refuge offer peace when you feel overwhelmed or guilty?",
@@ -519,15 +609,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Hebrew word 'Shema' convey beyond simply hearing sound?",
-        options: ["Hearing paired with attentive obedience", "Whispering secrets", "Singing loudly", "Writing fast"],
+        options: [
+          "Hearing paired with obedient response",
+          "Reciting sacred vows softly at the gate",
+          "Memorizing lists for harvest feasts",
+          "Sitting silently away from family",
+        ],
         correctIndex: 0,
-        explanation: "Listening to God transforms daily choices and home life.",
+        explanation: "In Hebrew, šəmaʿ binds listening directly to wholehearted obedience that shapes daily family life.",
       },
       {
         prompt: "How did Jesus describe Deuteronomy 6:4–5 in Mark 12:29–30?",
-        options: ["Optional advice", "The greatest commandment of all", "Only for Levites", "Cancelled"],
+        options: [
+          "A wise guideline tailored mainly to temple teachers",
+          "The greatest commandment of the Law",
+          "A temporary pledge fulfilled once Israel settled Canaan",
+          "A ritual prayer required only before major festivals",
+        ],
         correctIndex: 1,
-        explanation: "Wholehearted love for God anchors every other command.",
+        explanation: "Wholehearted love for the one true God anchors every other command in Scripture.",
       },
     ],
     reflectionPrompt: "What natural daily rhythm (meals, drive, bedtime) helps keep God's word woven into your home?",
@@ -571,15 +671,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What military advantage made Sisera's army intimidating in the valley?",
-        options: ["900 iron chariots", "Warships", "Catapults", "Towers"],
+        options: [
+          "Nine hundred iron-fitted chariots",
+          "Naval fleets anchored along the coastal plain",
+          "Tall stone siege towers lining the Jezreel road",
+          "Mercenary archers hired from eastern desert kingdoms",
+        ],
         correctIndex: 0,
-        explanation: "On flat ground iron chariots dominated—until God turned the mud against them!",
+        explanation: "On flat valley terrain Sisera's iron chariots dominated—until God turned the flooded Kishon mud against them.",
       },
       {
         prompt: "What recurring cycle shapes the book of Judges?",
-        options: ["Sin → Oppression → Cry → Deliverance", "Joy → Law → Temple", "Fasting → Peace → Sleep", "None"],
+        options: [
+          "Sin, oppression, crying out, and deliverance",
+          "Worship, harvest, sacrifice, and rest",
+          "Prophecy, crowning, growth, and peace",
+          "Travel, famine, treaty, and return",
+        ],
         correctIndex: 0,
-        explanation: "Each cycle deepens Israel's longing for a true, lasting King.",
+        explanation: "Each repeating spiral of failure and rescue deepens Israel's longing for a truly righteous, lasting King.",
       },
     ],
     reflectionPrompt: "Who encourages your courage when you hesitate to obey God like Barak did?",
@@ -624,15 +734,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why did God trim Gideon's army from 32,000 down to just 300?",
-        options: ["Not enough food", "So Israel wouldn't boast their own strength saved them", "Too noisy", "Winter rain"],
+        options: [
+          "Not enough valley food for thousands",
+          "So Israel would not boast its own strength won",
+          "A tiny force could cross unseen",
+          "Twenty-five men represented each tribe",
+        ],
         correctIndex: 1,
-        explanation: "Weakness keeps the spotlight clearly on God's saving hand.",
+        explanation: "God removed over 99% of Gideon's force (Judg 7:2) so the spotlight stayed unmistakably on His saving power.",
       },
       {
         prompt: "What 'weapons' did Gideon's 300 carry into the night attack?",
-        options: ["Iron swords only", "Trumpets, empty clay jars, and torches", "Chariots", "Catapults"],
+        options: [
+          "Bronze shields, short daggers, and oiled leather slings",
+          "Trumpets, empty clay jars, and lit torches",
+          "Iron spears, wooden bows, and painted battle banners",
+          "Light chariots, fire arrows, and signal drums",
+        ],
         correctIndex: 1,
-        explanation: "Broken clay jars letting bright light shine out echoes 2 Cor 4:7!",
+        explanation: "Shattering clay jars so bright torches blazed out with 300 blasts threw Midian's sleeping camp into panic—later echoed in 2 Cor 4:7.",
       },
     ],
     reflectionPrompt: "Where do you feel outnumbered or under-resourced—and how does Gideon's 300 shift your outlook?",
@@ -674,15 +794,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "About how much grain was the 'ephah' of barley Ruth gathered in one day?",
-        options: ["1 cup", "About 20 quarts (~30 lb)", "100 bushels", "A handful"],
+        options: [
+          "Two pints for an evening meal",
+          "Roughly twenty quarts, nearly thirty pounds",
+          "Five bushels across two carts",
+          "Enough loose grain for one pouch",
+        ],
         correctIndex: 1,
-        explanation: "Boaz intentionally instructed his workers to leave overflowing grain for Ruth.",
+        explanation: "One ephah (~20 quarts / ~30 lb) represented nearly two weeks of food—reflecting Boaz's deliberate generosity toward Ruth.",
       },
       {
         prompt: "Which future kings descend directly from Ruth and Boaz?",
-        options: ["Saul & Ahab", "King David and ultimately Jesus!", "Nebuchadnezzar", "Herod"],
+        options: [
+          "King Saul and his son Jonathan of Benjamin",
+          "King David and ultimately Jesus the Messiah",
+          "King Ahab and later rulers of northern Israel",
+          "King Josiah and the final kings of Babylon",
+        ],
         correctIndex: 1,
-        explanation: "God delights in welcoming faithful outsiders right into Messiah's family tree.",
+        explanation: "God wove a loyal Moabite widow and a generous Bethlehem farmer straight into the royal lineage of David and Jesus.",
       },
     ],
     reflectionPrompt: "Where can you show Boaz-level generosity ('leave a little extra on purpose') this week?",
@@ -724,15 +854,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which famous New Testament song directly echoes Hannah's prayer in 1 Samuel 2?",
-        options: ["Mary's Magnificat (Luke 1)", "Paul's hymn in Athens", "Peter at Pentecost", "Song of Moses"],
+        options: [
+          "Mary's song of praise in Luke's Gospel",
+          "Paul's speech before the council in Athens",
+          "Peter's sermon during the feast of Pentecost",
+          "Zechariah's prophecy over John's naming",
+        ],
         correctIndex: 0,
-        explanation: "Both women sang of God flipping worldly pride upside down in mercy.",
+        explanation: "Mary's Magnificat (Luke 1:46–55) closely echoes Hannah's song about God lifting the humble and toppling proud powers.",
       },
       {
         prompt: "What landmark messianic title appears for the first time in 1 Samuel 2:10?",
-        options: ["Pharisee", "His Anointed / Messiah", "Apostle", "Deacon"],
+        options: [
+          "The High Priest of the eternal order",
+          "God's Anointed King, or Messiah",
+          "The Suffering Servant of the nations",
+          "The Prophet greater than Moses",
+        ],
         correctIndex: 1,
-        explanation: "Hannah launches the monarchy story pointing forward to the coming King.",
+        explanation: "Before Israel even had a king, Hannah used māšîaḥ ('anointed one / Messiah') for the first time in Scripture.",
       },
     ],
     reflectionPrompt: "What answered prayer in your life deserves a grateful song like Hannah's?",
@@ -774,15 +914,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why did David refuse to kill Saul even when Saul was vulnerable inside the cave?",
-        options: ["He feared guards", "He respected God's anointed king and trusted God to judge fairly", "He had no knife", "It was too dark"],
+        options: [
+          "He feared Saul's guards stationed outside the cave mouth",
+          "He honored God's anointed king and trusted God to judge",
+          "He had sworn an oath never to carry iron near Saul",
+          "He hoped a public treaty would win over Saul's army",
+        ],
         correctIndex: 1,
-        explanation: "David refused to grasp the throne through violence or revenge.",
+        explanation: "Even with a clear chance to seize the throne, David refused violent shortcuts and entrusted justice to the LORD (1 Sam 24:12).",
       },
       {
         prompt: "Where is the oasis canyon of En-Gedi located?",
-        options: ["By the Sea of Galilee", "On the western shore of the Dead Sea", "Near Nineveh", "In Egypt"],
+        options: [
+          "Along the fertile western shore of the Sea of Galilee",
+          "On the steep western shore of the Dead Sea",
+          "Beside the northern headwaters near Mount Hermon",
+          "Along the caravan route north of Nineveh",
+        ],
         correctIndex: 1,
-        explanation: "Waterfalls and deep cliffs made En-Gedi a classic desert hideout.",
+        explanation: "Freshwater waterfalls and deep limestone caves overlooking the Dead Sea made En-Gedi an ideal wilderness refuge.",
       },
     ],
     reflectionPrompt: "Where are you tempted to take a shortcut or 'get even' instead of leaving judgment with God?",
@@ -824,15 +974,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why did David show extraordinary kindness to Saul's grandson Mephibosheth?",
-        options: ["To collect gold", "To honor his covenant love (chesed) promise made to Jonathan", "Because Saul ordered it", "To win a war"],
+        options: [
+          "To collect taxes from Benjamin's hills",
+          "To keep his covenant oath to Jonathan",
+          "To honor King Saul's final decree",
+          "To calm elders threatening revolt",
+        ],
         correctIndex: 1,
-        explanation: "Pure covenant grace—not anything Mephibosheth earned!",
+        explanation: "David acted purely from covenant love (chesed) sworn years earlier to Jonathan, not from anything Mephibosheth could repay.",
       },
       {
         prompt: "How did Mephibosheth's life change in 2 Samuel 9:11–13?",
-        options: ["He stayed hidden", "He ate continually at the king's table like one of David's sons", "He moved to Egypt", "He became tax collector"],
+        options: [
+          "He stayed safely inside Lo-Debar",
+          "He ate continually at David's table",
+          "He governed southern hill towns",
+          "He kept records inside Hebron",
+        ],
         correctIndex: 1,
-        explanation: "Full restoration, belonging, and provision by royal grace.",
+        explanation: "Mephibosheth received full adoption, honor, and ongoing provision at the king's own table—a vivid OT portrait of grace.",
       },
     ],
     reflectionPrompt: "Do you see yourself sitting nervously in Lo-Debar—or resting at the King's table as His adopted child?",
@@ -877,15 +1037,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which Genesis 1 verb does David intentionally pray in Psalm 51:10 ('Create in me a pure heart')?",
-        options: ["Bārāʾ (uniquely divine creation)", "Šālôm", "Pāsaḥ", "Kāphar"],
+        options: [
+          "Bārāʾ, reserved uniquely for God's creating",
+          "Šālôm, describing covenant peace and wholeness",
+          "Pāsaḥ, recalling the angel passing over homes",
+          "Kāphar, meaning to cover or wipe away guilt",
+        ],
         correctIndex: 0,
-        explanation: "A transformed heart takes nothing less than God's own creative miracle.",
+        explanation: "David used bārāʾ (H1254), the Genesis 1 verb exclusively describing God's creative work, because a pure heart requires a miracle of grace.",
       },
       {
         prompt: "How did David respond instantly when Nathan said, 'You are the man!'?",
-        options: ["Blamed advisors", "Immediately confessed 'I have sinned against the LORD'", "Fled town", "Jailed Nathan"],
+        options: [
+          "He claimed royal advisors hid Uriah's death from him",
+          "He confessed plainly that he had sinned against God",
+          "He requested seven days of private fasting before replying",
+          "He offered extra temple sacrifices to settle the matter",
+        ],
         correctIndex: 1,
-        explanation: "Honest repentance opened the door to forgiveness and renewal.",
+        explanation: "Unlike Saul's excuse-making, David's immediate, undefended confession opened the door to forgiveness and renewal.",
       },
     ],
     reflectionPrompt: "Why does praying Psalm 51:10 ('create in me a pure heart') bring more freedom than trying to hide failure?",
@@ -927,15 +1097,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Hebrew phrase translated 'discerning heart' in 1 Kings 3:9 literally mean?",
-        options: ["Loud voice", "A hearing / listening heart", "Fast mind", "Strong arms"],
+        options: [
+          "A decisive voice commanding loyal armies",
+          "A hearing and listening heart",
+          "A swift mind trained in ancient proverbs",
+          "A steady hand for writing royal treaties",
+        ],
         correctIndex: 1,
-        explanation: "True wisdom listens carefully to God before acting.",
+        explanation: "The Hebrew phrase lēḇ šōmēaʿ literally means 'a hearing/listening heart'—showing biblical wisdom starts with listening humbly to God.",
       },
       {
         prompt: "Why was God so pleased with Solomon's request?",
-        options: ["He asked to serve God's people well rather than chasing wealth or revenge", "He asked for horses", "He kept silent", "He left Gibeon"],
+        options: [
+          "He sought wisdom to serve God's people well",
+          "He asked for local stone only",
+          "He asked for modest peace only",
+          "He awaited approval from elders",
+        ],
         correctIndex: 0,
-        explanation: "Selfless motives delight the generous heart of God.",
+        explanation: "God delighted in Solomon's selfless motive to govern well and generously added wealth and honor beyond what he asked.",
       },
     ],
     reflectionPrompt: "If God offered you one blank-check prayer focused on *character* today, what would you ask for?",
@@ -980,15 +1160,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What vital theological caveat did Solomon pray right inside his gleaming new Temple?",
-        options: ["God sleeps there only", "'Even the highest heaven cannot contain You'", "Foreigners can't pray", "No more prayers needed"],
+        options: [
+          "God promised to dwell permanently behind the cedar doors",
+          "Even the highest heaven cannot contain You",
+          "Only Levites may pray aloud within the inner courtyard",
+          "The temple replaces every earlier promise made to Sinai",
+        ],
         correctIndex: 1,
-        explanation: "God graciously meets us without ever being confined by human walls.",
+        explanation: "Even while dedicating Israel's grandest building, Solomon confessed that God graciously meets His people without ever being confined by walls.",
       },
       {
         prompt: "Who else did Solomon ask God to hear and welcome in 1 Kings 8:41–43?",
-        options: ["Foreigners from distant lands seeking God's name", "Only soldiers", "Only kings", "Only poets"],
+        options: [
+          "Foreigners who seek God's name",
+          "Envoys bringing royal tribute",
+          "Converts living among elders",
+          "Merchants sailing toward Egypt",
+        ],
         correctIndex: 0,
-        explanation: "Mission to all nations beats straight through Israel's temple prayer.",
+        explanation: "Solomon's prayer reflects Genesis 12's global vision, inviting curious outsiders from every nation to pray and be heard by the LORD.",
       },
     ],
     reflectionPrompt: "Do you treat God's presence as boxed inside one hour/building, or open everywhere you walk?",
@@ -1030,15 +1220,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why was Mount Carmel such a pointed stage against Baal?",
-        options: ["Baal was worshipped as the storm/rain god and Carmel was his lush peak", "It was near Egypt", "It held gold mines", "It was flat desert"],
+        options: [
+          "Baal was revered as storm god over lush Carmel",
+          "Carmel housed the ark during Ahab's divided reign",
+          "Phoenician kings kept their main silver treasury there",
+          "The mountain lay along the dry edge of the Dead Sea",
+        ],
         correctIndex: 0,
-        explanation: "God exposed Baal's emptiness on his own supposed turf.",
+        explanation: "Mount Carmel was a lush coastal peak tied to Baal, the Canaanite storm god—exposing Baal's impotence on his own supposed turf.",
       },
       {
         prompt: "Why did Elijah rebuild the altar with twelve stones?",
-        options: ["One per month", "To recall all twelve tribes under one covenant", "Small stones", "For fun"],
+        options: [
+          "To mark the twelve months since the drought began",
+          "To recall all twelve tribes under one covenant",
+          "To match the height of Baal's taller stone pillar",
+          "To represent each prophet who stayed hidden in caves",
+        ],
         correctIndex: 1,
-        explanation: "Even in division, Israel remained one covenant family under God.",
+        explanation: "Even while politically split, Israel remained one covenant family belonging to the LORD.",
       },
     ],
     reflectionPrompt: "Where are you tempted to hedge bets between God and lesser securities?",
@@ -1080,15 +1280,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What was the very first thing God gave exhausted, despairing Elijah under the broom tree?",
-        options: ["A long lecture", "Fresh baked bread, water, and rest", "A new sword", "Another mountain"],
+        options: [
+          "Sheer silence echoing his victory",
+          "Freshly baked bread, water, and deep sleep",
+          "A royal pledge keeping Jezebel away",
+          "New orders to confront Ahab again",
+        ],
         correctIndex: 1,
-        explanation: "God cares tenderly for both our weary bodies and our anxious souls.",
+        explanation: "Before speaking a word about theology or future ministry, God tenderly met Elijah's exhausted body with food, water, and rest.",
       },
       {
         prompt: "Where did the LORD meet Elijah in 1 Kings 19:12?",
-        options: ["In the windstorm", "In the earthquake", "In a gentle whisper", "In the fire"],
+        options: [
+          "Inside the shattering windstorm crossing the peak",
+          "Inside the earthquake trembling beneath the cave",
+          "In the quiet sound of a gentle whisper",
+          "Inside the blazing fire following the quake",
+        ],
         correctIndex: 2,
-        explanation: "God often works most powerfully in quiet, steady presence.",
+        explanation: "Literally 'the sound of sheer silence,' God revealed His steady presence was not limited to dramatic fireworks.",
       },
     ],
     reflectionPrompt: "When you're running on empty, do you expect God to lecture you—or offer bread, rest, and a gentle whisper?",
@@ -1130,15 +1340,25 @@ export const INTERMEDIATE_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What insulted Naaman's pride at Elisha's doorstep?",
-        options: ["He was asked to wash 7 times in the ordinary Jordan River instead of a grand ceremony", "He forgot money", "It rained", "No horses"],
+        options: [
+          "He was asked to wash in the Jordan River",
+          "He had to leave silver at the city's outer gate",
+          "He had to wait outside for seven days",
+          "He was told to send his guard home",
+        ],
         correctIndex: 0,
-        explanation: "Grace refuses to flatter pride or accept bribes.",
+        explanation: "Naaman expected a grand healing ceremony fitting his status; simple obedience in muddy water confronted his pride so grace could heal.",
       },
       {
         prompt: "Who first pointed Naaman toward Israel's prophet?",
-        options: ["The king of Aram", "A humble young Israelite servant girl", "A priest", "A merchant"],
+        options: [
+          "A sympathetic advisor serving in Aram's royal court",
+          "A humble young Israelite servant girl",
+          "An exiled priest living near Damascus' main market",
+          "A Phoenician merchant who had traded in Samaria",
+        ],
         correctIndex: 1,
-        explanation: "God loves using small, kind voices to reach powerful hearts.",
+        explanation: "God used a nameless captive girl showing unexpected kindness to her enemy household to open the door to Naaman's healing.",
       },
     ],
     reflectionPrompt: "Where might pride be resisting a simple, humble step God is inviting you to take?",

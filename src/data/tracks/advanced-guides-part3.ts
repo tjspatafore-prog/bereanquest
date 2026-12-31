@@ -76,14 +76,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader cites Ecc 12:8 ('Everything is futile!') and Ecc 12:12 ('much study wearies the body') to argue the Bible rejects intellectual effort and sees earthly life as meaningless.",
       options: [
-        "They isolate hyperbole from the epilogue's frame (vv. 9–14), which actually praises the Teacher's careful study (*goads and nails*) and calls life under God deeply meaningful and morally accountable.",
-        "They overlook that Solomon wrote Ecclesiastes strictly for kings rather than ordinary students.",
-        "They miss that *heḇel* in Hebrew literally means 'immoral' rather than 'fleeting vapor.'",
-        "They wrongly assume Ecclesiastes belongs in the wisdom books rather than the Torah.",
+        "They isolate hyperbole from the epilogue frame, which honors careful study and calls life under God deeply accountable.",
+        "They miss that verse 8 describes only royal disappointment during Solomon's reign rather than speaking to students.",
+        "They overlook that the closing poem favors quiet manual labor while gently discouraging long philosophical debates.",
+        "They read the proverb literally as a warning about eye strain caused by studying scrolls in dim courtyard light.",
       ],
       correctIndex: 0,
       explanation:
-        "Read within its frame (Ecc 12:9–14), the epilogue honors diligent wisdom (*searching out accurate words of truth*) while warning against chasing infinite books without anchoring life in the fear of God.",
+        
+        "Read within its frame (Ecc 12:9–14), the epilogue honors diligent wisdom—comparing the Teacher's careful words to goads and firmly embedded nails—while clarifying that heḇel ('fleeting vapor,' not 'futile nonsense') warns against chasing infinite books apart from the fear of God.",
       kind: "hermeneutics",
       connectionRef: "Ecc 12:13–14",
     },
@@ -168,14 +169,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which approach best honors how Jewish and Christian interpreters read the Song of Songs without distorting the text?",
       options: [
-        "Treating the book strictly as a coded map of Solomon's military campaigns while dismissing its romantic poetry.",
-        "Affirming first the literal celebration of faithful human covenant love, while also hearing how its Edenic imagery canonically echoes God's fierce love for His people (Hos 2:19–20; Eph 5:32).",
-        "Claiming the book condemns physical desire entirely and praises only monastic isolation.",
-        "Reading Song 8:6 as proof that money can purchase divine blessing if enough wealth is offered at the temple.",
+        "Reading every romantic metaphor exclusively as a coded allegory so physical affection stays safely outside the literal meaning.",
+        "Affirming first the literal celebration of faithful covenant love, while hearing how its imagery echoes God's love for His people.",
+        "Treating the book strictly as secular Near Eastern wedding verse with no enduring canonical link to covenant theology or Christ.",
+        "Interpreting the poem mainly as a moral caution urging young listeners to avoid intense emotion until family negotiations conclude.",
       ],
       correctIndex: 1,
       explanation:
-        "Canonically, the Song's typological power depends on its literal goodness: if human covenant love were shameful, it could never mirror Christ's faithful delight in His Bride.",
+        
+        "Canonically, the Song's typological power depends on its literal goodness: if faithful human covenant love were shameful, it could never mirror God's fierce love for His people (Hos 2:19–20) or Christ's delight in His Bride (Eph 5:32).",
       kind: "hermeneutics",
       connectionRef: "Eph 5:31–32",
     },
@@ -269,14 +271,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A commentator reads 1 Ki 3:13 ('I will give you riches and honor') alongside Solomon's gold-plated temple to teach a universal guarantee that God always rewards faithful prayer with massive wealth.",
       options: [
-        "They assume 1 Kings 3 describes an event that happened after the Babylonian exile.",
-        "They confuse cedar panels with Babylonian ziggurat bricks.",
-        "They turn a unique, covenant-era promise to Israel's king—explicitly conditioned on ongoing obedience (v. 14)—into a blanket prosperity formula, ignoring that Jesus and the apostles walked in poverty.",
-        "They forget that Solomon asked God for military horses instead of discernment.",
+        "They overlook that Solomon's wealth served purely as diplomatic tribute owed to Phoenician builders and fleets.",
+        "They treat the dream vision as a symbolic parable praising wisdom's hidden worth rather than literal prosperity.",
+        "They turn a unique royal covenant promise conditioned on obedience into a blanket prosperity formula for every believer.",
+        "They separate chapter three from chapter four's detailed trade lists explaining how regional commerce raised Jerusalem's wealth.",
       ],
       correctIndex: 2,
       explanation:
-        "Descriptive royal-covenant promises (like Solomon's unmatched wisdom and splendor) are tied to his unique redemptive-historical office and condition (1 Ki 3:14)—which he later breached (1 Ki 11).",
+        
+        "Descriptive royal-covenant promises (like Solomon's unmatched wisdom and splendor) are tied to his unique redemptive-historical office and explicitly conditioned on ongoing obedience (1 Ki 3:14)—which he later breached (1 Ki 11)—while Jesus and the apostles walked in simplicity.",
       kind: "hermeneutics",
       connectionRef: "1 Ki 3:14",
     },
@@ -361,14 +364,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: When reading 1 Ki 8:29 ('My Name shall be there'), what theological safeguard prevents us from concluding God literally shrinks inside Jerusalem's stone walls?",
       options: [
-        "Hebrew scholars later removed v. 29 from the text during the Maccabean revolt.",
-        "Verse 29 only applies to angels visiting Jerusalem during the Feast of Booths.",
-        "Solomon's prayer refers strictly to a future rebuilding of the temple in Babylon.",
-        "Solomon pairs 'Name-theology' with vv. 27 & 30's explicit refrain—*the highest heavens cannot contain You* and *hear from heaven, Your dwelling place*—showing the temple is a covenant meeting point, not a cage.",
+        "The prayer narrows the Name strictly to the Ark inside the inner room, leaving the outer courts as ordinary civic space.",
+        "The dedication speech adopts diplomatic language assuring foreign ambassadors that Israel honors heaven above local shrines.",
+        "The surrounding chapters treat Jerusalem's temple merely as a temporary shrine awaiting a grander sanctuary built after exile.",
+        "Solomon balances Name-theology with declaring heaven cannot contain God, framing the temple as a meeting point rather than a cage.",
       ],
       correctIndex: 3,
       explanation:
-        "Deuteronomic *Name-theology* keeps transcendence and immanence in balance: God genuinely commits to meet His people there without ever being spatially imprisoned by human architecture.",
+        
+        "Deuteronomic Name-theology keeps transcendence and immanence in balance: 1 Ki 8:27 and 8:30 remind worshippers that the highest heavens cannot contain God and He hears from heaven, so the temple is a covenant meeting point, never a spatial cage.",
       kind: "hermeneutics",
       connectionRef: "Acts 17:24–25",
     },
@@ -438,14 +442,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone defends Jeroboam by claiming he never forced Israel to abandon Yahweh—he simply built convenient regional campuses using familiar bull pedestals for national unity.",
       options: [
-        "1 Kings 12:30–33 explicitly brands the innovation *a sin*, because it violated God's revealed word regarding place, iconography, priesthood, and calendar—replacing obedience with political expediency.",
-        "Jeroboam actually demolished the golden calves after his first year on the throne.",
-        "The bull statues were officially approved by the prophet Ahijah in Shiloh.",
-        "Northern Israel had no border with Judah, so pilgrims could not have traveled south anyway.",
+        "First Kings brands it sin for violating God's word on place, imagery, priesthood, and calendar for political expediency.",
+        "The narrative criticizes mainly the costly bronze craftsmanship rather than objecting to the northern shrines or altered feast dates.",
+        "The historian objects primarily to Jeroboam's low family status, arguing only Davidic descendants could dedicate worship sites.",
+        "The text concedes the calves were acceptable temporarily until northern Israel negotiated safe pilgrim routes back through Judah.",
       ],
       correctIndex: 0,
       explanation:
-        "Synchronistic 'convenient worship' is the deadliest idol because it keeps orthodox vocabulary (*who brought you out of Egypt*) while quietly rearranging God's commands around human comfort and power.",
+        
+        "Synchronistic 'convenient worship' is deadly because it keeps orthodox vocabulary ('who brought you out of Egypt') while quietly rearranging God's commands around human comfort and power—which 1 Ki 12:30–33 explicitly brands 'a sin.'",
       kind: "hermeneutics",
       connectionRef: "Deut 12:4–8",
     },
@@ -530,14 +535,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Elijah deliberately arrange *twelve stones* (1 Ki 18:31) for the rebuilt altar inside the separated Northern Kingdom of Israel?",
       options: [
-        "Twelve stones were required by Phoenician architects to prevent coastal erosion.",
-        "He makes a silent theological statement: despite political division, God still recognizes one unified covenant people descended from Jacob—refusing to validate Ahab's fractured identity.",
-        "The northern kingdom possessed twelve competing capitals at the time.",
-        "He intended to dedicate each stone to a different local spring around Carmel.",
+        "He replicates traditional hillside altar architecture so Baal worshippers will recognize a familiar regional sanctuary form.",
+        "He makes a silent covenant claim that God still sees one unified twelve-tribe people despite political division under Ahab.",
+        "He honors each of the remaining southern clans supporting Judah while symbolizing a clean break from the northern crown.",
+        "He marks the twelve months of Israel's agricultural cycle to challenge Baal's supposed control over seasonal rainstorms.",
       ],
       correctIndex: 1,
       explanation:
-        "Every physical detail in prophetic narrative carries theology: twelve stones quietly assert that Israel's political split never cancels God's singular covenant promise to all twelve tribes.",
+        
+        "Every physical detail in prophetic narrative carries theology: arranging twelve stones (1 Ki 18:31) inside the separated Northern Kingdom quietly asserts that Israel's political split never cancels God's singular covenant promise to Jacob's twelve tribes.",
       kind: "hermeneutics",
       connectionRef: "1 Ki 18:31",
     },
@@ -616,14 +622,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader assumes Elisha's parting words ('Go in peace', 2 Ki 5:19) prove that Scripture endorses syncretistic worship of Rimmon alongside Yahweh for all believers.",
       options: [
-        "Elisha actually required Naaman to remain in Samaria permanently and surrender his citizenship.",
-        "The Hebrew phrase 'Go in peace' translates literally as 'You are excommunicated.'",
-        "Narrative silence isn't universal endorsement: Naaman explicitly confesses exclusive allegiance to Israel's God (v. 15) and asks pardon for his unavoidable civil duty; Elisha shows pastoral patience toward an infant convert.",
-        "Rimmon was actually another approved Hebrew name for the God of Abraham.",
+        "Elisha offers a formal legal dispensation allowing royal officials to worship neighboring deities privately during state duties.",
+        "The parting phrase signals subtle prophetic disapproval, releasing Naaman to learn obedience slowly without Israel's further help.",
+        "Narrative silence is not endorsement, since Naaman confesses exclusive faith and Elisha shows grace to a new convert.",
+        "The text treats Rimmon merely as a harmless civic emblem honoring Syrian history rather than an actual religious loyalty.",
       ],
       correctIndex: 2,
       explanation:
-        "Good hermeneutics distinguishes *descriptive pastoral patience* in a transitional moment from *prescriptive endorsement* of idolatry—holding firm to Naaman's monotheistic confession in v. 15.",
+        
+        "Good hermeneutics distinguishes descriptive pastoral patience in a transitional moment from prescriptive endorsement of idolatry—holding firm to Naaman's monotheistic confession in 2 Ki 5:15 alongside his plea for pardon in unavoidable civil duty.",
       kind: "hermeneutics",
       connectionRef: "Luke 4:27",
     },
@@ -708,14 +715,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What common misconception about Old Testament judgment does 2 Kings 17:13 decisively correct?",
       options: [
-        "That God only punished Israel because they failed to build high enough fortification walls around Samaria.",
-        "That Judah stayed completely sinless while Northern Israel alone drifted into compromise.",
-        "That Assyria worshiped the same covenant God as the prophets Elijah and Elisha.",
-        "That God strikes impulsively without notice—v. 13 shows God sent prophet after prophet warning Israel and Judah to turn and live *long before* exile fell.",
+        "That exile resulted purely from geopolitical miscalculation rather than reflecting Israel's moral drift from the Sinai covenant.",
+        "That northern tribes alone drifted from pure worship while Judah remained faithfully guarded inside Jerusalem's stone temple.",
+        "That covenant warnings remained hidden from ordinary villagers, leaving only royal advisors accountable for spiritual decline.",
+        "That God strikes impulsively without warning, yet verse 13 notes centuries of prophets warning both kingdoms first.",
       ],
       correctIndex: 3,
       explanation:
-        "The Deuteronomistic autopsy highlights *slow-to-anger patience*: 200 years of Elijah, Elisha, Amos, and Hosea preceded 722 BC, proving exile followed persistent refusal, never caprice.",
+        
+        "The Deuteronomistic autopsy highlights slow-to-anger patience: 200 years of Elijah, Elisha, Amos, and Hosea preceded 722 BC, proving exile followed persistent refusal rather than caprice.",
       kind: "hermeneutics",
       connectionRef: "2 Ki 17:13",
     },
@@ -794,14 +802,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers claim Huldah's promise that Josiah would 'be gathered to your grave in peace' (2 Ki 22:20) failed because Josiah was killed in battle at Megiddo (2 Ki 23:29).",
       options: [
-        "Hebrew idiom *in peace* means dying in personal covenant favor **before** the national calamity of Jerusalem's 586 BC burning struck—precisely what the next clause ('your eyes will not see all the calamity') immediately defines.",
-        "Josiah was secretly resurrected after Megiddo and lived peacefully in Egypt.",
-        "Huldah was actually a false prophet who opposed Hilkiah's discovery.",
-        "The battle of Megiddo occurred before Josiah ever discovered the Book of the Law.",
+        "The idiom means dying in covenant favor before Jerusalem's calamity, as the next clause clarifies.",
+        "The phrase promises a peaceful domestic reign generally, leaving Egypt's clash outside Huldah's purview.",
+        "The oracle reflects conditional hope that depended on avoiding Pharaoh Neco's army near Megiddo.",
+        "The wording describes Josiah's calm courage in battle rather than addressing later national events.",
       ],
       correctIndex: 0,
       explanation:
-        "Always let the immediate clause interpret the idiom: Huldah explicitly explains what 'in peace' means—spared from witnessing the impending destruction of Jerusalem.",
+        
+        "Always let the immediate clause interpret the idiom: Huldah explicitly defines 'in peace' (2 Ki 22:20) by saying 'your eyes will not see all the calamity'—sparing Josiah from witnessing Jerusalem's impending destruction.",
       kind: "hermeneutics",
       connectionRef: "2 Ki 22:20",
     },
@@ -880,14 +889,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which theological mistake turns 2 Chronicles 20 into a misreading rather than a faithful reading of the Chronicler's message?",
       options: [
-        "Noting that Jehoshaphat grounded his prayer in God's past covenant promises to Abraham (v. 7).",
-        "Claiming that singing loudly guarantees physical invincibility in every battle, ignoring that 2 Chr 20 describes a *specific prophetic word* given to Judah (vv. 14–17) rather than a magical formula replacing prudence.",
-        "Recognizing the direct literary echo of Exodus 14:13 in Jahaziel's oracle (v. 17).",
-        "Observing that worship preceded visible victory in the Tekoa wilderness.",
+        "Treating Jehoshaphat's appeal to Abraham's promise as an example of covenant-grounded prayer during overwhelming national crisis.",
+        "Turning a specific prophetic oracle into a blanket formula claiming loud singing guarantees invincibility in every battle.",
+        "Highlighting the literary echo of Exodus 14 inside Jahaziel's reassurance to stand firm and watch God's deliverance unfold.",
+        "Noting that public praise preceded the visible outcome in the wilderness, displaying confident trust in God's spoken promise.",
       ],
       correctIndex: 1,
       explanation:
-        "Jehoshaphat acted on an explicit, Spirit-spoken oracle (*Tomorrow march down…*, v. 16). True faith obeys God's *actual word* rather than forcing historical miracles into reckless formulas.",
+        
+        "Jehoshaphat acted on an explicit, Spirit-spoken oracle (2 Chr 20:14–17: 'Tomorrow march down…'). True faith obeys God's actual word rather than forcing unique historical miracles into reckless formulas.",
       kind: "hermeneutics",
       connectionRef: "2 Chr 20:15–17",
     },
@@ -957,14 +967,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone argues Obadiah proves God only cares about narrow tribal revenge because it focuses exclusively on punishing Edom.",
       options: [
-        "Obadiah actually praises Edom for assisting Judean refugees escaping Babylon.",
-        "Obadiah predicts that Israel will never face judgment for its own sins.",
-        "Verse 15 immediately widens the verdict to *all the nations*, and v. 21 directs history not toward Judah's ego but toward God's righteous reign (*the kingdom will be the LORD's*).",
-        "Obadiah was addressed to Assyria rather than the descendants of Esau.",
+        "The book addresses Edom solely as a family mediator dispute while leaving neighboring empires completely outside divine scrutiny.",
+        "The oracle promises unconditional national restoration for Judah without holding Israel itself accountable to righteous standards.",
+        "Verse 15 widens judgment to all nations, and verse 21 points past Judah's pride to God's righteous reign over history.",
+        "The prophet uses poetic exaggeration common in ancient grief laments rather than offering a literal ethical verdict on cruelty.",
       ],
       correctIndex: 2,
       explanation:
-        "In the Prophets, indicting one arrogant bully serves as a moral mirror for every empire: universal justice measures all nations equally against cruelty toward the vulnerable.",
+        
+        "In the Prophets, indicting one arrogant bully serves as a moral mirror for every empire: universal justice measures all nations equally against cruelty toward the vulnerable, culminating in 'the kingdom will be the LORD's' (Obad 21).",
       kind: "hermeneutics",
       connectionRef: "Obad 1:15",
     },
@@ -1034,14 +1045,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What crucial New Testament Christological insight surfaces when we compare Joel 2:32 ('name of the LORD') with Romans 10:13?",
       options: [
-        "Paul argues Joel's prophecy only applied to natural disasters like locust swarms.",
-        "Paul alters Joel's text to restrict salvation solely to those born in Judea.",
-        "Paul claims the Holy Spirit withdrew from believers after Pentecost ended.",
-        "Paul cites Yahweh's saving Name from Joel 2:32 and applies it directly to calling upon *Jesus*—one of the NT's clearest claims that Jesus shares the divine identity of YHWH.",
+        "Paul narrows Joel's broad mercy offer to baptized leaders, reflecting the stricter membership boundaries of early churches.",
+        "Paul treats Joel's phrase purely as poetic background without intending to comment directly on Jesus' status before God.",
+        "Paul shifts the quote's focus from personal salvation back to national survival during rising pressure from Roman governors.",
+        "Paul applies Joel's saving Name of Yahweh directly to calling on Jesus, claiming Jesus shares God's own divine identity.",
       ],
       correctIndex: 3,
       explanation:
-        "When apostles quote OT 'YHWH' texts directly of Jesus (Rom 10:9–13; cf. Phil 2:10–11), they aren't playing loose with Scripture—they are witnessing to Jesus' full deity.",
+        
+        "When apostles quote OT 'YHWH' texts directly of Jesus (Joel 2:32 in Rom 10:9–13; cf. Phil 2:10–11), they aren't playing loose with Scripture—they are witnessing clearly to Jesus' full deity.",
       kind: "hermeneutics",
       connectionRef: "Rom 10:13",
     },
@@ -1120,14 +1132,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many treat Jonah's sudden flight in ch. 1 as simple fear of sailing or cowardice before Assyria's violent army.",
       options: [
-        "Jonah 4:2 reveals the real motive: he fled precisely because he *knew* God was gracious and compassionate (Exod 34:6) and feared Nineveh might actually repent and be forgiven.",
-        "Jonah was actually sailing west to recruit Egyptian soldiers against Assyria.",
-        "The text explains in ch. 1 that Jonah misheard 'Tarshish' as 'Nineveh.'",
-        "Jonah ran away because he secretly worshiped the storm gods of the Mediterranean sailors.",
+        "Chapter 4 reveals he fled because he knew God's mercy and feared Nineveh would actually repent and receive forgiveness.",
+        "The opening voyage shows prophetic hesitation before unfamiliar pagan customs rather than expressing theological protest against mercy.",
+        "Jonah's departure reflects lingering sorrow over northern Israel's hardships, leaving him simply too weary for foreign travel.",
+        "The narrative portrays Jonah fleeing mainly to avoid public mockery if Nineveh ignored his brief warning inside the city.",
       ],
       correctIndex: 0,
       explanation:
-        "Reading Jonah 1 without Jonah 4 misses the book's sharp irony: Jonah isn't worried about *failing* in Nineveh—he's terrified of *succeeding* and watching God forgive Israel's worst enemy.",
+        
+        "Reading Jonah 1 without Jonah 4 misses the book's sharp irony: Jonah 4:2 quotes Exodus 34:6, revealing he wasn't afraid of failing in Nineveh—he was terrified of succeeding and watching God forgive Israel's worst enemy.",
       kind: "hermeneutics",
       connectionRef: "Jonah 4:2",
     },
@@ -1206,14 +1219,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Does Amos 5:21–23 teach that God permanently abolished singing, liturgy, and all formal corporate worship?",
       options: [
-        "Yes—Amos taught Israel to tear down every altar forever and never sing again.",
-        "No—Hebrew prophetic hyperbole rejects *worship severed from justice* (cf. v. 14–15, 24); God hates hypocrisy that treats songs as cover for abusing the vulnerable.",
-        "Yes—because Amos came from the southern tribe of Judah, he opposed all music in Israel.",
-        "No—Amos was only condemning instruments made from ivory imported by Tyre.",
+        "Yes, because the northern shrines lacked Jerusalem's authorized priesthood, making every song offered there permanently invalid.",
+        "No; prophetic hyperbole rejects worship severed from justice, despising songs used as cover while abusing the vulnerable.",
+        "Yes, because Amos urges Israel to replace formal gatherings permanently with quiet private reflection and practical charity.",
+        "No; the verse critiques only excessive feast spending rather than challenging the morality of daily business and courts.",
       ],
       correctIndex: 1,
       explanation:
-        "The prophets aren't anti-liturgy (Amos 9 celebrates restored worship!); they use razor-sharp antithesis to insist Sunday songs cannot bribe God into ignoring Monday courts.",
+        
+        "The prophets aren't anti-liturgy (Amos 9 celebrates restored worship); Amos 5:21–24 uses razor-sharp antithesis to insist Sunday songs cannot bribe God into ignoring Monday courts.",
       kind: "hermeneutics",
       connectionRef: "Hos 6:6",
     },
@@ -1283,14 +1297,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why did James quote the *Septuagint (Greek LXX)* rendering of Amos 9:11–12 at the Jerusalem Council (Acts 15:16–18) instead of a woodenly narrow reading of 'possess the remnant of Edom'?",
       options: [
-        "James was unaware that Amos originally existed in Hebrew.",
-        "The LXX was invented by Roman governors to simplify trade laws in Judea.",
-        "The Hebrew consonants of *Edom* (*ʾdm*) and *mankind* (*ʾādām*) are nearly identical—and James read the prophetic trajectory canonically, showing the resurrected Jesus fulfills God's ancient intent to gather *all peoples* who bear His Name.",
-        "James deliberately replaced 'Israel' with 'Rome' to avoid offending Caesar.",
+        "James treats the Greek version as more elegant for Gentile listeners while setting aside the Hebrew consonants completely.",
+        "James invokes Amos merely as a flexible sermon illustration acknowledging that every nation enjoys similar spiritual wisdom.",
+        "Nearly identical Hebrew consonants for Edom and mankind align with the canonical arc gathering all peoples under God's Name.",
+        "James limits the quotation strictly to returning Jewish exiles scattered across Greek-speaking cities throughout the Mediterranean.",
       ],
       correctIndex: 2,
       explanation:
-        "In unpointed Hebrew, *ʾĒdôm* (Edom) and *ʾĀdām* (humankind) share the same three letters, and *yrš* ('possess') can mean inherit/seek. Both the NT and canonical trajectory confirm David's restored reign blesses the whole human family.",
+        
+        "In unpointed Hebrew, Edom (ʾĒdôm, ʾdm) and humankind (ʾĀdām) share identical consonants, and yrš ('possess') can mean inherit/seek. Both the LXX and canonical trajectory confirm David's restored reign blesses the whole human family (Acts 15:16–18).",
       kind: "hermeneutics",
       connectionRef: "Acts 15:16–17",
     },
@@ -1369,14 +1384,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Critics sometimes claim Matthew 2:15 ('Out of Egypt I called My Son') twists Hosea 11:1 out of context because Hosea clearly wrote about historical Israel leaving Egypt under Moses.",
       options: [
-        "Hosea actually wrote ch. 11 about Pharaoh's biological son surviving the tenth plague.",
-        "Matthew never quoted Hosea—he was actually citing a lost passage from 1 Chronicles.",
-        "Matthew intended to erase Israel's historical exodus completely so readers would ignore Moses.",
-        "Matthew uses **typology**, not misquotation: because Jesus embodies Israel as the faithful Messiah/Son (cf. Hos 3:5), Israel's past exodus served as a divinely woven pattern recapitulated and perfected in Christ.",
+        "Matthew treats Hosea's wording as a loose poetic parallel without claiming any real redemptive connection to historical Israel.",
+        "Hosea actually intended the verse strictly as a veiled riddle about a future Bethlehem family hiding briefly in Egypt.",
+        "Matthew cites the Greek text selectively to replace Israel's exodus heritage with an entirely new Christian foundation story.",
+        "Matthew uses typology, presenting Jesus as faithful Son recapitulating and perfecting Israel's divinely patterned exodus story.",
       ],
       correctIndex: 3,
       explanation:
-        "Typological fulfillment honors the literal historical sense *first*—it is precisely *because* Israel was God's called-out son who rebelled that the New Testament sees Jesus retracing the path in perfect obedience.",
+        
+        "Typological fulfillment honors the literal historical sense first—it is precisely because Israel was God's called-out son who stumbled (Hos 11:1) that Matthew sees Jesus retracing the path in perfect obedience (cf. Hos 3:5).",
       kind: "hermeneutics",
       connectionRef: "Matt 2:15",
     },
@@ -1455,14 +1471,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What literary strategy makes Isaiah 5:1–7 so devastating—and why does Nathan's parable (2 Sam 12) share its exact logic?",
       options: [
-        "It functions as a **juridical parable**: inviting listeners to pronounce a fair verdict on an apparently third-party case (*judge between Me and My vineyard*, v. 3) before unmasking the audience themselves as the guilty party.",
-        "It uses coded military numbers to conceal Judah's invasion plan from Assyrian spies.",
-        "It proves agricultural labor was spiritually forbidden during the reign of King Ahaz.",
-        "It argues God planted the vineyard in Babylon rather than in the hill country of Judah.",
+        "It acts as a juridical parable, drawing listeners into a fair verdict before unmasking them as the guilty party.",
+        "It operates as gentle pastoral allegory offering discouraged farmers encouragement that faithful labor eventually yields abundant fruit.",
+        "It follows standard diplomatic treaty style reminding surrounding empires of Judah's ancient territorial claim over hillside vineyards.",
+        "It frames national grief poetically as a tragic harvest loss without assigning direct moral blame to Jerusalem's leaders.",
       ],
       correctIndex: 0,
       explanation:
-        "Juridical parables slip past human defensiveness: once Judah agrees the ungrateful vineyard deserves judgment, Isaiah's Hebrew wordplay (*justice/bloodshed*) locks the verdict straight onto their conscience.",
+        
+        "Juridical parables slip past human defensiveness: once Judah agrees the ungrateful vineyard deserves judgment (Isa 5:3: 'judge between Me and My vineyard'), Isaiah's Hebrew wordplay (justice/bloodshed) locks the verdict straight onto their conscience.",
       kind: "hermeneutics",
       connectionRef: "Matt 21:33–43",
     },
@@ -1538,14 +1555,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone reads Isaiah 2:4 ('neither will they train for war anymore') as a purely escapist daydream unrelated to how God's people live right now.",
       options: [
-        "They forget that Isaiah forbids anyone from using iron tools for farming.",
-        "They miss **v. 5**, the prophet's immediate ethical punchline: *'Come, O house of Jacob, let us walk in the light of the LORD'*—future eschatological peace is meant to shape our present discipleship.",
-        "They assume Isaiah 2:2–4 was originally spoken to Persia rather than Judah.",
-        "They overlook that Zion stood at sea level, making the phrase 'go up' purely symbolic.",
+        "They miss the poetic parallel reminding readers that Jerusalem's defenses always depended on regional alliances rather than swords.",
+        "They miss verse 5's immediate call to walk in God's light, showing future peace shapes present discipleship right now.",
+        "They overlook that the vision applies purely to post-exilic rebuilding efforts while leaving later moral ethics unaddressed.",
+        "They treat the mountain imagery literally as a geographical forecast predicting geological shifts around Zion during judgment.",
       ],
       correctIndex: 1,
       explanation:
-        "Biblical eschatology never sedates the present—it pulls God's promised future forward into how His community pursues truth, peace, and reconciliation today.",
+        
+        "Biblical eschatology never sedates the present—Isaiah 2:5 ('Come, O house of Jacob, let us walk in the light of the LORD') pulls God's promised future forward into how His community pursues truth, peace, and reconciliation today.",
       kind: "hermeneutics",
       connectionRef: "Isa 2:5",
     },
@@ -1630,14 +1648,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: How does reading Isaiah 6:9–10 ('Be ever hearing, but never understanding') alongside the surrounding chapters avoid a fatalistic caricature of God?",
       options: [
-        "Verses 9–10 prove Isaiah secretly wished his countrymen would never repent.",
-        "The command applied solely to foreign Assyrian messengers visiting Jerusalem.",
-        "Quoted again in Mark 4:12 and Acts 28:26–27, prophetic hardening is **judicial response to persistent prior refusal** (cf. Isa 1 & 5)—yet even here v. 13 preserves hope in the surviving *holy seed*.",
-        "The seraphim mistranslated the scroll when reporting back to King Uzziah's court.",
+        "The oracle reflects Isaiah's temporary discouragement during his commissioning before later prophecies soften its stern tone.",
+        "The command serves purely as hyperbolic poetry urging listeners to focus harder on temple sermons rather than resisting truth.",
+        "Prophetic hardening is judicial response to persistent refusal, while verse 13 preserves hope inside the surviving holy seed.",
+        "The passage addresses foreign envoys visiting Uzziah's palace while assuring ordinary Judeans they remain fully receptive.",
       ],
       correctIndex: 2,
       explanation:
-        "Notice the sequence: Judah already chose corrupt worship and injustice (ch. 1–5); prophetic speech deepens the existing trajectory of stubborn hearts while God faithfully preserves a remnant seed (v. 13).",
+        
+        "Notice the sequence: Judah already chose corrupt worship and injustice (Isa 1 and 5); prophetic speech deepens the existing trajectory of stubborn hearts (echoed in Mark 4:12; Acts 28:26–27) while God faithfully preserves a remnant seed (v. 13).",
       kind: "hermeneutics",
       connectionRef: "John 12:39–41",
     },
@@ -1707,14 +1726,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Critics sometimes claim Matthew invented the virgin-birth sense of Isaiah 7:14 solely by forcing an obscure Christian meaning onto the Hebrew word *ʿalmāh*.",
       options: [
-        "Hebrew *ʿalmāh* strictly meant 'elderly grandmother' throughout the Old Testament.",
-        "Matthew invented the word *parthenos* himself—it never appeared in Greek before AD 70.",
-        "Isaiah 7:14 only exists in the Latin Vulgate and is missing from the Dead Sea Scrolls.",
-        "Two centuries *before* Jesus, pre-Christian **Jewish translators** of the Greek Septuagint (LXX) rendered *ʿalmāh* as *parthenos* ('virgin')—and in OT usage *ʿalmāh* never denotes a married woman.",
+        "Early Christian copyists revised Isaiah's phrasing quietly during the second century so it matched Matthew's infancy narrative.",
+        "The Hebrew noun consistently described mature widows in royal palaces, requiring Matthew to apply it strictly through metaphor.",
+        "Matthew ignored the historical context entirely, inventing a miraculous reading unknown among earlier Jewish interpreters.",
+        "Pre-Christian Jewish translators rendered the Hebrew term as virgin in Greek, and it never denotes a married woman in Scripture.",
       ],
       correctIndex: 3,
       explanation:
-        "Even acknowledging a near-horizon sign-child in Ahaz's crisis (*before the boy knows enough to reject wrong*), the prophetic horizon overflows into the miraculous birth of Jesus attested by the LXX's own word choice.",
+        
+        "Two centuries before Jesus, Jewish translators of the Septuagint (LXX) rendered ʿalmāh as parthenos ('virgin'), and in OT usage ʿalmāh never denotes a married woman. Even with a near-horizon sign-child in Ahaz's crisis, the prophetic horizon overflows into Jesus' miraculous birth.",
       kind: "hermeneutics",
       connectionRef: "Matt 1:22–23",
     },
@@ -1784,14 +1804,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which observation protects Isaiah 9:6's phrase 'Everlasting Father' from being misread as confusing the Son with God the Father (modalism)?",
       options: [
-        "In ancient royal-throne idiom, 'Father' designates the **king's permanent paternal care and protection** over his people (*Father of Eternity*, cf. Isa 22:21)—preserving full Trinitarian distinction while affirming the Child's eternity and deity (*ʾĒl Gibbôr*).",
-        "Hebrew never distinguishes between father and son in prophetic poetry.",
-        "Isaiah 9:6 actually refers strictly to King Hezekiah's father, Ahaz.",
-        "The title 'Everlasting Father' was added accidentally during translation into Greek.",
+        "In royal idiom Father marks permanent paternal care over his people, preserving Trinitarian distinction while affirming eternal deity.",
+        "The title expresses the king's deep reverence for Abraham and David as founding fathers of Israel's enduring covenant line.",
+        "The phrase applies strictly to God the Father standing behind the human monarch rather than naming the promised child.",
+        "The poetic pairing uses familiar family metaphors loosely to express hopes for long life and peaceful domestic stability.",
       ],
       correctIndex: 0,
       explanation:
-        "Context governs semantics: in biblical Hebrew royal titles, 'father' names a benevolent guardian-king (like Eliakim called 'a father to Jerusalem' in Isa 22:21), so the Child cares forever like a father without erasing the Father-Son distinction.",
+        
+        "Context governs semantics: in biblical Hebrew royal titles, 'father' names a benevolent guardian-king (like Eliakim called 'a father to Jerusalem' in Isa 22:21), so the Child ('ʾĒl Gibbôr', Mighty God) cares forever without erasing the Father-Son distinction.",
       kind: "hermeneutics",
       connectionRef: "Isa 10:21",
     },
@@ -1861,14 +1882,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Isaiah 11:1 deliberately trace the Messiah back to *Jesse* (David's farmer father) instead of celebrated *King David*?",
       options: [
-        "By Isaiah's time, scribes had forgotten David was related to the royal family.",
-        "After the proud royal house is cut down to a dead stump (ch. 10:33–34), naming *Jesse* resets the story back to humble, overlooked beginnings—where only God's Spirit can raise a fresh Shoot.",
-        "Jesse ruled a larger empire in northern Israel than David ever did.",
-        "Isaiah intended to bypass the tribe of Judah entirely in favor of Ephraim.",
+        "Isaiah prefers Jesse to emphasize quiet agricultural humility rather than recalling the political turbulence of David's later court.",
+        "After the royal tree falls to a stump, naming Jesse resets hope to humble beginnings where God's Spirit raises new life.",
+        "The prophet nods toward an earlier tribal census confirming Bethlehem's elders preserved purer covenant loyalty than Jerusalem.",
+        "Mentioning Jesse deliberately bypasses Solomon's legacy while assuring northern listeners the future king honors older clan ties.",
       ],
       correctIndex: 1,
       explanation:
-        "The imagery of *stump + Jesse* highlights both **continuity** with the covenant line and **radical humility**: God delights in bringing unstoppable life out of what looks finished.",
+        
+        "The imagery of stump (Isa 10:33–34) plus Jesse (11:1) highlights both continuity with the covenant line and radical humility: God delights in bringing unstoppable life out of what looks finished.",
       kind: "hermeneutics",
       connectionRef: "Rom 15:12",
     },
@@ -1944,14 +1966,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader treats Isaiah 25:6–8 purely as a metaphor for Israel winning a single military truce against Assyria with zero future resurrection meaning.",
       options: [
-        "The banquet is actually meant exclusively for Egyptian ambassadors visiting Jerusalem.",
-        "Isaiah explicitly explains in v. 9 that God never intends to remove human mourning.",
-        "Removing the *burial shroud over **all nations***, swallowing *death forever*, and wiping *every face* dry overshoot any local truce—which is why both **1 Cor 15:54** and **Rev 21:4** anchor physical resurrection and new creation right here.",
-        "Ugaritic texts prove Israel borrowed the idea of immortality from Roman emperors.",
+        "The banquet describes celebratory peace treaties following local victories, using elevated language common in ancient thanksgiving songs.",
+        "The feast promises lasting prosperity inside rebuilt Jerusalem while keeping final mortality questions outside the prophet's horizon.",
+        "Removing death's shroud over all nations and drying every face overshoot any truce, anchoring resurrection in the New Testament.",
+        "The imagery functions as wisdom encouragement praising quiet fellowship around God's altar during turbulent years of exile.",
       ],
       correctIndex: 2,
       explanation:
-        "Old Testament apocalyptic feasts intentionally use *universal, cosmic scope* (*all peoples*, *forever*, *every face*)—pointing unmistakably beyond temporary politics to resurrection triumph.",
+        
+        "Old Testament apocalyptic feasts intentionally use universal, cosmic scope (all peoples, forever, every face)—which is why both 1 Cor 15:54 and Rev 21:4 anchor physical resurrection and new creation directly in Isaiah 25:6–8.",
       kind: "hermeneutics",
       connectionRef: "1 Cor 15:54",
     },
@@ -2039,14 +2062,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What staggering claim about Jesus' identity is implied when all four Gospels apply Isaiah 40:3 ('prepare the way for the LORD [YHWH]') to John the Baptist introducing Jesus?",
       options: [
-        "They imply John the Baptist would build a literal paved stone road from Jericho to Jerusalem.",
-        "They suggest Isaiah originally predicted a political coalition with Cyrus against Egypt.",
-        "They identify Jesus as the *second Moses* who would merely echo an angelic message.",
-        "By casting John as the herald preparing **YHWH's own highway**, all four Gospels subtly yet unmistakably unveil **Jesus as Israel's returning LORD Himself**.",
+        "They present John mainly as a wise wilderness mentor training disciples in practical humility before public ministry begins.",
+        "They treat the desert quotation loosely as geographical setting highlighting where Judea's crowds gathered to hear preaching.",
+        "They frame Jesus as another faithful prophet repeating Isaiah's earlier call to moral renewal before foreign occupation ends.",
+        "By having John herald the Lord's own highway, all four Gospels unveil Jesus as Israel's returning covenant God Himself.",
       ],
       correctIndex: 3,
       explanation:
-        "Watch the tetragrammaton in Isa 40:3: the road is prepared for *our God / YHWH*. Placing Jesus at the end of that road is quiet, volcanic early-Gospel Christology.",
+        
+        "Watch the tetragrammaton in Isa 40:3: the road is prepared for 'our God / YHWH.' Placing Jesus at the end of that road is quiet, unmistakable early-Gospel Christology.",
       kind: "hermeneutics",
       connectionRef: "Mark 1:2–3",
     },
@@ -2125,14 +2149,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: How does Isaiah 49:3–6 resolve the famous interpretive riddle about whether the 'Servant' is corporate Israel or a single Messianic individual?",
       options: [
-        "Calling the Servant *'Israel'* (v. 3) *while assigning Him the mission to restore Israel* (vv. 5–6) shows He is an **individual Representative**—the faithful One who embodies Israel's true calling and succeeds where the nation stumbled.",
-        "Isaiah accidentally pasted two unrelated poems naming different kings into ch. 49.",
-        "The Servant in ch. 49 is exclusively King Cyrus of Persia conquering Jerusalem.",
-        "Corporate Israel literally saved itself from exile without needing a Redeemer.",
+        "Calling Him Israel while commissioning Him to restore Israel reveals an individual Representative fulfilling the nation's true calling.",
+        "The tension reflects two alternating poetic voices where chapter forty-nine shifts gradually from national lament toward priestly duty.",
+        "The oracle addresses only a faithful inner remnant tasked with encouraging discouraged tribes to return home from Babylon.",
+        "The wording praises King Cyrus metaphorically as Israel's honorary partner executing God's broader diplomatic plan across Persia.",
       ],
       correctIndex: 0,
       explanation:
-        "Read vv. 3 and 5 together: *Israel cannot rescue Israel from Israel's sin.* So God raises up one faithful Embodiment of Israel—Jesus—to bring Jacob home and flood the Gentiles with light.",
+        
+        "Read Isa 49:3 and 49:5–6 together: Israel cannot rescue Israel from Israel's sin. So God raises up one faithful Embodiment of Israel—Jesus—to bring Jacob home and flood the Gentiles with light.",
       kind: "hermeneutics",
       connectionRef: "Isa 49:5–6",
     },
@@ -2211,14 +2236,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does *structural sequence*—reading Isaiah 54 *right after* Isaiah 53—dramatically sharpen the meaning of 'Enlarge the site of your tent' (54:2)?",
       options: [
-        "It shows Judah finally discovered gold mines inside Babylonian desert hills.",
-        "Isaiah 54 erupts with joy *immediately because* the Suffering Servant bore sin's penalty in ch. 53—reconciling alienated exiles and unlocking global multiplication without fear of shame.",
-        "Isaiah 54 was meant strictly as practical advice for nomadic carpentry.",
-        "The two chapters sit near each other only because scribes sorted scrolls by length.",
+        "Chapter 54 shifts away from suffering altogether, replacing earlier exile sorrow with practical plans for rebuilding outer walls.",
+        "Joy erupts because the Servant just bore sin's penalty, reconciling alienated exiles and unlocking fearless global multiplication.",
+        "The tent imagery simply echoes early patriarchal journeys before Israel established permanent stone neighborhoods across Judea.",
+        "Both chapters stand side by side primarily as loose anthology selections gathered from similar post-exilic liturgical hymns.",
       ],
       correctIndex: 1,
       explanation:
-        "Canonical placement is theology: Isaiah 53's finished atonement turns Isaiah 54's barren widow into a rejoicing mother whose *covenant of peace* can never be revoked (54:10).",
+        
+        "Canonical placement is theology: Isaiah 53's finished atonement turns Isaiah 54's barren widow into a rejoicing mother whose covenant of peace can never be revoked (54:10).",
       kind: "hermeneutics",
       connectionRef: "Gal 4:27",
     },
@@ -2312,14 +2338,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone interprets Isaiah 53 solely as a description of Israel's national suffering in exile—claiming it leaves no hint of an *innocent individual* dying in place of others.",
       options: [
-        "The chapter explicitly names King Jehoiachin as the sinless sacrifice for Babylon.",
-        "Isaiah 53 originally ended at v. 3, and vv. 4–12 were added during the Renaissance.",
-        "The text repeatedly contrasts **innocent 'He'** (*done no violence, no deceit in His mouth*, v. 9) suffering *for guilty 'us/my people'* (*cut off… for the transgression of **My people***, v. 8)—meaning the Servant cannot simply equal sinful Israel.",
-        "Hebrew poetry forbids using singular pronouns to refer to a human being.",
+        "The poem portrays innocent suffering generally as an inspiring symbol of endurance during long generations of foreign rule.",
+        "The third-person pronouns express dramatic self-pity where exiled Israel speaks poetically about its own undeserved national grief.",
+        "It contrasts an innocent singular He suffering for guilty people, meaning the Servant cannot simply equal sinful Israel.",
+        "The passage celebrates Jeremiah's personal hardship strictly while offering no hint of substitutionary atonement for others.",
       ],
       correctIndex: 2,
       explanation:
-        "Even the Ethiopian official asked *'About whom is the prophet speaking?'* (Acts 8:34)—because **sinless substitution** (*guiltless One bearing the sin of many*, v. 12) demands a Redeemer distinct from guilty Israel.",
+        
+        "Even the Ethiopian official asked, 'About whom is the prophet speaking?' (Acts 8:34)—because sinless substitution (Isa 53:8–9, 12: done no violence, cut off for the transgression of My people) demands a Redeemer distinct from guilty Israel.",
       kind: "hermeneutics",
       connectionRef: "Acts 8:34–35",
     },
@@ -2404,14 +2431,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People often quote Isa 55:8–9 ('My thoughts are not your thoughts') merely to sigh over mysterious tragedies. What *actual* preceding verse drives vv. 8–9?",
       options: [
-        "Verse 2's warning about investing silver in broken Babylonian grain jars.",
-        "Verse 12's poetic description of cypress trees sprouting in the mountains.",
-        "Verse 1's riddle explaining why milk must be drunk before evening rain.",
-        "Verse 7's promise that God will **abundantly/freely pardon** the returning sinner—meaning His thoughts soar far above petty human grudges in *shockingly generous forgiveness*.",
+        "Verse 1's call to buy grain without silver, urging readers to leave behind anxious pursuit of ordinary earthly luxuries.",
+        "Verse 12's joyful departure scene, reminding exiles that nature itself celebrates mysterious changes beyond human calculation.",
+        "Verse 3's pledge of Davidic mercy, highlighting the surprising geopolitical alliances God uses to rebuild fallen kingdoms.",
+        "Verse 7's promise to pardon freely, showing God's thoughts soar far above human grudges in shockingly generous forgiveness.",
       ],
       correctIndex: 3,
       explanation:
-        "Follow the *'For'* connecting v. 8 back to v. 7! Yes, God's wisdom is unfathomable—and its brightest shock is how much faster He forgives than cynical human hearts dare believe.",
+        
+        "Follow the 'For' connecting Isa 55:8 back to verse 7. Yes, God's wisdom is unfathomable—and its brightest shock is how much faster and more abundantly He forgives than cynical human hearts dare believe.",
       kind: "hermeneutics",
       connectionRef: "Isa 55:7–9",
     },
@@ -2481,14 +2509,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why did Jesus deliberately close the Isaiah scroll in Nazareth **mid-sentence** in Luke 4:19—stopping at 'the year of the LORD's favor' *before* reading 'and the day of vengeance of our God' (Isa 61:2)?",
       options: [
-        "Jesus distinguishes the **two horizons of prophecy** (first coming vs. final return): His first advent inaugurates the *open year of Jubilee mercy*, holding back final *vengeance* until He returns to judge evil completely.",
-        "The Nazareth synagogue copy of Isaiah accidentally lacked the second half of verse 2.",
-        "Jesus intended to announce that God abandoned final justice altogether.",
-        "Isaiah 61:2 originally contained a scribal gloss about the Roman army.",
+        "He distinguishes two prophetic horizons, opening Jubilee mercy now while holding final judgment open until His glorious return.",
+        "He trims the harsher closing phrase temporarily to match the hopeful Sabbath mood expected inside His hometown synagogue.",
+        "He treats Isaiah's vengeance clause strictly as an older historical reference already completed during Babylon's earlier fall.",
+        "He signals that the new covenant softens divine holiness altogether, setting aside future accountability before God's throne.",
       ],
       correctIndex: 0,
       explanation:
-        "Prophetic 'mountain peaks' look close together from afar; stepping into history, Jesus opens an extended *year* of Gospel grace before the single *day* of final judgment arrives.",
+        
+        "Prophetic 'mountain peaks' look close together from afar; stepping into history in Luke 4:19, Jesus opens an extended year of Gospel grace (Isa 61:2a) before the single day of final vengeance arrives.",
       kind: "hermeneutics",
       connectionRef: "Luke 4:18–21",
     },
@@ -2573,14 +2602,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A puzzled reader notices Isaiah 65:20 mentions people living past a hundred and concludes eternal New Creation must still include aging and physical death.",
       options: [
-        "Isaiah was actually writing about conditions inside ancient Egypt during Solomon's reign.",
-        "Prophetic poetry uses **accommodated, familiar language**—describing the future in terms of the best life exiles could imagine (reversing premature infant death and exile curses)—which the NT clarifies reaches full deathless perfection in **Rev 21:4**.",
-        "Revelation 21 cancels Isaiah 65 completely because John disliked Old Testament imagery.",
-        "The number 'one hundred' in Hebrew literally translates to 'eternal immortality.'",
+        "The verse forecasts an intermediate earthly golden age featuring extended lifespans before eternal heaven eventually replaces it.",
+        "Accommodated poetic language paints curse-reversal in familiar terms, clarified as fully deathless perfection in Revelation 21.",
+        "The prophet uses strict statistical realism to reassure returning families that future cities will resemble thriving ancient empires.",
+        "Isaiah reserves bodily immortality exclusively for prophets while picturing ordinary believers enjoying centuries of healthy peace.",
       ],
       correctIndex: 1,
       explanation:
-        "Prophets paint with earthly paintbrushes so exiled audiences can grasp the reversal of curse (*no infant dies early; no work is wasted*); progressive revelation (Isa 25:8; Rev 21:4) unveils the full deathless horizon.",
+        
+        "Prophets paint with earthly paintbrushes so exiled audiences can grasp the reversal of curse (no infant dies early; no work is wasted); progressive revelation (Isa 25:8; Rev 21:4) unveils the full deathless horizon.",
       kind: "hermeneutics",
       connectionRef: "Rev 21:1–4",
     },
@@ -2650,14 +2680,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which two textual clues in Micah 5:2 elevate the prophecy far beyond predicting just another ordinary Judean king like Hezekiah?",
       options: [
-        "Predicting the king would construct a naval fleet to conquer Babylon from Tyre.",
-        "Stating the ruler would abandon David's family line permanently to govern from Shiloh.",
-        "Pinpointing *Ephrathah* (distinguishing southern Judean Bethlehem from northern Galilean Bethlehem) *and* declaring His *origins are from old, from ancient times* (*yǝmê ʿōlām*), echoing eternal pre-existence.",
-        "Listing the exact Roman governor who would conduct a census during that century.",
+        "Highlighting Bethlehem's fertile pastures while describing the monarch's distant ancestors tracing back to Judah's earliest clans.",
+        "Noting the ruler's humble village upbringing alongside poetic wishes for a stable dynasty outlasting neighboring Assyria.",
+        "Pinpointing Ephrathah and declaring His origins reach from ancient eternal times, echoing divine pre-existence beyond history.",
+        "Contrasting northern trade centers with southern agriculture while promising generous tax relief for oppressed rural families.",
       ],
       correctIndex: 2,
       explanation:
-        "Geographical precision (*Ephrathah*) pairs with breathtaking mystery (*ancient/eternal origins*, cf. John 1:1–2; 8:58)—marking a Ruler both truly born in Judea and older than time.",
+        
+        "Geographical precision (Ephrathah, distinguishing Judean Bethlehem from Galilean Bethlehem) pairs with breathtaking mystery ('from ancient times,' yǝmê ʿōlām, cf. John 1:1–2; 8:58)—marking a Ruler both truly born in Judea and older than time.",
       kind: "hermeneutics",
       connectionRef: "Matt 2:5–6",
     },
@@ -2736,14 +2767,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many quote Micah 6:8 as an egalitarian, self-made checklist proving 'being a decent person replaces God's covenant, sacrifices, and forgiveness.'",
       options: [
-        "Micah 6:8 actually requires pilgrims to offer ten thousand rivers of olive oil first.",
-        "The command to 'act justly' applied solely to Levitical priests during Jubilee years.",
-        "Verse 8 was originally addressed to Assyria rather than Judah.",
-        "That wrenches v. 8 out of **Mic 6:4–5** (*grace first: 'I redeemed you from slavery!'*) and **Mic 7:18–20** (*sin forgiven by a God who delights in mercy*); humble walking flows *from* redemption, never replaces it.",
+        "It summarizes the prophet's preference for simple village charity over ornate temple music during uncertain economic times.",
+        "It presents a universal civic ethic achievable through disciplined willpower independent of Israel's earlier deliverance stories.",
+        "It echoes wisdom proverbs advising merchants to build trustworthy reputations inside bustling regional markets around Samaria.",
+        "It pulls verse 8 from redemptive grace and forgiveness, forgetting humble walking flows out of God's rescue rather than replacing it.",
       ],
       correctIndex: 3,
       explanation:
-        "Never read Micah 6:8 detached from Micah 6:4 and 7:18–19! God's three-part call is the grateful *response* of people whom God has already redeemed from Egypt and forgiven in the depths of the sea.",
+        
+        "Never read Micah 6:8 detached from Micah 6:4–5 ('I redeemed you from slavery') and 7:18–20 (sin forgiven by a God who delights in mercy). God's three-part call is the grateful response of already-redeemed people.",
       kind: "hermeneutics",
       connectionRef: "Mic 7:18–19",
     },
@@ -2828,14 +2860,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers claim Nahum directly contradicts Jonah because Jonah proclaims God spares Nineveh while Nahum announces Nineveh's destruction.",
       options: [
-        "Together the two books faithfully reflect *both* halves of **Exodus 34:6–7**: Jonah shows God forgives *repentant* enemies, while Nahum proves God brings justice roughly a century later when Assyria resumes unrepentant atrocity.",
-        "Nahum was actually praising Nineveh's Tigris flood walls as indestructible.",
-        "Jonah visited Babylon rather than Nineveh, making the two books completely unrelated.",
-        "Nahum was written before Jonah, so Nineveh's destruction happened prior to Jonah's preaching.",
+        "Together they echo Exodus 34 because God forgives repentant enemies yet brings justice later when atrocity resumes.",
+        "They preserve competing theological voices from rival prophetic schools disagreeing sharply over how to treat foreign empires.",
+        "Jonah records a brief fictional parable encouraging mercy, whereas Nahum supplies the sober historical chronicle of Assyria.",
+        "Nahum describes earlier border raids before Jonah preached, showing God spared Nineveh only after initial warning losses.",
       ],
       correctIndex: 0,
       explanation:
-        "Canonical reading holds *time and repentance* in view: roughly 100–150 years separate Jonah's revival from Nahum's 612 BC verdict—proving mercy never grants tyrants a permanent license to crush the innocent.",
+        
+        "Canonical reading holds time and repentance in view: roughly 100–150 years separate Jonah's revival from Nahum's 612 BC verdict—proving mercy never grants tyrants a permanent license to crush the innocent.",
       kind: "hermeneutics",
       connectionRef: "Exod 34:6–7",
     },
@@ -2911,14 +2944,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What rich nuance does Hebrew *ʾĕmûnāh* add to Habakkuk 2:4 ('the righteous will live by faith')—explaining why *Romans*, *Galatians*, *and* *Hebrews* all draw from it?",
       options: [
-        "It means blindly denying reality and pretending Babylon's army didn't exist.",
-        "It denotes **steadfast, loyal reliance/faithfulness**—anchoring life in God's trustworthy promise while waiting through dark seasons, uniting trusting reception (Rom/Gal) with enduring perseverance (Heb).",
-        "It literally means memorizing prophetic tablets rapidly enough to run like a herald.",
-        "It refers strictly to ritual obedience inside Jerusalem's temple during harvest feasts.",
+        "It signifies intellectual certainty about predictive timelines, empowering believers to decode historical crises with ease.",
+        "It denotes steadfast, loyal reliance on God's promise, uniting trusting reception with enduring perseverance through darkness.",
+        "It points primarily to careful observance of temple fasting customs whenever surrounding armies threaten Judah's security.",
+        "It describes stoic emotional calm that minimizes sorrow and waits quietly without voicing honest questions to God.",
       ],
       correctIndex: 1,
       explanation:
-        "Watch how Heb 10:36–39 and Rom 1:17 complement each other: *ʾĕmûnāh* is not fragile wishful thinking, but rock-solid fidelity to the God whose appointed rescue will never lie (Hab 2:3).",
+        
+        "Watch how Rom 1:17, Gal 3:11, and Heb 10:36–39 draw on Hab 2:4: Hebrew ʾĕmûnāh is not fragile wishful thinking, but rock-solid fidelity to the God whose appointed rescue will never lie (Hab 2:3).",
       kind: "hermeneutics",
       connectionRef: "Rom 1:17",
     },
@@ -3006,14 +3040,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What crucial truth about biblical prophecy in Jeremiah 18:7–10 prevents us from turning every judgment oracle into robotic fatalism?",
       options: [
-        "Prophets never truly believed their own announcements would come true.",
-        "Clay vessels in Judah were baked before being shaped on the wheel.",
-        "Prophetic warnings carry an **implied moral condition**: if a warned nation turns from evil, God *relents* in mercy—and if a blessed nation turns corrupt, God withdraws good (explaining why Nineveh survived in Jonah 3!).",
-        "Jeremiah 18 only applies to foreign nations, never to Judah or Jerusalem.",
+        "Prophets occasionally revised earlier announcements whenever changing diplomatic treaties opened calmer paths for Jerusalem.",
+        "The clay metaphor stresses human autonomy alone, implying God simply observes national choices without steering history.",
+        "Warnings carry an implied moral condition, so repentance draws God's mercy while corruption forfeits promised good.",
+        "The potter image teaches that divine patience ends immediately after one generation neglects the annual covenant renewals.",
       ],
       correctIndex: 2,
       explanation:
-        "The Potter's wheel teaches *dynamic covenant fidelity*: God's moral character stays unchangeable, which means His response *consistently adapts* to whether people harden their hearts or repent.",
+        
+        "The Potter's wheel in Jer 18:7–10 teaches dynamic covenant fidelity: God's moral character stays unchangeable, which means His response consistently adapts to whether people harden their hearts or repent (explaining Nineveh in Jonah 3).",
       kind: "hermeneutics",
       connectionRef: "Jer 18:7–8",
     },
@@ -3083,14 +3118,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many assume Jesus' quote 'den of robbers' (from Jer 7:11) only criticized inflated currency-exchange fees charged in the temple courtyard.",
       options: [
-        "Jeremiah 7:11 actually praised temple robbers as zealous defenders of the priesthood.",
-        "Jesus meant strictly that sheep and doves should be sold outside Jerusalem's northern gate.",
-        "The phrase originally referred to Babylonian soldiers camping inside Shiloh.",
-        "In Jer 7:9–11 a *robbers' den* isn't a marketplace—it's a **hideout** where thieves, liars, and idolaters flee after committing crimes, assuming ritual sanctuary grants immunity (*'We are delivered!'*).",
+        "The metaphor criticizes noisy courtyard crowds generally, urging worshippers to keep quiet reverence inside the outer gates.",
+        "The saying protests high transport prices charged to distant pilgrims purchasing sacrificial doves during crowded Passover weeks.",
+        "The phrase echoes wartime raids along rural highways without drawing any connection to hypocritical worship inside Jerusalem.",
+        "In Jeremiah it names a hideout where unrepentant criminals flee, assuming ritual sanctuary grants automatic moral immunity.",
       ],
       correctIndex: 3,
       explanation:
-        "Checking the OT source transforms how we read the Gospels: Jesus wasn't just regulating retail margins—He was pronouncing Jeremiah's exact verdict on a temple used as moral camouflage.",
+        
+        "Checking Jer 7:9–11 transforms how we read the Gospels: a robbers' den isn't a retail market—it's a hideout where thieves, liars, and idolaters flee after committing crimes, assuming the temple grants immunity ('We are delivered').",
       kind: "hermeneutics",
       connectionRef: "Mark 11:17",
     },
@@ -3175,14 +3211,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What breathtaking theological shift occurs when we read Jeremiah 23:6 side-by-side with Jeremiah 33:16?",
       options: [
-        "In 23:6 the **coming King** is called *'The LORD Our Righteousness,'* while in 33:16 **redeemed Jerusalem (His people)** receives that exact same name—richly anticipating union with Christ and *imputed righteousness* (2 Cor 5:21).",
-        "Jeremiah changed his mind in ch. 33 and concluded no Davidic king would ever return.",
-        "Jeremiah 33:16 predicts the city will be renamed in honor of King Nebuchadnezzar.",
-        "The shift simply reveals a transcription error confusing Jerusalem with Bethlehem.",
+        "First the coming King bears The Lord Our Righteousness, then redeemed Jerusalem shares that exact name through union.",
+        "Jeremiah transfers the royal promise away from a single future monarch onto a democratic council governing restored Judea.",
+        "The second occurrence simply repeats a familiar poetic city nickname without echoing the messianic title earlier.",
+        "The title shift signals that Jerusalem's rebuilt walls will protect righteous citizens completely from future temptation.",
       ],
       correctIndex: 0,
       explanation:
-        "Watch how Scripture traces union with the Messiah: first *He* bears the flawless covenant title (23:6), and by grace His redeemed Bride/City takes on His righteous name (33:16; cf. 1 Cor 1:30).",
+        
+        "Watch how Scripture traces union with the Messiah: first He bears the flawless covenant title (Jer 23:6), and by grace His redeemed Bride/City takes on His righteous name (Jer 33:16; cf. 2 Cor 5:21; 1 Cor 1:30).",
       kind: "hermeneutics",
       connectionRef: "1 Cor 1:30",
     },
@@ -3267,14 +3304,15 @@ export const ADVANCED_GUIDES_PART_3: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader treats Jeremiah 31:32 ('not like the covenant I made with their fathers') as proof that God's moral character changed—moving from a harsh legalistic deity to a gentle God.",
       options: [
-        "Jeremiah actually argues Israel kept the Sinai covenant faithfully for seven hundred years.",
-        "The Hebrew word for 'new' in v. 31 means strictly 're-carved onto larger limestone blocks.'",
-        "The *same* YHWH wrote **His *own* Torah** in both covenants (*'My law'*, v. 33); what shifts is **the location and power**—moving from external stone tablets that Israel broke to internal, Spirit-renewed hearts anchored by full forgiveness (v. 34).",
-        "Jesus rejected Jeremiah 31 completely when inaugurating the Lord's Supper.",
+        "The new covenant softens God's ethical standards gradually, trading demanding commandments for gentler personal encouragement.",
+        "The verse contrasts Israel's strict ancient priesthood against a simpler future era requiring no written teaching at all.",
+        "The same God gave His law in both, shifting location and power from external stone to Spirit-renewed hearts and pardon.",
+        "Jeremiah speaks purely of diplomatic peace between northern and southern tribes rather than internal moral transformation.",
       ],
       correctIndex: 2,
       explanation:
-        "Notice the possessive pronoun in Jer 31:33: *'I will put **My law** in their minds.'* God's goodness didn't change; grace solved the real flaw—not bad law, but uncircumcised human hearts (cf. Heb 8:8).",
+        
+        "Notice the possessive pronoun in Jer 31:33: 'I will put My law in their minds.' God's goodness didn't change; grace solved the real flaw—not bad law, but uncircumcised human hearts (v. 34; cf. Heb 8:8).",
       kind: "hermeneutics",
       connectionRef: "Heb 8:8–12",
     },

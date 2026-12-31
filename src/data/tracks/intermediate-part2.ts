@@ -46,15 +46,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What famous engineering feat verified by archaeology did Hezekiah build before Sennacherib's siege?",
-        options: ["Hezekiah's Tunnel redirecting the Gihon Spring inside the walls", "The Suez Canal", "A stone pyramid", "A floating bridge"],
+        options: [
+          "Hezekiah's Tunnel channeling the Gihon Spring indoors",
+          "A coastal sea canal linking Joppa to the Red Sea",
+          "A double-walled bridge connecting the Temple to Jericho",
+          "An underground grain vault cut beneath the Dead Sea",
+        ],
         correctIndex: 0,
-        explanation: "The Siloam Inscription inside the tunnel vividly confirms 2 Kings 20:20.",
+        explanation: "Hezekiah's 1,750-foot limestone tunnel (confirmed by the Siloam Inscription) secured water inside Jerusalem's walls ahead of Sennacherib's siege.",
       },
       {
         prompt: "What did Hezekiah do with the king of Assyria's intimidating letter?",
-        options: ["Burned it angrily", "Spread it out before the LORD in the temple and prayed", "Hid it underground", "Fled to Egypt"],
+        options: [
+          "He had scribes burn it outside the gate as a defiant sign",
+          "He spread it out before the LORD in the temple and prayed",
+          "He sealed it in the treasury to show future Judean kings",
+          "He sent a copy to Egypt hoping Pharaoh would send chariots",
+        ],
         correctIndex: 1,
-        explanation: "Handing terrifying news directly to God anchors bold peace.",
+        explanation: "Spreading the threat openly before God turned crisis panic into confident petition (2 Kgs 19:14).",
       },
     ],
     reflectionPrompt: "What 'threatening letter' or scary message can you mentally spread out before God in prayer today?",
@@ -96,15 +106,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "How was the lost Book of the Law rediscovered during Josiah's reign?",
-        options: ["Found inside the temple during repairs", "Washed ashore", "Sent from Babylon", "Found in a tent"],
+        options: [
+          "Found inside the temple during repairs",
+          "Uncovered in a deep cistern after floods",
+          "Returned by envoys leaving Babylon",
+          "Found hidden inside Hebron's gate",
+        ],
         correctIndex: 0,
-        explanation: "Hilkiah the priest found the scroll while restoring God's house.",
+        explanation: "Hilkiah the high priest discovered the long-neglected scroll while workers were restoring the Jerusalem Temple (2 Kgs 22:8).",
       },
       {
         prompt: "Why did God promise mercy toward Josiah in 2 Kings 22:19?",
-        options: ["He built tall towers", "His heart was tender and he humbled himself", "He fought Egypt", "He collected taxes"],
+        options: [
+          "He fortified the outer city walls",
+          "His heart was soft and humbled",
+          "He canceled foreign trade deals",
+          "He raised annual silver offerings",
+        ],
         correctIndex: 1,
-        explanation: "Humility before Scripture opens the door to renewal.",
+        explanation: "Instead of blaming earlier kings, Josiah tore his robes in humble repentance—and God honored his soft heart.",
       },
     ],
     reflectionPrompt: "Is there a neglected part of Scripture waiting to be 'rediscovered' in your own life?",
@@ -146,15 +166,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle progression warns against drift in Psalm 1:1?",
-        options: ["Walking → standing → sitting with mockers", "Running → sleeping → singing", "Reading → writing → resting", "None"],
+        options: [
+          "Walking, standing, and sitting with mockers",
+          "Boasting, arguing, and avoiding elders",
+          "Running, stumbling, and skipping feasts",
+          "Doubting, debating, and leaving Zion",
+        ],
         correctIndex: 0,
-        explanation: "Compromise rarely starts seated—it begins with a casual stroll.",
+        explanation: "Psalm 1:1 sketches a gradual slide toward settled compromise: first strolling past, then lingering, then sitting comfortably among mockers.",
       },
       {
         prompt: "What vivid contrast summarizes the whole psalm?",
-        options: ["Deeply rooted irrigated tree vs. weightless blowing chaff", "Ocean vs. desert", "City vs. ship", "King vs. knight"],
+        options: [
+          "A rooted irrigated tree vs. chaff",
+          "A quiet spring vs. a salt sea",
+          "A walled city vs. an open camp",
+          "A shepherd vs. a wandering trader",
+        ],
         correctIndex: 0,
-        explanation: "Deep delight in God's Word gives weight, resilience, and fruit.",
+        explanation: "Deep delight in God's Word gives steady weight, endurance, and timely fruit, while wickedness blows away like empty chaff.",
       },
     ],
     reflectionPrompt: "What one habit helps keep your roots 'transplanted beside streams' rather than rushing dry?",
@@ -196,15 +226,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What does Ecclesiastes 3:11 say God has placed inside the human heart?",
-        options: ["Endless wealth", "Eternity (ʿōlām)", "Fear of winter", "Zero questions"],
+        options: [
+          "A longing for lasting wealth and honor",
+          "Eternity, leaving humans hungry for forever",
+          "Certainty about how every season will end",
+          "A dread of winter and shortened daylight",
+        ],
         correctIndex: 1,
-        explanation: "That built-in ache for forever points us straight toward God.",
+        explanation: "God placed ʿōlām ('eternity') in the human heart (Eccl 3:11), explaining why temporary things never completely satisfy us.",
       },
       {
         prompt: "What practical gift does Qoheleth encourage in v. 12–13?",
-        options: ["Enjoying simple daily work, food, and goodness as God's gift", "Hoarding gold", "Isolating forever", "Ignoring seasons"],
+        options: [
+          "Receiving daily work and food as gift",
+          "Storing up crops against lean seasons",
+          "Retreating from labor to avoid grief",
+          "Securing tomorrow by careful plans",
+        ],
         correctIndex: 0,
-        explanation: "Gratitude sanctifies ordinary days.",
+        explanation: "Holding seasons loosely frees us to accept ordinary daily joy and honest labor as gifts straight from God.",
       },
     ],
     reflectionPrompt: "Which season of Ecclesiastes 3:2–8 best describes your month—and can you thank God for meeting you inside it?",
@@ -246,15 +286,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What contrast sits at the heart of Amos 5:21–24?",
-        options: ["Loud festivals ignoring injustice vs. steady rivers of justice and righteousness", "Music vs. silence", "North vs. South", "Rich vs. tall"],
+        options: [
+          "Hollow festivals paired with injustice versus steady justice",
+          "Instrumental worship songs versus silent fasting at dawn",
+          "Pilgrimages to northern shrines versus worship in Tekoa",
+          "Wealthy royal offerings versus gifts brought by farmers",
+        ],
         correctIndex: 0,
-        explanation: "True devotion to God always lifts up the oppressed.",
+        explanation: "God does not reject worship itself; He rejects lavish ritual detached from fairness, integrity, and compassion for the oppressed (Amos 5:21–24).",
       },
       {
         prompt: "What humble occupation did Amos hold before God called him to prophesy?",
-        options: ["Shepherd and sycamore-fig tender", "Royal prince", "Priest", "Architect"],
+        options: [
+          "Shepherd and fig tender in Tekoa",
+          "Scribe inside Jerusalem's court",
+          "Assistant priest over Bethel's altar",
+          "Mason repairing border walls",
+        ],
         correctIndex: 0,
-        explanation: "God frequently sends ordinary outsiders to speak fearless truth.",
+        explanation: "God summoned an ordinary southern shepherd and fig-dresser—far outside the prophet guilds—to confront northern Israel's elite.",
       },
     ],
     reflectionPrompt: "Where can your faith flow more like a steady everyday stream of fairness and kindness?",
@@ -296,15 +346,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Which major prophet prophesied in Jerusalem at the exact same time as Micah?",
-        options: ["Isaiah", "Daniel", "Haggai", "Malachi"],
+        options: [
+          "Isaiah, preaching in Jerusalem's court",
+          "Daniel, serving in Babylon's royal palace",
+          "Haggai, urging the temple rebuild",
+          "Malachi, addressing post-exilic Judah",
+        ],
         correctIndex: 0,
-        explanation: "Isaiah, Hosea, and Micah all ministered during Assyria's rising threat!",
+        explanation: "Micah ministered in the Judean foothills at the same time Isaiah and Hosea spoke during Assyria's rising threat (c. 735–700 BC).",
       },
       {
         prompt: "What three qualities summarize what the LORD requires in Micah 6:8?",
-        options: ["Act justly, love mercy, walk humbly with your God", "Build walls, fast, sing", "Give gold, travel, rule", "None"],
+        options: [
+          "Act justly, love mercy, and walk humbly with God",
+          "Offer rams, pour oil, and keep every new moon feast",
+          "Defend the gate, judge fairly, and expand the temple",
+          "Keep strict vows, fast weekly, and travel to Zion",
+        ],
         correctIndex: 0,
-        explanation: "Character and humble fellowship beat theatrical sacrifices every time.",
+        explanation: "Micah 6:8 cuts past theatrical bribery to the covenant core: outward justice (mišpāṭ), loyal kindness (ḥesed), and humble fellowship with God.",
       },
     ],
     reflectionPrompt: "Which of Micah's three words—*justly*, *mercy*, or *humbly*—feels most needed in your day today?",
@@ -346,15 +406,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What tender family picture opens Hosea 11:1–4?",
-        options: ["A strict general", "A loving parent teaching a toddler to walk and lifting them close", "A merchant", "A builder"],
+        options: [
+          "A strict commander drilling soldiers before a march",
+          "A tender parent teaching a young child to walk",
+          "A patient merchant balancing weights at a city gate",
+          "A master builder repairing a crumbling stone terrace",
+        ],
         correctIndex: 1,
-        explanation: "God portrays His covenant bond in deeply affectionate parental terms.",
+        explanation: "Hosea 11:1–4 portrays God's covenant bond in remarkably tender parental terms: bending down to guide toddler Israel and lift the child close.",
       },
       {
         prompt: "Which Gospel quotes Hosea 11:1 ('Out of Egypt I called My son')?",
-        options: ["Matthew 2:15", "John 1:1", "Mark 1:1", "Luke 10:1"],
+        options: [
+          "Matthew, describing Jesus' return from Egypt",
+          "John, opening the prologue about the eternal Word",
+          "Mark, introducing John's ministry in the desert",
+          "Luke, recording Jesus' birth beside Bethlehem",
+        ],
         correctIndex: 0,
-        explanation: "Jesus embodies the faithful Son Israel was always meant to be.",
+        explanation: "Matthew 2:15 cites Hosea 11:1 to show Jesus faithfully reliving and fulfilling Israel's Exodus as the true Son.",
       },
     ],
     reflectionPrompt: "How does Hosea 11:8–9 reshape how you imagine God feeling toward straying loved ones?",
@@ -399,15 +469,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What role did Nehemiah hold in Persia's palace before rebuilding Jerusalem?",
-        options: ["Royal cupbearer", "Ship captain", "Tax collector", "Farmer"],
+        options: [
+          "Trusted royal cupbearer in Susa",
+          "Harbor commander overseeing Persian trade",
+          "Chief tax scribe for the Judean province",
+          "Temple architect trained inside Babylon",
+        ],
         correctIndex: 0,
-        explanation: "A trusted cupbearer guarded the king's life—and used his access for God's people.",
+        explanation: "As the king's cupbearer, Nehemiah held rare trust and personal access to Artaxerxes—and risked his position to intercede for Jerusalem.",
       },
       {
         prompt: "How long did it take the united families to rebuild Jerusalem's wall?",
-        options: ["10 years", "52 days", "1 day", "400 days"],
+        options: [
+          "Seven years, matching Solomon's temple project",
+          "Fifty-two days of unified work",
+          "Six months across one dry summer season",
+          "Fourteen months after Persian timber arrived",
+        ],
         correctIndex: 1,
-        explanation: "Nehemiah 6:15 credits the astonishing 52-day finish to God's own help.",
+        explanation: "Nehemiah 6:15 records that the wall finished in just 52 days—so quickly that even hostile neighbors recognized God's hand in the work.",
       },
     ],
     reflectionPrompt: "Where in your family or community is God inviting you to help rebuild something broken?",
@@ -449,15 +529,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What did Ezra and the Levites do while reading the Law publicly in Nehemiah 8:8?",
-        options: ["Kept it secret", "Made it clear and explained the meaning so everyone understood", "Read only in Latin", "Stopped early"],
+        options: [
+          "Reserved the scroll strictly for senior temple priests",
+          "Translated and explained the text so everyone understood",
+          "Chanted the laws only in the older Babylonian dialect",
+          "Postponed the reading until the wall gates were gilded",
+        ],
         correctIndex: 1,
-        explanation: "Clarity turns Scripture into living joy for the whole community.",
+        explanation: "Because many returned exiles struggled with classical Hebrew, the Levites gave clear translation and explanation—sparking joyful revival (Neh 8:8).",
       },
       {
         prompt: "What famous encouragement did Nehemiah speak to the weeping crowd in v. 10?",
-        options: ["'The joy of the LORD is your strength'", "'Cry harder'", "'Go back to Babylon'", "'Pay more'"],
+        options: [
+          "The joy of the LORD is your strength",
+          "Fast forty days until the temple courts are cleared",
+          "Return home in silence and review every past failure",
+          "Bring extra silver offerings to prove your repentance",
+        ],
         correctIndex: 0,
-        explanation: "Joy rooted in grace fuels lasting faithfulness.",
+        explanation: "Rather than crushing convicted hearts with shame, Nehemiah pointed the community to celebration, shared meals, and grace-rooted joy.",
       },
     ],
     reflectionPrompt: "Who can you share a meal or encouraging verse with this week to pass on God's joy?",
@@ -499,15 +589,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What image describes how God's coming messenger purifies His people in Malachi 3:2–3?",
-        options: ["A refiner's fire purifying silver and gold", "A hurricane destroying towns", "A dry desert", "A stone wall"],
+        options: [
+          "A refiner's fire purifying silver and gold",
+          "A sudden hailstorm flattening unguarded crops",
+          "A desert sirocco stripping leaves from vineyards",
+          "A flood tearing away every bridge across Kidron",
+        ],
         correctIndex: 0,
-        explanation: "God removes impurities to make His people radiant, not ruined.",
+        explanation: "Malachi 3:2–3 pictures a silversmith burning away dross—not to destroy the metal, but to purify it until it shines cleanly.",
       },
       {
         prompt: "Who in the New Testament fulfills Malachi 3:1's forerunner preparing the Lord's way?",
-        options: ["John the Baptist", "Herod", "Pilate", "Gamaliel"],
+        options: [
+          "John the Baptist in the Judean wilderness",
+          "Simeon waiting inside the temple courts",
+          "Nicodemus speaking quietly with Jesus at night",
+          "Gamaliel advising the council in Jerusalem",
+        ],
         correctIndex: 0,
-        explanation: "Four centuries later, John stepped out of the desert announcing Jesus!",
+        explanation: "After four quiet centuries, John the Baptist stepped out of the wilderness to clear the road ahead of Jesus' public ministry.",
       },
     ],
     reflectionPrompt: "How does viewing hard seasons as a *refiner* rather than a *destroyer* shift your trust?",
@@ -551,15 +651,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What OT moment does Matthew deliberately echo as Jesus teaches from the hillside?",
-        options: ["Moses receiving the Law on Mount Sinai", "Noah's ark", "Daniel's den", "Babel"],
+        options: [
+          "Moses ascending Mount Sinai with God's Law",
+          "Joshua addressing the tribes beside Shechem",
+          "Elijah confronting Baal's prophets on Carmel",
+          "David bringing the ark into hilltop Jerusalem",
+        ],
         correctIndex: 0,
-        explanation: "Jesus is the greater Moses bringing the Law to its heart-level fulfillment.",
+        explanation: "Matthew deliberately portrays Jesus on the hillside as the greater Moses, revealing the heart-level fulfillment of God's Law.",
       },
       {
         prompt: "What did Jesus say He came to do with the Law and Prophets?",
-        options: ["Fulfill them", "Ignore them", "Erase them", "Hide them"],
+        options: [
+          "Fulfill their intended goal",
+          "Suspend them until His return",
+          "Replace them with oral sayings",
+          "Limit them to Galilee's towns",
+        ],
         correctIndex: 0,
-        explanation: "Every OT pointer lands squarely in Jesus' person and mission.",
+        explanation: "Greek plēroō ('fulfill', Matt 5:17) means bringing the Law and Prophets to their full intended purpose in Jesus Himself.",
       },
     ],
     reflectionPrompt: "Which Beatitude challenges your usual definition of success the most?",
@@ -601,15 +711,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What does coming at the 'sixth hour' (noon) reveal about the Samaritan woman?",
-        options: ["She loved heat", "She likely avoided the morning crowd out of social shame", "The well was closed earlier", "She was rich"],
+        options: [
+          "Town cisterns remained sealed until afternoon trade",
+          "She likely avoided morning crowds due to social shame",
+          "Samaritan tradition barred women from drawing at dawn",
+          "She traveled several miles from Jerusalem each morning",
+        ],
         correctIndex: 1,
-        explanation: "Jesus stepped right into her isolation with dignity and grace.",
+        explanation: "Women typically drew water together in the cool morning; arriving alone at blazing noon points to deep isolation and shame—right where Jesus met her.",
       },
       {
         prompt: "To whom did Jesus explicitly declare Himself the Messiah for the first time in John's Gospel?",
-        options: ["Caiaphas", "The Samaritan woman at Jacob's Well", "Pilate", "Herod"],
+        options: [
+          "Caiaphas during questioning inside the palace",
+          "The Samaritan woman beside Jacob's Well",
+          "Nicodemus during his secret midnight visit",
+          "Nathanael resting beneath the fig tree",
+        ],
         correctIndex: 1,
-        explanation: "God chooses overlooked outsiders as heralds of good news!",
+        explanation: "Remarkably, Jesus first plainly disclosed 'I AM the Messiah' (John 4:26) not to Jerusalem's elite, but to a marginalized Samaritan woman.",
       },
     ],
     reflectionPrompt: "What dry 'well' do people often keep returning to hoping it'll finally satisfy?",
@@ -651,15 +771,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What amazed Jesus about the Roman centurion's request?",
-        options: ["His gold armor", "His humble recognition that Jesus' spoken word alone had full authority to heal", "His Greek poetry", "His army size"],
+        options: [
+          "His willingness to fund a second temple wing in Jerusalem",
+          "His grasp that Jesus' spoken word alone held full authority",
+          "His fluency in quoting Isaiah's healing promises verbatim",
+          "His courage in bringing a hundred soldiers into Capernaum",
+        ],
         correctIndex: 1,
-        explanation: "True faith takes Jesus completely at His word.",
+        explanation: "Military command taught the centurion about authority: he trusted Jesus' spoken word from a distance without demanding a physical visit.",
       },
       {
         prompt: "What grand future picture did Jesus share in Matthew 8:11?",
-        options: ["People from east and west feasting together with Abraham, Isaac, and Jacob", "Only Rome feasting", "Closing the gates", "None"],
+        options: [
+          "Nations from east and west feasting with Abraham, Isaac, and Jacob",
+          "Roman legions guarding Galilee's synagogues during Passover week",
+          "Jerusalem expanding southward until its walls reached Egypt's delta",
+          "Priests closing the outer court once every Gentile left Judea",
+        ],
         correctIndex: 0,
-        explanation: "God's Kingdom banquet welcomes every nation through faith.",
+        explanation: "Matthew 8:11 anticipates the global Kingdom banquet welcoming outsiders from every direction through faith.",
       },
     ],
     reflectionPrompt: "Where do you want Jesus to 'just say the word' over a situation far out of your control?",
@@ -702,15 +832,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Luke 10:30 say the traveler went *down* from Jerusalem to Jericho?",
-        options: ["Just south on a map", "Jerusalem is ~2,500 ft above sea level while Jericho is ~825 ft below!", "It was raining", "Poetry only"],
+        options: [
+          "Maps in Luke's day placed Jericho below Jerusalem's coast",
+          "Jerusalem sits high above sea level while Jericho drops low",
+          "Jewish travelers used 'down' for every southward pilgrimage",
+          "The parable used poetic wording for spiritual descent alone",
+        ],
         correctIndex: 1,
-        explanation: "A dramatic ~3,300 ft elevation plunge through rugged bandit ravines!",
+        explanation: "The 17-mile road plunges roughly 3,300 feet—from Jerusalem (~2,500 ft above sea level) to Jericho (~825 ft below sea level)—through rocky bandit ravines.",
       },
       {
         prompt: "Why did making a *Samaritan* the hero shock Jesus' listeners?",
-        options: ["Samaritans were bitter ethnic/religious rivals of Jews", "They lived in Rome", "They didn't travel", "They had no coins"],
+        options: [
+          "Samaritans were bitter religious and ethnic rivals of Jews",
+          "Samaritans held senior seats inside Jerusalem's council",
+          "Samaritans were banned from traveling along Roman roads",
+          "Samaritans rejected every teaching about helping strangers",
+        ],
         correctIndex: 0,
-        explanation: "Compassionate mercy crosses the deepest cultural divides.",
+        explanation: "Centuries of deep hostility separated Jews and Samaritans, making Jesus' hero shock His listeners and shatter narrow definitions of 'neighbor.'",
       },
     ],
     reflectionPrompt: "Who crosses your 'Jericho road' this week whom it's easy to walk past quickly?",
@@ -752,15 +892,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What do Moses and Elijah represent standing beside Jesus at the Transfiguration?",
-        options: ["The Law and the Prophets", "Rome and Greece", "Judges and Kings", "Wisdom only"],
+        options: [
+          "The Law and the Prophets",
+          "Priesthood and temple singers",
+          "Royal court and wisdom scribes",
+          "Diaspora in Egypt and Syria",
+        ],
         correctIndex: 0,
-        explanation: "The entire Old Testament testifies to Jesus as its crowning fulfillment.",
+        explanation: "Moses (Law) and Elijah (Prophets) represent the whole Old Testament, passing the spotlight directly onto Jesus as its crowning fulfillment.",
       },
       {
         prompt: "What three words summarize the Father's command from the cloud?",
-        options: ["'Build three tents'", "'Listen to Him!'", "'Stay here'", "'Tell Caesar'"],
+        options: [
+          "Build three tents",
+          "Listen to Him",
+          "Remain right here",
+          "Report to Caesar",
+        ],
         correctIndex: 1,
-        explanation: "Jesus holds ultimate authority above every voice.",
+        explanation: "Interrupting Peter's impulse to build three equal shelters, the Father declared Jesus His beloved Son and commanded the disciples: 'Listen to Him!' (Matt 17:5).",
       },
     ],
     reflectionPrompt: "Whose voices sometimes drown out Jesus—and how can you quiet down to 'listen to Him'?",
@@ -802,15 +952,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Roughly how much labor were two copper lepta worth in Jesus' day?",
-        options: ["5–10 minutes of labor", "10 years' wages", "1 full month", "1 week"],
+        options: [
+          "Five to ten minutes of pay",
+          "Half a day's field earnings",
+          "One full week of toil",
+          "Nearly a month's stipend",
+        ],
         correctIndex: 0,
-        explanation: "The smallest bronze coin in Judea—yet priceless in Jesus' eyes!",
+        explanation: "Two copper lepta (each 1/128 of a denarius) were Judea's smallest coins—worth roughly 5–10 minutes of pay, yet treasured in Jesus' eyes.",
       },
       {
         prompt: "Why did Jesus say the widow gave 'more than all the others'?",
-        options: ["Her coins were secretly gold", "They gave from surplus; she trusted God with everything she had", "She gave twice", "None"],
+        options: [
+          "Her quiet copper coins carried hidden silver value",
+          "She gave everything she had to live on in trust",
+          "She dropped her coins in twice during the feast",
+          "Her family had already funded the outer courtyard",
+        ],
         correctIndex: 1,
-        explanation: "God weighs heart sacrifice, not impressive totals.",
+        explanation: "Wealthy donors gave out of comfortable surplus; the widow surrendered her entire livelihood, showing heaven measures sacrifice rather than totals.",
       },
     ],
     reflectionPrompt: "Where does knowing Jesus *notices tiny faithful acts* encourage you today?",
@@ -852,15 +1012,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "Which happened FIRST in Luke 19:5–8?",
-        options: ["Zacchaeus promised to repay 4×", "Jesus warmly invited Himself to Zacchaeus' house by name", "Crowds cheered", "Zacchaeus sold the tree"],
+        options: [
+          "Zacchaeus vowed to repay every cheated citizen fourfold",
+          "Jesus invited Himself to Zacchaeus' house by name",
+          "The Jericho crowd cheered loudly beneath the sycamore",
+          "Temple elders sent a scroll welcoming Zacchaeus back",
+        ],
         correctIndex: 1,
-        explanation: "Grace always precedes transformation!",
+        explanation: "Grace preceded transformation: Jesus extended personal welcome before Zacchaeus promised a single coin of restitution (Luke 19:5–8).",
       },
       {
         prompt: "What OT law did Zacchaeus fulfill by paying back fourfold?",
-        options: ["Exodus 22:1 restitution law", "Sabbath laws", "Tassel laws", "Fast of Esther"],
+        options: [
+          "Exodus 22:1 theft restitution",
+          "Leviticus 19 field gleaning rules",
+          "Numbers 35 refuge guidelines",
+          "Deuteronomy 15 debt release",
+        ],
         correctIndex: 0,
-        explanation: "Real joy in Jesus bears visible fruit of honesty and generosity.",
+        explanation: "Exodus 22:1 mandated fourfold payback for stolen sheep; joyful encounter with Jesus sparked honest, costly restitution.",
       },
     ],
     reflectionPrompt: "Who is a modern 'Zacchaeus' people overlook whom Jesus would gladly invite to dinner?",
@@ -902,15 +1072,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable truth gave Jesus freedom to kneel and wash feet in John 13:3?",
-        options: ["He wanted to impress Rome", "Knowing the Father put all things under His power and He came from God", "Peter forced Him", "None"],
+        options: [
+          "Hoping to calm rumors circulating in Pilate's court",
+          "Knowing the Father placed all things under His power",
+          "Responding after Peter insisted on serving Him first",
+          "Demonstrating a ritual required before every Passover",
+        ],
         correctIndex: 1,
-        explanation: "Deep security in God frees us to serve without ego!",
+        explanation: "John 13:3 stresses that security in the Father's love—knowing He came from God and was returning to Him—freed Jesus to stoop into humble service.",
       },
       {
         prompt: "Whose feet did Jesus also humbly wash that night?",
-        options: ["Only Peter's", "All twelve disciples—including Judas!", "Only John's", "No one's"],
+        options: [
+          "Only Peter and the inner circle of three",
+          "All twelve disciples, including Judas",
+          "Only the younger apostles from Galilee",
+          "Only the disciples who asked for cleansing",
+        ],
         correctIndex: 1,
-        explanation: "Jesus served in staggering grace right up to the final hour.",
+        explanation: "Even knowing Judas was about to betray Him, Jesus knelt with the basin and towel—loving them completely to the very end (John 13:1).",
       },
     ],
     reflectionPrompt: "What humble, unglamorous 'towel chore' can you gladly pick up for someone this week?",
@@ -952,15 +1132,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "About how far is 'sixty stadia' from Jerusalem to Emmaus?",
-        options: ["Half a mile", "About 7 miles (~11 km)", "70 miles", "300 yards"],
+        options: [
+          "Less than a single morning stroll around town",
+          "Roughly seven miles, or eleven kilometers",
+          "Close to forty miles along the coastal road",
+          "Barely three hundred yards past the east gate",
+        ],
         correctIndex: 1,
-        explanation: "A two-hour walk that they joyfully retraced immediately after recognizing Jesus!",
+        explanation: "Sixty Greek stadia equal about 6.9 miles (~11 km)—a two-hour walk they joyfully sprinted back uphill once they recognized the risen Lord.",
       },
       {
         prompt: "What core hermeneutic key did Jesus model in Luke 24:27?",
-        options: ["Skip the Old Testament", "Trace how Moses and all the Prophets testify to the Messiah", "Read only Proverbs", "Ignore history"],
+        options: [
+          "Reading the Gospels apart from earlier covenants",
+          "Tracing how Moses and all the Prophets point to Him",
+          "Treating wisdom literature as the sole prophecy book",
+          "Focusing only on passages referencing Jerusalem directly",
+        ],
         correctIndex: 1,
-        explanation: "Jesus Himself stands at the center of all 66 books.",
+        explanation: "Jesus opened the entire Old Testament to show that He stands at the center of Scripture's unified story.",
       },
     ],
     reflectionPrompt: "Have you ever felt your heart 'burn' with fresh insight while reading Scripture? What passage sparked it?",
@@ -1002,15 +1192,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What unusual posture did Stephen see Jesus take at God's right hand in Acts 7:55?",
-        options: ["Standing up", "Walking away", "Sleeping", "Hiding"],
+        options: [
+          "Standing up at God's right hand",
+          "Seated calmly beside the inner altar",
+          "Turning toward the far horizon",
+          "Walking down the stone stairs",
+        ],
         correctIndex: 0,
-        explanation: "Jesus rose in royal welcome and advocacy for His faithful witness.",
+        explanation: "Though usually pictured seated in majesty, Jesus stood—rising in royal welcome and advocacy for His faithful witness (Acts 7:55–56).",
       },
       {
         prompt: "Which future apostle stood watching and approving of Stephen's death?",
-        options: ["Barnabas", "Saul (Paul)", "Timothy", "Luke"],
+        options: [
+          "Barnabas, arriving from Cyprus",
+          "Saul of Tarsus, later called Paul",
+          "Timothy, raised in Asia Minor towns",
+          "Silas, serving in Jerusalem",
+        ],
         correctIndex: 1,
-        explanation: "Grace would soon turn Saul into the church's boldest missionary!",
+        explanation: "Young Saul guarded the coats of Stephen's executioners—and grace later turned that fierce persecutor into the church's boldest missionary.",
       },
     ],
     reflectionPrompt: "How does Stephen's prayer challenge our instincts when people misunderstand or criticize our faith?",
@@ -1052,15 +1252,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What major question threatened to split the early church at Acts 15?",
-        options: ["What songs to sing", "Whether Gentile converts had to keep circumcision and Moses' law to be saved", "Where to build", "Who cooks"],
+        options: [
+          "Which hymns should open the weekly Sabbath gathering",
+          "Whether Gentile converts had to keep Moses' law to be saved",
+          "Which apostle should oversee the treasury in Antioch",
+          "Whether Roman believers could meet inside synagogues",
+        ],
         correctIndex: 1,
-        explanation: "Protecting salvation by grace alone changed world history!",
+        explanation: "The Jerusalem Council preserved salvation by pure grace alone, refusing to require circumcision or Mosaic identity markers for Gentiles (Acts 15:11).",
       },
       {
         prompt: "Which Old Testament prophet did James quote to show Gentiles were always part of God's plan?",
-        options: ["Amos (Amos 9)", "Jonah", "Nahum", "Obadiah"],
+        options: [
+          "Amos, foretelling restored worship for all nations",
+          "Jonah, describing Nineveh's sudden repentance",
+          "Nahum, announcing justice over Assyria's throne",
+          "Obadiah, addressing pride along Edom's cliffs",
+        ],
         correctIndex: 0,
-        explanation: "Scripture itself confirmed the Spirit's global welcome.",
+        explanation: "James quoted Amos 9:11–12 to prove Scripture had always envisioned Gentiles seeking the LORD as Gentiles.",
       },
     ],
     reflectionPrompt: "Do we ever accidentally add extra cultural rules onto God's simple Gospel of grace?",
@@ -1102,15 +1312,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What local Athens landmark did Paul use as a respectful conversation starter?",
-        options: ["An altar inscribed 'To an Unknown God'", "A harbor lighthouse", "A theater ticket", "A coin"],
+        options: [
+          "An altar to an unknown god",
+          "A marble carving of Olympus",
+          "A scroll in the marketplace",
+          "A column honoring sea trade",
+        ],
         correctIndex: 0,
-        explanation: "Wise witness finds thoughtful bridges while keeping the Resurrection crystal clear.",
+        explanation: "Confirmed by ancient writers like Pausanias, altars to 'unknown gods' stood in Athens; Paul used one respectfully to proclaim the Creator.",
       },
       {
         prompt: "What proof did Paul cite that God will judge the world righteously (Acts 17:31)?",
-        options: ["A solar eclipse", "Raising Jesus from the dead", "Roman law", "Greek philosophy"],
+        options: [
+          "The collapse of older Mediterranean empires",
+          "Raising Jesus from the dead",
+          "The moral consensus found in Roman courts",
+          "The wisdom preserved by Stoic poets",
+        ],
         correctIndex: 1,
-        explanation: "The empty tomb anchors Christian truth inside real history.",
+        explanation: "Paul anchored his claim not in abstract speculation, but in the historical resurrection of Jesus from the dead.",
       },
     ],
     reflectionPrompt: "How can you listen respectfully to friends who think differently—while still pointing gently toward Jesus?",
@@ -1152,15 +1372,25 @@ export const INTERMEDIATE_PART_2: Lesson[] = [
     quiz: [
       {
         prompt: "What real physical structure stood behind Paul's 'dividing wall of hostility'?",
-        options: ["The stone wall barring Gentiles from inner courts of Jerusalem's Temple", "Jericho's wall", "Hadrian's wall", "A barn fence"],
+        options: [
+          "The stone barrier barring Gentiles from inner temple courts",
+          "The fortified outer rampart surrounding ancient Jericho",
+          "The frontier border wall built across northern Britain",
+          "The marble parapet separating Artemis' treasury room",
+        ],
         correctIndex: 0,
-        explanation: "Archaeology recovered actual Greek warning stones from that barrier.",
+        explanation: "Archaeologists recovered actual Greek warning stones from Herod's soreg barrier threatening death to any Gentile entering the inner Jerusalem Temple courts.",
       },
       {
         prompt: "How do good works relate to salvation in Ephesians 2:8–10?",
-        options: ["They buy grace", "They are the grateful purpose we're created for *after* grace", "They don't matter", "Apostles only"],
+        options: [
+          "They earn God's favor once faith grows mature",
+          "They are the purpose believers walk in after grace",
+          "They serve only as optional gifts for leaders",
+          "They apply mainly to Jewish believers in Judea",
+        ],
         correctIndex: 1,
-        explanation: "Saved *by* grace, *for* good works.",
+        explanation: "Paul's order is unmistakable: we are saved strictly by grace through faith, and created in Christ Jesus for good works.",
       },
     ],
     reflectionPrompt: "Where can Christ's peace dismantle a dividing wall in one of your relationships?",

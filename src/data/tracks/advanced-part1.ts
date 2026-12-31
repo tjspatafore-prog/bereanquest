@@ -43,15 +43,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Isaiah 11:1 trace the Messiah's sprout back to *Jesse* rather than royal David?",
-        options: ["He forgot David's name", "To highlight humble, fresh beginnings from a cut-down stump", "Jesse was wealthier", "Different tribe"],
+        options: [
+          "To signal that the covenant passed to another royal tribe",
+          "To highlight humble, fresh beginnings rising from a cut-down stump",
+          "To distance Messiah from the divided monarchy's failures",
+          "To trace the promised ruler to a wealthy priestly line",
+        ],
         correctIndex: 1,
-        explanation: "God begins redemption from unexpected humility.",
+        explanation: "Naming David's humble father Jesse rather than the famous king highlights how God raises unexpected, fresh redemptive life from a dynasty reduced to a stump.",
       },
       {
         prompt: "What ultimate goal closes Isaiah 11:9?",
-        options: ["The earth filled with the knowledge of the LORD as waters cover the sea", "Only Judah survives", "New walls built", "Silence"],
+        options: [
+          "The earth filled with the knowledge of the LORD as waters cover the sea",
+          "Restored Jerusalem fortress walls standing firm against Assyria",
+          "A righteous remnant preserved safely inside the hills of Judah",
+          "Prophetic silence lasting until the temple sacrifices resumed",
+        ],
         correctIndex: 0,
-        explanation: "Christ's reign brings cosmic peace and restoration.",
+        explanation: "Christ's righteous reign culminates in cosmic peace and universal knowledge of the LORD (Isa 11:9).",
       },
     ],
     reflectionPrompt: "What 'cut-down stump' area of life invites fresh hope in God's surprising sprouts?",
@@ -96,15 +106,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which New Testament herald directly fulfills Isaiah 40:3 ('voice crying in the wilderness')?",
-        options: ["John the Baptist", "Stephen", "Silas", "Barnabas"],
+        options: [
+          "John the Baptist",
+          "The Apostle Peter",
+          "Stephen the Deacon",
+          "Barnabas of Cyprus",
+        ],
         correctIndex: 0,
-        explanation: "All four Gospels open Jesus' ministry with Isaiah 40:3.",
+        explanation: "All four Gospels open Jesus' public ministry by quoting Isaiah 40:3 to describe John the Baptist preparing the way for the Lord.",
       },
       {
         prompt: "What does the Hebrew verb qāwāh ('wait/hope in the LORD', v. 31) vividly suggest?",
-        options: ["Passive boredom", "Braiding/binding expectancy firmly into God's strength", "Running away", "Forgetting"],
+        options: [
+          "Detached resignation while waiting for earthly empires to collapse naturally",
+          "Active, binding expectancy firmly anchored into God's strength",
+          "Ritual fasting that earns renewed favor through disciplined endurance",
+          "Quiet withdrawal from public responsibility during periods of national exile",
+        ],
         correctIndex: 1,
-        explanation: "Active, expectant waiting renews spiritual endurance.",
+        explanation: "The Hebrew verb *qāwāh* pictures braiding or binding expectancy firmly into the LORD's strength, describing active hope that renews spiritual endurance.",
       },
     ],
     reflectionPrompt: "Do you picture God more easily as *mighty* or as *tender*? Isaiah 40:10–11 insists He is both at once.",
@@ -147,15 +167,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why is the Great Isaiah Scroll from Qumran so significant?",
-        options: ["Written in English", "Predates Jesus by over 100 years and matches our Hebrew text closely", "Omits chapter 53", "Found in Rome"],
+        options: [
+          "It is the earliest surviving Greek translation of the prophetic books produced in Rome",
+          "It predates Jesus by over a century and closely matches our Hebrew text",
+          "It preserves a second ending to Isaiah added during the Babylonian exile",
+          "It demonstrates that Isaiah 53 was originally composed as an independent psalm",
+        ],
         correctIndex: 1,
-        explanation: "It confirms astonishing textual stability across a millennium.",
+        explanation: "The Great Isaiah Scroll (1QIsaᵃ, c. 125 BC) from Qumran confirms astonishing textual stability across more than a millennium and proves Isaiah 53 stood intact well before Christ.",
       },
       {
         prompt: "What detail in Isa 53:10–11 points toward resurrection after death?",
-        options: ["He refuses to die", "He sees His offspring and prolongs His days after being made an offering", "He sails west", "No detail"],
+        options: [
+          "The Servant escapes execution through angelic intervention before trial",
+          "He sees his offspring and prolongs his days after becoming an offering",
+          "His disciples relocate his ministry across the western coastlands",
+          "The prophet shifts to describing a different king in the closing verses",
+        ],
         correctIndex: 1,
-        explanation: "Vindication beyond death anticipates Christ's empty tomb.",
+        explanation: "Although the Servant is cut off from the land of the living (vv. 8–9), he sees his offspring, prolongs his days, and justifies many—pointing to vindication beyond death fulfilled in Christ's resurrection.",
       },
     ],
     reflectionPrompt: "How does Isaiah 53 deepen your worship when thinking about the cross?",
@@ -197,15 +227,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What core contrast separates the New Covenant from Sinai in Jeremiah 31:33?",
-        options: ["Written on human hearts rather than external stone tablets", "Shorter scroll", "No forgiveness", "Different tribe"],
+        options: [
+          "God writes the law directly on human hearts rather than external stone tablets",
+          "God relaxes the moral standard to accommodate Israel's weakness after the exile",
+          "God entrusts covenant renewal exclusively to a single faithful Levitical family",
+          "God replaces the promise of forgiveness with a stricter cycle of annual sacrifices",
+        ],
         correctIndex: 0,
-        explanation: "Internal Spirit renewal fulfills what external stone could only point toward.",
+        explanation: "Internal Spirit renewal fulfills what external stone tablets could only diagnose and point toward, accompanied by full forgiveness of iniquity (Jer 31:33–34).",
       },
       {
         prompt: "Where in the NT does Jesus directly inaugurate Jeremiah's New Covenant?",
-        options: ["The Last Supper cup (Luke 22:20)", "Entering Nazareth", "Walking on water", "Sermon on the plain"],
+        options: [
+          "With the cup at the Last Supper",
+          "During his inaugural sermon at Nazareth",
+          "While calming the storm on Galilee",
+          "In the Beatitudes on the plain",
+        ],
         correctIndex: 0,
-        explanation: "Jesus fulfills Jeremiah's exact promise at Calvary.",
+        explanation: "At the Last Supper Jesus explicitly identifies the cup as the New Covenant in His blood (Luke 22:20), fulfilling Jeremiah 31:31–34 at Calvary.",
       },
     ],
     reflectionPrompt: "What does 'I will remember their sins no more' liberate you from today?",
@@ -247,15 +287,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which Gospel conversation relies directly on Ezekiel 36:25–27 ('water and Spirit')?",
-        options: ["Jesus & Nicodemus (John 3)", "Wedding at Cana", "Feeding 5,000", "Emmaus road"],
+        options: [
+          "Jesus' nighttime conversation with Nicodemus",
+          "The turning of water into wine at Cana",
+          "The miracle of feeding the five thousand",
+          "The walk to Emmaus after the resurrection",
+        ],
         correctIndex: 0,
-        explanation: "Jesus expected a Pharisee teacher to recognize the promised Spirit rebirth.",
+        explanation: "In John 3:5–10, Jesus expects Nicodemus—as a teacher of Israel—to recognize Ezekiel 36:25–27's promise of cleansing water and inward Spirit rebirth.",
       },
       {
         prompt: "Why does God repeatedly say 'not for your sake.. but for My holy name'?",
-        options: ["Because salvation rests on God's faithful grace, not human merit", "Because He forgot Israel", "Anger only", "None"],
+        options: [
+          "Salvation rests on God's faithful grace rather than human merit",
+          "Israel's covenant promises were revoked in favor of neutral nations",
+          "God responds to exile purely out of judicial wrath without mercy",
+          "Covenant cleansing depends first on proving sustained repentance",
+        ],
         correctIndex: 0,
-        explanation: "God's steadfast integrity guarantees the rescue succeeds.",
+        explanation: "God grounds redemption in His own steadfast integrity and honor, guaranteeing that His rescue succeeds despite Israel's failure.",
       },
     ],
     reflectionPrompt: "Where do you ask God to soften 'stone' into 'flesh' inside your own responses?",
@@ -297,15 +347,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew word repeats 10 times in Ezekiel 37 uniting wind, breath, and Spirit?",
-        options: ["Shalom", "Ruach", "Omer", "Bara"],
+        options: [
+          "Shalom",
+          "Ruach",
+          "Chesed",
+          "Bara",
+        ],
         correctIndex: 1,
-        explanation: "Ruach echoes Genesis 1:2 and 2:7—new creation through God's Spirit.",
+        explanation: "Hebrew *rûaḥ* appears ten times in Ezekiel 37:1–14, uniting wind, breath, and Spirit to echo Genesis 1:2 and 2:7 in a vision of new-creation life.",
       },
       {
         prompt: "What real despair did the vision directly answer in v. 11?",
-        options: ["Exiles lamenting 'our bones are dried up and our hope is gone'", "A bad harvest", "Tax rates", "Rain shortage"],
+        options: [
+          "Exiles lamenting that their bones were dried up and hope was gone",
+          "Priests fearing that the sacred altar fires could never be rekindled",
+          "Scribes doubting whether the Mosaic scrolls had survived the siege",
+          "Tribes arguing over territorial boundaries after returning to Judea",
+        ],
         correctIndex: 0,
-        explanation: "God promised both return from Babylon and future spiritual resurrection.",
+        explanation: "In Ezekiel 37:11 the exiles cry out that their bones are dried up and their hope is lost; God answers with a promise of national restoration and spiritual resurrection.",
       },
     ],
     reflectionPrompt: "Where in your prayers do you need Ezekiel's honest 'Sovereign LORD, You alone know'?",
@@ -347,15 +407,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What uniquely describes the stone that shattered the four-metal statue in Daniel 2:34?",
-        options: ["Carved by Babylonians", "Cut out of a mountain *not by human hands*", "Made of gold", "Shipped from Greece"],
+        options: [
+          "It was forged by Babylonian artisans to crown Nebuchadnezzar's royal monument",
+          "It was cut out of a mountain without the involvement of human hands",
+          "It was sculpted from pure gold to surpass the brilliance of the statue's head",
+          "It was quarried by the Greeks to topple the earlier kingdoms of the ancient east",
+        ],
         correctIndex: 1,
-        explanation: "God's Kingdom originates in heaven, not human empire-building.",
+        explanation: "Because the stone is cut 'not by human hands' (Dan 2:34), it symbolizes a kingdom initiated by heaven's sovereign intervention rather than human empire-building.",
       },
       {
         prompt: "What happened to the stone after shattering the statue?",
-        options: ["It sank", "It became a huge mountain filling the whole earth", "It cracked", "It vanished"],
+        options: [
+          "It sank beneath the earth to conceal its origin from rival kingdoms",
+          "It grew into a great mountain that filled the whole earth",
+          "It split into four fragments representing the succeeding imperial dynasties",
+          "It vanished back into heaven until the final restoration of Jerusalem",
+        ],
         correctIndex: 1,
-        explanation: "Echoes Jesus' parables of unstoppable Kingdom growth.",
+        explanation: "The stone becoming a global mountain (Dan 2:35, 44) anticipates Jesus' parables of the mustard seed and leaven depicting unstoppable Kingdom growth.",
       },
     ],
     reflectionPrompt: "How does knowing earthly power is temporary iron-and-clay free us from idolizing politics?",
@@ -397,15 +467,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What language is Daniel 7 uniquely written in?",
-        options: ["Latin", "Aramaic", "Greek", "Egyptian"],
+        options: [
+          "Hebrew",
+          "Aramaic",
+          "Koine Greek",
+          "Imperial Latin",
+        ],
         correctIndex: 1,
-        explanation: "The international diplomatic tongue of Babylon and Persia.",
+        explanation: "Daniel 2–7 is written in Aramaic, the international diplomatic language of the Babylonian and Persian empires, addressing the nations directly.",
       },
       {
         prompt: "Why was Jesus quoting Daniel 7:13 at His trial so explosive?",
-        options: ["Cloud-riding imagery belonged to God alone", "Banned weather talk", "Predicted snow", "Rejected Moses"],
+        options: [
+          "Cloud-riding glory belonged exclusively to God in the Old Testament",
+          "First-century scribes forbade reading apocalyptic visions inside Jerusalem",
+          "The passage predicted that Israel's priesthood would soon be exiled abroad",
+          "The court interpreted the quote as rejecting the authority of the Torah",
+        ],
         correctIndex: 0,
-        explanation: "It openly united Messiahship with divine glory.",
+        explanation: "In the Old Testament, riding on the clouds is a prerogative of God alone; claiming Daniel 7:13 united Messiahship with divine glory (Mark 14:62–64).",
       },
     ],
     reflectionPrompt: "How does Daniel 7 steady you when world headlines feel chaotic?",
@@ -450,15 +530,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Jonah run away according to Jonah 4:2?",
-        options: ["He knew God was gracious and might forgive Nineveh", "Afraid of boats", "Lost sandals", "Forgot directions"],
+        options: [
+          "He knew God was gracious and might forgive Nineveh if it repented",
+          "He doubted one prophet's sermon could ever penetrate Assyria's court",
+          "He believed the covenant barred addressing foreign kings",
+          "He feared leaving Judah would forfeit his temple standing",
+        ],
         correctIndex: 0,
-        explanation: "He hated the idea of grace reaching Israel's enemy.",
+        explanation: "Jonah cites God's covenant character formula from Exodus 34:6 as his grievance: he resented the prospect of grace reaching Israel's brutal enemy.",
       },
       {
         prompt: "How does Jonah deliberately conclude?",
-        options: ["With an open question from God inviting reflection", "A palace battle", "A hymn", "A genealogy"],
+        options: [
+          "With an open question from God inviting reflection",
+          "With a prophetic oracle predicting Nineveh's eventual collapse",
+          "With a closing psalm of thanksgiving sung inside Jerusalem",
+          "With a royal genealogy linking Jonah to the northern kings",
+        ],
         correctIndex: 0,
-        explanation: "Readers must answer whether they rejoice in grace or resent it.",
+        explanation: "The book ends on God's unanswered question (Jonah 4:11), forcing readers to examine whether they celebrate grace for outsiders or resent it.",
       },
     ],
     reflectionPrompt: "Who challenges your willingness to celebrate God's grace?",
@@ -500,15 +590,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which NT sermon directly quotes Joel 2:28–32 to explain the outpouring of the Holy Spirit?",
-        options: ["Peter at Pentecost (Acts 2)", "Paul in Corinth", "John on Patmos", "Stephen's speech"],
+        options: [
+          "Peter's sermon at Pentecost",
+          "Paul's letter to the Corinthians",
+          "John's vision on the island of Patmos",
+          "Stephen's defense before the Sanhedrin",
+        ],
         correctIndex: 0,
-        explanation: "Pentecost fulfilled Moses' longing and Joel's dramatic promise.",
+        explanation: "In Acts 2:16–21, Peter quotes Joel 2:28–32 to declare that the Pentecost outpouring fulfills both Moses' longing (Num 11:29) and Joel's promise for all God's people.",
       },
       {
         prompt: "What does Paul do with Joel 2:32 ('name of the LORD') in Romans 10:13?",
-        options: ["Applies it directly to calling on Jesus", "Replaces it with law", "Leaves it out", "None"],
+        options: [
+          "Applies Yahweh's saving name directly to calling upon Jesus",
+          "Restricts the promise to Israel's remnant during the end times",
+          "Interprets the verse as fulfilled exclusively through Sinai obedience",
+          "Quotes it solely to contrast prophetic judgment with church liturgy",
+        ],
         correctIndex: 0,
-        explanation: "Clear NT witness to Jesus sharing Yahweh's saving Name.",
+        explanation: "In Romans 10:13, Paul applies Yahweh's saving name from Joel 2:32 directly to Jesus Christ, bearing striking witness to Jesus' divine identity.",
       },
     ],
     reflectionPrompt: "How does Joel 2 dignify *every* believer's voice inside God's church family?",
@@ -553,15 +653,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which famous line from Habakkuk 2:4 is quoted three times in the New Testament?",
-        options: ["The righteous will live by his faith", "Build the wall", "Run to Tarshish", "Count the stars"],
+        options: [
+          "The righteous will live by his faith",
+          "The nations will beat their swords into plowshares",
+          "The Lord is near to the brokenhearted",
+          "The knowledge of the Lord will cover the earth",
+        ],
         correctIndex: 0,
-        explanation: "Romans, Galatians, and Hebrews all build directly on this anchor verse.",
+        explanation: "Romans 1:17, Galatians 3:11, and Hebrews 10:38 all anchor their teaching on Habakkuk 2:4, highlighting steadfast trust (*ʾĕmûnāh*).",
       },
       {
         prompt: "How does Habakkuk's attitude shift from chapter 1 to chapter 3?",
-        options: ["From despair to quit", "From perplexed lament to rejoicing trust even amid empty fields", "From joy to anger", "Unchanged"],
+        options: [
+          "From hopeful expectation to bitter resignation after hearing of Babylon",
+          "From perplexed lament to rejoicing trust even amid empty fields",
+          "From prophetic silence to urgent political calls for alliance with Egypt",
+          "From confident praise to unresolved skepticism toward divine justice",
+        ],
         correctIndex: 1,
-        explanation: "Authentic lament leads directly into durable praise.",
+        explanation: "Habakkuk moves from honest lament over unchecked injustice to resilient rejoicing in God even if crops and flocks fail completely (Hab 3:17–18).",
       },
     ],
     reflectionPrompt: "Finish Habakkuk 3:17–18 in your own words: 'Even if ___, yet I will trust the LORD.'",
@@ -606,15 +716,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What contrast made riding a donkey in Zechariah 9:9 so deeply symbolic?",
-        options: ["Peaceful humility rather than aggressive war-horse conquest", "Fast speed", "Cheaper ride", "Cold weather"],
+        options: [
+          "Peaceful humility rather than aggressive war-horse conquest",
+          "Military urgency requiring swift travel across the Judean hills",
+          "Temporary exile resembling the flight of David from Absalom",
+          "Priestly separation from the royal traditions of Solomon's court",
+        ],
         correctIndex: 0,
-        explanation: "Jesus consciously staged Palm Sunday to declare He is Zechariah's peaceful King.",
+        explanation: "Whereas conquering generals rode war horses into battle, a king entering on a donkey colt signaled peace and humility—deliberately enacted by Jesus on Palm Sunday (Matt 21:5).",
       },
       {
         prompt: "Which Gospel quotes Zechariah 12:10 ('look on the one they have pierced') at the cross?",
-        options: ["John 19:37", "Mark 1:1", "Luke 2:1", "Acts 1:1"],
+        options: [
+          "The Gospel of John",
+          "Mark's Gospel",
+          "Luke's Gospel",
+          "The Book of Acts",
+        ],
         correctIndex: 0,
-        explanation: "John connects Calvary straight back to Zechariah's astonishing prophecy.",
+        explanation: "John 19:37 connects the piercing of Christ's side on Calvary directly to Zechariah 12:10's striking pronoun shift, where Yahweh speaks of the one pierced.",
       },
     ],
     reflectionPrompt: "Where do we still crave a loud 'war-horse' solution when Jesus leads with donkey-riding humility?",
@@ -658,15 +778,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew numerical clue sits behind Matthew structuring the genealogy into three sets of 14?",
-        options: ["14 months", "Hebrew gematria value of David's name (D+W+D = 4+6+4 = 14)", "14 disciples", "14 rivers"],
+        options: [
+          "A liturgical cycle matching the fourteen annual pilgrim weeks of Jerusalem",
+          "The Hebrew numerical value of David's name across three consonantal letters",
+          "A symbolic division reflecting the fourteen regions of Roman-era Galilee",
+          "An ancient scribal convention used to index every royal scroll of Judah",
+        ],
         correctIndex: 1,
-        explanation: "Every structural beat announces Jesus as the promised Son of David.",
+        explanation: "In Hebrew gematria, David's consonants (*D-W-D*) equal 4 + 6 + 4 = 14. Structuring the genealogy in three sets of fourteen announces Jesus as the promised Son of David.",
       },
       {
         prompt: "Why is including Tamar, Rahab, Ruth, and Bathsheba in Jesus' genealogy so radical?",
-        options: ["Standard custom", "It spotlights outsiders, foreigners, and broken stories welcomed by God's grace", "Mistake", "Alphabetical order"],
+        options: [
+          "First-century genealogies normally highlighted only the maternal lineage of royalty",
+          "It spotlights outsiders, foreigners, and broken stories welcomed by God's grace",
+          "It argues that the royal covenant passed exclusively through non-Israelite lines",
+          "It preserves a second chronological record inherited from the northern tribes",
+        ],
         correctIndex: 1,
-        explanation: "Grace widens the royal line to include the whole broken world.",
+        explanation: "Ancient royal genealogies usually hid scandals and omitted women. Including Tamar, Rahab, Ruth, and Bathsheba declares that God weaves outsiders and flawed stories into the Messiah's line.",
       },
     ],
     reflectionPrompt: "What hidden chapter of your own family story feels 'too messy' for God to weave into good?",
@@ -708,15 +838,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which exact temple court did Jesus clear out in Mark 11:15–17?",
-        options: ["The Court of the Gentiles (only area open to non-Jewish worshipers)", "The Holy of Holies", "Solomon's palace", "A synagogue"],
+        options: [
+          "The Court of the Gentiles, where non-Jewish worshipers prayed",
+          "The Holy of Holies, entered solely on the Day of Atonement",
+          "The Court of the Priests surrounding the outer bronze altar",
+          "The Chamber of Hewn Stone where the Sanhedrin convened",
+        ],
         correctIndex: 0,
-        explanation: "Greedy commerce crowded out the nations' place to pray.",
+        explanation: "Exploitative commerce filled the Court of the Gentiles—the only area open to non-Jews—blocking the nations from what Isaiah 56:7 called a house of prayer for all peoples.",
       },
       {
         prompt: "What prophet did Jesus quote with 'den of robbers' (Jeremiah 7:11)?",
-        options: ["Jeremiah", "Jonah", "Daniel", "Amos"],
+        options: [
+          "Jeremiah",
+          "Zephaniah",
+          "Ezekiel",
+          "Malachi",
+        ],
         correctIndex: 0,
-        explanation: "Jeremiah confronted using the temple as a religious shield for unrepentant injustice.",
+        explanation: "Quoting Jeremiah 7:11, Jesus rebuked treating the Temple like a criminal hideout that offered false religious security while ignoring justice and mercy.",
       },
     ],
     reflectionPrompt: "Do our modern church habits ever accidentally clutter the doorway for searching outsiders?",
@@ -758,15 +898,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What historical event 40 years after AD 30 literally fulfilled Jesus' prophecy of Jerusalem's temple falling?",
-        options: ["Roman General Titus' siege and destruction of Jerusalem in AD 70", "Babylon's exile", "An earthquake in Rome", "Persian decree"],
+        options: [
+          "The Roman siege and destruction of Jerusalem under General Titus",
+          "The Babylonian conquest and burning of Solomon's Temple",
+          "The desecration of the sanctuary altar under Antiochus IV",
+          "The Jewish revolt led by Bar Kokhba against Emperor Hadrian",
+        ],
         correctIndex: 0,
-        explanation: "Toppled temple stones remain visible at Jerusalem's Western Wall excavation today.",
+        explanation: "In AD 70, Roman legions under Titus burned and toppled Herod's Temple stone by stone, with displaced limestone blocks still visible beside the Western Wall pavement today.",
       },
       {
         prompt: "According to early church history, how did Christians escape AD 70 safely?",
-        options: ["Remembered Jesus' warning and fled to Pella across the Jordan", "Hid inside the temple", "Fought Rome", "Sailed west"],
+        options: [
+          "They remembered Jesus' warning and fled east to Pella",
+          "They secured safe passage inside the Roman garrison fortress",
+          "They sheltered inside the inner chambers of the Temple treasury",
+          "They withdrew north to Antioch before the Passover festival",
+        ],
         correctIndex: 0,
-        explanation: "Heeding Christ's words saved lives during a historic tragedy.",
+        explanation: "According to the historian Eusebius, Jerusalem's Christians heeded Christ's warning to flee to the mountains and relocated safely to Pella across the Jordan River.",
       },
     ],
     reflectionPrompt: "Why is it helpful to read prophetic passages carefully in historical context rather than guessing newspaper dates?",
@@ -808,15 +958,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What OT miracle forms the direct backdrop of Jesus calling Himself 'the Bread of Life'?",
-        options: ["Manna raining daily in the wilderness (Exodus 16)", "Water from rock", "Parting Jordan", "Burning bush"],
+        options: [
+          "Manna provided daily in the wilderness during the Exodus",
+          "Water drawn from the rock at Meribah by Moses' staff",
+          "The unleavened loaves prepared before the crossing of the Jordan",
+          "The showbread arranged weekly inside the wilderness Tabernacle",
+        ],
         correctIndex: 0,
-        explanation: "Jesus is the true, lasting sustenance from the Father.",
+        explanation: "Exodus 16's wilderness manna forms the immediate backdrop as Jesus declares Himself the true Bread from heaven giving eternal life (John 6:32–35).",
       },
       {
         prompt: "What warm assurance does Jesus give in John 6:37?",
-        options: ["Maybe later", "'Whoever comes to Me I will never drive away'", "Come twice first", "Only saints"],
+        options: [
+          "That seekers must finish outward purification rites",
+          "That whoever comes to him will never be cast out",
+          "That acceptance stays provisional during hardship",
+          "That only Capernaum disciples gain lasting security",
+        ],
         correctIndex: 1,
-        explanation: "Secure welcome rests completely on Christ's faithful promise.",
+        explanation: "In John 6:37, Jesus offers an unmistakable guarantee of welcome: 'Whoever comes to Me I will never cast out,' anchoring assurance in His own faithfulness.",
       },
     ],
     reflectionPrompt: "Do you come to Jesus mostly for temporary fixes—or to feast on *Him* Himself?",
@@ -858,15 +1018,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which OT prophecy condemned bad shepherds and promised God Himself would come shepherd Israel?",
-        options: ["Ezekiel 34", "Obadiah", "Haggai 1", "Ezra 2"],
+        options: [
+          "Ezekiel 34",
+          "Jeremiah 23",
+          "Zechariah 11",
+          "Haggai 1",
+        ],
         correctIndex: 0,
-        explanation: "Jesus stepped straight into Ezekiel 34's divine promise.",
+        explanation: "After corrupt religious leaders cast out the healed blind man in John 9, Jesus echoes Ezekiel 34, where Yahweh rebuked abusive shepherds and vowed to shepherd Israel Himself.",
       },
       {
         prompt: "What real shepherd habit explains 'I am the gate'?",
-        options: ["Shepherds slept across the stone sheepfold doorway to guard the flock", "Building oak doors", "Using locks", "Selling gates"],
+        options: [
+          "Shepherds slept across the sheepfold doorway to guard the flock",
+          "Shepherds rotated watches behind heavy locked cedar doors",
+          "Shepherds hired gatekeepers to inspect each animal at dusk",
+          "Shepherds dug defensive trenches beside the pasture entrance",
+        ],
         correctIndex: 0,
-        explanation: "Nothing reached the sheep except through the shepherd himself.",
+        explanation: "Open stone sheepfolds often lacked physical doors; the shepherd literally lay across the entrance, becoming the living gate protecting the flock from wolves and thieves.",
       },
     ],
     reflectionPrompt: "What voices compete for your attention—and how do you recognize the Shepherd's calmer voice?",
@@ -908,15 +1078,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which OT prophecy portrays Israel as a disappointed vineyard behind John 15?",
-        options: ["Isaiah 5", "Ruth 1", "Esther 2", "Jonah 3"],
+        options: [
+          "Isaiah 5",
+          "Hosea 10",
+          "Amos 9",
+          "Joel 1",
+        ],
         correctIndex: 0,
-        explanation: "Jesus fulfills Israel's calling as the fruitful, faithful Vine.",
+        explanation: "Isaiah 5 (alongside Psalm 80) portrays Israel as God's vineyard that produced bitter fruit; Jesus declares Himself the true Vine fulfilling Israel's faithful vocation.",
       },
       {
         prompt: "Why does the Father prune branches that are *already* bearing fruit (v. 2)?",
-        options: ["Out of anger", "So they will bear *even more* fruitful joy", "To end the vine", "Accident"],
+        options: [
+          "To correct reliance on outward service alone",
+          "So they will bear even more lasting fruit",
+          "To remove old branches for new shoots only",
+          "To limit fruit until the kingdom arrives",
+        ],
         correctIndex: 1,
-        explanation: "Pruning removes energy-draining clutter to multiply lasting fruit.",
+        explanation: "John 15:2 plays on Greek *kathairō* ('prune') and *katharos* ('clean'): the Father removes energy-draining clutter purely to cultivate richer fruit and deeper joy.",
       },
     ],
     reflectionPrompt: "What gentle 'pruning' season might actually be preparing healthier fruit in your life?",
@@ -961,15 +1141,25 @@ export const ADVANCED_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "How does Jesus define 'eternal life' in John 17:3?",
-        options: ["Living on clouds", "Knowing the one true God and Jesus Christ whom He sent", "Zero work", "Passing tests"],
+        options: [
+          "Escaping bodily existence permanently into a purely spiritual realm",
+          "Knowing the one true God and Jesus Christ whom he sent",
+          "Receiving unbroken exemption from suffering within the present age",
+          "Attaining exhaustive mastery over every hidden prophetic mystery",
+        ],
         correctIndex: 1,
-        explanation: "Eternal life is joyful relational fellowship starting *right now*.",
+        explanation: "John 17:3 defines eternal life relationally—not merely endless duration or abstract knowledge, but active fellowship with the Father and the Son starting now.",
       },
       {
         prompt: "What astonishing truth about future believers closes John 17:20–23?",
-        options: ["Jesus prayed specifically for all who would later believe—and for their loving unity", "Only the Twelve mattered", "Ignore nations", "None"],
+        options: [
+          "Jesus prayed specifically for later believers and their loving unity",
+          "Jesus limited his priestly intercession exclusively to the eleven apostles",
+          "Jesus expected unity to wait until the Gentiles formed separate assemblies",
+          "Jesus taught that doctrinal agreement would replace visible love in witness",
+        ],
         correctIndex: 0,
-        explanation: "Visible love between Christians shows the world God truly sent Jesus.",
+        explanation: "In John 17:20–23, Jesus explicitly widens His prayer to all who would believe through the apostles' message, making visible Christian love a living witness that the Father sent Him.",
       },
     ],
     reflectionPrompt: "Pause and let John 17:23 sink in: the Father loves you *just as* He loves Jesus.",

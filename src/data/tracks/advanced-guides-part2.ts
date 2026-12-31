@@ -64,13 +64,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader claims Deuteronomy 17:14–20 proves God always wanted Israel to stay a kingless tribe and forbids all forms of civil leadership. What corrects this reading?",
       options: [
-        "The passage actually authorizes a future king chosen by God, but regulates his power under Torah to prevent imperial arrogance",
-        "The passage only applies to foreign kings in Egypt and Moab, never to Israel's throne",
-        "The passage is an allegory about building the tabernacle furniture with silver and gold",
-        "The passage commands every king to build a chariot army first and copy the Torah only in old age",
+        "The passage authorizes a future God-chosen king, regulating royal power under Torah to prevent imperial arrogance",
+        "The passage tolerates monarchy briefly in emergencies while expecting prophets to replace kings shortly afterward",
+        "The passage limits kingship strictly to military command in wartime, leaving civil justice wholly to tribal elders",
+        "The passage permits a royal figure only as a symbolic title honoring the high priest presiding at the sanctuary",
       ],
       correctIndex: 0,
       explanation:
+        
         "Deuteronomy 17 does not ban kingship outright—it puts monarchy inside covenant guardrails, exposing Solomon's later excess (1 Ki 10:26–29) and preparing for the humble Messiah.",
       kind: "hermeneutics",
       connectionRef: "1 Ki 10:26–29",
@@ -136,13 +137,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A commentator treats Deuteronomy 18:15–22 solely as a prediction about a single 1st-century event with zero relevance to Israel's ongoing prophetic office. What nuance does the wider context require?",
       options: [
-        "It replaces the entire Torah with oral intuition so priests never read Scripture again",
-        "It institutes an ongoing prophetic line in Israel to reject divination, while culminating uniquely in the ultimate Prophet, Jesus Christ",
-        "It proves that accurate weather forecasting alone makes someone a true prophet of YHWH",
-        "It applies only to Joshua because he led Israel across the Jordan River",
+        "It sets up a temporary panel of judges to mediate border disputes until permanent priests take over Israel's guidance",
+        "It establishes an ongoing prophetic line rejecting divination, culminating uniquely in the ultimate Prophet, Jesus Christ",
+        "It addresses Moses' immediate successor Joshua alone, closing the prophetic office once Israel settles securely in Canaan",
+        "It outlines a general wisdom tradition shared across neighboring nations rather than claiming direct revelation from God",
       ],
       correctIndex: 1,
       explanation:
+        
         "In immediate context Moses contrasts pagan diviners with an ongoing line of faithful prophets—yet Deut 34:10 leaves the ultimate singular 'Prophet like Moses' open until Acts 3:22–26.",
       kind: "hermeneutics",
       connectionRef: "Acts 3:22–26",
@@ -217,13 +219,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes Deuteronomy 30:11–14 to argue that sinful humans need zero divine help—keeping the whole Law perfectly is effortless willpower. Which verse right above it exposes that misread?",
       options: [
-        "Verse 18, which claims Israel can never hear God's voice inside the land",
-        "Verse 2, which limits repentance to priests serving at Shiloh",
-        "Verse 6, where Moses insists YHWH Himself must circumcise their hearts so they can truly love and live",
-        "Verse 15, which removes every moral consequence from covenant unfaithfulness",
+        "Verse 18, which cautions that prosperity in the land may dull Israel's memory of covenant commands over several generations",
+        "Verse 2, which frames future restoration around careful reflection during exile rather than relying on immediate obedience",
+        "Verse 6, where Moses insists God Himself must circumcise their hearts so they can genuinely love and live faithfully",
+        "Verse 15, which sets out life and death purely as corporate national outcomes independent of any individual heart change",
       ],
       correctIndex: 2,
       explanation:
+        
         "Deut 30:11–14 speaks of Scripture's clarity and nearness—not sinless human willpower. Just lines earlier (v. 6), Moses declares God must transform the heart first, which is why Paul reads vv. 12–14 through faith in Christ (Rom 10:6–8).",
       kind: "hermeneutics",
       connectionRef: "Rom 10:6–8",
@@ -297,13 +300,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Deuteronomy 32:1–4 open as a poetic courtroom summons to 'heavens and earth' rather than a dry legal memo?",
       options: [
-        "Because Israel did not believe heaven and earth were created by God",
-        "Because Moses intended the poem to replace all narrative history in Genesis",
-        "Because ancient Israelites were forbidden from writing prose covenant documents",
-        "Because covenant-lawsuit poetry calls permanent witnesses and embeds God's flawless character deeply into communal memory across generations",
+        "Because elevated poetry softens covenant warnings so returning generations can hear difficult threats without feeling overwhelmed",
+        "Because the song was composed later as a royal coronation anthem celebrating Jerusalem's victory over neighboring kingdoms",
+        "Because legal prose could not capture the emotional grief Moses felt while standing just outside the promised land at Moab",
+        "Because covenant-lawsuit poetry calls enduring witnesses and anchors God's flawless character in communal memory across generations",
       ],
       correctIndex: 3,
       explanation:
+        
         "Deut 31:19–22 explains that the song was designed as an enduring sung witness against future drift, pairing unforgettable imagery (Rock, eagle) with covenant accountability.",
       kind: "hermeneutics",
       connectionRef: "Rev 15:3",
@@ -378,13 +382,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader says Deuteronomy 34:1–12 proves God harshly rejected Moses and ended the Torah in defeat. What two details in chapters 33–34 correct that conclusion?",
       options: [
-        "God affectionately shows Moses the whole land and buries him personally—while v. 10 leaves the story straining forward for the greater Prophet to come",
-        "Moses actually sneaks across the Jordan secretly after verse 6 without anyone seeing",
-        "Joshua replaces YHWH completely as the supreme savior of Israel in verse 9",
-        "Deuteronomy 33:26 curses Israel for forty more years of desert wandering",
+        "God shows Moses the land and buries him personally, while verse 10 strains forward toward the greater Prophet to come",
+        "Deuteronomy 33 transfers guilt onto the tribes quietly so Moses' own personal record ends completely clear",
+        "Chapter 34 notes Israel mourned thirty days simply to echo royal funerals before moving immediately past memory",
+        "The closing verses emphasize Joshua's strong leadership, framing Moses' earlier years as a lesson in failure",
       ],
       correctIndex: 0,
       explanation:
+        
         "Though earthly entry is withheld after Meribah, Moses dies in intimate favor—blessing 'Jeshurun' in 33:26–29 and buried by God Himself—while the Torah deliberately closes awaiting Christ.",
       kind: "hermeneutics",
       connectionRef: "John 1:17–18",
@@ -450,13 +455,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People often reduce Joshua 5:13–15 to a patriotic slogan claiming God always backs Israel's politics unconditionally. What single word in verse 14 dismantles that misread?",
       options: [
-        "'Jericho'—showing God only cares about architecture and fortified walls",
-        "'Neither'—followed by 'but as Commander of the army of the LORD I have now come,' forcing Joshua to align with God's holiness",
-        "'Sandals'—meaning soldiers had to fight barefoot to surprise Canaanite chariots",
-        "'Tomorrow'—delaying the angel's allegiance until Israel won a skirmish",
+        "Forward, reminding Israel's scouts that past generations forfeited blessing whenever they hesitated near Canaan",
+        "Neither, followed by announcing Himself as Commander of the Lord's army and calling Joshua to align with God's holiness",
+        "Peace, signaling that Israel should negotiate surrender with Jericho instead of relying on armed confrontation",
+        "Wait, instructing the army to suspend covenant renewal rites until the surrounding hill towns submitted peacefully to Israel",
       ],
       correctIndex: 1,
       explanation:
+        
         "The Commander refuses Joshua's binary ('for us or our enemies'). Joshua bows and removes his sandals, echoing Moses at Sinai (Exod 3:5): God's people must be on God's side, never vice versa.",
       kind: "hermeneutics",
       connectionRef: "Exod 3:5",
@@ -530,14 +536,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A speaker reads Joshua 24:15 ('choose this day whom you will serve') as a flattering compliment on Israel's reliable free-will resolve. How does verse 19 immediately challenge that framing?",
       options: [
-        "Verse 19 says Joshua forgot to read the Ten Commandments aloud",
-        "Verse 19 claims the stone monument can magically forgive future idolatry",
-        "Verse 19 interrupts their eager vow with 'You are not able to serve the LORD, for He is a holy God'—exposing superficial vows that still cling to idols",
-        "Verse 19 tells Israel to serve the gods of the Amorites for one week first",
+        "Verse 19 concedes that covenant loyalty is impossible outside the sanctuary, nudging Israel toward stricter priestly rituals",
+        "Verse 19 warns that the older generation's wilderness record permanently disqualifies their descendants from inheriting the land",
+        "Verse 19 interrupts their eager vow by exposing that they cannot serve a holy God while still clinging quietly to idols",
+        "Verse 19 urges Israel to delay any formal covenant oath until every remaining Canaanite city adopts peaceful trade treaties",
       ],
       correctIndex: 2,
       explanation:
-        "Joshua isn't discouraging genuine faith; he strips away easy lip-service (note v. 23: they still owned foreign gods!) so Israel faces the gravity of a holy, jealous God.",
+        
+        "Joshua isn't discouraging genuine faith; he strips away easy lip-service (note v. 23: they still owned foreign gods) so Israel faces the gravity of a holy, jealous God.",
       kind: "hermeneutics",
       connectionRef: "Gen 12:6–7",
     },
@@ -611,13 +618,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Many readers treat Judges as a collection of inspiring moral role-model stories ('be brave like Gideon or Samson!'). How do the book's bookends (2:10–23 and 21:25) correct that approach?",
       options: [
-        "They reveal every judge actually ruled from Jerusalem during Solomon's era",
-        "They encourage readers to abandon Scripture and follow personal intuition",
-        "They prove God withdrew His compassion permanently after Joshua died",
-        "They frame the entire book as a cautionary downward spiral proving human autonomy collapses without God's righteous King—while God's pity rescues anyway",
+        "They present the era as a golden age of decentralized freedom before the later monarchy compromised Israel's tribal simplicity",
+        "They arrange the stories chronologically purely as archival folklore meant to preserve regional memories of tribal skirmishes",
+        "They highlight the judges as steady moral exemplars whose occasional flaws simply prove ordinary villagers can achieve heroism",
+        "They frame the book as a cautionary spiral showing human autonomy collapses without God's righteous King, despite His rescuing pity",
       ],
       correctIndex: 3,
       explanation:
+        
         "Judges is tragic theology, not a hero-worship storybook. Its descriptive honesty warns against generational amnesia (2:10) and autonomous morality (21:25) while magnifying God's persistent mercy (2:18).",
       kind: "hermeneutics",
       connectionRef: "Luke 1:32–33",
@@ -691,13 +699,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone insists Judges 5:20 ('the stars fought from heaven') must be read as literal astrology proving zodiac signs control warfare. What genre cue clarifies verse 20?",
       options: [
-        "It is elevated Hebrew victory poetry paired with verse 21's real Kishon flash flood—celebrating YHWH marshaling all creation against oppressors",
-        "It is a prose military manual written by Sisera's surviving generals",
-        "It commands Israel to erect star-temples along the Jezreel Valley",
-        "It contradicts Judges 4 completely because no rain ever falls in Israel",
+        "It is elevated victory poetry paired with the real Kishon flood, celebrating God marshaling all creation against oppressors",
+        "It is a figurative proverb praising the alertness of night watchmen who tracked enemy chariot wheels under clear starry skies",
+        "It borrows familiar Canaanite battle epithets ironically to mock Sisera's soldiers without describing any actual storm event",
+        "It preserves an early folk legend later corrected by the more cautious prose account preserved inside chapter four of Judges",
       ],
       correctIndex: 0,
       explanation:
+        
         "Respecting poetic genre prevents flattening metaphor into superstition. Judges 5 translates the storm-flood victory of Judges 4 into cosmic hymn language praising the Creator.",
       kind: "hermeneutics",
       connectionRef: "Ps 68:7–8",
@@ -772,14 +781,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does the narrator withhold the closer relative's actual name in Ruth 4:1 ('turn aside, friend' / pǝlōnî ʾalmōnî) while closing with a 10-name genealogy ending in David?",
       options: [
-        "Because the scribe ran out of ink on the scroll before reaching verse 22",
-        "It delivers sharp literary irony: the man who guarded his own name and estate vanishes unnamed, while Boaz's costly redemption anchors Israel's royal dynasty",
-        "Because Israelite law forbade mentioning any firstborn son at a city gate",
-        "Because David's family wanted to hide their Bethlehem roots from Saul",
+        "To respect privacy customs at Bethlehem's gate so a disappointed relative would not suffer lasting shame among local elders",
+        "To craft sharp literary irony where the man protecting his name vanishes unnamed while Boaz's costly loyalty anchors David's line",
+        "To signal that the unnamed kinsman belonged to a foreign branch of the family without standing in Judah's official registry",
+        "To keep the story focused on Naomi's grief by omitting minor legal details considered irrelevant to the closing family blessing",
       ],
       correctIndex: 1,
       explanation:
-        "The Hebrew idiom pǝlōnî ʾalmōnî works like 'Mr. So-and-So.' Paired with the closing genealogy, it contrasts self-protective anonymity with kingdom-building covenant loyalty (ḥesed).",
+        
+        "The Hebrew idiom pǝlōnî ʾalmōnî works like 'Mr. So-and-So.' Paired with the closing 10-name genealogy ending in David, it contrasts self-protective anonymity with kingdom-building covenant loyalty (ḥesed).",
       kind: "hermeneutics",
       connectionRef: "Matt 1:5–6",
     },
@@ -844,14 +854,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader treats 1 Samuel 2:1–10 as merely a private thank-you card about winning an argument with Peninnah. What clue in verse 10 shows Hannah's prayer has far wider canonical scope?",
       options: [
-        "Verse 10 instructs Levites how to bake showbread at Shiloh each Sabbath",
-        "Verse 10 mentions Rome's army crossing the Mediterranean Sea",
-        "Verse 10 leaps from one answered birth to 'the ends of the earth' and God's royal 'Anointed' (mǝšîḥô)—before Israel even has a king",
-        "Verse 10 forbids women from ever singing inside the tabernacle courtyard",
+        "Verse 10 adapts a traditional harvest blessing honoring Israel's tribal elders as anointed guardians over the sanctuary gates",
+        "Verse 10 reflects a later editorial refrain expressing gratitude solely for Samuel's future prophetic ministry inside Shiloh",
+        "Verse 10 leaps from one answered birth to earth's ends and God's royal Anointed, long before Israel even crowns a king",
+        "Verse 10 uses the phrase metaphorically to celebrate every humble Israelite parent who dedicates a child faithfully at the shrine",
       ],
       correctIndex: 2,
       explanation:
-        "Placed intentionally at the front of Samuel (and paired with David's psalm in 2 Sam 22), Hannah's hymn acts as the theological overture for Israel's monarchy and Christ's upside-down kingdom.",
+        
+        "Placed intentionally at the front of Samuel (and paired with David's psalm in 2 Sam 22), Hannah's hymn acts as the theological overture for Israel's monarchy and Christ's upside-down kingdom—using mǝšîḥô ('His Anointed').",
       kind: "hermeneutics",
       connectionRef: "Luke 1:46–55",
     },
@@ -924,14 +935,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: How do you harmonize Deuteronomy 17 (which permits a king) with 1 Samuel 8:7 (where God says requesting a king rejects Him)?",
       options: [
-        "Deuteronomy 17 only applied to the tribe of Benjamin, never Judah",
-        "Samuel was jealous of losing income and misquoted God's response in verse 7",
-        "1 Samuel 8 proves Deuteronomy 17 was written during the Babylonian exile to cancel David's line",
-        "The flaw was Israel's motive and model—demanding a king 'like all the other nations' to replace trust in YHWH with visible, controlling power",
+        "Deuteronomy 17 speaks solely of foreign rulers in neighboring kingdoms, whereas 1 Samuel 8 forbids monarchy inside Israel itself",
+        "Samuel misreads God's permission as personal rejection until chapter twelve finally reconciles both texts around the harvest feast",
+        "The two chapters reflect competing historical eras in which later scribes reconsidered whether centralized thrones honored covenant life",
+        "The flaw was Israel's motive and model, craving a king like the nations to replace trust in God with visible control",
       ],
       correctIndex: 3,
       explanation:
-        "Structure matters less than allegiance. Israel didn't seek a Torah-bound brother-king (Deut 17); they wanted a fashionable imperial champion, trading God's invisible care for human 'taking.'",
+        
+        "Structure matters less than allegiance. Israel didn't seek a Torah-bound brother-king (Deut 17); they wanted a fashionable imperial champion 'like all the other nations,' trading God's invisible care for human 'taking.'",
       kind: "hermeneutics",
       connectionRef: "Mark 10:42–45",
     },
@@ -1004,13 +1016,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Readers stumble over 1 Samuel 15:11 ('I regret that I made Saul king') beside verse 29 ('the Glory of Israel does not change His mind'). What careful reading holds both verses together?",
       options: [
-        "Verse 11 expresses God's genuine relational grief over Saul's folly, while verse 29 affirms His unwavering moral integrity—never fickle or deceitful like human rulers",
-        "The narrator copied two contradictory scrolls and forgot to edit out one of them",
-        "Verse 29 means God had zero emotional response when Israel worshipped idols",
-        "Verse 11 proves God lost track of Saul's heart until Samuel walked to Carmel",
+        "Verse 11 voices genuine grief over Saul's folly, while verse 29 affirms God's unwavering integrity",
+        "Verse 11 reports Samuel's personal disappointment in Saul, while verse 29 stresses God's timeless foreknowledge",
+        "Verse 11 uses hyperbole for Israel's sudden change of mood, while verse 29 assures Saul kingship stays hereditary",
+        "Verse 11 describes a temporary delay in the royal decree, while verse 29 seals the sentence finally at Gilgal",
       ],
       correctIndex: 0,
       explanation:
+        
         "Hebrew covenant theology holds relational grief and moral constancy side by side: God truly responds to human choices (v. 11) yet never wavers, lies, or rescinds His righteous decree (v. 29).",
       kind: "hermeneutics",
       connectionRef: "Hos 6:6",
@@ -1084,14 +1097,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Many readers feel Uzzah's death (2 Sam 6:6–7) was an arbitrary burst of anger over an innocent helper. Which cross-reference illuminates the exact covenant issue?",
       options: [
-        "1 Kings 10:26, which regulated how many horses could pull a royal cart",
-        "1 Chr 15:13 (with Num 4:15), showing David violated Torah by putting the Ark on a Philistine-style cart instead of priestly poles",
-        "Ruth 4:7, which required removing a sandal before touching sacred wood",
-        "Judges 5:20, which warned against moving relics during the rainy season",
+        "Joshua 3, which restricted movement of the Ark strictly to spring harvest seasons when the Jordan riverbanks remained low",
+        "1 Chronicles 15 with Numbers 4, showing David placed the Ark on a Philistine-style cart instead of priestly carrying poles",
+        "Exodus 25, which allowed only the high priest's eldest son to escort sacred furnishings whenever crossing open farmland",
+        "Deuteronomy 12, which forbade relocating sanctuary objects outside Shiloh until a permanent stone temple stood in Jerusalem",
       ],
       correctIndex: 1,
       explanation:
-        "Good intentions never replace God's Word. Uzzah died because the leaders copied Philistine convenience (1 Sam 6:7) and treated God's holy throne casually—forgetting His holiness outweighs mud.",
+        
+        "Good intentions never replace God's Word. Uzzah died because the leaders copied Philistine convenience (1 Sam 6:7) and violated Torah instructions (1 Chr 15:13; Num 4:15), treating God's holy throne casually.",
       kind: "hermeneutics",
       connectionRef: "1 Chr 15:13",
     },
@@ -1155,14 +1169,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader says 2 Samuel 7:14 ('when he does wrong, I will discipline him') makes it impossible for the passage to point to sinless Jesus. What prophetic reading pattern resolves this?",
       options: [
-        "Nathan's oracle actually predicts the fall of Pharaoh's palace in Egypt, not David's line",
-        "The word 'forever' (ʿōlām) in verse 16 simply meant a forty-year human reign",
-        "Dual-horizon prophecy: immediate Davidic sons (like Solomon) experienced fatherly discipline, while the unconditional 'forever' promise finds ultimate fulfillment in the righteous Son, Jesus",
-        "Verse 14 was meant to prove that God never corrects disobedient kings",
+        "Nathan's promise addresses only Solomon's immediate temple building project, leaving later messianic claims purely poetic tributes",
+        "The word forever denotes a stable dynasty lasting several centuries rather than guaranteeing an unbroken eternal royal reign",
+        "Dual-horizon prophecy addresses disciplined Davidic sons like Solomon while fulfilling the forever oath in the righteous Son, Jesus",
+        "Verse 14 describes the suffering of the innocent king bearing Israel's discipline rather than any literal moral stumbling in office",
       ],
       correctIndex: 2,
       explanation:
-        "Classic OT covenant prophecy telescopes near and far horizons. Solomon built the stone temple and stumbled under discipline (1 Ki 11), while Gabriel reads 'forever' (v. 16) as fulfilled in Jesus (Luke 1:32–33).",
+        
+        "Classic OT covenant prophecy telescopes near and far horizons. Solomon built the stone temple and stumbled under discipline (1 Ki 11), while Gabriel reads 'forever' (ʿōlām, v. 16) as fulfilled in Jesus (Luke 1:32–33).",
       kind: "hermeneutics",
       connectionRef: "Luke 1:32–33",
     },
@@ -1236,13 +1251,14 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Looking at 2 Samuel 12:13–14, a skeptic concludes God didn't actually forgive David because painful consequences still followed. What biblical distinction corrects that view?",
       options: [
-        "God only forgave the theft of Uriah's sheep, not Bathsheba's mistreatment",
-        "Nathan lied to calm David down while leaving him under eternal condemnation",
-        "Forgiveness removes guilt only after a king survives seven years in exile",
-        "Eternal guilt and earthly consequence are distinct: pardon came instantly without probation (v. 13), even as tragic family fallout unfolded in real history",
+        "Forgiveness in verse 13 covered David's private confession alone, while verse 14 addressed separate public guilt before the army",
+        "God's mercy awaited visible national fasting over several years before full spiritual reconciliation could finally take effect",
+        "The wording reflects royal privilege under ancient law, sparing the throne while transferring civic penalty onto the wider household",
+        "Eternal guilt and earthly consequence are distinct, so pardon came instantly even as tragic family fallout unfolded",
       ],
       correctIndex: 3,
       explanation:
+        
         "Psalms 32 and 51 confirm David truly tasted full pardon the moment he stopped hiding—yet forgiving grace does not magically erase every real-world ripple of harm inflicted on others.",
       kind: "hermeneutics",
       connectionRef: "Ps 51:1–17",
@@ -1326,14 +1342,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does the Chronicler insert a rescue prayer ('gather and deliver us from the nations', v. 35) inside David's joyful Ark dedication song?",
       options: [
-        "Because the Chronicler is writing for post-exilic returnees, weaving Ps 105, 96, and 106 together so David's liturgy speaks directly into their ongoing restoration",
-        "Because the Philistines had already exiled David to Babylon during 1 Chronicles 16",
-        "Because copyists accidentally spilled ink from three different psalms onto one page",
-        "Because Levitical singers were forbidden from singing original compositions",
+        "Writing for post-exilic returnees, he weaves three psalms together so David's liturgy speaks directly into their ongoing restoration",
+        "He preserves an alternate court tradition assuming David foresaw Assyrian captivity generations before the divided monarchy began",
+        "He adds a generic liturgical closing used at every annual harvest feast whenever neighboring border tribes threatened Judah",
+        "He quotes verse 35 purely as a poetic reminder of Israel's wandering years before David finally settled peacefully inside Jerusalem",
       ],
       correctIndex: 0,
       explanation:
-        "Recognizing the Chronicler's post-exilic audience illuminates the mashup: memory of covenant (Ps 105) + global witness (Ps 96) + enduring mercy & gathering plea (Ps 106) re-center a fragile remnant.",
+        
+        "Recognizing the Chronicler's post-exilic audience illuminates the mashup: memory of covenant (Ps 105) + global witness (Ps 96) + enduring mercy and gathering plea (Ps 106) re-center a fragile remnant.",
       kind: "hermeneutics",
       connectionRef: "Ps 96:1–13",
     },
@@ -1415,14 +1432,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone claims 'Today I have begotten You' in Psalm 2:7 means God the Son was a created being who did not exist before a literal birthday. How does biblical royal-adoption language and Acts 13:33 correct that?",
       options: [
-        "It only meant David's soldiers cheered him on the day he defeated Goliath",
-        "In coronation liturgy it declares royal enthronement—and Acts 13:33 applies it to Jesus' resurrection vindication as the eternal Son entering His cosmic reign",
-        "It proves Psalm 2 was originally an Egyptian lullaby for Pharaoh's infant",
-        "It means angels adopted David after Solomon finished building the temple",
+        "It speaks figuratively of Israel's rebirth from Egyptian slavery, marking the day the nation received its written covenant charter",
+        "In coronation liturgy it declares royal enthronement, and Acts applies it to Jesus' resurrection vindication as eternal Son",
+        "It celebrates the morning David conquered Jerusalem from the Jebusites, signaling the official beginning of his Judean dynasty",
+        "It uses poetic language for spiritual adoption open to every righteous Israelite ruler who obeys Torah faithfully without exception",
       ],
       correctIndex: 1,
       explanation:
-        "Psalm 2:7 echoes the ANE royal-decree formula (cf. 2 Sam 7:14) signifying public enthronement. The NT confirms Jesus didn't begin existing then—He was vindicated and crowned in glory.",
+        
+        "Psalm 2:7 echoes the ANE royal-decree formula (cf. 2 Sam 7:14) signifying public enthronement. Acts 13:33 confirms Jesus didn't begin existing then—He was vindicated and crowned in glory at His resurrection.",
       kind: "hermeneutics",
       connectionRef: "Acts 13:33",
     },
@@ -1495,14 +1513,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: If Genesis 3 fractured human dominion and history looks full of suffering, why does Hebrews 2:6–9 still quote Psalm 8 triumphantly?",
       options: [
-        "Hebrews argues Psalm 8 was exaggerated poetry and no longer applies to the real world",
-        "Hebrews claims only powerful empires inherit the honor described in verse 5",
-        "Hebrews candidly admits we don't yet see everything under humanity's feet—'but we see Jesus,' the true Representative Human reclaiming the crown",
-        "Hebrews limits verse 6 solely to angels reigning in heaven without humans",
+        "Hebrews treats Psalm 8 strictly as an idealized portrait of pre-fall Eden that no longer applies meaningfully to present history",
+        "Hebrews argues human dominion already functions smoothly wherever faithful communities practice wise stewardship across the earth",
+        "Hebrews admits we do not yet see everything subjected, pointing to Jesus as the true Representative Human wearing the crown",
+        "Hebrews reinterprets the psalm's imagery as referring solely to angelic rulers administering cosmic order above earthly affairs",
       ],
       correctIndex: 2,
       explanation:
-        "Reading Psalm 8 in the full canon keeps realism and hope united: Jesus briefly became lower than angels to taste death for everyone, and now wears humanity's restored crown.",
+        
+        "Reading Psalm 8 in the full canon keeps realism and hope united: Jesus briefly became lower than angels to taste death for everyone, and now wears humanity's restored crown (Heb 2:6–9).",
       kind: "hermeneutics",
       connectionRef: "Heb 2:6–9",
     },
@@ -1575,14 +1594,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone argues Peter stretched Psalm 16:10 unfairly at Pentecost because David was only talking about surviving a close call in battle. How does Peter defend his apostolic reading?",
       options: [
-        "Peter says David escaped death entirely and ascended into heaven like Elijah",
-        "Peter ignores David's life and treats the psalm as written by Solomon after exile",
-        "Peter insists Greek translations erased every mention of Israel from the original Hebrew",
-        "Peter notes David's tomb still held his decayed remains in Jerusalem—so as a prophet-king carrying the covenant oath, his words exceeded himself to foresee Messiah's resurrection",
+        "Peter claims David's psalm contained a hidden secondary code unrelated to David's own historical trust during life-threatening trials",
+        "Peter relies primarily on Greek phrasing rather than Hebrew meaning, adapting a battlefield prayer to match the Easter message",
+        "Peter argues the entire Psalter speaks exclusively of the Messiah's ministry without describing genuine experiences of ancient kings",
+        "Peter notes David's tomb held decayed remains, so the prophet-king's words exceeded himself to foresee Messiah's resurrection",
       ],
       correctIndex: 3,
       explanation:
-        "Peter respects history first (David died and was buried!), then reads David's psalm through the covenant promise (2 Sam 7) and empty tomb: God's ultimate 'Holy One' could not stay locked in decay.",
+        
+        "Peter respects history first (David died and was buried), then reads David's psalm through the covenant oath (2 Sam 7) and empty tomb: God's ultimate 'Holy One' could not stay locked in decay.",
       kind: "hermeneutics",
       connectionRef: "Acts 2:25–32",
     },
@@ -1655,14 +1675,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What vital theological danger does keeping both halves of Psalm 19 together (vv. 1–6 and vv. 7–14) protect us from?",
       options: [
-        "Thinking starry skies alone can replace Scripture's personal covenant revelation—or despising creation as irrelevant to God's glory",
-        "Reading poetic metaphors about sunrise as if the psalm denied God created daylight",
-        "Separating the Old Testament God 'El' from 'YHWH' as two competing rival deities",
-        "Treating Torah as a cold burden rather than sweeter than honey",
+        "Thinking starry skies alone replace Scripture's covenant revelation, or despising creation as irrelevant to God's glory",
+        "Treating the psalm as an early science textbook describing sunrise mechanics rather than honoring its liturgical poetry",
+        "Limiting God's moral instruction strictly to temple scrolls while ignoring His enduring testimony embedded across creation",
+        "Assuming poetic praise of Torah implies strict merit-based obedience can restore the soul apart from covenant forgiveness",
       ],
       correctIndex: 0,
       explanation:
-        "The divine name shift—El (Creator) in vv. 1–6 to YHWH (Covenant Redeemer) 7× in vv. 7–14—unites general revelation (sky) with special revelation (Scripture). Only the latter restores the soul.",
+        
+        "The divine name shift—El (Creator) in vv. 1–6 to YHWH (Covenant Redeemer) seven times in vv. 7–14—unites general revelation (sky) with special revelation (Scripture). Only the latter restores the soul.",
       kind: "hermeneutics",
       connectionRef: "Rom 1:20",
     },
@@ -1745,14 +1766,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Readers often stop at Psalm 22:1 on the cross and assume Jesus surrendered to hopeless atheistic despair. What first-century Jewish reading practice overturns that misread?",
       options: [
-        "Roman soldiers handed out numbered scrolls so spectators could skip verses 22–31",
-        "Because psalms lacked chapter numbers, quoting a psalm's opening line ('incipit') summoned the entire poem—here culminating in rescue and global praise ('He has done it!')",
-        "Jesus accidentally misremembered Psalm 23 during the darkness of the sixth hour",
-        "Psalm 22 actually ends on verse 18 with divided garments and silence",
+        "Jesus voices genuine momentary loss of hope during exhaustion before recovering confidence in His Father later in the afternoon",
+        "Quoting a psalm's opening line summoned the whole poem, culminating here in rescue and global praise across the nations",
+        "The line reflects an Aramaic proverb common among Galilean teachers whenever innocent people endured unjust local verdicts",
+        "Matthew selects only the opening sorrowful phrase to contrast Christ's despair sharply against the triumphant prayers of martyrs",
       ],
       correctIndex: 1,
       explanation:
-        "In oral culture line 1 stands for the whole song. Notice Jesus still prays 'My God, My God' (not 'stranger')—entering genuine suffering while trusting the Father's vindication in vv. 22–31.",
+        
+        "In oral culture without chapter numbers, quoting a psalm's opening line ('incipit') stands for the whole song. Jesus still prays 'My God, My God'—entering genuine suffering while trusting the Father's vindication in vv. 22–31 ('He has done it').",
       kind: "hermeneutics",
       connectionRef: "Heb 2:12",
     },
@@ -1826,14 +1848,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What canonical insight emerges when we read Psalms 22, 23, and 24 together instead of isolating Psalm 24:10 as a standalone victory chant?",
       options: [
-        "They form three unrelated wedding songs composed by Solomon for foreign queens",
-        "They contradict each other because Psalm 22 describes abandonment while Psalm 24 celebrates triumph",
-        "They form a deliberate Shepherd-King trilogy: Cross (22) → Present Guiding Care (23) → Glorious Ascension and Reign (24)",
-        "They show ancient Israel stopped offering sacrifices inside Jerusalem before David's death",
+        "They preserve three stages of David's private career written in strict chronological sequence from outlaw flight to coronation",
+        "They move intentionally from personal lament toward communal liturgy without implying any unified messianic or royal arc",
+        "They form a deliberate Shepherd-King trilogy moving from cross to guiding care and finally to glorious ascension and reign",
+        "They group psalms that share common musical instruments rather than reflecting theological progression across the editors' arrangement",
       ],
       correctIndex: 2,
       explanation:
-        "Canonical placement adds melody! The Psalter editors arranged 22–24 so readers see the Suffering Shepherd of Ps 22 become the Guiding Shepherd of Ps 23 and the reigning King of Glory in Ps 24.",
+        
+        "Canonical placement adds melody. The Psalter editors arranged Psalms 22–24 so readers see the Suffering Shepherd (Ps 22) become the Guiding Shepherd (Ps 23) and the reigning King of Glory (Ps 24).",
       kind: "hermeneutics",
       connectionRef: "Ps 23:1–6",
     },
@@ -1906,14 +1929,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches that Psalms 42–43 prove feeling depressed or crying 'Why have You forgotten me?' is a sinful failure of faith. How do Scripture's structure and Matt 26:38 refute that?",
       options: [
-        "Verse 3 proves tears were forbidden inside Israel's northern border near Mount Hermon",
-        "Psalm 42:8 teaches that God only comforts believers who never experience doubt",
-        "Psalm 43 cancels Psalm 42 entirely because the poet wrote a happier song years later",
-        "God canonized these exact honest tears in Israel's hymnbook—and Jesus Himself adopted the psalm's language in Gethsemane (Matt 26:38), modeling lament anchored in hope",
+        "The psalm treats prolonged sorrow mainly as a temporary consequence of neglecting annual pilgrimage feasts at Jerusalem's sanctuary",
+        "The refrain urges worshippers to silence honest questions quickly so melancholy will not discourage surrounding temple pilgrims",
+        "Psalms 42 and 43 trace a shift from misplaced earthly grief toward detached calm unaffected by memory or outward hardship",
+        "God canonized these honest tears in Israel's hymnbook, and Jesus adopted their words in Gethsemane, modeling hope-filled lament",
       ],
       correctIndex: 3,
       explanation:
-        "Notice the three-time refrain ('Put your hope in God!'). Biblical faith doesn't deny heavy grief; it refuses to let grief have the final word without bringing it honestly before God.",
+        
+        "Notice the three-time refrain ('Put your hope in God'). Biblical faith doesn't deny heavy grief; Jesus Himself echoes the psalm in Matt 26:38, refusing to let sorrow have the final word without bringing it honestly before God.",
       kind: "hermeneutics",
       connectionRef: "Matt 26:38",
     },
@@ -1985,14 +2009,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A skeptical reader argues Hebrews 1:8 misuses Psalm 45 because an ancient court singer originally sang it at a human Davidic king's wedding. How does biblical typology explain this?",
       options: [
-        "Royal psalms celebrated Davidic kings as bearers of God's own earthly throne—yet its language ('Your throne, O God, forever') deliberately overflowed any flawed human monarch until fulfilled literally in Jesus",
-        "Hebrews wrote a brand-new verse and falsely labeled it a psalm of Korah",
-        "Psalm 45 has zero connection to marriage, kings, or the Davidic covenant",
-        "Every human king of Judah was actually worshiped as a literal equal to YHWH",
+        "Royal psalms praised Davidic kings as God's earthly representatives, yet the eternal throne language overflowed every human monarch",
+        "Hebrews treats the wedding setting purely as a later misunderstanding, arguing the psalm never actually addressed an Israelite king",
+        "The wording O God functions strictly as polite exaggeration common in Mesopotamian court odes with no deeper theological intent",
+        "Hebrews borrows a familiar royal hymn mainly as rhetorical illustration without claiming it truly anticipated the Messiah's nature",
       ],
       correctIndex: 0,
       explanation:
-        "In OT typology, real historical occasions (a Davidic wedding) cast real prophetic shadows. Notice the Trinitarian glimmer in v. 7: 'God, Your God, has set You above Your companions'—fulfilled seamlessly in Father and Son.",
+        
+        "In OT typology, real historical occasions (a Davidic wedding) cast real prophetic shadows. Notice the Trinitarian glimmer in v. 7 ('God, Your God, has set You above Your companions')—fulfilled seamlessly in Father and Son (Heb 1:8).",
       kind: "hermeneutics",
       connectionRef: "Heb 1:8–9",
     },
@@ -2074,14 +2099,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Critics claim David minimized his devastating abuse of Bathsheba and murder of Uriah when he prayed 'Against You, You only, have I sinned' (Ps 51:4). What Hebrew nuance corrects that charge?",
       options: [
-        "David genuinely forgot Bathsheba's name while composing the song in Jerusalem",
-        "It uses covenantal focus language (not denying human harm—note v. 14's 'bloodguilt!'): every sin against a neighbor ultimately strikes first against the God whose image they bear",
-        "David believed kings could legally harm commoners without sinning against them",
-        "Verse 4 proves Psalm 51 had nothing to do with the events of 2 Samuel 11–12",
+        "The phrase reflects ancient legal language distinguishing offenses against a royal family from ordinary disputes between neighbors",
+        "It uses covenantal focus language because every sin against a neighbor ultimately strikes first against God's own image",
+        "The psalm addresses private doubt during prayer rather than directly referencing the public events recorded in 2 Samuel eleven",
+        "David uses poetic exaggeration to stress personal guilt while intending to settle human restitution separately after the psalm ends",
       ],
       correctIndex: 1,
       explanation:
-        "Verse 14 literally cries 'deliver me from bloodguilt!'—confirming David knows he crushed real people. Yet his deepest realization is that every wound inflicted on a neighbor also defies the holy God who gave the command.",
+        
+        "Verse 14 literally cries 'deliver me from bloodguilt'—confirming David knows he crushed real people (Bathsheba and Uriah). Yet his deepest realization is that every wound inflicted on a neighbor also defies the holy God whose image they bear.",
       kind: "hermeneutics",
       connectionRef: "2 Sam 12:13",
     },
@@ -2155,14 +2181,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Readers notice a shift from Psalm 68:18 ('You received gifts from people') to Paul's citation in Ephesians 4:8 ('He gave gifts to people'). How does understanding targumic/royal triumph context clarify Paul's move?",
       options: [
-        "Paul mistakenly confused a song about Moses with a proverb by Solomon",
-        "Psalm 68:18 proves the church must send annual silver tribute to Jerusalem",
-        "Psalm 68:18 originally condemned kings for sharing spoils with the weak",
-        "In ancient royal triumphs a conquering king receives tribute only to distribute spoils generously to his loyal people—so Paul unveils the full direction of Christ's ascension victory",
+        "Paul quotes an alternate Hebrew scroll no longer preserved while leaving the traditional reading of royal tribute largely unresolved",
+        "Paul adapts the verse freely as a loose spiritual motto without intending to echo the ancient context of Psalm 68's victory march",
+        "Paul reverses the verb solely to contrast Christ's humble ministry sharply against the harsh taxation imposed by earthly kings",
+        "A conquering king receives tribute only to distribute spoils generously, so Paul unveils the full direction of Christ's ascension victory",
       ],
       correctIndex: 3,
       explanation:
-        "Even ancient Jewish Aramaic Targums rendered Ps 68:18 as 'you gave gifts.' A generous victor (compare v. 19!) shares conquest blessings with His entire household—which Jesus does at Pentecost.",
+        
+        "Even ancient Jewish Aramaic Targums rendered Ps 68:18 as 'you gave gifts.' In ancient royal triumphs a generous victor (compare v. 19) shares conquest blessings with His entire household—which Jesus does at Pentecost (Eph 4:8).",
       kind: "hermeneutics",
       connectionRef: "Eph 4:8–10",
     },
@@ -2243,14 +2270,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Since Psalm 72 bears the heading 'Of Solomon,' some readers conclude its promises failed completely because Solomon's empire split and collapsed in tyranny. How does canonical context answer that?",
       options: [
-        "The psalm deliberately ignores economic justice and only describes Solomon's gardens",
-        "Solomon actually reigned eternally from sea to sea without ever dying",
-        "Book II intentionally closes with a kingdom vision too pure and global for Solomon alone—pointing forward through Gen 12:3 to the righteous Messiah-King",
-        "Verse 19 proves Psalm 72 was meant to be deleted after the exile",
+        "The heading dedicates the song strictly to Solomon's early reign, meaning later division shows history outgrowing prayer",
+        "The royal promises describe idealized wishes offered at coronations without expecting literal fulfillment from monarchs",
+        "Book II closes with a kingdom vision too pure and global for Solomon, pointing forward to the righteous Messiah-King",
+        "The psalm functions primarily as a civic guide urging Judah's judges to imitate Solomon's foreign trade alliances",
       ],
       correctIndex: 2,
       explanation:
-        "Notice the phrasing in v. 17: 'All nations will be blessed through him'—quoting Gen 12:3! Every earthly king falls short (1 Ki 12), leaving Psalm 72 glowing as a messianic portrait fulfilled in Christ.",
+        
+        "Notice the phrasing in Ps 72:17: 'All nations will be blessed through him'—quoting Gen 12:3. Every earthly king falls short (1 Ki 12), leaving Psalm 72 glowing as a messianic portrait fulfilled in Christ.",
       kind: "hermeneutics",
       connectionRef: "Matt 2:11",
     },
@@ -2331,14 +2359,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes Psalm 73:13–14 ('surely in vain I have kept my heart pure') as biblical evidence that righteousness really doesn't pay off. What reading mistake occurred?",
       options: [
-        "Isolating an honest mid-argument crisis quote before the psalm's turning point in verse 17 ('until I entered God's sanctuary') and resolution in verses 25–28",
-        "Assuming verse 13 was written to praise Pharisees for washing their hands",
-        "Forgetting that Asaph secretly stole money from the temple treasury",
-        "Treating Psalm 73:1 as a command never to feel confused about suffering",
+        "Isolating a mid-argument crisis quote before the sanctuary turning point in verse 17 and final resolution in verses 25 to 28",
+        "Forgetting that Asaph addresses only wealthy temple officials rather than speaking to ordinary believers struggling with daily envy",
+        "Assuming poetic complaints reflect final doctrinal conclusions rather than noting the psalm's joyful opening declaration in verse one",
+        "Reading purity strictly as ceremonial handwashing rather than honoring the moral faithfulness described across the opening stanza",
       ],
       correctIndex: 0,
       explanation:
-        "Wisdom laments regularly voice wrong-angle temptations out loud so the reader walks through them to truth. Always read to the pivot—here v. 17 transforms Asaph's perspective completely.",
+        
+        "Wisdom laments regularly voice wrong-angle temptations out loud so the reader walks through them to truth. Always read to the pivot—here v. 17 ('until I entered God's sanctuary') transforms Asaph's perspective completely.",
       kind: "hermeneutics",
       connectionRef: "Rom 8:38–39",
     },
@@ -2412,14 +2441,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does Psalm 84:6 ('passing through the Valley of Baca, they make it a place of springs') teach—versus a shallow reading claiming Christians never walk through grief?",
       options: [
-        "It promises literal miraculous rivers will instantly end every drought on earth",
-        "It acknowledges pilgrims genuinely trek through dry 'weeping' valleys—yet hearts fixed on God leave pools of endurance and refreshment behind for travelers who follow",
-        "It advises pilgrims to detour around Jerusalem whenever autumn rain stops",
-        "It implies God forbids sadness on the road to the temple feasts",
+        "It assures worshippers that pilgrims receive shelter from harsh seasonal weather traveling toward Zion",
+        "It admits pilgrims cross dry weeping valleys, yet hearts fixed on God leave springs behind for others",
+        "It treats arid valleys mainly as inner doubt that lifts once worshippers finally reach the temple gate",
+        "It contrasts Jerusalem's hillside terraces against southern deserts to praise the city's autumn climate",
       ],
       correctIndex: 1,
       explanation:
-        "Notice the order: pilgrims *do* walk through arid Baca—faith doesn't delete the hard terrain, it transforms how we carry worship through it so dry seasons become living water.",
+        
+        "Notice the order: pilgrims *do* walk through arid Baca ('weeping'). Faith doesn't delete the hard terrain, it transforms how we carry worship through it so dry seasons become living water for others.",
       kind: "hermeneutics",
       connectionRef: "Heb 11:13–16",
     },
@@ -2502,14 +2532,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader says Psalm 89:39 ('You have renounced the covenant') proves God broke His 2 Samuel 7 promise permanently. How does reading Book III → IV and the NT complete the picture?",
       options: [
-        "Verse 39 proves David's family actually belonged to a different tribe than Judah",
-        "Ethan wrote verse 52 sarcastically to mock temple priests in Jerusalem",
-        "Verse 39 voices raw exilic perception during Judah's fall—leaving an open question answered immediately by Ps 90 ('You are our dwelling') and finally by Christ's eternal resurrection throne",
-        "God meant Psalm 89:34–37 to apply only to Babylonian kings like Nebuchadnezzar",
+        "Verse 39 confirms that the Davidic promise carried hidden national conditions, expiring permanently once Jerusalem fell to Babylon",
+        "The psalmist treats the covenant primarily as a symbolic poetic hope rather than an enduring pledge tied to literal history",
+        "Verse 39 voices raw exilic perception, answered by Psalm 90's enduring refuge and finally by Christ's eternal resurrection throne",
+        "The closing complaint implies Israel misunderstood Nathan's oracle, confusing a temporary dynasty with an everlasting royal reign",
       ],
       correctIndex: 2,
       explanation:
-        "Psalm 89 is canonized wrestling. The psalmist doesn't lie about what the ruins look like, yet refuses to surrender faith—pointing straight forward to Jesus, the risen Son of David.",
+        
+        "Psalm 89 is canonized wrestling. The psalmist doesn't lie about what the ruins look like, yet refuses to surrender faith—pointing straight across the Book III to IV hinge (Ps 90: 'You are our dwelling') to Jesus, the risen Son of David.",
       kind: "hermeneutics",
       connectionRef: "Acts 2:30–36",
     },
@@ -2590,14 +2621,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: After noticing poetic parallels between Psalm 104 and Akhenaten's Hymn to the Aten, a reader claims Israel simply borrowed Egyptian sun-worship verbatim. What textual detail completely overturns that claim?",
       options: [
-        "Psalm 104 never mentions daylight, mountains, trees, or wildlife anywhere in its 35 verses",
-        "Akhenaten's hymn was actually written about Israel's exodus through the Red Sea",
-        "Psalm 104 commands Israel to build solar obelisks beside every spring in the valley",
-        "Psalm 104 demotes the sun and moon to created timekeepers (v. 19), turns terrifying Leviathan into YHWH's playful sea-toy (v. 26), and credits a personal moral Creator who renews earth by His Spirit",
+        "Both hymns celebrate separate local deities, with Israel's poet simply replacing Egyptian river scenes with Judean mountain valleys",
+        "The shared poetic imagery reflects common royal diplomacy intended to reassure Judean exiles living peacefully inside Egypt",
+        "Psalm 104 adapts the Aten hymn as a secular nature poem focusing on seasonal cycles while setting aside questions of worship",
+        "It demotes sun and moon to created timekeepers, turns Leviathan into a sea-toy, and credits a personal Creator renewing earth",
       ],
       correctIndex: 3,
       explanation:
-        "Using familiar ANE poetic imagery isn't plagiarism—it's brilliant polemic! Psalm 104 borrows the cultural skyline only to glorify the personal, generous Creator above the sun and far above chaos.",
+        
+        "Using familiar ANE poetic imagery isn't plagiarism—it's brilliant polemic. Psalm 104 borrows the cultural skyline only to glorify the personal, generous Creator above the sun (v. 19), playfully holding Leviathan (v. 26), and renewing earth by His Spirit.",
       kind: "hermeneutics",
       connectionRef: "Rom 8:19–22",
     },
@@ -2662,14 +2694,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why did Psalm 110:1 baffle Jesus' opponents when He asked 'If David calls him Lord, how is he his son?' (Mark 12:37)?",
       options: [
-        "Because they thought the psalm referred to King Cyrus of Persia instead of Israel",
-        "Because the Hebrew word for 'right hand' could only be applied to Levitical musicians",
-        "Because in ancient honor culture a father never called a merely human descendant 'my Lord'—demanding a Messiah both in David's lineage and far greater than David",
-        "Because Torah forbade kings from ever sitting down in the royal palace",
+        "Because they read the psalm exclusively as a historical victory ode celebrating David's early defeat over surrounding Philistine armies",
+        "Because Second Temple interpreters reserved royal titles strictly for angels standing before the heavenly throne rather than kings",
+        "Because in honor culture a father never called a merely human heir my Lord, demanding a Messiah greater than David",
+        "Because the psalm's reference to sitting at God's right hand seemed to blur the line between priestly service and royal office",
       ],
       correctIndex: 2,
       explanation:
-        "Mark 12:35–37 honors David as author yet presses his wording: calling a future descendant 'my Lord' (ʾĂdōnî) shows the Messiah is both David's Son and his divine, reigning Sovereign.",
+        
+        "Mark 12:35–37 honors David as author yet presses his wording: calling a future descendant 'my Lord' (ʾĂdōnî) shows the Messiah is both in David's lineage and far greater than David—his divine, reigning Sovereign.",
       kind: "hermeneutics",
       connectionRef: "Heb 7:17–25",
     },
@@ -2742,14 +2775,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: People print Psalm 118:24 ('This is the day the LORD has made') on cheerful coffee mugs to mean 'enjoy sunny weather today.' What deeper Passover-and-resurrection meaning sits inside verses 22–24?",
       options: [
-        "It gives farmers instructions on when to start planting barley before spring",
-        "It warns pilgrims not to sing inside Jerusalem after sunset",
-        "It simply celebrates the seventh day of creation week with zero tie to deliverance",
-        "In context, 'this day' celebrates the decisive salvation-day when YHWH vindicates the rejected stone and throws open righteousness' gates—echoed in Christ's resurrection",
+        "It expresses gratitude for daily sunlight and steady harvests, grounding everyday cheerfulness in God's ongoing faithfulness",
+        "It marks the quiet seventh day of creation week, inviting worshippers to rest from ordinary labor and enjoy peaceful family meals",
+        "It celebrates a royal coronation procession generally, without connecting the rejected stone directly to rescue or vindication",
+        "It celebrates the decisive salvation day when God vindicates the rejected stone and opens righteousness' gates, echoed in resurrection",
       ],
       correctIndex: 3,
       explanation:
-        "Every day is indeed God's gift, yet v. 24 specifically erupts right after v. 22's reversal ('the stone the builders rejected'). It is the rejoicing anthem of accomplished salvation!",
+        
+        "Every day is indeed God's gift, yet Ps 118:24 specifically erupts right after v. 22's reversal ('the stone the builders rejected'). It is the rejoicing anthem of accomplished salvation echoed in Christ's resurrection.",
       kind: "hermeneutics",
       connectionRef: "Acts 4:11",
     },
@@ -2823,14 +2857,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: In Psalm 121:1 ('I lift up my eyes to the hills—from where does my help come?'), why is it wrong to assume the hills themselves are the source of help?",
       options: [
-        "Because Israelite pilgrims were forbidden from hiking anywhere east of the Jordan",
-        "Because the psalmist actually wanted to flee permanently into Samaria's mountain caves",
-        "Because hills held bandit threats and rival high-place shrines—so verse 2 immediately answers that help comes from YHWH alone, Maker of heaven and earth",
-        "Because verse 8 cancels verse 2 by telling travelers to guard themselves at night",
+        "Because the psalmist contrasts earthly hills fondly against higher distant peaks, teaching God favors humble countryside shrines",
+        "Because the pilgrim looks toward distant Jerusalem nostalgically, doubting whether protection reaches travelers outside the city walls",
+        "Because hills held ambush threats and rival shrines, so verse 2 answers that help comes from the Maker above them",
+        "Because the opening question uses quiet nature imagery simply to express gratitude for clear mountain paths during pilgrimage",
       ],
       correctIndex: 2,
       explanation:
-        "Hebrew hills meant both real ambush danger on the ~3,350-foot climb and tempting pagan 'high places.' Help doesn't come *from* the hills—it comes from the Maker towering *above* them.",
+        
+        "Hebrew hills meant both real ambush danger on the ~3,350-foot climb and tempting pagan 'high places.' Help doesn't come *from* the hills—it comes from YHWH, Maker of heaven and earth, towering *above* them.",
       kind: "hermeneutics",
       connectionRef: "John 17:20–23",
     },
@@ -2912,14 +2947,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader says Psalm 150 proves biblical faith ignores suffering and always insists on loud, happy emotions. What canonical fact corrects that misread immediately?",
       options: [
-        "Psalm 150 was originally written before Genesis 1 in a different language",
-        "Psalm 150 secretly forbids the use of tambourines and cymbals in worship",
-        "Psalm 150 only applies to angels who have never experienced sorrow on earth",
-        "Psalm 150 sits at the very end *after* roughly 50 raw lament psalms—showing honest grief journeys faithfully toward final, hard-won cosmic praise",
+        "The closing psalm serves as a liturgical ideal meant strictly for temple feasts, separate from the heavier prayers of daily life",
+        "The joyful trumpets celebrate Israel's final military victory, suggesting grief belongs only to earlier wilderness generations",
+        "The editors placed loud praise at the end solely because scroll traditions discouraged finishing a collection on a quiet tone",
+        "It closes the Psalter after roughly fifty raw laments, showing honest grief journeys faithfully toward hard-won cosmic praise",
       ],
       correctIndex: 3,
       explanation:
-        "The placement of Ps 150 matters deeply! It isn't toxic positivity denying tears; it is the resurrection-like finale where every lament heard across Books I–V resolves in everlasting joy.",
+        
+        "The placement of Psalm 150 matters deeply. It isn't toxic positivity denying tears; it is the resurrection-like finale where every lament heard across Books I–V resolves in everlasting joy.",
       kind: "hermeneutics",
       connectionRef: "Rev 5:13",
     },
@@ -3001,14 +3037,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Proverbs spend nine whole chapters on Wisdom vs. Folly before listing a single short proverb in chapter 10?",
       options: [
-        "Because wise living requires shaping our *desires and discernment* first—recognizing counterfeit invitations (9:4 vs. 9:16) before trying to apply bite-sized rules",
-        "Because short proverbs in chapter 10 were meant only for priests serving in Shiloh",
-        "Because Lady Wisdom represents a literal second goddess beside YHWH",
-        "Because Proverbs 9 cancels every practical saying in Proverbs 10–31",
+        "Wise living requires shaping desires and discernment first, recognizing counterfeit invitations before applying brief practical sayings",
+        "Proverbs 1 to 9 preserves longer royal speeches from court archives before the shorter village sayings of chapter ten begin",
+        "The opening chapters target young rulers specifically, while chapter ten widens the audience toward ordinary merchants and families",
+        "The extended poems summarize all the moral rules systematically so readers can treat chapter ten onward as optional illustrations",
       ],
       correctIndex: 0,
       explanation:
-        "Proverbs 1–9 forms the heart's appetite! Notice both Wisdom and Folly shout 'Whoever is simple, turn in here!'—without the fear of the Lord (9:10), clever people still walk into Folly's dining room.",
+        
+        "Proverbs 1–9 forms the heart's appetite. Notice both Wisdom and Folly shout 'Whoever is simple, turn in here' (9:4 vs. 9:16)—without the fear of the Lord (9:10), clever people still walk into Folly's dining room.",
       kind: "hermeneutics",
       connectionRef: "1 Cor 1:24",
     },
@@ -3082,14 +3119,15 @@ export const ADVANCED_GUIDES_PART_2: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many readers quote Ecclesiastes 3:1–8 to say 'everything is meaningless fatalism, so passivity is fine.' How do verses 11–13 and 5:1–2 expose that misread?",
       options: [
-        "They teach humans can actually stop aging if they build strong enough walls",
-        "They reframe seasons not as despairing fate, but as God's beautiful timing—calling restless, eternity-wired hearts to grateful daily joy, active good, and humble listening before Him",
-        "They prove the Teacher didn't believe God cared about justice or truth",
-        "They command believers never to speak aloud inside a worship gathering",
+        "They frame repeating cycles purely as practical farming reminders, urging communities to plan harvests wisely without expectation",
+        "They reframe seasons as God's fitting timing, calling eternity-wired hearts to grateful joy, active good, and humble listening",
+        "They soften the opening poem's stark tone somewhat, allowing readers to enjoy temporary comforts while accepting ultimate futility",
+        "They advise retreating quietly from unpredictable public life so seekers can preserve inner serenity beyond changing fortunes",
       ],
       correctIndex: 1,
       explanation:
-        "Qoheleth demolishes fake control—not meaning! Verse 11's 'eternity in the human heart' explains why nothing under the sun satisfies completely, pointing us right into humble awe and joyful gratitude.",
+        
+        "Qoheleth demolishes fake control—not meaning. Ecclesiastes 3:11's 'eternity in the human heart' explains why nothing under the sun satisfies completely, pointing us right into humble awe, active good, and joyful gratitude (5:1–2).",
       kind: "hermeneutics",
       connectionRef: "Matt 6:7–10",
     },

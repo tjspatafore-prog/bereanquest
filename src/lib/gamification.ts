@@ -1,5 +1,38 @@
 export type TrackId = "beginner" | "intermediate" | "advanced" | "scholar" | "word-study";
 
+export type LearningStyle = "listen" | "read" | "visual" | "deep";
+
+export interface ReadingComfortPrefs {
+  fontScale?: "normal" | "large" | "xlarge";
+  lineHeight?: "normal" | "relaxed";
+  focusMode?: boolean;
+  autoAudio?: boolean;
+}
+
+export interface MoodCheckInRecord {
+  date: string;
+  moodId: string;
+}
+
+export interface PrayerStoneRecord {
+  id: string;
+  title: string;
+  requestText: string;
+  answered: boolean;
+  answeredNote: string | null;
+  answeredAt: string | null;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export const HEART_XP_REWARDS = {
+  audio: 15,
+  reflection: 20,
+  live_it_out: 25,
+  devotional: 25,
+  mood_checkin: 10,
+} as const;
+
 export type PillarId =
   | "law"
   | "history"
@@ -169,6 +202,10 @@ export interface StudyNoteRecord {
 export interface BereanProgressState {
   mode: "guest" | "cloud";
   activeTrack: TrackId;
+  learningStyle: LearningStyle;
+  dailyMinutes: number;
+  onboardingCompleted: boolean;
+  readingComfort: ReadingComfortPrefs;
   xp: number;
   streakCount: number;
   longestStreak: number;
@@ -182,6 +219,12 @@ export interface BereanProgressState {
   completedTopics: string[];
   completedCategories: string[];
   completedEras: string[];
+  completedDevotionals: string[];
+  completedLiveItOut: string[];
+  audioListenedLessons: string[];
+  reflectedLessons: string[];
+  moodCheckIns: MoodCheckInRecord[];
+  prayerStones: PrayerStoneRecord[];
   earnedBadges: string[];
   dailyLessonCounts: Record<string, number>;
   perfectQuizzesCount: number;
@@ -193,6 +236,15 @@ export interface BereanProgressState {
 export const INITIAL_PROGRESS_STATE: BereanProgressState = {
   mode: "guest",
   activeTrack: "beginner",
+  learningStyle: "read",
+  dailyMinutes: 10,
+  onboardingCompleted: false,
+  readingComfort: {
+    fontScale: "normal",
+    lineHeight: "normal",
+    focusMode: false,
+    autoAudio: false,
+  },
   xp: 0,
   streakCount: 0,
   longestStreak: 0,
@@ -206,6 +258,12 @@ export const INITIAL_PROGRESS_STATE: BereanProgressState = {
   completedTopics: [],
   completedCategories: [],
   completedEras: [],
+  completedDevotionals: [],
+  completedLiveItOut: [],
+  audioListenedLessons: [],
+  reflectedLessons: [],
+  moodCheckIns: [],
+  prayerStones: [],
   earnedBadges: [],
   dailyLessonCounts: {},
   perfectQuizzesCount: 0,
@@ -214,11 +272,11 @@ export const INITIAL_PROGRESS_STATE: BereanProgressState = {
   notes: [],
 };
 
-// ===================== ACHIEVEMENT BADGES (22 Badges with Bonus XP) =====================
+// ===================== ACHIEVEMENT BADGES (26 Badges with Bonus XP) =====================
 export interface BadgeDefinition {
   id: string;
   name: string;
-  category: "Streaks" | "Daily Burst" | "Lessons" | "Quizzes" | "Exploration";
+  category: "Streaks" | "Daily Burst" | "Lessons" | "Quizzes" | "Exploration" | "Heart & Faith";
   description: string;
   bonusXp: number;
   accentColor: string;
@@ -236,6 +294,9 @@ export interface BadgeEvalInput {
   completedCategoriesCount: number;
   completedErasCount: number;
   notesCount: number;
+  devotionalsCount: number;
+  answeredPrayersCount: number;
+  liveItOutCount: number;
 }
 
 export const BADGES: BadgeDefinition[] = [
@@ -270,6 +331,12 @@ export const BADGES: BadgeDefinition[] = [
   { id: "category-all", name: "Whole Counsel", category: "Exploration", description: "Complete all 10 Scripture Categories", bonusXp: 750, accentColor: "#B68A35", check: (s) => s.completedCategoriesCount >= 10 },
   { id: "timeline-3", name: "Time Traveler", category: "Exploration", description: "Study 3 Chronological Eras", bonusXp: 150, accentColor: "#6B4E71", check: (s) => s.completedErasCount >= 3 },
   { id: "journal-3", name: "Scribe's Notebook", category: "Exploration", description: "Write 3 reflections or study notes", bonusXp: 100, accentColor: "#8C4A32", check: (s) => s.notesCount >= 3 },
+
+  // Heart & Daily Faith
+  { id: "devo-first", name: "Morning Spark", category: "Heart & Faith", description: "Complete your first daily devotional", bonusXp: 50, accentColor: "#B68A35", check: (s) => s.devotionalsCount >= 1 },
+  { id: "devo-7", name: "Dawn Rhythm", category: "Heart & Faith", description: "Start 7 days with God in Morning Spark", bonusXp: 200, accentColor: "#2D6A4F", check: (s) => s.devotionalsCount >= 7 },
+  { id: "live-it-out-5", name: "Doer of the Word", category: "Heart & Faith", description: "Check off 5 Live It Out challenges", bonusXp: 150, accentColor: "#3C5A99", check: (s) => s.liveItOutCount >= 5 },
+  { id: "prayer-answered", name: "Stone of Remembrance", category: "Heart & Faith", description: "Record your first answered prayer", bonusXp: 100, accentColor: "#6B4E71", check: (s) => s.answeredPrayersCount >= 1 },
 ];
 
 export function evaluateNewBadges(
@@ -285,7 +352,13 @@ export function evaluateNewBadges(
     | "completedEras"
     | "notes"
     | "earnedBadges"
-  >
+  > &
+    Partial<
+      Pick<
+        BereanProgressState,
+        "completedDevotionals" | "completedLiveItOut" | "prayerStones"
+      >
+    >
 ): { newBadges: BadgeDefinition[]; totalBonusXp: number } {
   const lessonsArr = Object.values(state.completedLessons);
   const maxLessonsInOneDay = Object.values(state.dailyLessonCounts ?? {}).reduce(
@@ -303,6 +376,9 @@ export function evaluateNewBadges(
     completedCategoriesCount: state.completedCategories.length,
     completedErasCount: state.completedEras.length,
     notesCount: state.notes.length,
+    devotionalsCount: (state.completedDevotionals ?? []).length,
+    liveItOutCount: (state.completedLiveItOut ?? []).length,
+    answeredPrayersCount: (state.prayerStones ?? []).filter((p) => p.answered).length,
   };
 
   const already = new Set(state.earnedBadges ?? []);

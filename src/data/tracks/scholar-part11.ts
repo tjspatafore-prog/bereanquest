@@ -42,15 +42,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What richer Leviticus 23 meaning lies inside Hebrew *mōʿăḏîm* ('seasons', Gen 1:14)?",
-        options: ["Monsoon storms", "**Appointed worship festivals/meetings**—the same root as the *Tent of Meeting*.", "Zodiac horoscopes", "Harvest taxes"],
+        options: ["Irregular monsoon cycles regulating seasonal desert migration", "Appointed worship festivals matching the Tent of Meeting root", "Monthly lunar tax calendars enforced by ancient Near Eastern kings", "Celestial zodiac omens guiding royal decisions across Babylon"],
         correctIndex: 1,
-        explanation: "From Day 4, creation's clock existed to coordinate fellowship with God.",
+        explanation: "Mōʿăḏîm is Leviticus 23's exact word for appointed worship festivals, sharing the root of ʾōhel mōʿēḏ ('Tent of Meeting'). From Day 4, creation's clock existed to coordinate fellowship with God.",
       },
       {
         prompt: "Why does Genesis 1:16 avoid using the ordinary Hebrew names for sun and moon?",
-        options: ["Moses forgot them", "To demote pagan sun/moon gods (*Shamash/Sin*) into simple created 'lamps' (*mǝʾōrōṯ*).", "They didn't exist", "Poetry banned them"],
+        options: ["Early Hebrew lacked distinct everyday vocabulary for sky bodies", "To demote pagan sun and moon deities into simple created lamps", "Moses reserved those names strictly for prophetic judgment poetry", "The luminaries remained unnamed until after the flood subsided"],
         correctIndex: 1,
-        explanation: "Calling them 'greater and lesser light' strips divinity clean off the sky.",
+        explanation: "Babylon worshiped Shamash (sun) and Sin (moon). Genesis 1:16 calls them 'greater and lesser light' (mǝʾōrōṯ), stripping divinity clean off the sky.",
       },
     ],
     reflectionPrompt: "How can noticing sunrise and moonlight spark *worship appointments* instead of rushing blindly past?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What is the very *first* thing declared holy (*qiddēš*) in the entire Bible (Gen 2:3)?",
-        options: ["Mount Sinai", "The **seventh day** (sacred *time*, not a stone building or mountain.)", "Gold", "The Tigris"],
+        options: ["Mount Sinai where Moses later received the carved stone tablets", "The seventh day—sacred shared time rather than any stone place", "The garden river dividing eastward toward the border of Cush", "The golden tree of life planted at the center of Eden's grove"],
         correctIndex: 1,
-        explanation: "Fellowship in *time* with God precedes every earthly sanctuary.",
+        explanation: "The very first object sanctified (qiddēš) in Scripture is Day 7—fellowship in time with God precedes every earthly temple, altar, or mountain.",
       },
       {
         prompt: "What striking literary omission sets Day 7 apart from Days 1–6 in Genesis 2:1–3?",
-        options: ["No verb appears", "It omits the closing line '**there was evening and there was morning**'—leaving God's rest open-ended.", "It omits God's name", "It runs backward"],
+        options: ["It replaces the verb created with the rarer verb spoke aloud", "It omits there was evening and morning, leaving rest open-ended", "It drops the covenant name YHWH until the following chapter", "It reverses the ordinary word order found in earlier summaries"],
         correctIndex: 1,
-        explanation: "Pointing directly forward to Hebrews 4's unending Sabbath celebration.",
+        explanation: "Days 1–6 close with 'there was evening and there was morning'; Day 7 stays open-ended, pointing directly forward to Hebrews 4:9's unending Sabbath celebration.",
       },
     ],
     reflectionPrompt: "Do you treat weekly rest as an earned prize after burnout—or a gift you step straight into from Day 7?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What does God's first question in Scripture (*ʾayyekkāh*, 'Where are you?', Gen 3:9) reveal about His heart?",
-        options: ["He lacked omniscience", "He gently **calls ashamed, hiding sinners back into honest relationship** rather than immediately abandoning them.", "He forgot Eden's map", "He asked the serpent"],
+        options: ["He lacked complete awareness of where Adam had slipped into shade", "He calls ashamed sinners back into honest relational fellowship", "He demanded immediate testimony against the serpent's deceit", "He paused judgment only to consult the heavenly council first"],
         correctIndex: 1,
-        explanation: "Every grace story begins with God stepping toward us while we hide.",
+        explanation: "The omniscient God never lost Adam's coordinates. ʾAyyekkāh ('Where are you?') gently invites confession over hiding—every grace story begins with God stepping toward us.",
       },
       {
         prompt: "Where else in Torah does the Hithpael verb *hithallēḵ* ('walking around', Gen 3:8) describe God's presence?",
-        options: ["Nowhere", "Walking among Israel inside the **Tabernacle/sanctuary** (Lev 26:12; Deut 23:14).", "Egypt's Nile", "Babel"],
+        options: ["Patrolling the dry desert perimeter around conquered Jericho walls", "Walking among Israel inside the Tabernacle and sacred camp", "Ascending silently over Mount Moriah during Abraham's offering", "Hovering above the flooded Nile valley during Egypt's plagues"],
         correctIndex: 1,
-        explanation: "Confirming Eden was designed as God's first earthly sanctuary home.",
+        explanation: "The Hithpael verb hithallēḵ ('walking around') reappears in Lev 26:12 and Deut 23:14 for God walking inside the Tabernacle, confirming Eden was God's first earthly sanctuary home.",
       },
     ],
     reflectionPrompt: "What 'fig-leaf hiding spot' do you instinctively duck behind when shame hits—instead of answering *ʾayyekkāh*?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What striking image is lost in English when *qešeṯ* (Gen 9:13) is softened merely to 'rainbow'?",
-        options: ["A paint brush", "Hebrew *qešeṯ* literally means **'war-bow' (archer's weapon)**—hung up in the sky in peaceful ceasefire.", "A harp", "A golden crown"],
+        options: ["A curved harp string symbolizing songs sung after the storm", "An archer's war-bow hung upward in the sky as a ceasefire sign", "A painted bridge linking earthly hills with heavenly watchtowers", "A royal golden collar bestowed on surviving covenant patriarchs"],
         correctIndex: 1,
-        explanation: "Pointed *upward*, it even foreshadows heaven itself bearing the arrow's cost at Calvary.",
+        explanation: "Hebrew has no separate cute word for 'rainbow'—qešeṯ literally means 'war-bow' (Gen 27:3; Ps 7:12). Hanging it upward away from earth signals unilateral ceasefire, even foreshadowing heaven bearing the arrow's cost at Calvary.",
       },
       {
         prompt: "Who explicitly looks at the bow to 'remember' the covenant in Genesis 9:15–16?",
-        options: ["Only Noah's sons", "**God Himself** ('I will see it and remember the everlasting covenant').", "Angels only", "Kings"],
+        options: ["Noah's descendants reciting vows at each seasonal rainstorm", "God Himself seeing the bow and remembering His lasting covenant", "Heavenly angels recording promises whenever thunder clouds pass", "Regional rulers renewing treaties whenever rivers swell high"],
         correctIndex: 1,
-        explanation: "Our stability rests in God's memory, never human perfection.",
+        explanation: "Genesis 9:15–16 explicitly says 'I will see it and remember the everlasting covenant.' Our stability rests in God's memory, never human perfection.",
       },
     ],
     reflectionPrompt: "Next time rain breaks open into light, how will spotting *God's hung-up bow* steady anxious thoughts?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "How does Abraham confirm in Genesis 14:22 that Melchizedek worshipped the *true* God?",
-        options: ["He refused his bread", "He boldly swore by **'YHWH, *God Most High* (*ʾĒl ʿElyôn*), Creator of heaven and earth'**—equating the two names directly.", "He built a wall", "He changed his name"],
+        options: ["He declined the bread and wine to avoid foreign cultic ties", "He swore by YHWH, God Most High, equating both divine titles", "He asked Melchizedek to build a second altar beside Mamre", "He adopted a Canaanite surname when greeting Sodom's envoy"],
         correctIndex: 1,
-        explanation: "God's light reached far wider than one single family even in Genesis 14.",
+        explanation: "Abraham directly identifies ʾĒl ʿElyôn ('God Most High, Creator/Owner qōnēh of heaven and earth') with YHWH in Gen 14:22—proving God's light reached beyond one single family.",
       },
       {
         prompt: "What dual meaning does *Malkî-Ṣeḏeq*, king of *Šālēm*, literally carry (celebrated in Heb 7:2)?",
-        options: ["'Strong hunter'", "**'King of Righteousness'** and **'King of Peace'** (Salem = early Jerusalem.)", "'Master of silver'", "'Lord of ships'"],
+        options: ["Master of harvest silver ruling over coastal trading ports", "King of Righteousness and King of Peace over early Jerusalem", "Mighty hunter of nations reigning beside the southern desert", "Lord of royal ships guarding the valley against eastern kings"],
         correctIndex: 1,
-        explanation: "Only one King ever wore *both* titles flawlessly forever: Jesus.",
+        explanation: "Malkî-Ṣeḏeq ('King of Righteousness') and king of Šālēm ('Peace', early Jerusalem) are celebrated in Heb 7:2. Only Jesus ever wore both titles flawlessly forever.",
       },
     ],
     reflectionPrompt: "Where do you turn down 'Sodom shortcuts' so God alone gets the credit for your growth and provision?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew consonant—appearing twice in *YHWH*—did God drop directly into both Abram's and Sarai's new names?",
-        options: ["*Kāp*", "***Hē* (`ה`)**—marking them visually as breathing carriers of God's covenant grace.", "*Qôp*", "*Rēš*"],
+        options: ["Yōḏ representing the smallest letter across the Hebrew script", "Hē marking them with the breath-letter found twice in YHWH", "Wāw signifying the connecting peg joining covenant promises", "ʾĀlep symbolizing primary rank among ancestral tribal heads"],
         correctIndex: 1,
-        explanation: "A striking ancient graphic sign: God placed His own Name-letter inside their identity.",
+        explanation: "God placed hē (ה)—which appears twice in YHWH—into both AbraHam and SaraH, marking them visually as breathing carriers of God's covenant grace.",
       },
       {
         prompt: "What does Hebrew *tāmîm* ('blameless', Gen 17:1) mean more accurately than 'zero mistakes'?",
-        options: ["Secretive", "**'Whole, complete, undivided integrity'**—walking faithfully before God without double-mindedness.", "Wealthy", "Fast"],
+        options: ["Outwardly spotless in legal duties without single human error", "Wholehearted, complete integrity walking without double mind", "Prosperous in herds and lands testifying to divine blessing", "Reserved in speech to avoid offending skeptical local rulers"],
         correctIndex: 1,
-        explanation: "Grace always invites wholehearted loyalty, never anxious flawlessness.",
+        explanation: "Tāmîm ('blameless') describes undivided covenant loyalty and integrity, not impossible moral flawlessness. Grace always invites wholehearted loyalty.",
       },
     ],
     reflectionPrompt: "Where do you need *ʾĒl Šadday* strength after a season that feels like 'thirteen silent years'?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing pattern unfolds across Abraham's six bargaining pleas (50 → 10) in Genesis 18:23–32?",
-        options: ["God hung up at 30", "God **never refused once**—every single time Abraham asked for more mercy, God said YES immediately.", "Abraham won 50 gold coins", "Lot refused to pray"],
+        options: ["God grew reluctant after forty and halted the petition at thirty", "God never refused once, saying yes to every single plea", "Abraham pushed the threshold down to one before losing nerve", "Lot arrived midway to bargain on behalf of his local kin"],
         correctIndex: 1,
-        explanation: "God is always *more* eager to spare sinners than even His boldest friend is to ask.",
+        explanation: "Six bold rounds (50 → 45 → 40 → 30 → 20 → 10) show God never shutting the door once. He is always more eager to spare sinners than even His boldest friend is to ask.",
       },
       {
         prompt: "Which twin covenant ethic defines Abraham's family mission in Genesis 18:19?",
-        options: ["Wealth and weapons", "**Doing what is right and just (*ṣǝḏāqāh û-mišpāṭ*)**.", "Building towers", "Silence"],
+        options: ["Military vigilance coupled with territorial expansion abroad", "Doing what is right and just before God and all nations", "Strict temple separation guarded by inherited priestly vows", "Quiet ancestral meditation sheltered from Canaanite politics"],
         correctIndex: 1,
-        explanation: "Personal election *always* aims outward at justice and blessing for the world.",
+        explanation: "Genesis 18:19 defines Abraham's family calling as ṣǝḏāqāh û-mišpāṭ ('righteousness and justice'). Personal election always aims outward at blessing the world.",
       },
     ],
     reflectionPrompt: "Who in your life or city deserves a bold, *Genesis 18-style* mercy plea lifted straight before the Judge of all the earth?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew root connects Abraham's reaction (17:17), Sarah's reaction (18:12), and Sarah's joy (21:6)?",
-        options: ["*Šālôm*", "***Ṣāḥaq* ('laugh')**—immortalized inside their son's name ***Yiṣḥāq* ('Isaac / He Laughs').**", "*Bārāʾ*", "*Qāḏōš*"],
+        options: ["Bārāʾ expressing God's sovereign power calling life from dust", "Ṣāḥaq meaning laugh, preserved directly inside Isaac's name", "Pāqaḏ denoting faithful visitation at the appointed spring", "Qāḏōš signifying joy set apart exclusively for covenant heirs"],
         correctIndex: 1,
-        explanation: "God transformed weary disbelief into lifelong household laughter.",
+        explanation: "Ṣāḥaq ('laugh') traces shock (Gen 17:17), bitter disbelief (18:12), and dizzying joy (21:6)—immortalized in Yiṣḥāq ('Isaac / He Laughs').",
       },
       {
         prompt: "Which future Gospel song echoes Genesis 21:1's key covenant-verb *pāqaḏ* ('the LORD *visited* Sarah')?",
-        options: ["Phil 2:6", "**Zechariah's song in Luke 1:68** ('He has *visited* and redeemed His people.')", "Acts 17:28", "Rev 1:8"],
+        options: ["Mary's opening Magnificat celebrating humility in Nazareth", "Zechariah's song praising God for visiting and redeeming Israel", "Simeon's temple blessing welcoming a light for the Gentiles", "Paul's Athens speech declaring times of patience now ended"],
         correctIndex: 1,
-        explanation: "Isaac's miraculous birth always pointed forward toward Bethlehem's greater miracle.",
+        explanation: "Luke 1:68 echoes Gen 21:1's covenant verb pāqaḏ ('visited/attended'): 'God has visited and redeemed His people.' Isaac's miraculous birth always pointed forward to Bethlehem.",
       },
     ],
     reflectionPrompt: "Where has delayed hope tempted a cynical laugh—and how does Isaac's name invite fresh *expectation*?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What major biblical covenant pair appears together *for the very first time* in Genesis 24:27?",
-        options: ["Law and grace", "***Ḥesed we-ʾĕmeṯ*** ('steadfast love and faithfulness' — echoing Exod 34:6 and John 1:14.)", "Gold and silver", "Night and day"],
+        options: ["Torah instruction and prophetic vision uniting Sinai with Zion", "Steadfast love and faithfulness echoing Sinai and John 1:14", "Righteous judgment and royal splendor crowning David's kingdom", "Silence and patience sustaining exiles far from the sanctuary"],
         correctIndex: 1,
-        explanation: "God's loyal faithfulness quietly steers everyday journeys.",
+        explanation: "Genesis 24:27 contains the Bible's very first occurrence of ḥesed we-ʾĕmeṯ ('steadfast love and faithfulness')—later proclaimed in Exod 34:6 and incarnated in John 1:14 ('grace and truth').",
       },
       {
         prompt: "What realistic desert measure highlights how extraordinarily generous Rebekah's offer (vv. 19–20) was?",
-        options: ["One cup of tea", "Ten thirsty camels drink roughly **200–300 gallons**—heavy, exhausting work freely offered to a stranger.", "A bucket", "Only washing feet"],
+        options: ["Drawing a single skin flask while servants rested beside shade", "Hauling roughly 200 to 300 gallons for ten thirsty camels", "Filling one stone trough reserved strictly for the master's mount", "Leading the caravan miles south toward a larger city cistern"],
         correctIndex: 1,
-        explanation: "Quiet hospitality to strangers revealed royal character long before she knew Abraham's wealth.",
+        explanation: "Ten exhausted camels easily drink ~200–300 gallons. Quiet, strenuous hospitality to a total stranger revealed Rebekah's royal character before she knew Abraham's wealth.",
       },
     ],
     reflectionPrompt: "Where might God be guiding your *ordinary errand* (*ba-ddereḵ*) quietly right now?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Which other Old Testament passage shares the exact rare phrase *kǝṯōneṯ passîm* (Gen 37:3)?",
-        options: ["Joshua 6", "**2 Samuel 13:18** (worn by royal princesses—signaling high *aristocratic status*, not working garb.)", "Jonah 2", "Leviticus 1"],
+        options: ["Leviticus 1 describing priestly tunics dyed for altar service", "2 Samuel 13:18 naming ornate robes worn by royal princesses", "Joshua 6 mentioning striped garments preserved from Jericho", "Jonah 2 recalling rough sackcloth wrapped around repentant kings"],
         correctIndex: 1,
-        explanation: "Jacob wasn't just giving a pretty gift—he was elevating Joseph visibly above his older brothers.",
+        explanation: "Kǝṯōneṯ passîm occurs elsewhere only in 2 Sam 13:18 for King David's royal daughters—signaling aristocratic status exempt from field labor, explaining his brothers' blazing fury.",
       },
       {
         prompt: "What 3-stage 'clothing motif' carries Joseph's entire arc across Genesis 37–41?",
-        options: ["Sold, lost, forgotten", "Stripped at the **pit** (37) → stripped in **Potiphar's house** (39) → robed in **royal fine linen** (41).", "Three hats", "All brown"],
+        options: ["A shepherd's cloak, a pilgrim's tunic, and a soldier's mantle", "Stripped at the pit, stripped in Potiphar's house, robed royal", "Torn at Bethel, mended at Dothan, and burned inside Egypt", "Dyed white for youth, crimson for grief, and indigo for age"],
         correctIndex: 1,
-        explanation: "Repeated objects in Hebrew narrative quietly preach redemption arcs.",
+        explanation: "The clothing motif frames Joseph's redemption arc across Gen 37–41: stripped in ch. 37, stripped in ch. 39, and finally clothed in Pharaoh's fine linen in ch. 41.",
       },
     ],
     reflectionPrompt: "Where do you see *healthy humility* protecting family relationships from Jacob-style partiality?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What famous Egyptian royal ceremony matches Pharaoh placing a gold chain around Joseph's neck in Genesis 41:42?",
-        options: ["Tax payment", "The documented Egyptian **'Gold of Honor'** collar ceremony for high viziers.", "Marriage", "Priest initiation"],
+        options: ["An annual grain-tax bond sealing obligations to Memphis granaries", "The documented Egyptian Gold of Honor collar award for viziers", "A temple pledge marking adoption into Osiris' priestly guild", "A wedding dowry securing permanent alliances with On's rulers"],
         correctIndex: 1,
-        explanation: "Historical authenticity shines inside every detail of Joseph's promotion.",
+        explanation: "Egyptian tomb paintings frequently depict pharaohs placing the 'Gold of Honor' collar around elevated viziers—matching Gen 41:42 alongside authentic loanwords like šēš (linen) and ʾabrēk.",
       },
       {
         prompt: "How did Joseph quietly preserve his covenant identity even inside an Egyptian court marriage?",
-        options: ["By quitting his job", "He gave both sons **Hebrew faith-filled names** (*Manasseh* & *Ephraim*) testifying to God's mercy.", "By burning grain", "By fleeing home"],
+        options: ["He resigned court office rather than wed a priest's daughter", "He gave both sons Hebrew names testifying to God's mercy", "He erected a stone shrine in Goshen barring Egyptian scribes", "He returned yearly to Hebron so elders taught his children"],
         correctIndex: 1,
-        explanation: "Flourishing in Babylon or Egypt never requires abandoning God's story.",
+        explanation: "Even inside an Egyptian court marriage, Joseph named Manasseh and Ephraim in Hebrew to honor God's faithfulness. Flourishing in Egypt never requires abandoning God's story.",
       },
     ],
     reflectionPrompt: "Where has God placed you to bring *Joseph-like wisdom and integrity* into a non-Christian workplace?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew verb rings *three times* across Genesis 45:5–8 unveiling Joseph's view of God's sovereignty?",
-        options: ["*Qātal* (kill)", "***Šālaḥ* ('sent')**—'It was not you who sent me here, **but God.**'", "*Bārāʾ* (create)", "*Bākah* (weep)"],
+        options: ["Māḵar stressing the brothers' commercial greed at Dothan's well", "Šālaḥ affirming that God personally sent Joseph ahead to save", "Bārāʾ describing a sudden new nation birthed inside Pharaoh's court", "Nāḥam portraying quiet comfort easing Jacob's long mourning years"],
         correctIndex: 1,
-        explanation: "God never approves betrayal—yet sovereignly steers right *through* it to save lives.",
+        explanation: "Šālaḥ ('sent') rings three times in Gen 45:5–8: 'It was not you who sent me here, but God.' God never approves betrayal—yet sovereignly steers right through it to preserve life.",
       },
       {
         prompt: "Which key prophetic term first emerges in Genesis 45:7 ('preserve for you a ___ on earth')?",
-        options: ["Crown", "**Remnant** (*šǝʾērîṯ*)—guaranteeing the Messianic promise never dies out.", "Temple", "River"],
+        options: ["A royal palace guaranteeing safety across foreign river valleys", "A surviving remnant securing the unbroken Messianic promise", "A portable tabernacle uniting scattered clans during dry years", "A sacred genealogy proving legal ownership of Hebron's field"],
         correctIndex: 1,
-        explanation: "Through every famine and exile, God always safeguards a living remnant.",
+        explanation: "Šǝʾērîṯ ('remnant') emerges in Gen 45:7—'to preserve for you a remnant on earth.' Through every famine and exile, God always safeguards a living remnant.",
       },
     ],
     reflectionPrompt: "Where might reframing a painful detour with Joseph's *šālaḥ* lens ('God sent me to save life') soften resentment?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What four rapid-fire verbs describe God's awakening to Israel's cries in Exodus 2:24–25?",
-        options: ["Fought, judged, waited, left", "**Heard (*šāmaʿ*), remembered (*zākar*), saw (*rāʾāh*), and knew (*yāḏaʿ*).**", "Built, named, blessed, rested", "Wrote, sent, called, sang"],
+        options: ["Fought, judged, waited, and departed from the burning mountain", "Heard, remembered, saw, and knew in compassionate awakening", "Built, named, blessed, and rested over Egypt's captive clans", "Wrote, sent, called, and sang ahead of the Passover midnight"],
         correctIndex: 1,
-        explanation: "Every single divine movement flows straight from attentive compassion + covenant loyalty.",
+        explanation: "Exodus 2:24–25 stacks šāmaʿ (heard), zākar (remembered), rāʾāh (saw), and yāḏaʿ (knew)—igniting the entire Exodus engine from attentive compassion and covenant loyalty.",
       },
       {
         prompt: "What makes the final verb *wayyēḏaʿ ʾĕlōhîm* ('and God knew/was concerned', v. 25) uniquely poignant in Hebrew?",
-        options: ["Written backwards", "It drops its direct object—leaving God's *deep, intimate knowing* echoing massively into Exodus 3.", "It is a future command", "Uses Greek"],
+        options: ["It shifts unexpectedly into a future command aimed at Moses", "It omits its direct object, leaving deep knowing open-ended", "It adopts a rare Egyptian loanword borrowed from court scribes", "It repeats the noun Egypt three times for poetic rhythm"],
         correctIndex: 1,
-        explanation: "God never merely reads reports—He *enters* the ache of His oppressed children.",
+        explanation: "Wayyēḏaʿ ʾĕlōhîm ('and God knew') drops its direct object, creating a massive visceral pause echoing straight into Exodus 3. God enters the ache of His oppressed children.",
       },
     ],
     reflectionPrompt: "When prayers feel reduced to raw *groaning*, how does Exodus 2:24–25 reassure you God hears every syllable?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "How did God answer Moses' excuse 'I am heavy of mouth and tongue' in Exodus 4:11–12?",
-        options: ["Hiring Egyptian tutors", "Not flattering Moses' ego, but promising: '**Who gave humanity a mouth? *I* will be with your mouth.**'", "Canceling the Exodus", "Picking Aaron alone"],
+        options: ["Promising Egyptian tutors would sharpen Moses' courtly diction", "Reminding Moses who made the mouth and promising His presence", "Replacing Moses with Aaron permanently while leaving him behind", "Delaying the departure until a younger generation learned Hebrew"],
         correctIndex: 1,
-        explanation: "Calling always rests on *God's* capability, never our polished resume.",
+        explanation: "God skips ego-flattering pep talks and answers directly in Exod 4:11–12: 'Who gave humanity a mouth? I will be with your mouth.' Calling rests on God's capability, never our resume.",
       },
       {
         prompt: "What three-way Hebrew wordplay revolves around the root *kāḇēḏ* ('heavy/weighty') in Exodus?",
-        options: ["Heavy rain, wind, mud", "Moses' **heavy mouth**, Pharaoh's **heavy heart**, and God's **heavyweight glory (*kāḇôḏ*)**.", "Heavy gold, bronze, iron", "None"],
+        options: ["Heavy bronze shields, heavy river stone, and heavy gold crowns", "Moses' heavy mouth, Pharaoh's heavy heart, and God's glory", "Heavy rainstorms, heavy desert wind, and heavy coastal hail", "Heavy grain quotas, heavy mud bricks, and heavy slave iron"],
         correctIndex: 1,
-        explanation: "Master Hebrew storytelling rewards listening for repeating roots.",
+        explanation: "Hebrew storytelling plays on kāḇēḏ ('heavy/weighty'): Moses' heavy mouth, Pharaoh's heavy heart, and YHWH's heavyweight glory (kāḇôḏ).",
       },
     ],
     reflectionPrompt: "What 'heavy mouth' inadequacy holds you back from stepping out when God simply offers *His* presence?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What vital sequence emerges across Plagues 1–5 versus Plagues 6–10 regarding Pharaoh's heart?",
-        options: ["Zero distinction", "Across **Plagues 1–5, Pharaoh hardens his *own* heart** (or it grows heavy); only from **Plague 6 onward** does God actively harden him judicially.", "Pharaoh softens at #1", "Moses hardens him"],
+        options: ["God hardens Pharaoh first, then Pharaoh relents from plague six", "Pharaoh hardens his own heart first; God hardens from plague six", "Moses actively hardens the court by withholding early warnings", "The three Hebrew verbs carry no pattern across the ten plagues"],
         correctIndex: 1,
-        explanation: "God never forces innocence into evil—He respects and eventually seals stubborn rebellion.",
+        explanation: "Across Plagues 1–5, Pharaoh hardens his own heart (or it simply stays heavy). Only from Plague 6 onward does God actively harden him judicially—sealing stubborn rebellion.",
       },
       {
         prompt: "What brilliant Egyptian afterlife pun hides inside Hebrew *kāḇēḏ* ('heavy' heart)?",
-        options: ["Strong muscles", "In Egyptian judgment art, a **heavy heart** failed the scale against truth (*Maʿat*)—declaring Pharaoh condemned by his *own* beliefs.", "He loved gold", "Old age"],
+        options: ["A heavy heart signified heroic military endurance in battle", "A heavy heart failed Maʿat's afterlife scale as morally guilty", "A heavy heart honored royal ancestors entombed beneath Thebes", "A heavy heart indicated unmatched wealth inside Pharaoh's vault"],
         correctIndex: 1,
-        explanation: "Every plague spoke straight into Egyptian culture with piercing irony.",
+        explanation: "In Egyptian judgment art, a heart heavier than the feather of truth (Maʿat) stood condemned. Calling Pharaoh's heart kāḇēḏ ('heavy') condemned him by his own culture's beliefs.",
       },
     ],
     reflectionPrompt: "Do today's moments of conviction make your heart *butter-soft* or *clay-stubborn*?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What 3-step progression marks the Hebrew noun *šeh* ('lamb') across Exodus 12:3–5?",
-        options: ["Red, white, black", "***A* lamb (v. 3) → *THE* lamb (v. 4) → *YOUR* spotless lamb (v. 5).**", "Big, bigger, giant", "Lost, found, sold"],
+        options: ["Firstborn lamb, priestly lamb, and royal lamb across three days", "A lamb, then the lamb, then your spotless personal lamb", "Desert lamb, household lamb, and sanctuary lamb on Nisan tenth", "Offered lamb, shared lamb, and burned lamb outside Egypt's gate"],
         correctIndex: 1,
-        explanation: "Knowing *a* Savior exists isn't enough—grace becomes yours when He becomes *your* Lamb.",
+        explanation: "Exodus 12:3–5 zooms in grammatically: šeh ('a lamb', v. 3) → haš-šeh ('the lamb', v. 4) → šeh tāmîm lāḵem ('your spotless lamb', v. 5). Grace becomes yours when He becomes your Lamb.",
       },
       {
         prompt: "What exact reassurance does God anchor His Passover promise on in Exodus 12:13?",
-        options: ["Israel's flawless prayers", "'**When I see the blood**, I will pass over you.'", "Egyptian mercy", "Golden doors"],
+        options: ["The depth of repentance voiced inside every family's prayer", "When I see the blood, I will pass over you in mercy", "The courage displayed by Hebrew elders confronting taskmasters", "The unbroken fasting kept throughout the entire seventh night"],
         correctIndex: 1,
-        explanation: "Safety rests purely on God's accepted substitute, never human merit.",
+        explanation: "Exodus 12:13 anchors safety solely on God's accepted substitute: 'When I see the blood, I will pass over you.' Safety never rests on human merit.",
       },
     ],
     reflectionPrompt: "Has Jesus moved in your heart from *'THE Lamb'* in general to *'MY Lamb'* personally?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Why did God lead Israel away from the shorter coastal road ('Way of the Philistines') in Exodus 13:17?",
-        options: ["He lost the map", "Knowing ex-slaves weren't ready for heavy war yet—mercifully protecting them from turning back to Egypt.", "To find gold", "Philistines flooded it"],
+        options: ["Seasonal flooding submerged the coastal causeway for six months", "Ex-slaves were not ready for war and might turn back to Egypt", "Midianite merchants guided Moses southward seeking silver mines", "Egyptian chariots lacked access to the northern coastal route"],
         correctIndex: 1,
-        explanation: "Every divine detour is tailored tenderly to protect fragile young faith.",
+        explanation: "Skipping the 10-day coastal highway ('Way of the Philistines') protected terrified ex-slaves from immediate war along fortified Egyptian garrisons. God's slow detour was pure pastoral mercy.",
       },
       {
         prompt: "What 400-year-old promise did Moses faithfully fulfill inside Exodus 13:19?",
-        options: ["Building Bethel", "Carrying **Joseph's bones** out of Egypt (honoring Gen 50:25.)", "Buying Machpelah", "Naming Sinai"],
+        options: ["Rebuilding the stone altar Abraham had dedicated near Bethel", "Carrying Joseph's bones out of Egypt to honor Genesis 50:25", "Collecting the silver cups Pharaoh bestowed on Jacob's sons", "Recovering ancestral boundary deeds filed in Goshen's archive"],
         correctIndex: 1,
-        explanation: "Four centuries never eroded one syllable of God's family promise.",
+        explanation: "Exodus 13:19 faithfully fulfilled Joseph's 400-year-old oath (Gen 50:25). Four centuries never eroded one syllable of God's family promise.",
       },
     ],
     reflectionPrompt: "What current 'slow detour' might actually be God protecting you from a battle you aren't ready to face yet?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Which closing book of the Bible revives the 'Song of Moses' beside a sparkling sea (15:3)?",
-        options: ["Jude", "**Revelation** (singing 'the song of Moses *and of the Lamb*'.)", "Philemon", "3 John"],
+        options: ["Jude warning rebellious teachers beside historical judgments", "Revelation singing the song of Moses and of the Lamb", "Hebrews contrasting Sinai's trembling awe with Zion's peace", "Acts recalling Stephen's final address outside the city gate"],
         correctIndex: 1,
-        explanation: "Every earthly rescue rehearses heaven's eternal victory hymn.",
+        explanation: "Revelation 15:3 revives the oldest victory song in Exodus beside heaven's crystal sea—'the song of Moses and of the Lamb.' Every earthly rescue rehearses eternity's hymn.",
       },
       {
         prompt: "What core truth caps the final line of Exodus 15:18?",
-        options: ["Return to Goshen", "'**The LORD will reign forever and ever.**'", "Build twelve boats", "Moses retires"],
+        options: ["Israel will dwell permanently beyond Pharaoh's western river", "The LORD will reign forever and ever in unbroken sovereignty", "Twelve appointed judges will guide every clan across Sinai", "Moses will lead every triumph until Canaan's cities surrender"],
         correctIndex: 1,
-        explanation: "The *goal* of Exodus isn't merely escape—it's joyful life beneath the eternal King.",
+        explanation: "Exodus 15:18 caps the Song of the Sea: 'YHWH yimlōḵ lǝʿōlām wāʿeḏ'—the goal of Exodus is not merely escape, but joyful life beneath the eternal King.",
       },
     ],
     reflectionPrompt: "What past rescue deserves its own *mî-ḵāmōḵāh* gratitude line remembered aloud today?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What does the altar name *YHWH-Nissî* (Exod 17:15) literally celebrate?",
-        options: ["'LORD of rain'", "'**The LORD is my Banner**' (rallying military standard lifted high above the battle.)", "'LORD of gold'", "'LORD of stone'"],
+        options: ["The LORD is my Shield defending valleys against desert raiders", "The LORD is my Banner lifted high as a rallying standard", "The LORD is my Fortress carved deep inside Sinai's cliffside", "The LORD is my Witness judging every deceitful ambush below"],
         correctIndex: 1,
-        explanation: "Joshua swung the sword below; *God* won the battle under His lifted banner above.",
+        explanation: "YHWH-Nissî ('The LORD is my Banner', Exod 17:15) celebrates the military rallying standard lifted above the valley. Joshua swung the sword below; God won the battle from above.",
       },
       {
         prompt: "Which later prophetic chapter applies Hebrew *nēs* ('banner') directly to the Messiah gathering all nations?",
-        options: ["Obadiah 1", "**Isaiah 11:10** ('the Root of Jesse will stand as a **banner** for the peoples.')", "Jonah 3", "Nahum 2"],
+        options: ["Obadiah 1 proclaiming sudden judgment over Edom's high cliffs", "Isaiah 11:10 naming Jesse's Root a banner for all nations", "Jonah 3 announcing Nineveh's reprieve beneath fasting sackcloth", "Nahum 2 depicting chariots flashing through shattered streets"],
         correctIndex: 1,
-        explanation: "Jesus Himself is the ultimate rallying flag over every tribe and tongue.",
+        explanation: "Isaiah 11:10 applies nēs ('banner') directly to the Messiah gathering all peoples. Jesus Himself is the ultimate rallying flag over every tribe and tongue.",
       },
     ],
     reflectionPrompt: "Whose sagging prayer arms could *you* quietly prop up like Aaron and Hur this week?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What distinct theological reason anchors Sabbath rest in Exodus 20:11 versus Deuteronomy 5:15?",
-        options: ["Zero difference", "Exodus 20 grounds it in **God's Creation rest (Day 7)**; Deuteronomy 5 grounds it in **freedom from Egyptian slavery**.", "One bans music", "One is monthly"],
+        options: ["Exodus forbids field work while Deuteronomy bans all travel", "Exodus cites Creation rest while Deuteronomy cites freedom from Egypt", "Exodus assigns priests while Deuteronomy binds foreign travelers", "Exodus mandates silent fasting while Deuteronomy urges feasting"],
         correctIndex: 1,
-        explanation: "Every rest day celebrates that we are *created* and *redeemed*—never machines.",
+        explanation: "Exodus 20:8–11 (zāḵôr, 'remember') anchors Sabbath in God's Day 7 Creation rest; Deut 5:12–15 (šāmôr, 'observe') anchors it in Exodus liberation. Every rest day celebrates who made us and who freed us.",
       },
       {
         prompt: "Why was Exodus 20:10 revolutionary in the ancient Near Eastern world?",
-        options: ["Kings got 2 days", "It extended guaranteed weekly rest equally to **slaves, foreigners (*gēr*), AND livestock**.", "No farms existed", "Only priests rested"],
+        options: ["Monarchs received two weekly rest days to study royal decrees", "Guaranteed rest extended equally to slaves, foreigners, and oxen", "Merchants paid higher tribute to excuse servants from resting", "Only temple Levites observed full cessation from manual labor"],
         correctIndex: 1,
-        explanation: "Israel's Sabbath protected the most vulnerable members of every household.",
+        explanation: "Extending identical weekly rest to servants, resident aliens (gēr), and livestock was revolutionary ancient human rights—protecting every household's most vulnerable.",
       },
     ],
     reflectionPrompt: "How does pausing work once a week declare aloud: *'I am not a slave in Egypt anymore'*?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Which remarkable Greek word translates Hebrew *kappōreṯ* ('mercy seat/atonement cover') in both LXX Exod 25 and Romans 3:25?",
-        options: ["*Logos*", "***Hilastērion*** ('mercy seat / place of propitiation').", "*Agapē*", "*Shalom*"],
+        options: ["Diathēkē signifying a ratified treaty sealed between monarchs", "Hilastērion meaning mercy seat or place of atoning propitiation", "Anamnēsis recalling past deliverance inside annual assemblies", "Paraklētos describing an advocate speaking beside the accused"],
         correctIndex: 1,
-        explanation: "Paul declares *Jesus Himself* is the true meeting-place where justice and mercy kiss.",
+        explanation: "The LXX translates Hebrew kappōreṯ ('atonement-cover / Mercy Seat') as hilastērion—the exact rare Greek noun Paul stamps onto Jesus in Romans 3:25, where justice and mercy kiss.",
       },
       {
         prompt: "What sat directly *underneath* the blood-sprinkled golden *kappōreṯ* inside the Ark?",
-        options: ["Aaron's sandals", "The **stone tablets of the Testimony (Law)**—symbolizing atoning mercy standing between holiness and law-breaking.", "Egypt's gold", "Noah's scroll"],
+        options: ["Aaron's ceremonial linen breastpiece worn over twelve gems", "The stone tablets of the Testimony beneath atoning mercy", "Unleavened barley loaves replaced weekly by temple priests", "Scrolls recording Egypt's plagues kept safe from desert dust"],
         correctIndex: 1,
-        explanation: "No naked accusation hits anyone sheltered beneath Christ's mercy seat.",
+        explanation: "Blood sprinkled on the golden kappōreṯ sat directly above the stone tablets of the Law inside the Ark—symbolizing atoning mercy standing between holiness and law-breaking.",
       },
     ],
     reflectionPrompt: "When conscience pulls out the law tablets, how does picturing *Christ as your Mercy Seat* restore peace?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What deeply comforting task did the High Priest's golden forehead plate ('HOLY TO THE LORD', Exod 28:38) accomplish?",
-        options: ["Collecting coins", "**Bearing the guilt/imperfections of Israel's sacred gifts so they would stand *accepted* before the LORD.**", "Blinding enemies", "Marking days"],
+        options: ["Certifying that bronze tithes met exact royal treasury weights", "Bearing the guilt of flawed gifts so they stood accepted by God", "Signaling hostile armies to retreat whenever priests marched out", "Recording calendar moons regulating the annual atonement fast"],
         correctIndex: 1,
-        explanation: "Previewing Jesus perfecting and presenting our imperfect prayers cleanly to the Father.",
+        explanation: "Exodus 28:38 explains that the gold forehead plate (Qōḏeš la-YHWH, 'HOLY TO THE LORD') bore the guilt of Israel's imperfect sacred gifts so they stood accepted—previewing Jesus perfecting our prayers.",
       },
       {
         prompt: "Where did the High Priest wear the names of all twelve tribes according to Exodus 28?",
-        options: ["On his hem", "Over his **heart** (breastpiece of affection) and **shoulders** (ephod of strength).", "Inside his shoes", "Behind his back"],
+        options: ["Stitched discreetly inside the hem beside golden bells", "Over his heart on the breastpiece and upon his shoulders", "Engraved around the rim of the bronze courtyard washbasin", "Inscribed onto wooden poles carrying the ark between camps"],
         correctIndex: 1,
-        explanation: "Our Intercessor carries us with both fierce love *and* almighty power.",
+        explanation: "Twelve tribal stones sat both over the High Priest's heart (affection) and on his shoulders (strength). Our Intercessor carries us with fierce love and almighty power.",
       },
     ],
     reflectionPrompt: "How does knowing **your name sits engraved on Jesus' heart right now** ease anxiety about 'imperfect' prayers?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What ordinary vocation belonged to Bezalel—the *very first person* explicitly 'filled with the Spirit of God' in Scripture?",
-        options: ["General", "**Skilled artisan/craftsman** (gold, silver, bronze, wood, stone, and embroidery.)", "King", "Tax collector"],
+        options: ["Military commander organizing tribal watches beside Rephidim", "Skilled artisan crafting gold, wood, stone, and woven beauty", "Senior scribe transcribing census ledgers outside Moses' tent", "Court physician mixing soothing balms for wilderness travelers"],
         correctIndex: 1,
-        explanation: "God treasures craftsmanship and creative beauty as vital worship.",
+        explanation: "Before any prophet or apostle, Bezalel ('In God's Shadow')—a goldsmith and woodcarver—is the first person explicitly 'filled with the Spirit of God', proving God treasures creative craftsmanship as worship.",
       },
       {
         prompt: "Which familiar Proverbs 3:19 Creation triad appears verbatim describing Bezalel's gifting (Exod 31:3)?",
-        options: ["Strength, speed, wealth", "**Wisdom (*ḥoḵmāh*), understanding (*tǝḇûnāh*), and knowledge (*daʿaṯ*).**", "Sword, shield, bow", "Salt, oil, wine"],
+        options: ["Courage, swiftness, and wealth guarding royal building guilds", "Wisdom, understanding, and knowledge echoing Creation's triad", "Faith, hope, and endurance framing Israel's wilderness marches", "Justice, mercy, and silence shaping daily sanctuary liturgy"],
         correctIndex: 1,
-        explanation: "Building God's dwelling echoes God building the cosmos.",
+        explanation: "Exodus 31:3 echoes Proverbs 3:19 verbatim: ḥoḵmāh (wisdom), tǝḇûnāh (understanding), and daʿaṯ (knowledge)—linking Tabernacle craftsmanship straight to God building the cosmos.",
       },
     ],
     reflectionPrompt: "How does **Exodus 31:3** dignify *your* practical everyday craft or creative skill this week?",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Michelangelo and several medieval artists sculpt Moses with two horns on his forehead?",
-        options: ["Pagan influence", "Jerome's Latin Vulgate translated the rare Hebrew verb *qāran* ('send out **rays/beams**') using *cornuta* ('horned').", "Exod 34 mentions bulls", "Artistic joke"],
+        options: ["Renaissance sculptors borrowed horned imagery from Greek satyrs", "Jerome rendered Hebrew qāran as Latin cornuta meaning horned", "Exodus 34 depicts Moses wearing calf horns after Sinai broke", "Medieval patrons demanded horns to warn against priestly pride"],
         correctIndex: 1,
-        explanation: "Both the LXX and Paul (2 Cor 3:7) confirm Moses' face *shone with radiant glory.*",
+        explanation: "Rare Hebrew qāran ('send out rays/beams') shares consonants with qeren ('horn'). Jerome's Latin Vulgate used cornuta ('horned'), whereas LXX dedoxastai and Paul (2 Cor 3:7) confirm Moses' face shone with radiant glory.",
       },
       {
         prompt: "What humble trait stands out in Exodus 34:29 right after Moses descends Sinai glowing?",
-        options: ["He charged admission", "He **was completely unaware** his own face shone from speaking with the LORD.", "He carried a mirror", "He boasted to Aaron"],
+        options: ["He lifted his bronze mirror before speaking to anxious elders", "He remained completely unaware that his own face was glowing", "He ordered Aaronic guards to veil the mountain camp all week", "He instructed scribes to carve glowing rays on both tablets"],
         correctIndex: 1,
-        explanation: "People genuinely glowing with God's grace are usually the last to notice.",
+        explanation: "Exodus 34:29 notes Moses did not even realize his face shone from talking with God. People genuinely radiant with grace are usually the last to notice.",
       },
     ],
     reflectionPrompt: "How does spending unhurried time *talking with God* (not checking mirrors.) slowly soften and brighten our presence?",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising climax closes the entire book of Exodus in 40:35?",
-        options: ["Joshua leaves camp", "God's glory (*kǝḇôḏ YHWH*) filled the Tabernacle so densely that **even Moses could not enter.**", "Israel returns to Egypt", "The cloud vanishes"],
+        options: ["The glory cloud lifted instantly to guide Israel past Moab", "God's glory filled the tent so densely even Moses stayed out", "Aaron entered alone while Moses returned southward to Midian", "The tabernacle pillars cracked beneath Sinai's shaking thunder"],
         correctIndex: 1,
-        explanation: "Leading seamlessly into **Leviticus**: *how* can sinners enter safely inside God's blazing home?",
+        explanation: "Exodus ends in glorious tension (40:35): God's kǝḇôḏ ('heavyweight glory') fills the Tabernacle so densely that even Moses cannot enter—leading seamlessly into Leviticus' question of how sinners draw near.",
       },
       {
         prompt: "Which two later biblical milestones replay Exodus 40:34's glory-cloud filling event?",
-        options: ["Judges 6 & Ruth 4", "**Solomon's Temple dedication** (1 Ki 8:10–11) and **Pentecost** (Acts 2:1–4).", "Esther 4 & Jonah 3", "Obadiah 1 & Jude 1"],
+        options: ["Judges 6's fleece sign and Ruth 4's Bethlehem gate covenant", "Solomon's Temple dedication and Pentecost in Acts 2", "Esther 4's royal banquet and Jonah 3's Nineveh fast", "Joshua 6's Jericho march and Ezra 3's modest altar start"],
         correctIndex: 1,
-        explanation: "Every step brings God's presence permanently closer to His redeemed people.",
+        explanation: "The glory-cloud filling (mālēʾ) replays at Solomon's Temple dedication (1 Ki 8:10–11) and Pentecost (Acts 2:1–4)—each step bringing God's presence permanently closer.",
       },
     ],
     reflectionPrompt: "How does knowing **Exodus 40's exact glory** now dwells inside believers (1 Cor 3:16) elevate ordinary obedience?",

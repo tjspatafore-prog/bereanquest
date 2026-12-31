@@ -104,46 +104,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Jeremiah 23:6 invert the royal throne name of Judah's last king, Zedekiah (Ṣiḏqî-yāhû)?",
         options: [
-          "It replaces Hebrew with Imperial Aramaic to warn Babylon directly",
-          "It strips the divine name YHWH from the title to emphasize human reform",
-          "It changes 'righteousness' to 'vengeance' in anticipation of military victory",
-          "It flips the word order and widens the pronoun from singular 'my' (-î) to plural 'OUR' (-ēnû), centering righteousness in YHWH for the whole people",
+          "It shifts into Imperial Aramaic syntax to address Nebuchadnezzar's royal bureaucracy directly",
+          "It drops the covenant name YHWH from the title to signal future civic and moral renewal",
+          "It swaps righteousness for vindication to forecast imminent military relief from Babylon",
+          "It reverses word order and widens singular my to plural our, grounding righteousness in YHWH",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Jer 23:5–6",
         explanation:
-          "Zedekiah means 'My righteousness is Yah'; reversing the elements to YHWH Ṣiḏqēnû shifts focus from a failed monarch's claim to God's corporate gift of righteousness.",
+          "Zedekiah (Ṣiḏqî-yāhû) means 'My righteousness is Yah' (-î); reversing the elements to YHWH Ṣiḏqēnû (-ēnû) shifts focus from a failed monarch's claim to God's corporate gift of righteousness.",
       },
       {
         prompt:
           "Which careful canonical observation explains why Jeremiah 33:16 applies 'The LORD Our Righteousness' to Jerusalem itself?",
         options: [
-          "Because Jeremiah reversed his prophecy and declared the city never needed a king",
-          "Because copyists accidentally swapped the nouns during the Persian period",
-          "Because under the righteous Branch, the King's own righteousness becomes the defining identity shared by His redeemed people and city",
-          "Because Jerusalem's literal stone walls were viewed as sinless",
+          "Because later editorial framing shifted royal hope exclusively toward a decentralized civic council",
+          "Because Persian-period copyists may have transposed the adjacent nouns describing king and sanctuary",
+          "Because the righteous Branch shares His own standing as the shared identity of His redeemed people and city",
+          "Because Second-Temple readers began treating Zion's rebuilt limestone walls as inherently consecrated",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Jer 33:14–16",
         explanation:
-          "Reading Jer 23:6 beside Jer 33:16 highlights covenant union: the Messiah does not hoard righteousness privately—He clothes His entire community in it.",
+          "Reading Jeremiah 23:6 beside Jeremiah 33:16 highlights covenant union: the Messiah does not hoard righteousness privately—He clothes His entire community and city in YHWH Ṣiḏqēnû.",
       },
       {
         prompt:
           "How do Paul's words in 1 Corinthians 1:30 echo the plural promise of YHWH Ṣiḏqēnû?",
         options: [
-          "Christ Jesus becomes 'our righteousness,' ensuring no one boasts in personal virtue before God",
-          "Paul restricts righteousness strictly to ancient Levitical priests",
-          "Believers must first match Zedekiah's political rank before receiving grace",
-          "Righteousness is earned privately by keeping separate tribal borders between Judah and Israel",
+          "Christ Jesus becomes our righteousness, ruling out boasting in personal virtue before God",
+          "Paul restricts corporate righteousness primarily to renewed priestly lineages serving the temple",
+          "Believers share in royal righteousness only after matching the covenant fidelity of David's house",
+          "Shared righteousness depends on preserving the ancient tribal boundaries between Judah and Israel",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "1 Cor 1:30–31",
         explanation:
-          "Paul applies Jeremiah's Messianic title directly to Jesus: Christ Himself is our righteousness, anchoring both salvation and humility in Him.",
+          "Paul applies Jeremiah 23:6's Messianic title directly to Jesus: Christ Himself is our righteousness (dikaiosynē), anchoring both salvation and humility in Him.",
       },
     ],
     godCharacterRecap: {
@@ -260,46 +260,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What concrete ancient practice underlies Hebrew's insistence on 'cutting' (kāraṯ, H3772) rather than merely 'making' a covenant?",
         options: [
-          "Carving royal names onto Babylonian clay cylinders",
-          "Trimming parchment margins before public synagogue reading",
-          "Severing sacrificial animals in two and passing between them as a self-binding oath (cf. Gen 15:10; Jer 34:18)",
-          "Breaking a loaf of unleavened bread at the city gate",
+          "Inscribing royal vassal names directly onto baked Babylonian cylinder seals",
+          "Trimming parchment sheet edges before depositing a treaty inside the archive",
+          "Severing sacrificial animals and passing between them as a self-binding oath",
+          "Breaking unleavened barley bread formally before elders at the city gate",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Jer 34:18–20",
         explanation:
-          "Passing between halved sacrifices dramatized the solemn pledge that breaking the covenant invites judgment—an oath Christ ultimately bore at Calvary.",
+          "Hebrew insists on 'cutting' (kāraṯ, H3772) a covenant; passing between halved sacrifices (Genesis 15:10; Jeremiah 34:18) dramatized the solemn pledge that breaking the covenant invites judgment—an oath Christ bore at Calvary.",
       },
       {
         prompt:
           "How should we interpret 'I will remember their sins no more' (Jer 31:34) with theological precision?",
         options: [
-          "God literally loses awareness of historical facts over time",
-          "It is a sovereign legal pledge never to reopen, prosecute, or hold forgiven sins against His covenant people",
-          "Human sins cease to have any earthly consequences in relationships",
-          "Only minor unintentional errors are covered under the New Covenant",
+          "God gradually releases historical recall of forgiven transgressions across subsequent eras",
+          "It pledges legally never to reopen, prosecute, or hold pardoned sins against His people",
+          "It guarantees that forgiven offenses leave zero earthly consequences in human community",
+          "It applies mainly to inadvertent ritual lapses rather than deliberate covenant betrayal",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Heb 8:8–12",
         explanation:
-          "In Hebrew covenant idiom, zāḵar ('remember') often means taking judicial action; God vows never to revive a pardoned charge.",
+          "In Hebrew covenant idiom, zāḵar ('remember', H2142) often denotes taking judicial action; God vows never to revive a pardoned charge (Hebrews 8:8–12).",
       },
       {
         prompt:
           "What stays the SAME and what CHANGES between Sinai and the New Covenant in Jeremiah 31:33?",
         options: [
-          "Both God's moral teaching and His heart change completely",
-          "Stone tablets stay external, while God writes entirely different rules for Israel only",
-          "God abandons holiness altogether and demands zero obedience",
-          "God's own tôrāh remains holy and valued, while its location shifts from external stone tablets onto the inner mind and heart",
+          "Both the substance of God's instruction and His covenant expectations are wholly replaced",
+          "The written tablets remain central while distinct supplementary norms govern restored Judah",
+          "God sets aside moral obligation permanently in favor of spontaneous inner religious sentiment",
+          "God's holy instruction stays constant while moving inward from external stone onto the living human heart",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Exod 31:18",
         explanation:
-          "Using Exodus's exact verb kāṯaḇ ('write'), Jeremiah teaches internalization—not abolition—of God's life-giving instruction.",
+          "Using Exodus 31:18's exact verb kāṯaḇ ('write', H3789), Jeremiah 31:33 teaches internalization—not abolition—of God's life-giving tôrāh.",
       },
     ],
     godCharacterRecap: {
@@ -416,46 +416,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does the poet use plural nouns—ḥasdê (H2617) and raḥămîm (H7356)—at the center of Lamentations 3:22?",
         options: [
-          "Because Jerusalem worshipped several local mercy deities during the siege",
-          "Because Hebrew lacks singular nouns for love or kindness",
-          "To contrast singular national catastrophe with overflowing, wave-upon-wave covenant mercies and womb-like compassions",
-          "To show that God only offered mercy to the priests rather than the whole city",
+          "Because Jerusalem's mourners still invoked multiple regional patron titles during the Babylonian siege",
+          "Because Classical Hebrew grammar lacked ordinary singular nouns to express faithful covenant love",
+          "To counter singular catastrophe with overflowing waves of covenant mercy and deep compassion",
+          "To imply that divine mercies accrued chiefly to surviving priestly lineages inside the sanctuary",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Lam 3:22",
         explanation:
-          "Intensive plurals turn mercy from a thin trickle into abundant, ceaseless covenant devotion matching Israel's deepest wounds.",
+          "Intensive plurals—ḥasdê (H2617) and raḥămîm (H7356, rooted in reḥem, 'womb')—turn mercy from a thin trickle into abundant, ceaseless covenant devotion matching Israel's deepest wounds.",
       },
       {
         prompt:
           "What Exodus rhythm shines inside the plural time phrase lab-bǝqārîm ('every morning') in verse 23?",
         options: [
-          "Building bronze altars twice a year",
-          "Blowing silver trumpets only on new moons",
-          "Reading Deuteronomy once every seven years",
-          "Daily wilderness manna delivered fresh each sunrise rather than hoarded from yesterday (Exod 16)",
+          "Reconstructing sanctuary bronze altars twice each agricultural cycle after exile",
+          "Sounding the ceremonial silver trumpets strictly upon consecutive new moon assemblies",
+          "Reciting the entire scroll of Deuteronomy publicly during each seventh sabbatical year",
+          "Daily wilderness manna arriving fresh every sunrise rather than hoarded from yesterday",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Exod 16:14–21",
         explanation:
-          "Like manna falling at daybreak, mercy is calibrated to today's actual load—always fresh, never stale.",
+          "Like Exodus 16's manna falling at daybreak, lab-bǝqārîm ('at the mornings') affirms mercy is calibrated to today's actual load—always fresh, never stale.",
       },
       {
         prompt:
           "How does ḥelqî ('my portion', H2506) in verse 24 reframe the poet's total loss of land and temple?",
         options: [
-          "It borrows Levitical inheritance theology (Num 18:20), affirming that even when every earthly holding burns, God Himself remains an unburned estate",
-          "It promises Babylon will return half of Judah's real estate within seven days",
-          "It denies that losing Jerusalem mattered emotionally to survivors",
-          "It advises exiles to abandon covenant worship altogether",
+          "It adapts Levitical inheritance theology, affirming God Himself remains an unburned covenant estate",
+          "It hints that Babylon would restore half of Judah's ancestral estates before long",
+          "It seeks to soften the emotional pain of losing Jerusalem through detached stoicism",
+          "It urges scattered survivors to turn inward away from visible covenant community",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Num 18:20; Ps 73:26",
         explanation:
-          "When geography and masonry vanish, covenant belonging turns God Himself into the soul's indestructible portion.",
+          "Borrowing ḥēleq from Numbers 18:20 (and echoed in Psalm 73:26), ḥelqî ('my portion', H2506) declares that when geography and masonry vanish, God Himself remains the soul's indestructible portion.",
       },
     ],
     godCharacterRecap: {
@@ -563,46 +563,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why did Jesus gently express surprise that Nicodemus missed 'born of water and the Spirit' in John 3:5–10?",
         options: [
-          "Because 'water and Spirit' was a brand-new Greek philosophical phrase",
-          "Because Ezekiel 36:25–27 already joined sprinkled clean water with God's indwelling Spirit as Israel's promised New Covenant renewal",
-          "Because Nicodemus had never studied the Hebrew Scriptures",
-          "Because John 3 refers strictly to literal rainstorms over Jerusalem",
+          "Because pairing water with spirit borrowed an unfamiliar idiom from Stoic natural philosophy",
+          "Because Ezekiel had already joined cleansing water and indwelling Spirit for covenant renewal",
+          "Because Pharisaic teachers focused almost exclusively on oral tradition over written prophecy",
+          "Because water and spirit served as shorthand for seasonal autumn rains during the festival",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "John 3:3–10",
         explanation:
-          "As 'Israel's teacher,' Nicodemus knew Ezekiel 36 intimately—water cleansing past defilement and Spirit empowering new inner life.",
+          "As 'Israel's teacher,' Nicodemus knew Ezekiel 36:25–27 intimately—water cleansing past defilement and Spirit empowering new inner life.",
       },
       {
         prompt:
           "What sequence in Ezekiel 36:27 guards the gospel against legalism?",
         options: [
-          "First humans remove their own stone hearts; then God rewards them with water",
-          "First Israel rebuilds the temple walls; then cleansing begins",
-          "God sprinkles clean water and plants His Spirit first, and obedient walking follows as the enabled fruit",
-          "Obedience replaces the need for God's Spirit once hearts are educated",
+          "First Israel softens its stubborn heart, after which Yahweh grants ritual water cleansing",
+          "First exiles reconstruct Jerusalem's sanctuary walls, after which inner renewal commences",
+          "God cleanses and plants His Spirit first, and obedient walking follows as enabled fruit",
+          "Educated moral resolve gradually renders ongoing inner dependence on the Spirit redundant",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Ezek 36:25–27",
         explanation:
-          "Every transforming verb is God's initiative ('I will…'); obedience is the result of divine indwelling, never its prerequisite.",
+          "Every transforming verb across Ezekiel 36:25–27 is God's initiative ('I will sprinkle… cleanse… remove… put…'); obedience is the result of divine indwelling, never its prerequisite.",
       },
       {
         prompt:
           "How does 'heart of flesh' (lēḇ bāśār, H1320) function differently in Ezekiel 36:26 than 'flesh' (sarx) often does in Paul's letters?",
         options: [
-          "In Ezekiel, bāśār signifies a warm, soft, God-responsive heart contrasted with cold, unresponsive stone",
-          "Ezekiel uses it to label Israel's rebellious sinful nature",
-          "It promises believers physical immortality inside the Babylonian exile",
-          "It means God gives humans literal stone tablets to wear around the neck",
+          "It signifies a warm, tender, God-responsive heart contrasted with cold stone",
+          "It anticipates Paul's diagnostic label for rebellious fallen human desires",
+          "It promises physical indestructibility to exiles dwelling inside Babylon",
+          "It echoes Moses' injunction to bind carved reminders permanently on the body",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Ezek 36:26",
         explanation:
-          "Always read words inside their author's context: here 'flesh' means alive, tender, and responsive—the exact opposite of dead stone.",
+          "Always read words inside their author's context: in Ezekiel 36:26, lēḇ bāśār (H1320, 'heart of flesh') means alive, tender, and responsive—the exact opposite of dead stone.",
       },
     ],
     godCharacterRecap: {
@@ -719,46 +719,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What rare Hebrew verb links Ezekiel 37:9 directly back to Genesis 2:7—and is echoed by the Greek verb in John 20:22?",
         options: [
-          "bārāʾ ('create effortlessly out of nothing')",
-          "nāpaḥ (H5301, 'breathe into'), framing resurrection as a second creation",
-          "šāḇaṯ ('cease from completed labor')",
-          "kāraṯ ('cut a covenant sacrifice')",
+          "Bārāʾ describing effortless divine creation spoken out of nothing",
+          "Nāpaḥ describing breathing life in, framing revival as new creation",
+          "Šāḇaṯ describing sovereign rest following completed creative labor",
+          "Kāraṯ describing cutting sacrificial halves to seal a covenant oath",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Gen 2:7; John 20:22",
         explanation:
-          "Nāpaḥ (LXX emphysaō) binds Eden's first breath, Ezekiel's valley, and the risen Jesus breathing the Spirit onto His disciples.",
+          "Hebrew nāpaḥ (H5301, rendered emphysaō in the LXX) binds Eden's first breath (Genesis 2:7), Ezekiel 37:9's valley, and the risen Jesus breathing the Spirit onto His disciples in John 20:22.",
       },
       {
         prompt:
           "What spiritual warning sits inside the deliberate pause at the end of Ezekiel 37:8 ('there was no breath in them')?",
         options: [
-          "God lacked power to complete the second stage on the same day",
-          "Human bones were too wet to stand upright immediately",
-          "Ezekiel forgot to obey God's first spoken command",
-          "Structure, doctrine, and outward organization without God's indwelling rûaḥ still leave an army lifeless",
+          "The two-stage sequence reflected limitations in addressing slain bones within a single decree",
+          "The dried condition of the battlefield bones delayed immediate bodily reanimation by a day",
+          "The prophet's hesitation during the initial oracle temporarily postponed the second command",
+          "Structure, doctrine, and outward form without God's indwelling Spirit leave a body lifeless",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Ezek 37:7–10",
         explanation:
-          "God purposefully separates assembly (vv. 7–8) from animation (vv. 9–10) to prove true revival requires the Spirit's living breath.",
+          "God purposefully separates assembly (vv. 7–8) from animation (vv. 9–10) to prove true revival requires the living breath (rûaḥ) of the Spirit.",
       },
       {
         prompt:
           "Why does Hebrew's single word rûaḥ create a richer symphony across Ezekiel 37:1–14 than English translations easily capture?",
         options: [
-          "It holds breath, wind, and God's own Spirit inside one word, linking bodily revival and Spirit-indwelling seamlessly",
-          "It secretly encodes the names of twelve Babylonian provinces",
-          "It exclusively means 'thunderstorm' in every verse of Ezekiel",
-          "It switches from Hebrew to Greek halfway through verse 9",
+          "It holds breath, wind, and Spirit in one noun, unifying physical and spiritual life",
+          "It echoes an acrostic pattern naming twelve scattered exilic settlements in Babylon",
+          "It carries solely the meteorological sense of desert storm-wind in poetic visions",
+          "It reflects a mid-chapter shift from Classical Hebrew idiom into Imperial Aramaic",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "John 3:8",
         explanation:
-          "One Hebrew root unites physical breath (vv. 5–8), four winds (v. 9), and Yahweh's Spirit (v. 14)—a polysemy Jesus later echoed with Greek pneuma.",
+          "One Hebrew root (rûaḥ, H7307) unites physical breath (vv. 5–8), four winds (v. 9), and Yahweh's Spirit (v. 14)—a polysemy Jesus later echoed with Greek pneuma in John 3:8.",
       },
     ],
     godCharacterRecap: {
@@ -875,46 +875,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What makes the exponential deepening of Ezekiel's river across 4,000 cubits (~6,000 ft) unmistakably supernatural?",
         options: [
-          "Four mountain rivers merge into it at each stone marker",
-          "Monsoon rainfall floods the Dead Sea valley during the vision",
-          "Zero tributaries ever join it—all rising volume flows solely from God's presence beneath the temple threshold",
-          "Engineered Babylonian canals pump water uphill from the Euphrates",
+          "Four subterranean mountain springs converge into the channel at successive measuring markers",
+          "Seasonal flash floods descending down the Judean Arabah swell the basin during the vision",
+          "No tributaries join it; all rising volume springs solely from God's presence beneath the threshold",
+          "Engineered aqueduct canals divert fresh irrigation flow westward from the Euphrates valley",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Ezek 47:1–5",
         explanation:
-          "Every mile away from the sanctuary grows deeper—not shallower—proving divine presence, not geography, powers the flow.",
+          "Every thousand cubits away from the sanctuary threshold (mipṯān, H4670) grows deeper—not shallower—proving divine presence, not geography, powers the flow.",
       },
       {
         prompt:
           "Which rare Hebrew medical noun in Ezekiel 47:12 passes via Greek therapeia straight into Revelation 22:2?",
         options: [
-          "mipṯān ('threshold', H4670)",
-          "tǝrûpāh ('healing', H8644), describing leaves for the healing of the nations",
-          "śāḥû ('swimming', H7813)",
-          "rāqîaʿ ('sky expanse', H7549)",
+          "Mipṯān marking the eastern stone threshold beneath the doorway",
+          "Tǝrûpāh marking healing leaves restoring the fractured nations",
+          "Śāḥû marking swimming waters too deep for grounded human footing",
+          "Rāqîaʿ marking the vaulted sky expanse stretched above the earth",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Rev 22:1–2",
         explanation:
-          "Both hapax words mark the climax of Ezekiel 47, with tǝrûpāh supplying John's unmistakable closing image of global restoration.",
+          "Hebrew tǝrûpāh ('healing, remedy', H8644) renders via LXX therapeia directly into Revelation 22:2's leaves 'for the healing of the nations.'",
       },
       {
         prompt:
           "How does Jesus interpret the temple-water tradition directly in John 7:37–39?",
         options: [
-          "He advises pilgrims to rebuild a wider stone aqueduct under Jerusalem",
-          "He promises literal fishnets will fill the Dead Sea within forty days",
-          "He limits living water strictly to priests standing south of the altar",
-          "He identifies Himself as the true source from whom rivers of the Holy Spirit flow to quench thirst",
+          "He instructs festival pilgrims to construct a larger subterranean aqueduct beneath Jerusalem",
+          "He announces a literal freshwater transformation filling Dead Sea fishing nets within forty days",
+          "He restricts renewed temple water privileges strictly to consecrated priests south of the altar",
+          "He identifies Himself as the true source releasing rivers of the Spirit to quench thirst",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "John 7:37–39",
         explanation:
-          "Christ gathers Ezekiel's visionary sanctuary into His own person—pouring out the Spirit to heal dead hearts worldwide.",
+          "During the Tabernacles water ritual, Christ gathers Ezekiel 47's visionary sanctuary into His own person—pouring out the Spirit to heal dead hearts worldwide.",
       },
     ],
     godCharacterRecap: {
@@ -1031,46 +1031,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Daniel 2:4b through 7:28 switch seamlessly from Classical Hebrew into Imperial Aramaic?",
         options: [
-          "Hebrew scrolls ran out of ink inside Babylon's royal library",
-          "Imperial Aramaic was the international court language of Babylon and Persia, framing chapters aimed directly at world empires",
-          "Daniel forgot Hebrew after entering Nebuchadnezzar's service",
-          "Aramaic possessed shorter vowels suited exclusively for poetry",
+          "Hebrew scribal stocks became scarce inside Babylon's imperial archival collections",
+          "Aramaic served as the empire's court tongue, addressing global kingdoms in their own idiom",
+          "Decades serving inside royal administration dulled the prophet's classical Hebrew fluency",
+          "Aramaic meter suited apocalyptic animal symbolism more naturally than Hebrew prose",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Dan 7:9–14",
         explanation:
-          "Addressing global empires in the diplomatic tongue of the day announces God's sovereignty beyond Israel's borders.",
+          "Switching to Imperial Aramaic (Daniel 2:4b–7:28) addresses the Gentile superpower era in the diplomatic tongue of Babylon and Persia before returning to Hebrew for Israel's sanctuary hopes.",
       },
       {
         prompt:
           "Why did Jesus quoting Daniel 7:13 at His trial trigger the High Priest to tear his robes shouting blasphemy (Mark 14:62–64)?",
         options: [
-          "Because citing Aramaic inside the Jerusalem temple was forbidden by law",
-          "Because Daniel 7 belonged to an apocryphal scroll outside Jewish Scripture",
-          "Because Jesus predicted Rome would immediately build a new temple",
-          "Because riding the clouds (ʿănānê) and receiving universal pǝlaḥ worship belong exclusively to God in the Old Testament",
+          "Because citing Aramaic apocalyptic poetry inside judicial proceedings breached court custom",
+          "Because Daniel's visions stood outside the core prophetic canon honored by temple leadership",
+          "Because the saying implied imminent Roman intervention to dismantle and rebuild the sanctuary",
+          "Because riding heaven's clouds and receiving sacred worship belong solely to Yahweh",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Mark 14:61–64; Ps 68:4",
         explanation:
-          "Combining Yahweh's cloud-chariot (Dan 7:13) with sitting at God's right hand (Ps 110:1) was an unmistakable claim to shared divine rule.",
+          "Combining Yahweh's exclusive cloud-chariot (ʿănānê, H6050; Psalm 68:4) and worship (pǝlaḥ, H6399) in Daniel 7:13–14 with Psalm 110:1 was an unmistakable claim to shared divine rule.",
       },
       {
         prompt:
           "How does the Aramaic contrast between churning-sea beasts and kǝḇar ʾĕnāš ('one like a son of man') honor Genesis 1:26?",
         options: [
-          "Brutal empires devolve into monstrous beasts, whereas God grants everlasting dominion to a truly human Image-Bearer",
-          "God crowns the strongest beast to govern the future earth forever",
-          "Humanity disappears completely once heaven's courtroom opens",
-          "Only angels are invited to inherit the kingdom described in verse 27",
+          "Tyrannical empires turn bestial, while God vests lasting rule in a true human bearer",
+          "The final beast secures delegated authority over the earthly kingdoms beneath heaven",
+          "Human dominion fades permanently once heaven's courtroom pronounces final judgment",
+          "Heavenly angelic councils alone receive the indestructible kingdom promised in closing",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Dan 7:13–14, 27",
         explanation:
-          "Whereas fallen power becomes bestial, Jesus restores royal humanity—and shares that indestructible kingdom with His saints.",
+          "Whereas fallen power becomes bestial, kǝḇar ʾĕnāš ('one like a son of man', H1247/H606) restores Genesis 1:26's royal humanity—and shares that indestructible kingdom with His saints (v. 27).",
       },
     ],
     godCharacterRecap: {
@@ -1187,46 +1187,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What rich Torah calendar rhythm explains the symbolic resonance of 'seventy sevens' (490 years) in Daniel 9:24?",
         options: [
-          "Ten complete 49-year Jubilee cycles (Lev 25), signaling ultimate cosmic debt-cancellation and freedom from sin",
-          "Egypt's lunar harvest cycle honoring Pharaoh's granaries",
-          "Babylon's base-60 astronomical table for eclipses",
-          "Seven consecutive sabbatical rests lasting only 49 days",
+          "Ten complete Jubilee cycles signaling cosmic debt release and freedom from sin",
+          "Egypt's sacred agricultural calendar marking seventy flood cycles along the Nile",
+          "Babylon's base-sixty astronomical divisions applied to royal eclipse predictions",
+          "Seven back-to-back sabbatical intervals totaling forty-nine ceremonial fast days",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Lev 25:8–10",
         explanation:
-          "Ten times 49 years expands Jeremiah's 70-year exile into the ultimate Jubilee ending guilt itself.",
+          "Ten times 49 years (70 × 7 = 490) uses masculine plural šāḇûʿîm ('sevens', H7620) to expand Jeremiah's 70-year exile into Leviticus 25's ultimate Jubilee ending guilt itself.",
       },
       {
         prompt:
           "Which textual observation shows hermeneutical honesty when reading the 'Anointed One cut off' crux in Daniel 9:26?",
         options: [
-          "All ancient translations agree word-for-word that Artaxerxes issued a single decree in 586 BC",
-          "The word kāraṯ never denotes violent death anywhere in the Old Testament",
-          "Verse 24 speaks exclusively about repairing physical stone walls in Jerusalem",
-          "Hebrew yikkārēṯ māšîaḥ wǝʾên lô ('cut off, and nothing for him') is terse and stark—echoing Isaiah 53:8—while scholars responsibly weigh Persian decree starting points",
+          "Early Greek and Latin witnesses unanimously pinpoint a single imperial decree issued in 586 BC",
+          "The passive verb cut off carries purely agricultural imagery unrelated to covenant execution",
+          "Verse 24 confines all six infinitive goals strictly to reconstructing Jerusalem's stone walls",
+          "The stark Hebrew clause mirrors Isaiah 53 while scholars weigh several decree starting points",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Isa 53:8–11",
         explanation:
-          "Respecting textual witness nuances (MT vs. Theodotion/Vulgate) and historical decrees keeps focus cleanly on verse 24's six redemption goals and verse 26's stripped Messiah.",
+          "Respecting textual nuances (MT yikkārēṯ māšîaḥ wǝʾên lô vs. Theodotion/Vulgate) and Persian decree options (Cyrus, Darius I, Artaxerxes I) keeps focus cleanly on verse 24's six redemption goals and verse 26's stripped Messiah.",
       },
       {
         prompt:
           "How does Jesus directly repurpose Daniel 9's 'seventy-seven / seventy times seven' math inside the Gospels?",
         options: [
-          "He calculates the exact month of Rome's departure from Judea",
-          "He limits temple sacrifices to seventy lambs per year",
-          "He commands disciples to practice boundless Jubilee forgiveness (Matt 18:22)",
-          "He cancels Jeremiah's earlier seventy-year exile promise retrospectively",
+          "He establishes an exact chronological date marking the end of Roman rule over Judea",
+          "He sets an annual sacrificial limit of seventy atonement lambs inside the sanctuary",
+          "He turns the phrase into boundless Jubilee forgiveness within His disciple community",
+          "He revises Jeremiah's earlier seventy-year captivity count to fit exilic chronology",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Matt 18:21–22",
         explanation:
-          "Jesus transforms Gabriel's Jubilee calculus into the posture of a forgiven community extending limitless grace.",
+          "In Matthew 18:21–22, Jesus transforms Gabriel's Jubilee calculus ('seventy-seven times' / 'seventy times seven') into the posture of a forgiven community extending limitless grace.",
       },
     ],
     godCharacterRecap: {
@@ -1352,37 +1352,37 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         kind: "context",
         connectionRef: "Ezra 7:10",
         explanation:
-          "Dāraš ('seek, inquire, dig carefully') gave birth to Midrash—honoring Ezra's disciplined, devotional engagement with Scripture.",
+          "Hebrew dāraš (H1875, 'seek, inquire, dig carefully') gave birth to Midrash—honoring Ezra's disciplined, devotional engagement with Scripture.",
       },
       {
         prompt:
           "Why is the order of the three infinitives in Ezra 7:10—dāraš → ʿāśāh → lāmad—so decisive for faithful teachers?",
         options: [
-          "Placing 'do/practice' (ʿāśāh) before 'teach' (lāmad) prevents scholarship from splitting into detached hypocrisy",
-          "Teaching must always happen before personal study so students discover errors together",
-          "Studying alone guarantees holiness without ever practicing obedience",
-          "Ezra copied Persian tax rules in alphabetical rather than logical order",
+          "Putting practice before teaching guards scholarship from splitting into hypocrisy",
+          "Instructing publicly first enables teachers and listeners to uncover insights alike",
+          "Diligent textual inquiry secures covenant fidelity even prior to active obedience",
+          "The sequence mirrors Persian chancery edict order rather than pedagogical intent",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Matt 23:3; Jas 1:22",
         explanation:
-          "Just as Acts 1:1 notes Jesus began 'to do and to teach,' authentic ministry flows from heart → inquiry → obedience → instruction.",
+          "Placing ʿāśāh ('do/practice', H6213) between dāraš and lāmad mirrors Acts 1:1 ('to do and to teach') and James 1:22: authentic ministry flows from heart → inquiry → obedience → instruction.",
       },
       {
         prompt:
           "What overarching phrase in Ezra 7:6 and 7:9 anchors Ezra's intense discipline inside pure divine grace?",
         options: [
-          "'Because Babylon's armies trembled before Ezra's chariot'",
-          "'For the gracious hand of his God was upon him'",
-          "'Because Ezra memorized every scroll before leaving childhood'",
-          "'For Israel already kept every statute without failing'",
+          "Because the imperial satraps beyond the river trembled before Ezra's armed retinue",
+          "For the gracious hand of his God was resting steadily upon him",
+          "Because Ezra had copied the entire Pentateuch by memory prior to his departure",
+          "For the returning community had already fulfilled every statute without failure",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Ezra 7:6–9",
         explanation:
-          "Ezra's firm heart-resolve operated inside—never outside—the generous favor of God guiding his journey.",
+          "Framed twice in Ezra 7:6 and 7:9, Ezra's firm heart-resolve (hēḵîn lǝḇāḇô) operated inside—never outside—the generous favor of God guiding his journey.",
       },
     ],
     godCharacterRecap: {
@@ -1490,46 +1490,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What subtle nuance emerges when comparing the Masoretic Text's Niphal nôšāʿ (H3467) with the Greek Septuagint in Zechariah 9:9?",
         options: [
-          "The MT emphasizes the King is passive/vindicated ('saved by God'), while the LXX renders it active ('saving'), highlighting both sides of messianic triumph",
-          "The MT calls the King a Babylonian governor while the LXX turns Him into a prophet",
-          "The LXX deletes the donkey entirely to match Greek cavalry customs",
-          "Both witnesses explicitly describe two separate kings riding side by side",
+          "MT casts the King as passive and God-vindicated, while LXX renders it active as saving",
+          "MT portrays a Persian-appointed magistrate, while LXX recasts the figure as a prophet",
+          "LXX omits the humble colt entirely to align royal imagery with Hellenistic cavalry norms",
+          "Both witnesses explicitly contrast two distinct Davidic monarchs entering side by side",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Zech 9:9",
         explanation:
-          "MT's Niphal participle highlights God's vindication of His righteous King (shining at Easter), enabling the active salvation stressed in the LXX.",
+          "MT's Niphal participle nôšāʿ (H3467) highlights God's vindication of His righteous King (shining at Easter), enabling the active salvation stressed by LXX sōzōn.",
       },
       {
         prompt:
           "What royal protocol signal did riding a donkey's colt broadcast to ancient Jerusalem in Zechariah 9:9?",
         options: [
-          "Extreme poverty with zero royal status",
-          "Imminent retreat from invading armies",
-          "Arrival as a lawful Davidic King bringing treaty peace rather than military slaughter (cf. 1 Ki 1:33)",
-          "Religious fasting requiring silence throughout the gates",
+          "Personal destitution indicating the monarch lacked legitimate dynastic backing",
+          "An urgent signal of negotiated withdrawal before approaching foreign legions",
+          "Lawful Davidic entry offering lasting treaty peace rather than military slaughter or conquest",
+          "A solemn fasting custom calling every gatekeeper to ceremonial silence",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "1 Ki 1:32–35; Matt 21:4–9",
         explanation:
-          "Warlords entered on stallions; peace-kings rode donkeys/mules—making Palm Sunday a bold, unarmed subversion of Roman power.",
+          "Warlords entered on stallions; peace-kings rode donkeys or mules (echoing Solomon in 1 Kings 1:33)—making Palm Sunday (Matthew 21:4–9) a bold, unarmed subversion of Roman power.",
       },
       {
         prompt:
           "How does Ephesians 2:17 trace Zechariah 9:10's promise ('He will proclaim peace to the nations') directly into the gospel?",
         options: [
-          "By sending believers back to fortify chariots around Ephraim",
-          "By limiting peace strictly inside Judea's ancient borders",
-          "By postponing peace entirely until earthly nations disappear",
-          "By declaring the risen Christ came and preached peace to both Gentiles far off and Jews who were near",
+          "By urging restored communities to maintain fortified chariots throughout Ephraim",
+          "By restricting messianic peace strictly inside Judea's historical tribal borders",
+          "By postponing reconciliation until earthly kingdoms dissolve at the end of time",
+          "By proclaiming the risen Christ preached peace to both Gentiles and near-by Jews",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Eph 2:14–17",
         explanation:
-          "Breaking down dividing walls through His Cross, Jesus speaks Zechariah's promised šālôm across every ethnic border.",
+          "Breaking down dividing walls through His Cross, Jesus speaks Zechariah 9:10's promised šālôm (H7965) across every ethnic border (Ephesians 2:14–17).",
       },
     ],
     godCharacterRecap: {
@@ -1637,46 +1637,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does the Septuagint Greek read 'mocked/danced against' instead of 'pierced' in Zechariah 12:10?",
         options: [
-          "Ancient Greek lacked any verb capable of describing a sword or spear wound",
-          "The Hebrew Masoretic text was translated backwards from Koine Greek",
-          "A single-letter transposition likely turned Hebrew d-q-r ('pierce', H1856) into r-q-d ('dance/mock'), while John 19:37 preserves the original 'pierced' sense",
-          "Zechariah intentionally wrote two different endings for Jerusalem and Alexandria",
+          "Koine Greek translators avoided literal wound imagery inside liturgical synagogue hymns",
+          "Medieval Masoretic vocalizers reshaped the verb after consulting later Greek revisions",
+          "A consonant swap likely turned piercing into dancing, while John retains piercing",
+          "Pre-exilic scribes preserved two divergent prophetic endings across Jerusalem and Egypt",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "John 19:34–37",
         explanation:
-          "Dalet (ד) and resh (ר) are visually close; swapping them turns 'pierce' into 'dance,' confirming MT's harder reading—backed by John and Revelation—as original.",
+          "Dalet (ד) and resh (ר) are visually close; swapping them turns d-q-r ('pierce', H1856) into r-q-d ('dance/mock'). MT's harder reading—backed by John 19:37 (exekentēsan) and Revelation 1:7—is confirmed as original.",
       },
       {
         prompt:
           "What extraordinary theological tension sits inside the pronoun shift of Zechariah 12:10?",
         options: [
-          "Yahweh speaks of looking on 'ME' (ʾēlay) whom they pierced, then shifts smoothly to mourning over 'HIM' (ʿālāyw) as an only child",
-          "Jerusalem switches from addressing Egypt to addressing Persia mid-sentence",
-          "The prophet shifts from plural 'angels' to singular 'stone altar'",
-          "God withdraws His promise of forgiveness midway through the verse",
+          "Yahweh speaks of piercing Me, then shifts to mourning Him as an only child",
+          "Jerusalem pivots mid-sentence from addressing Egypt to appealing toward Persia",
+          "The speaker alternates between heavenly angels and the rebuilt temple altar",
+          "The divine pledge of restoration retracts midway through the lament oracle",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Rev 1:7",
         explanation:
-          "Uniting first-person Yahweh ('Me') with the third-person pierced sufferer ('Him') creates one of the Old Testament's highest glimmers of divine-human redemption.",
+          "Uniting first-person Yahweh (ʾēlay, 'Me') with third-person sufferer (ʿālāyw, 'Him', mourned as yāḥîḏ/bǝḵôr) creates one of the Old Testament's highest glimmers of divine-human redemption (Revelation 1:7).",
       },
       {
         prompt:
           "According to Zechariah 12:10 and 13:1, what initiates authentic mourning—and what immediately follows it?",
         options: [
-          "Harsh threats start it, and permanent exile follows it",
-          "God pours out a Spirit of grace first to melt hearts, and a cleansing fountain opens for sin right afterward",
-          "Human willpower generates tears first, earning permission to enter the city",
-          "Only priests mourn while the city continues feasting",
+          "Severe judgment warnings provoke grief, followed by an extended season of renewed exile",
+          "God pours a Spirit of grace to melt hearts, and a cleansing fountain opens for sin",
+          "Sustained human contrition earns tears first, opening access to Jerusalem's outer gate",
+          "Consecrated priests perform proxy mourning while ordinary households keep festival joy",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Zech 13:1",
         explanation:
-          "Grace precedes repentance (šāpaḵ rûaḥ ḥēn) and leads straight to Zechariah 13:1's washing fountain.",
+          "Grace precedes repentance (šāpaḵ rûaḥ ḥēn, H8210/H2580) in Zechariah 12:10 and leads straight into Zechariah 13:1's washing fountain.",
       },
     ],
     godCharacterRecap: {
@@ -1793,46 +1793,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What practical linguistic reality explains why Ezra and the Levites read the Torah mǝpōrāš (H6567) in Nehemiah 8:8?",
         options: [
-          "The original scroll had lost all consonants during the Babylonian siege",
-          "Many returned exiles spoke Aramaic daily and needed Classical Hebrew read distinctly, translated, and explained so every listener understood",
-          "Ezra used secret priestly riddles to hide Scripture from ordinary workers",
-          "Loud construction hammers drowned out silent reading beside the walls",
+          "Returned exiles had lost access to fully vocalized scrolls during the Babylonian crisis",
+          "Aramaic-speaking returnees needed Hebrew read distinctly, translated, and explained clearly",
+          "Levitical interpreters encoded sensitive statutes behind measured homiletical riddles",
+          "Nearby wall construction forced heralds to paraphrase brief portions above the noise",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Ezra 4:18",
         explanation:
-          "Mirrored by Aramaic mǝpāraš in Ezra 4:18, clarity and translation made God's voice accessible to every ear—inspiring the later Targum tradition.",
+          "Hebrew mǝpōrāš (H6567), mirrored by Aramaic mǝpāraš in Ezra 4:18, made God's voice accessible to every ear—inspiring the later Aramaic Targum tradition.",
       },
       {
         prompt:
           "What does pairing the Aramaic-colored noun ḥeḏwāh (joy, H2304) with māʿôz (stronghold, H4581) communicate in verse 10?",
         options: [
-          "Joy rooted in God's covenant grace acts as a fortified, rock-walled defense—not flimsy cheerfulness",
-          "Joy is a fragile mood that disappears whenever sorrow returns",
-          "God forbids believers from ever grieving personal loss",
-          "Festivals must always replace private prayer across Israel",
+          "Joy grounded in God's grace functions as a fortified defense, not flimsy cheer",
+          "Emotional gladness serves as a fleeting solace whenever hardship temporarily lifts",
+          "Covenant celebration discourages lingering sorrow over personal or communal loss",
+          "Seasonal public feasts gradually replace quiet private devotion inside Israel",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Ps 27:1",
         explanation:
-          "Māʿôz names a high mountain citadel; delighting in God's goodness supplies far deeper endurance than lingering guilt.",
+          "Hebrew māʿôz (H4581) names a high mountain citadel (cf. Psalm 27:1); delighting in Yahweh's grace (ḥeḏwāh, H2304) supplies far deeper endurance than lingering guilt.",
       },
       {
         prompt:
           "How did Nehemiah ensure the crowd's restored joy did not turn selfish?",
         options: [
-          "He ordered them to lock extra loaves inside the temple storehouse",
-          "He commanded them to share portions of rich food and sweet drink with those who had nothing prepared",
-          "He banned foreign residents from entering the Water Gate square",
-          "He replaced the feast with a seven-day silent fast",
+          "He instructed families to store surplus loaves inside the rebuilt temple chambers",
+          "He urged them to share rich food and sweet drink with those having nothing ready",
+          "He restricted public plaza banquets exclusively to Judean landholding families",
+          "He shifted the gathering immediately toward a seven-day silent fast of humility",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Deut 16:13–15",
         explanation:
-          "True covenant joy always breaks outward in practical hospitality toward the empty-handed.",
+          "True covenant joy always breaks outward in practical hospitality toward the empty-handed, echoing Deuteronomy 16:13–15.",
       },
     ],
     godCharacterRecap: {
@@ -1949,46 +1949,46 @@ export const SCHOLAR_DEEP_ERA_7_8: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Mark 1:2 handle the Hebrew pronoun inside Malachi 3:1 ('clear the way before Me')?",
         options: [
-          "Mark drops the verse entirely because it only applied to Persian governors",
-          "Mark keeps the verse exclusively inside the mouth of Malachi himself",
-          "Mark shifts 'before Me' (Yahweh) to 'before your way' (addressing Jesus), treating Jesus' arrival as Yahweh's own temple visit",
-          "Mark identifies both messengers strictly as the prophet Elijah",
+          "Mark omits the verse because its historical horizon belonged strictly to Persian Yehud",
+          "Mark leaves the pronoun directed entirely toward the post-exilic prophet Malachi",
+          "Mark shifts before Me to before your way, framing Jesus' arrival as Yahweh's visit",
+          "Mark merges both prophetic figures into a single portrait of returning Elijah",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Mark 1:1–4",
         explanation:
-          "By shifting Yahweh's first-person 'before Me' to second-person 'your way,' Mark opens his Gospel identifying Jesus as the returning Lord Himself.",
+          "By shifting Yahweh's first-person 'before Me' (lǝpānāy) in Malachi 3:1 to second-person 'before you' (addressing Jesus), Mark 1:1–4 opens his Gospel identifying Jesus as the returning Lord Himself.",
       },
       {
         prompt:
           "What shared reassuring intent unites 'refiner's fire' and 'launderer's soap' (bōrîṯ, H1287) in Malachi 3:2?",
         options: [
-          "Both destroy impure metal and linen permanently into ash",
-          "Both cleanse away dross and grime with intensity while carefully preserving what is precious",
-          "Both serve purely as architectural symbols for rebuilding Solomon's porch",
-          "Both refer to ancient military siege weapons used against Babylon",
+          "Both consume alloyed metal and stained cloth entirely to clear the floor for new material",
+          "Both strip away dross and grime intensely while carefully safeguarding what is precious",
+          "Both serve mainly as decorative workshop emblems recalling Solomon's sanctuary porch",
+          "Both echo ancient siege-craft descriptions portraying Babylon's fiery assault on Judah",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "1 Pet 1:6–7",
         explanation:
-          "Neither a silversmith nor a launderer wants to ruin the treasure; purification restores value rather than annihilating it.",
+          "Neither a silversmith nor a launderer using alkali soap (bōrîṯ, H1287) wants to ruin the treasure; intense purification (cf. 1 Peter 1:6–7) restores value rather than annihilating it.",
       },
       {
         prompt:
           "What comforting covenant conclusion does Malachi 3:6 draw from God declaring 'I, the LORD, do not change'?",
         options: [
-          "Israel can ignore widows and laborers without accountability",
-          "God will never forgive any descendant of Jacob who stumbles",
-          "Temple sacrifices must stop forever starting on that day",
-          "Because God's covenant loyalty never shifts moods, flawed descendants of Jacob are preserved instead of destroyed",
+          "Past covenant privileges shield leaders from ongoing justice toward widows and laborers",
+          "Divine immutability leaves flawed descendants of Jacob outside future restoration hope",
+          "Post-exilic priests should suspend ongoing altar sacrifices until further oracle light",
+          "Unchanging covenant loyalty preserves flawed descendants of Jacob from destruction",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Mal 3:5–6",
         explanation:
-          "Malachi presents immutability not as cold detachment, but as unbreakable grace protecting flawed covenant children.",
+          "Malachi 3:6 presents God's unchangingness (lōʾ šānîṯî, H8138) not as cold detachment, but as unbreakable grace protecting flawed covenant children named 'Jacob.'",
       },
     ],
     godCharacterRecap: {

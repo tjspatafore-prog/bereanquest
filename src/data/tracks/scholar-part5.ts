@@ -42,15 +42,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle linguistic switch explains *bar* ('son') in Psalm 2:12 instead of Hebrew *bēn* (v. 7)?",
-        options: ["Copyist slip", "Aramaic *bar*—fittingly addressing foreign international kings (also avoiding *bēn* sounding like *pēn*, 'lest').", "Greek loan", "No switch"],
+        options: ["A scribal slip confusing two similar consonants in copying", "Aramaic bar suits foreign kings, avoids clashing pēn", "A Greek loanword imported during the Second Temple era", "An archaic Hebrew dual noun referring to royal siblings"],
         correctIndex: 1,
-        explanation: "Brilliant international artistry + phonetic poise.",
+        explanation: "Using Aramaic bar ('son') addresses international kings fittingly and avoids the awkward phonetic clash of bēn beside pēn ('lest')."
       },
       {
         prompt: "Why is inviting nations to 'take refuge in Him' (the Son) notable high Christology?",
-        options: ["Kings never had shields", "Everywhere else in the Psalms, 'take refuge' is offered exclusively to *Yahweh alone.*", "Only David said it", "No reason"],
+        options: ["Earthly kings rarely offered legal asylum to fugitives", "In Psalms, refuge is offered to Yahweh alone", "Davidic monarchs lacked authority to pardon foreign rebels", "Only priests inside Zion could shelter accused criminals"],
         correctIndex: 1,
-        explanation: "Psalm 2 places divine refuge directly inside the Messiah-Son.",
+        explanation: "Everywhere else in the Psalter, taking refuge belongs exclusively to Yahweh—placing divine refuge directly in the Messiah-Son."
       },
     ],
     reflectionPrompt: "Do you respond to Jesus' sovereignty more like *resisting territory*—or running joyfully into *refuge*?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Why do some English Bibles read 'angels' in Psalm 8:5 while others read 'God / heavenly beings'?",
-        options: ["Guessing", "Hebrew says *ʾĕlōhîm* (God / divine beings); the ancient Greek LXX rendered it *angelous* (cited by Heb 2:7).", "Printing error", "Two authors"],
+        options: ["Two rival psalm editions differed over human origins", "Hebrew has ʾĕlōhîm while the Greek LXX rendered angelous", "Latin copyists misread a marginal gloss from Job 38", "Modern translations substitute angels for stylistic rhythm"],
         correctIndex: 1,
-        explanation: "Both preserve humanity's astonishing dignity beneath the Creator.",
+        explanation: "Hebrew ʾĕlōhîm can mean 'God' or 'heavenly beings'; the ancient Greek LXX translated it angelous, which Hebrews 2:7 later quotes."
       },
       {
         prompt: "What richer action sits inside Hebrew *pāqad* ('care for' / 'mindful of', v. 4)?",
-        options: ["Passive forgetting", "Active, caring personal visitation and stewardship.", "Brief glance", "Judging harshly"],
+        options: ["Briefly glancing downward from a distant throne", "Active, caring personal visitation and attention", "Recording human deeds inside a courtroom ledger", "Testing fragile mortals through sudden discipline"],
         correctIndex: 1,
-        explanation: "God doesn't merely glance—He comes right down to visit.",
+        explanation: "Hebrew pāqad goes far beyond passive noticing—it conveys God personally coming down to visit, attend, and steward."
       },
     ],
     reflectionPrompt: "How does knowing *ʾĕlōhîm* placed humanity right beside royal glory recalibrate your view of every person you meet?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What textual agreement supports singular *ḥăsîḏǝḵā* ('Your Holy/Faithful One') in Psalm 16:10?",
-        options: ["Zero manuscripts", "The Masoretic Qere, Greek Septuagint, and Peter's Pentecost sermon (Acts 2:27).", "Only Latin", "Guesswork"],
+        options: ["Only late medieval Latin codices and private commentaries", "The Masoretic Qere, Greek Septuagint, and Acts 2:27", "Exclusively Aramaic Targums written after the temple fell", "Unpointed scrolls lacking parallel ancient translations"],
         correctIndex: 1,
-        explanation: "Illuminating how the NT apostles carefully handled the Hebrew Scriptures.",
+        explanation: "Singular ḥăsîḏǝḵā ('Your Faithful/Holy One') enjoys strong agreement across the Masoretic Qere, LXX, and Peter's Pentecost sermon."
       },
       {
         prompt: "Which twin meaning links Hebrew *šaḥaṯ* ('the Pit', H7845) to the LXX's *diaphthora* ('decay')?",
-        options: ["Stone wall", "Semantic overlap between the *grave-pit* and *bodily corruption/decay*.", "Deep ocean", "Wheat silo"],
+        options: ["An echo between dry cisterns and stone fortress walls", "Semantic overlap between grave-pit and bodily decay", "A pun pairing sea trenches with sunken merchant ships", "An idiom linking deep grain silos with winter famine"],
         correctIndex: 1,
-        explanation: "Explaining Peter's rock-solid logic right beside David's decaying tomb.",
+        explanation: "Hebrew šaḥaṯ ('the Pit') overlaps with decay/corruption, explaining the LXX's diaphthora and Peter's argument beside David's tomb."
       },
     ],
     reflectionPrompt: "How does knowing Jesus literally prayed *'You will make known to me the path of life'* turn fear of death into hope?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which two nearly identical Hebrew letters explain the famous reading difference in Psalm 22:16?",
-        options: ["Aleph (א) & Shin (ש)", "Tiny *yod* (י — 'like a lion') vs. slightly longer *waw* (ו — 'they pierced.')", "Bet & Dalet", "Mem & Nun"],
+        options: ["Broad aleph compared with a sharp three-pronged shin", "Short yod 'like a lion' vs. longer waw 'pierced'", "Square-cornered bet compared with curved-edge dalet", "Closed final mem compared with straight-stemmed nun"],
         correctIndex: 1,
-        explanation: "Classic scribal letter-confusion illuminated cleanly by ancient witnesses.",
+        explanation: "A single stroke length separates yod (י, kāʾărî 'like a lion') from waw (ו, kārû 'they pierced')—classic scribal confusion resolved by ancient witnesses."
       },
       {
         prompt: "Which ancient witnesses *agree* with 'they pierced my hands and feet'?",
-        options: ["Only modern novels", "The pre-Christian Greek LXX, Dead Sea fragment 5/6ḤevPs, Syriac, and Vulgate.", "Zero witnesses", "Only Latin"],
+        options: ["Solely late Renaissance translations printed after AD 1500", "Greek LXX, Dead Sea scroll 5/6ḤevPs, Syriac, and Vulgate", "Exclusively private letters quoted by medieval commentators", "Arabic paraphrases detached from older Hebrew manuscripts"],
         correctIndex: 1,
-        explanation: "Robust textual agreement across independent ancient traditions.",
+        explanation: "Independent ancient witnesses—including the pre-Christian LXX and Dead Sea fragment 5/6ḤevPs—converge behind 'they pierced.'"
       },
     ],
     reflectionPrompt: "How does seeing real manuscript tools work calmly build *greater* trust in Scripture?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What forceful physical meaning sits inside *harpû* ('Be still.' in Psalm 46:10)?",
-        options: ["Whisper softly", "'Drop your hands / let go / cease striving and release weapons.'", "Run downhill", "Hold tighter"],
+        options: ["Whisper softly while entering the inner sanctuary", "Drop your hands and cease anxious striving", "Retreat steadily downhill behind fortified gates", "Grip your shield tightly until the trumpet sounds"],
         correctIndex: 1,
-        explanation: "Surrendering white-knuckled control invites real peace.",
+        explanation: "Hebrew harpû ('Be still') literally commands 'let drop / release your hands'—surrendering white-knuckled control invites real peace."
       },
       {
         prompt: "How does the ancient Greek Septuagint translate the mysterious Hebrew term *selāh* (H5542)?",
-        options: ["'Loud battle'", "*Diapsalma* (musical pause / interlude to stop and absorb.)", "'Amen'", "'King'"],
+        options: ["Chant loudly with cymbals", "Diapsalma, musical pause", "Answer in choral unison", "Repeat the opening stanza"],
         correctIndex: 1,
-        explanation: "Truth needs breath and silence to sink beneath the ears.",
+        explanation: "The Greek Septuagint translates selāh as diapsalma—a musical pause or interlude inviting listeners to stop and absorb truth."
       },
     ],
     reflectionPrompt: "Read Psalm 46 pausing **five full silent seconds** at every *Selāh*—what anxious muscle unclenches?",
@@ -300,15 +300,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What profound irony powers Moses calling God our *māʿôn* ('dwelling place', H4583)?",
-        options: ["Moses owned a castle", "Israel was wandering homeless in canvas tents—finding permanent home in *God Himself.*", "It meant 'boat'", "No irony"],
+        options: ["Moses composed it while reigning in an Egyptian palace", "Homeless tent-dwellers found lasting home in God Himself", "The noun originally described a sturdy harbor breakwater", "Israel had already built stone homes throughout Shiloh"],
         correctIndex: 1,
-        explanation: "Preparing 2 Peter 3:8's quote of v. 4 about timeless hope.",
+        explanation: "Calling God Israel's māʿôn ('dwelling place') carries poignant irony from wandering tents—preparing 2 Peter 3:8's quote of v. 4."
       },
       {
         prompt: "What Hebrew poetic device forms 'from everlasting to everlasting' (v. 2)?",
-        options: ["Merism (twin opposite horizons denoting unbounded eternity.)", "Rhyme", "Acrostic", "Metaphor for sand"],
+        options: ["Merism uniting opposite horizons", "Acrostic following Hebrew letters", "Chiasm inverting parallel clauses", "Hyperbole stressing mortal sorrow"],
         correctIndex: 0,
-        explanation: "God stands completely outside mortal beginnings and endings.",
+        explanation: "'From everlasting to everlasting' uses merism—joining opposite extremes to express unbounded eternity outside mortal time."
       },
     ],
     reflectionPrompt: "How does knowing *God Himself is your permanent home* ease anxiety about changing seasons or moves?",
@@ -351,15 +351,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which Genesis 2:7 creation link explains Hebrew *yēṣer* ('frame/form', H3336) in Psalm 103:14?",
-        options: ["Building ships", "The potter-root *yāṣar*—reminding us God shaped our fragile clay and knows its limits.", "Carving marble", "Weaving baskets"],
+        options: ["A shipwright sealing wooden planks with desert pitch", "The potter-root yāṣar shaping our fragile human clay", "A stonemason polishing pillars inside the courtyard", "A weaver threading colored yarn across a wooden loom"],
         correctIndex: 1,
-        explanation: "God never demands fragile clay pretend to be titanium.",
+        explanation: "Psalm 103:14's yēṣer recalls Genesis 2:7's potter verb yāṣar—God formed our fragile frame and never expects clay to act like titanium."
       },
       {
         prompt: "What anatomical root gives *raḥămîm* ('compassion', H7356) its deep warmth?",
-        options: ["Hand", "Reḥem ('womb'—fierce nurturing tenderness.)", "Knee", "Shoulder"],
+        options: ["Strong hands", "Womb, reḥem", "Bowed knees", "Broad shoulders"],
         correctIndex: 1,
-        explanation: "Blending fierce parental devotion with fatherly pity.",
+        explanation: "Hebrew raḥămîm ('compassion') grows from reḥem ('womb'), blending fierce nurturing devotion with tender fatherly pity."
       },
     ],
     reflectionPrompt: "Where are you judging yourself *harsher* than the Potter who remembers you're fragile dust?",
@@ -402,15 +402,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What prophetic authority marker opens Psalm 110:1 (*nǝʾum YHWH*, H5002)?",
-        options: ["A song tempo", "The solemn 'oracle/declaration of the LORD' signaling direct divine revelation.", "A city name", "A measurement"],
+        options: ["A liturgical tempo marking sung by temple harpists", "Solemn oracle-formula marking direct divine speech", "An ancient royal seal stamped onto copper treaties", "A geographic phrase locating David's hilltop camp"],
         correctIndex: 1,
-        explanation: "David literally eavesdrops on the Father enthroning the Son.",
+        explanation: "Nǝʾum YHWH ('oracle/declaration of the LORD') is a high prophetic authority formula—David overhears the Father enthroning the Son."
       },
       {
         prompt: "Why does Hebrews 7:20–21 celebrate Psalm 110:4 as superior to Aaron's priesthood?",
-        options: ["No robes needed", "Because God sealed *this* priesthood with an **irrevocable sworn oath**—forever.", "Cheaper sacrifices", "Bigger courtyard"],
+        options: ["It waived priestly vestments during festival service", "God sealed this priesthood with an irrevocable oath", "It required far smaller animal sacrifices annually", "It relocated the altar permanently outside Jerusalem"],
         correctIndex: 1,
-        explanation: "Jesus never dies, never retires, and never loses a case.",
+        explanation: "Hebrews 7:20–21 stresses that unlike Aaron's line, Melchizedek's order was confirmed by God's sworn oath—Jesus never dies or retires."
       },
     ],
     reflectionPrompt: "How does knowing **Psalm 110:1** is quoted 25+ times in the NT reshape how you see Jesus *reigning right now*?",
@@ -453,15 +453,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What poetic meaning enriches *ṣāpantî* ('I have hidden/treasured', v. 11) beyond merely concealing?",
-        options: ["Burying junk", "Storing away precious valuables inside a safe inner treasure chest.", "Forgetting quickly", "Locking doors"],
+        options: ["Concealing forbidden scrolls from occupying armies", "Storing precious valuables inside an inner chest", "Setting aside older laws after entering the land", "Locking temple doors once evening prayers conclude"],
         correctIndex: 1,
-        explanation: "Memorizing Scripture means banking wealth right where you need it most.",
+        explanation: "Hebrew ṣāpantî ('hidden/treasured') pictures banking priceless wealth inside your heart—ready right when temptation strikes."
       },
       {
         prompt: "What joyful picture hides inside the Hitpael verb 'delight in' (*ʾeštaʿăšaʿ*, v. 16)?",
-        options: ["Solemn sighing", "Childlike exuberant delight and enjoyment.", "Grim endurance", "Strict silence"],
+        options: ["Solemn sighing beneath heavy obligation", "Childlike, exuberant delight and enjoyment", "Grim endurance through exhausting trials", "Quiet withdrawal from everyday community"],
         correctIndex: 1,
-        explanation: "Love for the Word glows warmly throughout Psalm 119.",
+        explanation: "Hitpael ʾeštaʿăšaʿ glows with playful, wholehearted delight—Psalm 119 celebrates loving the Word rather than enduring it grudgingly."
       },
     ],
     reflectionPrompt: "Pick **one** single short promise to *ṣāpan* (treasure) inside your heart-vault for this entire week.",
@@ -504,15 +504,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing Hebrew root links 'wonderfully made' (Ps 139:14) to the Angel's name in Judges 13:18?",
-        options: ["*Pālāʾ* (H6381 — miracle / marvelous beyond comprehension.)", "*Šîr*", "*Mālak*", "*Bārāʾ*"],
+        options: ["pālāʾ", "šîr", "mālak", "bārāʾ"],
         correctIndex: 0,
-        explanation: "Every single human person carries God's miraculous signature.",
+        explanation: "Pālāʾ ('marvelous/miraculous beyond comprehension') links Psalm 139:14 directly to the Angel's wondrous name in Judges 13:18."
       },
       {
         prompt: "Where else in Scripture does *rāqam* (H7551, 'intricately woven') appear?",
-        options: ["Battle horns", "Describing the ornate embroidered curtains of God's Tabernacle.", "Ship anchors", "Coins"],
+        options: ["Forging hammered brass trumpets for assembly calls", "Embroidering the ornate curtains of the Tabernacle", "Casting bronze anchors for ships sailing from Tarshish", "Stamping silver shekels weighed in temple treasuries"],
         correctIndex: 1,
-        explanation: "Human life is crafted like sacred sanctuary artistry.",
+        explanation: "Hebrew rāqam ('intricately woven') describes the embroidered sanctuary curtains—human life is crafted like sacred temple art."
       },
     ],
     reflectionPrompt: "How does trading self-criticism for *'I praise You because Your works are marvelous.'* heal gratitude today?",
@@ -555,15 +555,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What vital Hebrew distinction prevents misreading Proverbs 8:22 as claiming Christ is a created being?",
-        options: ["Zero distinction", "First, it is *personified poetic Wisdom*, AND Hebrew *qānāh* (H7069) means 'possessed/acquired,' not *bārāʾ* ('created').", "It is Latin", "Written in Acts"],
+        options: ["It uses an Aramaic verb that disappeared after Solomon's reign", "Poetic Wisdom using qānāh 'possessed,' not bārāʾ", "The clause omits a subject, leaving creation's timeline uncertain", "Greek translators substituted logos exclusively in Proverbs 8:22"],
         correctIndex: 1,
-        explanation: "Classic precision safeguarding Trinitarian orthodoxy.",
+        explanation: "Both genre (poetic personification of Wisdom) and lexicon (qānāh means 'possessed/acquired,' not bārāʾ 'created') safeguard Trinitarian orthodoxy."
       },
       {
         prompt: "What Akkadian loanword illuminates *ʾāmôn* ('craftsman', H525) in Proverbs 8:30?",
-        options: ["*Ziggurat*", "*Ummânu* ('master artisan / skilled architect.')", "*Shekel*", "*Marduk*"],
+        options: ["Ziggurat", "Ummânu, master artisan", "Shekel", "Sukkal, court envoy"],
         correctIndex: 1,
-        explanation: "Wisdom gleams like an artist happily building creation's architecture.",
+        explanation: "Akkadian ummânu ('master craftsman/architect') illuminates ʾāmôn in Proverbs 8:30—Wisdom rejoices like an artist framing creation."
       },
     ],
     reflectionPrompt: "How does picturing God *delighting joyfully in humanity* (v. 31) shift the tone of your morning prayers?",
@@ -609,15 +609,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What exact phrase bookends the entire 31-chapter book of Proverbs (1:7 and 31:30)?",
-        options: ["'Get rich fast'", "'The fear of the LORD' (*yirʾaṯ YHWH*).", "'Trust princes'", "'Stay silent'"],
+        options: ["'Build lasting storehouses'", "'The fear of the LORD'", "'Honor distant princes'", "'Guard quiet solitude'"],
         correctIndex: 1,
-        explanation: "Every proverb serves wholehearted reverent wisdom.",
+        explanation: "Yirʾaṯ YHWH ('the fear of the LORD') bookends the entire 31-chapter book of Proverbs at 1:7 and 31:30."
       },
       {
         prompt: "Which Ecclesiastes keyword (*heḇel*) warns about fleeting physical appearance in Proverbs 31:30?",
-        options: ["*Šālôm*", "*Heḇel* ('fleeting vapor / breath / mist'.)", "*Ḥesed*", "*Bārāʾ*"],
+        options: ["šālôm", "heḇel", "ḥesed", "bārāʾ"],
         correctIndex: 1,
-        explanation: "Godly character outshines passing trends across every decade.",
+        explanation: "Proverbs 31:30 warns charm is deceptive and beauty is heḇel ('fleeting vapor/mist')—godly character outlasts passing appearance."
       },
     ],
     reflectionPrompt: "Do you quietly praise *surface charm* louder than *resourceful, faithful character* in yourself or others?",
@@ -660,15 +660,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial lexical fact clarifies Hebrew *ʿalmāh* (H5959) vs. *bǝṯûlāh* (H1330)?",
-        options: ["*ʿAlmāh* means widow", "*ʿAlmāh* never refers to a married woman across the OT—and LXX rendered it *parthenos* ('virgin').", "*Bǝṯûlāh* never appears", "No difference"],
+        options: ["ʿAlmāh specifically denotes a widow awaiting remarriage", "ʿAlmāh never marks a married woman, and LXX rendered parthenos", "Bǝṯûlāh never appears anywhere inside prophetic literature", "Both nouns are strictly interchangeable legal synonyms"],
         correctIndex: 1,
-        explanation: "Careful lexical evidence sweeps away sloppy myths.",
+        explanation: "Across the OT, ʿalmāh never describes a married woman, and pre-Christian Greek translators rendered it parthenos ('virgin')."
       },
       {
         prompt: "What grammatical clue in Isaiah 7:14 widens the sign beyond King Ahaz alone?",
-        options: ["Aramaic verb", "Hebrew plural *lākem* ('to YOU all, House of David.').", "Past tense", "No clue"],
+        options: ["An Aramaic verb ending typical of exile decrees", "Plural lākem addressing the whole House of David", "A past-tense participle referring to earlier kings", "A dual pronoun linking Judah and Northern Israel"],
         correctIndex: 1,
-        explanation: "Securing the Messianic horizon across all generations.",
+        explanation: "Switching to plural lākem ('to you all') widens Isaiah's sign beyond Ahaz alone across the entire Davidic line."
       },
     ],
     reflectionPrompt: "How does checking *actual* OT lexical usage (instead of internet rumors) build calm scholarly confidence?",
@@ -711,15 +711,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which nearby verse in Isaiah proves *ʾĒl Gibbôr* ('Mighty God') denotes full divine Yahweh rather than a mere human king?",
-        options: ["Isaiah 1:1", "Isaiah 10:21 (applying the *exact* same Hebrew title to Almighty Yahweh.)", "Isaiah 20:1", "No verse"],
+        options: ["Isaiah 1:1", "Isaiah 10:21", "Isaiah 20:1", "Isaiah 39:1"],
         correctIndex: 1,
-        explanation: "Context inside the same author's own scroll settles lexical meaning cleanly.",
+        explanation: "Just one chapter later, Isaiah 10:21 applies the exact title ʾĒl Gibbôr ('Mighty God') unmistakably to Almighty Yahweh Himself."
       },
       {
         prompt: "What subtle grace nuance separates 'a Child is *born*' from 'a Son is *given*' (Isa 9:6)?",
-        options: ["Poetic redundancy only", "Born in real human infancy *and* given as the pre-existent gift of God.", "Two different kings", "None"],
+        options: ["Pure poetic parallelism without distinct nuance", "Born in humanity yet given as God's eternal gift", "Describing two sequential rulers over Jerusalem", "Contrasting royal birth with priestly consecration"],
         correctIndex: 1,
-        explanation: "Uniting Christ's full humanity and eternal divine sonship.",
+        explanation: "'A child is born' affirms genuine human infancy while 'a son is given' points to the pre-existent gift of God."
       },
     ],
     reflectionPrompt: "Which of the four throne titles (*Counselor, Mighty God, Everlasting Father, Prince of Peace*) meets today's need sharpest?",
@@ -765,15 +765,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which earlier Isaiah chapter uses the exact same 'high and lifted up' exaltation verbs applied to the Servant (52:13)?",
-        options: ["Isaiah 6:1 (the LORD seated on His blazing heavenly throne.)", "Isaiah 1:1", "Isaiah 20:1", "Isaiah 39:1"],
+        options: ["Isaiah 6:1", "Isaiah 1:18", "Isaiah 20:4", "Isaiah 39:8"],
         correctIndex: 0,
-        explanation: "The Servant climbs straight to the absolute throne of Yahweh.",
+        explanation: "Isaiah 52:13 applies the exact 'high and lifted up' exaltation verbs from Isaiah 6:1's throne vision directly to the Servant."
       },
       {
         prompt: "What priestly Leviticus action does Hebrew *yazzeh* ('sprinkle', Isa 52:15) recall?",
-        options: ["Planting wheat", "Sprinkling blood/water for covenant cleansing—here purifying *many nations.*", "Sweeping stone", "Measuring cubits"],
+        options: ["Scattering seed grain across newly plowed furrows", "Sprinkling blood or water for purifying many nations", "Sweeping stone ash cleanly from the altar platform", "Measuring linen curtains before erecting the tent"],
         correctIndex: 1,
-        explanation: "Uniting global astonishment with purifying atonement.",
+        explanation: "Hebrew yazzeh ('sprinkle') recalls Levitical priestly sprinkling—uniting global astonishment with purifying covenant atonement."
       },
     ],
     reflectionPrompt: "Why do *we* still instinctively overlook humble, unflashy servants while clapping for loud status?",
@@ -816,15 +816,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew verb in Isaiah 61:1 lies directly behind the NT Greek verb *euangelizomai* ('preach the Gospel')?",
-        options: ["*Šîr*", "*Bāśar* (H1319 — proclaim glad tidings/good news.)", "*Pāsaḥ*", "*Kāraṯ*"],
+        options: ["šîr", "bāśar", "pāsaḥ", "kāraṯ"],
         correctIndex: 1,
-        explanation: "Good news always brings binding for broken hearts and freedom for captives.",
+        explanation: "Isaiah 61:1's bāśar ('proclaim glad tidings') directly underlies Greek euangelizomai—preaching the Gospel to broken hearts."
       },
       {
         prompt: "What happens to the three Hebrew consonants `א-פ-ר` ('ashes') in Isaiah 61:3?",
-        options: ["They vanish", "Rearranged into `פ-א-ר` (*peʾēr* — 'ornate crown/beauty').", "Multiplied by ten", "Turned Aramaic"],
+        options: ["They drop completely out of the poetic line", "They rearrange into peʾēr, an ornate crown", "They double into an intensive plural refrain", "They shift into an Aramaic exile loanword"],
         correctIndex: 1,
-        explanation: "Pure poetic artistry preaching transforming grace.",
+        explanation: "Isaiah flips the three consonants of ʾēp̱er ('ashes,' א-פ-ר) into peʾēr ('beauty/crown,' פ-א-ר)—visual poetry preaching transforming grace."
       },
     ],
     reflectionPrompt: "What pile of *ʾēp̱er* (ashes) do you want to lay honestly into Jesus' hands trusting His *peʾēr* redesign?",
@@ -867,15 +867,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which Gospel conversation directly draws 'water and Spirit' straight out of Ezekiel 36:25–27?",
-        options: ["Jesus and Nicodemus (John 3:5–10.)", "Tax collector", "Zacchaeus", "Cana wedding"],
+        options: ["Jesus and Nicodemus", "Jesus and Zacchaeus", "Jesus and Matthew", "Jesus and Bartimaeus"],
         correctIndex: 0,
-        explanation: "Every rabbi should have recognized Ezekiel's promised New Covenant renewal.",
+        explanation: "John 3:5–10 draws 'water and Spirit' straight from Ezekiel 36:25–27—explaining why Israel's top teacher should have recognized it."
       },
       {
         prompt: "Who performs every single cleansing and heart-replacing verb across vv. 25–27?",
-        options: ["Human willpower", "God Himself—five consecutive 'I will' promises of sovereign grace.", "Babylonian priests", "Angels alone"],
+        options: ["Penitent exiles reforming their own daily habits", "God Himself through five 'I will' grace promises", "Zadokite priests restoring altar purity first", "Heavenly messengers rewriting Sinai on stone"],
         correctIndex: 1,
-        explanation: "Regeneration is always God's gift from start to finish.",
+        explanation: "Across Ezekiel 36:25–27, God acts as the subject of every cleansing and heart-replacing verb—regeneration is always His sovereign gift."
       },
     ],
     reflectionPrompt: "Where are you trying to polish a stiff *stone* habit instead of asking the Surgeon for soft *flesh*?",
@@ -921,15 +921,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What vital truth sits inside the Aramaic phrase *dî lāʾ ḇîḏayin* ('cut out, not by human hands')?",
-        options: ["Carved by slaves", "God's Kingdom originates strictly from *divine* initiative—never human politics or force.", "Broken stone", "Made of clay"],
+        options: ["Carved secretly by enslaved quarry workers at night", "Originated by divine initiative, not human politics", "Left unfinished by impatient Babylonian architects", "Shaped from soft river clay instead of bedrock"],
         correctIndex: 1,
-        explanation: "Every earthly kingdom fades; God's Kingdom lasts forever.",
+        explanation: "Aramaic dî lāʾ ḇîḏayin ('not by human hands') declares God's Kingdom arrives purely from divine initiative—never human force."
       },
       {
         prompt: "What happened to the towering metal statue after the small rock struck its feet (v. 35)?",
-        options: ["It stayed standing", "Shattered into chaff blown completely away—while the rock filled the whole earth.", "Became gold", "Sank"],
+        options: ["It remained standing while its feet slowly crumbled", "It shattered into chaff while the rock filled the earth", "It melted down into a single bronze fortress gate", "It sank intact beneath the rising Euphrates river"],
         correctIndex: 1,
-        explanation: "Predicting Christ's unstoppable, ever-growing Kingdom.",
+        explanation: "Daniel 2:35 pictures human empires collapsing like blown chaff while God's small rock grows into a mountain filling the whole earth."
       },
     ],
     reflectionPrompt: "Where do you feel overly rattled by *statues of gold and iron*—forgetting God's quiet stone already struck them?",
@@ -972,15 +972,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What radical shift separates Joel 2:28–29 from typical Old Testament Spirit endowment?",
-        options: ["Only kings receive Him", "Instead of selective leaders, God pours His Spirit across *all* ages, genders, and social classes.", "Only priests", "No shift"],
+        options: ["Only Davidic monarchs receive sustained empowering", "God pours His Spirit across all ages and classes", "Priestly families monopolize prophetic revelation", "Spirit endowment ends once exile finally concludes"],
         correctIndex: 1,
-        explanation: "Fulfilled explosively at Pentecost (Acts 2:16–21).",
+        explanation: "Instead of selective prophets or kings, Joel 2:28–29 promises God's Spirit poured across sons, daughters, elders, and servants—fulfilled at Pentecost."
       },
       {
         prompt: "Which two New Testament verses quote Joel 2:32 ('everyone who calls on the name of the Lord')?",
-        options: ["Acts 2:21 and Romans 10:13.", "Mark 1:1 and Jude 1:1", "Philemon and Titus", "1 John 1 and 2 John 1"],
+        options: ["Acts 2:21 and Romans 10:13", "Mark 1:1 and Jude 1:3", "Philemon 1:5 and Titus 1:4", "1 John 1:9 and 2 John 1:3"],
         correctIndex: 0,
-        explanation: "Framing Jesus cleanly as the saving Lord of Israel.",
+        explanation: "Both Peter (Acts 2:21) and Paul (Romans 10:13) cite Joel 2:32, identifying Jesus unmistakably as the saving Lord of Israel."
       },
     ],
     reflectionPrompt: "Where do you silently tell yourself *'I'm too ordinary for God's Spirit to work through me'*?",
@@ -1023,15 +1023,15 @@ export const SCHOLAR_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable pronoun shift sits right inside Zechariah 12:10 when Yahweh speaks?",
-        options: ["Zero shift", "'They will look on **ME** (*Yahweh.*) whom they pierced, and mourn for **HIM**.'", "'You' to 'we'", "'They' to 'it'"],
+        options: ["Consistent third-person pronouns stay unchanged", "'Me' whom they pierced shifts to mourn for 'Him'", "Plural 'you' narrows abruptly to singular 'we'", "Feminine Zion language switches to neuter 'it'"],
         correctIndex: 1,
-        explanation: "Quoted verbatim by John beneath the Roman spear at Calvary (19:37).",
+        explanation: "Zechariah 12:10 moves seamlessly from 'Me' (Yahweh) to 'Him'—quoted beneath the Roman spear at Calvary in John 19:37."
       },
       {
         prompt: "What essential gift does God pour out *first* enabling people to mourn in true repentance (v. 10)?",
-        options: ["Gold coins", "A Spirit of grace and supplication (*rûaḥ ḥēn*).", "Stone tablets", "Armies"],
+        options: ["A royal edict enforcing annual fasting", "A Spirit of grace and supplication", "A fresh tablet of carved Sinai law", "A conquering army reclaiming the gate"],
         correctIndex: 1,
-        explanation: "Grace always softens the heart *before* real repentance blooms.",
+        explanation: "God pours out rûaḥ ḥēn ('Spirit of grace and supplication') first—grace always softens the heart before true repentance blooms."
       },
     ],
     reflectionPrompt: "Reading Zechariah 12:10 alongside John 19:34–37, what overwhelms you most about God stepping into human spears?",

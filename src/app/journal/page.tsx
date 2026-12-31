@@ -4,19 +4,24 @@ import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   BookMarked,
+  CheckCircle2,
   Download,
   ExternalLink,
   FileText,
+  Heart,
   Highlighter,
   NotebookPen,
   Plus,
   Search,
+  Sparkles,
   Star,
   Tag,
   Trash2,
   X,
 } from "lucide-react";
 import { useProgress } from "@/components/Providers";
+import { LESSONS } from "@/data/tracks";
+import { computeCodexProgress } from "@/data/god-codex";
 import {
   formatNoteRefLabel,
   HIGHLIGHT_COLOR_META,
@@ -58,7 +63,15 @@ function saveJournalMeta(map: NoteMetaMap) {
 }
 
 export default function JournalPage() {
-  const { state, saveNote, deleteNote, toggleBookmark } = useProgress();
+  const {
+    state,
+    saveNote,
+    deleteNote,
+    toggleBookmark,
+    savePrayerStone,
+    togglePrayerAnswered,
+    deletePrayerStone,
+  } = useProgress();
   const [title, setTitle] = useState("");
   const [refKey, setRefKey] = useState("");
   const [content, setContent] = useState("");
@@ -66,24 +79,52 @@ export default function JournalPage() {
   const [customTag, setCustomTag] = useState("");
   const [pinOnSave, setPinOnSave] = useState(false);
 
+  // Prayer Stones state
+  const [prayerTitle, setPrayerTitle] = useState("");
+  const [prayerText, setPrayerText] = useState("");
+  const [answeringId, setAnsweringId] = useState<string | null>(null);
+  const [answeredNoteDraft, setAnsweredNoteDraft] = useState("");
+
   const [metaMap, setMetaMap] = useState<NoteMetaMap>({});
-  const [tab, setTab] = useState<"all" | "highlights" | "treasure">("all");
+  const [tab, setTab] = useState<"all" | "highlights" | "treasure" | "prayers">("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [activeTag, setActiveTag] = useState<string>("");
   const [exportingPdf, setExportingPdf] = useState(false);
+
+  const codexSummary = useMemo(
+    () => computeCodexProgress(LESSONS, Object.keys(state.completedLessons)),
+    [state.completedLessons]
+  );
 
   useEffect(() => {
     const id = window.requestAnimationFrame(() => {
       setMetaMap(loadJournalMeta());
       const params = new URLSearchParams(window.location.search);
-      if (params.get("tab") === "highlights") {
+      const t = params.get("tab");
+      if (t === "highlights") {
         setTab("highlights");
-      } else if (params.get("tab") === "treasure") {
+      } else if (t === "treasure") {
         setTab("treasure");
+      } else if (t === "prayers") {
+        setTab("prayers");
       }
     });
     return () => window.cancelAnimationFrame(id);
   }, []);
+
+  const handleAddPrayer = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!prayerTitle.trim() || !prayerText.trim()) return;
+    await savePrayerStone(prayerTitle.trim(), prayerText.trim());
+    setPrayerTitle("");
+    setPrayerText("");
+  };
+
+  const handleConfirmAnswered = async (id: string) => {
+    await togglePrayerAnswered(id, true, answeredNoteDraft.trim() || null);
+    setAnsweringId(null);
+    setAnsweredNoteDraft("");
+  };
 
   const updateMeta = (noteId: string, updater: (prev: NoteMeta) => NoteMeta) => {
     setMetaMap((prev) => {
@@ -277,13 +318,25 @@ export default function JournalPage() {
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div className="space-y-2 max-w-2xl">
           <p className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">
-            Personal Archive &amp; Treasure Chest
+            Joshua 4 · Personal Archive &amp; Prayer Timeline
           </p>
-          <h1 className="font-serif-scripture text-4xl font-semibold">Study Journal &amp; Bookmarks</h1>
+          <h1 className="font-serif-scripture text-4xl font-semibold">My Stones of Remembrance</h1>
           <p className="text-[var(--ink-muted)]">
-            Search, tag, pin key insights to your Treasure Chest, and export everything as Markdown
-            or printable PDF.
+            Every reflection, highlighted insight, bookmarked verse, and answered prayer—stacked right here so you can look back on how God met you.
           </p>
+          <div className="pt-1 flex flex-wrap items-center gap-2">
+            <Link
+              href="/codex"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-[var(--gold-soft)] text-[var(--gold)] border border-[var(--gold)]/40 hover:border-[var(--gold)] transition"
+            >
+              <Sparkles className="h-3.5 w-3.5" />
+              Who God Is Codex: {codexSummary.unlockedCount}/{codexSummary.totalCount} unlocked →
+            </Link>
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-full bg-[var(--emerald-soft)] text-[var(--emerald)]">
+              <Heart className="h-3.5 w-3.5" />
+              {state.prayerStones.filter((p) => p.answered).length} Answered Prayers
+            </span>
+          </div>
         </div>
 
         <div className="flex flex-wrap gap-2">
@@ -305,7 +358,39 @@ export default function JournalPage() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        {/* New Note Form */}
+        {/* Left Column: New Note Form or New Prayer Stone */}
+        {tab === "prayers" ? (
+          <form onSubmit={handleAddPrayer} className="lg:col-span-5 scholar-card p-6 space-y-4">
+            <h2 className="font-serif-scripture text-xl font-semibold flex items-center gap-2">
+              <Heart className="h-4 w-4 text-[var(--terracotta)]" /> Add a Prayer Stone
+            </h2>
+            <p className="text-xs text-[var(--ink-muted)] leading-relaxed">
+              Write something you&apos;re asking God for today—you can come back later and mark it answered to remember His faithfulness.
+            </p>
+            <input
+              value={prayerTitle}
+              onChange={(e) => setPrayerTitle(e.target.value)}
+              placeholder="Short title (e.g. Peace at home)"
+              maxLength={140}
+              className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--surface)]/50 text-sm focus:outline-none focus:border-[var(--gold)]"
+            />
+            <textarea
+              value={prayerText}
+              onChange={(e) => setPrayerText(e.target.value)}
+              rows={5}
+              placeholder="Write your honest prayer here—short or long, God hears it all…"
+              maxLength={4000}
+              className="w-full px-3.5 py-2.5 rounded-xl border border-[var(--border)] bg-[var(--surface)]/50 text-sm focus:outline-none focus:border-[var(--gold)]"
+            />
+            <button
+              type="submit"
+              disabled={!prayerTitle.trim() || !prayerText.trim()}
+              className="w-full btn-gold py-2.5 text-sm disabled:opacity-40 cursor-pointer"
+            >
+              Save Prayer Stone
+            </button>
+          </form>
+        ) : (
         <form onSubmit={handleAdd} className="lg:col-span-5 scholar-card p-6 space-y-4">
           <h2 className="font-serif-scripture text-xl font-semibold flex items-center gap-2">
             <Plus className="h-4 w-4 text-[var(--gold)]" /> New Journal Entry
@@ -409,18 +494,27 @@ export default function JournalPage() {
             Save to Journal
           </button>
         </form>
+        )}
 
         {/* Entries + Bookmarks */}
         <div className="lg:col-span-7 space-y-6">
           <section className="space-y-3">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <h2 className="font-serif-scripture text-2xl font-semibold flex items-center gap-2">
-                <NotebookPen className="h-5 w-5 text-[var(--gold)]" /> Notes ({filteredNotes.length})
+                {tab === "prayers" ? (
+                  <>
+                    <Heart className="h-5 w-5 text-[var(--terracotta)]" /> Prayers ({state.prayerStones.length})
+                  </>
+                ) : (
+                  <>
+                    <NotebookPen className="h-5 w-5 text-[var(--gold)]" /> Notes ({filteredNotes.length})
+                  </>
+                )}
               </h2>
               <div className="flex flex-wrap gap-1.5">
                 <button
                   onClick={() => setTab("all")}
-                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition"
+                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition cursor-pointer"
                   style={
                     tab === "all"
                       ? { backgroundColor: "var(--gold-soft)", borderColor: "var(--gold)" }
@@ -430,8 +524,19 @@ export default function JournalPage() {
                   All Notes ({enrichedNotes.length})
                 </button>
                 <button
+                  onClick={() => setTab("prayers")}
+                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1 cursor-pointer"
+                  style={
+                    tab === "prayers"
+                      ? { backgroundColor: "var(--emerald-soft)", borderColor: "var(--emerald)" }
+                      : { backgroundColor: "var(--card)", borderColor: "var(--border)" }
+                  }
+                >
+                  <Heart className="h-3 w-3 text-[var(--terracotta)]" /> Prayers ({state.prayerStones.length})
+                </button>
+                <button
                   onClick={() => setTab("highlights")}
-                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1"
+                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1 cursor-pointer"
                   style={
                     tab === "highlights"
                       ? { backgroundColor: "var(--gold-soft)", borderColor: "var(--gold)" }
@@ -442,7 +547,7 @@ export default function JournalPage() {
                 </button>
                 <button
                   onClick={() => setTab("treasure")}
-                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1"
+                  className="px-3 py-1.5 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1 cursor-pointer"
                   style={
                     tab === "treasure"
                       ? { backgroundColor: "var(--gold-soft)", borderColor: "var(--gold)" }
@@ -453,6 +558,114 @@ export default function JournalPage() {
                 </button>
               </div>
             </div>
+
+            {tab === "prayers" ? (
+              <div className="space-y-3">
+                {state.prayerStones.length === 0 ? (
+                  <div className="scholar-surface p-8 text-center text-sm text-[var(--ink-muted)]">
+                    No prayer stones yet. Add one on the left—months from now, reading answered prayers builds real faith.
+                  </div>
+                ) : (
+                  state.prayerStones.map((p) => (
+                    <div
+                      key={p.id}
+                      className={`scholar-card p-5 space-y-3 ${
+                        p.answered ? "border-[var(--emerald)]/60 bg-[var(--emerald-soft)]/25" : ""
+                      }`}
+                    >
+                      <div className="flex items-start justify-between gap-3">
+                        <div>
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span
+                              className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full ${
+                                p.answered
+                                  ? "bg-[var(--emerald)] text-white"
+                                  : "bg-[var(--gold-soft)] text-[var(--gold)]"
+                              }`}
+                            >
+                              {p.answered ? "Answered Stone" : "Praying"}
+                            </span>
+                            <h3 className="font-semibold text-base">{p.title}</h3>
+                          </div>
+                          <p className="text-[11px] text-[var(--ink-muted)] mt-0.5">
+                            Added {formatDateShort(p.createdAt)}
+                            {p.answered && p.answeredAt ? ` · Answered ${formatDateShort(p.answeredAt)}` : ""}
+                          </p>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={() => deletePrayerStone(p.id)}
+                          className="text-[var(--ink-muted)] hover:text-[var(--terracotta)] p-1 cursor-pointer"
+                          aria-label="Delete prayer stone"
+                        >
+                          <Trash2 className="h-4 w-4" />
+                        </button>
+                      </div>
+                      <p className="text-sm leading-relaxed whitespace-pre-wrap">{p.requestText}</p>
+                      {p.answered && p.answeredNote && (
+                        <div className="rounded-lg bg-[var(--card)] border border-[var(--emerald)]/35 p-3 text-xs leading-relaxed">
+                          <strong className="text-[var(--emerald)] block mb-0.5">How God answered:</strong>
+                          {p.answeredNote}
+                        </div>
+                      )}
+                      {answeringId === p.id ? (
+                        <div className="space-y-2 pt-1">
+                          <input
+                            value={answeredNoteDraft}
+                            onChange={(e) => setAnsweredNoteDraft(e.target.value)}
+                            placeholder="Optional note: how did God answer or show up?"
+                            className="w-full px-3 py-2 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs focus:outline-none focus:border-[var(--emerald)]"
+                          />
+                          <div className="flex gap-2">
+                            <button
+                              type="button"
+                              onClick={() => handleConfirmAnswered(p.id)}
+                              className="btn-primary px-3 py-1.5 text-xs cursor-pointer"
+                            >
+                              Place Answered Stone
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setAnsweringId(null);
+                                setAnsweredNoteDraft("");
+                              }}
+                              className="btn-outline px-3 py-1.5 text-xs cursor-pointer"
+                            >
+                              Cancel
+                            </button>
+                          </div>
+                        </div>
+                      ) : (
+                        <div className="pt-1">
+                          {p.answered ? (
+                            <button
+                              type="button"
+                              onClick={() => togglePrayerAnswered(p.id, false)}
+                              className="text-xs text-[var(--ink-muted)] hover:text-[var(--ink)] underline cursor-pointer"
+                            >
+                              Move back to Praying
+                            </button>
+                          ) : (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setAnsweringId(p.id);
+                                setAnsweredNoteDraft(p.answeredNote ?? "");
+                              }}
+                              className="btn-outline px-3 py-1.5 text-xs font-semibold inline-flex items-center gap-1.5 border-[var(--emerald)]/50 text-[var(--emerald)] cursor-pointer"
+                            >
+                              <CheckCircle2 className="h-3.5 w-3.5" /> Mark as Answered
+                            </button>
+                          )}
+                        </div>
+                      )}
+                    </div>
+                  ))
+                )}
+              </div>
+            ) : (
+              <>
 
             {/* Search & Tag Filter Bar */}
             <div className="flex flex-col sm:flex-row gap-2">
@@ -617,6 +830,8 @@ export default function JournalPage() {
                   )}
                 </div>
               ))
+            )}
+              </>
             )}
           </section>
 

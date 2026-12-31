@@ -419,6 +419,7 @@ export interface Lesson {
   godCharacterRecap: GodCharacterRecap;
   quiz: QuizQuestion[];
   reflectionPrompt: string;
+  liveItOut?: string;
   unlocksFieldGuideIds: string[];
   archived?: boolean;
   archiveReason?: string;

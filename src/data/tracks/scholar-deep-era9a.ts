@@ -112,46 +112,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the verb shift between ēn (G1510) and egeneto (G1096) in John 1:1–3 and 1:14 shape Johannine Christology?",
         options: [
-          "It marks the Logos as the first created angel before the physical universe began",
-          "It separates continuous eternal existence (ēn) from coming into being (egeneto), then uses egeneto in v. 14 to mark the real Incarnation",
-          "It signals that John borrowed careless tense shifts from spoken Aramaic",
-          "It implies the Word temporarily ceased being God while living on earth",
+          "It positions the Logos as the first-born heavenly mediator preceding physical creation",
+          "It contrasts eternal being with coming into being, marking real entry into flesh",
+          "It reflects loose narrative tense alternation common in spoken Galilean Aramaic",
+          "It implies the eternal Word suspended divine nature throughout His earthly sojourn",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "John 1:1–3, 14",
         explanation:
-          "Imperfect ēn expresses eternal, uncreated existence, while aorist egeneto marks created origin—making 'the Word became (egeneto) flesh' a deliberate miracle of deity entering history.",
+          "Imperfect ēn (G1510) expresses eternal, uncreated existence, while aorist egeneto (G1096) marks created origin—making 'the Word became (egeneto) flesh' in v. 14 a deliberate miracle of deity entering history.",
       },
       {
         prompt:
           "Which Old Testament pairing stands directly behind John 1:14's phrase 'full of grace and truth' (charis kai alētheia)?",
         options: [
-          "Jacob's ladder and Bethel's stone pillar in Genesis 28",
-          "The twin silver trumpets blown for Israel's marching orders in Numbers 10",
-          "Yahweh's covenant self-description ḥeseḏ wǝʾĕmeṯ ('loving devotion and faithfulness') in Exodus 34:6",
-          "Elijah's contest with Baal's prophets on Mount Carmel in 1 Kings 18",
+          "Jacob's nighttime ladder vision and consecrated stone pillar recorded at Bethel",
+          "The twin hammered silver trumpets guiding Israel's desert camp through Numbers",
+          "Yahweh's Sinai self-declaration of loving devotion and enduring faithfulness",
+          "Elijah's fire-answering covenant contest atop Mount Carmel recorded in Kings",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Exod 34:6–7",
         explanation:
-          "Right after 'tabernacled' echoes the wilderness sanctuary, John invokes Moses' Sinai revelation where Yahweh passed by proclaiming steadfast love and faithfulness.",
+          "Right after 'tabernacled' (eskēnōsen) echoes the wilderness sanctuary, John 1:14 invokes Moses' Sinai revelation in Exodus 34:6–7 where Yahweh proclaimed ḥeseḏ wǝʾĕmeṯ ('loving devotion and faithfulness').",
       },
       {
         prompt:
           "Why does Greek word order in John 1:1c (theos ēn ho logos) guard both full deity and distinct personhood?",
         options: [
-          "The article on ho logos marks the subject while pre-verbal anarthrous theos describes qualitative divine essence without collapsing the Word into the Father",
-          "Missing an article proves the Word was merely a divine messenger or lesser deity",
-          "Placing theos first shows the Father became the Word after the resurrection",
-          "Word order in Koine Greek carries no grammatical or theological significance",
+          "Fronted anarthrous theos marks qualitative deity without collapsing distinct Persons",
+          "Omitting the definite article classifies the Word as a secondary divine envoy",
+          "Fronting theos implies the Father later assumed the title Word after Easter",
+          "Flexible word order in Koine Greek serves purely stylistic rhythm in prologues",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "John 1:1",
         explanation:
-          "John carefully distinguishes ho logos from ton theon (v. 1b) while affirming the Word fully shares God's own nature—classic raw material of Trinitarian orthodoxy.",
+          "In John 1:1c (theos ēn ho logos), the article marks ho logos as subject while pre-verbal anarthrous theos identifies qualitative divine essence—distinguishing the Word from ton theon (v. 1b) while affirming full shared deity.",
       },
     ],
     godCharacterRecap: {
@@ -268,46 +268,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why do most textual critics prefer monogenēs theos ('one-and-only God') over ho monogenēs huios ('one-and-only Son') in John 1:18?",
         options: [
-          "Only late medieval manuscripts ever mention 'Son' anywhere in John",
-          "Monogenēs theos is supported by early diverse witnesses (P66, P75, א, B) and is the harder reading that forms a bookend with John 1:1",
-          "Greek grammar forbids pairing the word huios with the preposition eis",
-          "Early copyists routinely deleted 'Son' whenever Jesus performed miracles",
+          "Only late medieval minuscule copies preserve the noun Son anywhere inside John",
+          "Early diverse papyri back it, and the harder reading bookends John's opening line",
+          "Standard Koine usage avoids pairing the noun Son with spatial directional phrases",
+          "Early Alexandrian scribes regularly replaced Son with God in miracle narratives",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "John 1:1, 18",
         explanation:
-          "Textual honesty weighs both manuscript antiquity (2nd-century papyri) and transcriptional likelihood: scribes tend to harmonize unusual phrases toward familiar wording like John 3:16.",
+          "Monogenēs theos stands in early diverse witnesses (P66, P75, Sinaiticus, Vaticanus, early Syriac) and is the harder reading (lectio difficilior) forming a majestic bookend with John 1:1c; scribes tended to harmonize unusual wording toward familiar 'only Son' (John 3:16).",
       },
       {
         prompt:
           "How does Hebrews 11:17's use of monogenēs for Isaac clarify its meaning in John 1:14 and 1:18?",
         options: [
-          "It proves monogenēs strictly means 'only biological child ever born'",
-          "It indicates Isaac was older than Ishmael in Genesis chronology",
-          "It shows monogenēs highlights 'unique, one-of-a-kind, uniquely beloved' status—mirroring Hebrew yāḥîḏ rather than temporal creation",
-          "It restricts the word exclusively to Old Testament patriarchs",
+          "It confirms the adjective strictly denotes an only biological descendant ever born",
+          "It implies Isaac held seniority over Ishmael within the earlier Genesis narrative",
+          "It marks unique, peerless covenant status rather than temporal origin or creation",
+          "It confines the term's legitimate theological range to patriarchal narrative prose",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Gen 22:2; Heb 11:17",
         explanation:
-          "Because Abraham also fathered Ishmael, calling Isaac monogenēs confirms the word signifies peerless uniqueness and covenant love rather than 'created first.'",
+          "Because Abraham also fathered Ishmael, calling Isaac monogenēs (Hebrews 11:17, reflecting Hebrew yāḥîḏ in Genesis 22:2) confirms the word signifies peerless uniqueness and beloved status rather than 'created first.'",
       },
       {
         prompt:
           "What image links John 1:18's phrase eis ton kolpon ('at the Father's side') to John 13:23?",
         options: [
-          "A royal guard standing silently outside a palace gate",
-          "A scribe copying Torah scrolls beside a synagogue lamp",
-          "A fisherman mending torn nets on the shore of Galilee",
-          "The honored guest reclining intimately close against the host's chest at a banquet",
+          "An armed imperial sentinel posted silently outside a marble throne chamber",
+          "A dedicated temple scribe transcribing Torah scrolls beside an oil lamp",
+          "A Galilean fisherman repairing torn linen nets along the lakeside shore",
+          "An honored guest reclining close beside the host's chest at a shared meal",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "John 13:23–25",
         explanation:
-          "John intentionally echoes the banquet-table posture of closest trust and unguarded fellowship to describe the Son's eternal intimacy with the Father.",
+          "John intentionally echoes the banquet-table posture eis ton kolpon / en tō kolpō ('into/at the bosom', G2859, John 13:23–25) to convey closest trust and unguarded fellowship between Son and Father.",
       },
     ],
     godCharacterRecap: {
@@ -424,46 +424,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What does Luke's placement of asphaleia (G803) as the emphatic final word of his 42-word prologue reveal about his goal?",
         options: [
-          "He wrote primarily to outshine rival Greek poets in elegance",
-          "He wanted Theophilus to stand on reliable, unshakeable certainty regarding what had been taught",
-          "He planned to hide sensitive historical details behind coded parables",
-          "He meant that faith requires ignoring eyewitness facts entirely",
+          "He aimed chiefly to rival contemporary Greco-Roman epic poets in rhetorical flourish",
+          "He wanted Theophilus to stand on sturdy certainty regarding what he had learned",
+          "He intended to veil sensitive political details beneath literary periodic elegance",
+          "He implied mature devotion should rise above historical cross-checking of sources",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Luke 1:4",
         explanation:
-          "Literally meaning 'un-trippable footing,' asphaleia shows that rigorous historical research serves sturdy, confident Christian discipleship.",
+          "Literally meaning 'un-trippable footing' (from a- + sphallō), asphaleia (G803) shows that rigorous historical research serves sturdy, confident Christian discipleship.",
       },
       {
         prompt:
           "Why does Luke's honorific kratiste ('most excellent') for Theophilus matter historically?",
         options: [
-          "It proves Theophilus was the High Priest in Jerusalem",
-          "It was exclusively reserved for Old Testament prophets",
-          "It matches formal Roman administrative titles used in Acts (e.g., Festus in Acts 26:25), pointing to a respected real-world recipient/patron",
-          "It indicates Luke translated the entire Gospel from Latin",
+          "It identifies Theophilus as an unnamed presiding High Priest inside Jerusalem",
+          "It borrows an honorific reserved solely for Israel's classical prophetic guilds",
+          "It mirrors formal Roman titles in Acts, pointing to an actual respected patron",
+          "It indicates Luke translated an earlier administrative treatise from spoken Latin",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Acts 23:26; 26:25",
         explanation:
-          "Luke uses the exact same aristocratic title for Roman governors Felix and Festus, matching Greco-Roman patronage conventions for publishing historical works.",
+          "Luke uses the exact same aristocratic honorific kratiste ('most excellent', G2903) for Roman governors Felix (Acts 23:26) and Festus (Acts 26:25), matching Greco-Roman patronage conventions for historical works.",
       },
       {
         prompt:
           "How does Luke's style in verses 1–4 differ from verse 5 onward—and what does that shift accomplish?",
         options: [
-          "It switches from classical periodic Greek historiography into Septuagint-flavored Biblical Greek, linking verified history straight into Israel's unfolding Scripture story",
-          "It proves two unrelated authors accidentally stitched separate books together",
-          "It abandons historical dates and places after the preface finishes",
-          "It moves from Hebrew poetry straight into Roman legal contracts",
+          "It shifts from classical historiography into Septuagint-style sacred continuation",
+          "It signals two independent authors whose opening fragments were later stitched",
+          "It abandons historical anchors and civic dates once the opening prelude ends",
+          "It transitions smoothly from Hebrew poetic parallelism into Roman legal prose",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Luke 1:1–5",
         explanation:
-          "Luke signals both audiences effortlessly: classical historiographical rigor in vv. 1–4, then sacred continuation of Old Testament promise starting with Zechariah and Elizabeth.",
+          "Luke addresses both audiences effortlessly: classical historiographical rigor in vv. 1–4 (42-word periodic sentence), then Septuagint-flavored Biblical Greek continuing Old Testament promise starting with Zechariah and Elizabeth.",
       },
     ],
     godCharacterRecap: {
@@ -579,46 +579,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does reading genitive eudokias (with final sigma) rather than nominative eudokia transform Luke 2:14?",
         options: [
-          "It narrows the angels' message strictly to Roman citizens",
-          "It confirms Jesus was born inside Jerusalem's Temple courtyard",
-          "It transforms the song from a vague wish for human goodwill into a two-line promise of peace resting on those favored by God's grace",
-          "It removes the parallel between glory in the highest and peace on earth",
+          "It restricts the angelic peace announcement primarily to Roman civic provinces",
+          "It relocates the nativity narrative squarely inside Jerusalem's outer sanctuary",
+          "It grounds peace in God's gracious favor rather than vague human goodwill",
+          "It weakens the poetic balance linking heaven's highest glory with earthly peace",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Eph 1:5; Rom 5:1",
         explanation:
-          "Oldest uncial manuscripts and the Qumran parallel bǝnê rǝṣônô unite behind genitive eudokias—grounding peace squarely in God's sovereign favor.",
+          "Oldest uncial manuscripts (Sinaiticus, Alexandrinus, Vaticanus, Bezae) and the Qumran parallel bǝnê rǝṣônô unite behind genitive eudokias (G2107)—forming a crisp two-line parallelism grounding peace in God's sovereign favor.",
       },
       {
         prompt:
           "Which Roman imperial parallel sharpens Luke 2:10–11's proclamation of 'good news' and 'Savior'?",
         options: [
-          "The Priene Inscription praising Caesar Augustus' birthday as euangelion and calling him sōtēr bringing peace",
-          "Hannibal's victory march across the Alps into Italy",
-          "Greek philosophical dialogues from Plato's Republic",
-          "Egyptian building inscriptions celebrating Ramses II's temples",
+          "The Priene Inscription hailing Caesar Augustus' birth as good news and savior",
+          "Classical Latin chronicles recounting Hannibal's military crossing of the Alps",
+          "Civic constitutional sketches drawn from Plato's philosophical dialogues",
+          "New Kingdom temple reliefs celebrating the campaigns of Pharaoh Ramses",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Luke 2:1, 10–11",
         explanation:
-          "By framing the birth against Augustus' census, Luke boldly transfers Rome's proudest royal propaganda titles onto a feeding-trough child.",
+          "By framing the birth against Augustus' census (Luke 2:1), Luke echoes the 9 BC Priene Inscription's royal titles—euangelion ('good news'), sōtēr ('savior'), and peace—and transfers them onto a feeding-trough child.",
       },
       {
         prompt:
           "What discovery from the Dead Sea Scrolls silenced doubts about the Greek idiom 'people of His favor' in Luke 2:14?",
         options: [
-          "A Greek fragment of the Christmas carol Silent Night",
-          "A coin stamped with the phrase 'Glory in the highest'",
-          "A Latin translation of Isaiah 53 quoting Bethlehem shepherds",
-          "The exact Hebrew parallel bǝnê rǝṣônô ('sons of His good pleasure') in the Qumran Thanksgiving Hymns",
+          "A Hellenistic papyrus fragment preserving an early nativity liturgical hymn",
+          "A struck Judean bronze coin displaying the acclamation glory in the highest",
+          "A Latin translation of Isaiah's servant songs citing Bethlehem's night shepherds",
+          "A Hebrew parallel naming sons of God's good pleasure in Qumran Thanksgiving Hymns",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Luke 2:14",
         explanation:
-          "Qumran confirmed that 'people of God's good pleasure' was natural first-century Jewish theology honoring sovereign grace.",
+          "Qumran Thanksgiving Hymns (1QH 12:32–33) preserved the exact Semitic idiom bǝnê rǝṣônô ('sons/people of His favor / good pleasure'), confirming Luke's phrase reflects natural first-century Jewish theology of sovereign grace.",
       },
     ],
     godCharacterRecap: {
@@ -735,46 +735,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which rabbinic interpretive technique explains why Jesus inserted a clause from Isaiah 58:6 straight into Isaiah 61:1–2?",
         options: [
-          "Allegorical replacement ignoring the Old Testament context",
-          "Gezerah shavah—linking two passages sharing the exact catchword aphesis ('release/liberty')",
-          "Textual error caused by a missing column on the Nazareth scroll",
-          "Peshitta harmonization added two centuries after Luke wrote",
+          "Allegorical replacement detaching prophecy from its original Israelite setting",
+          "Gezerah shavah linking two scrolls sharing the identical release catchword",
+          "Haphazard conflation reflecting a missing column in Nazareth's scroll copy",
+          "Later Syriac harmonization introduced during early Byzantine liturgical editing",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Isa 58:6; 61:1–2",
         explanation:
-          "Both LXX passages hinge on aphesis (G859), reflecting Leviticus 25:10's Jubilee liberty and allowing Jesus to fuse them naturally into one programmatic manifesto.",
+          "Both LXX Isaiah 58:6 and 61:1 hinge on aphesis (G859, 'release/liberty'), reflecting Leviticus 25:10's Jubilee and allowing Jesus to fuse them via rabbinic gezerah shavah ('equal decree').",
       },
       {
         prompt:
           "Why did Jesus stop reading mid-sentence right before Isaiah 61:2's 'day of vengeance of our God'?",
         options: [
-          "He ran out of reading time before the Sabbath meal",
-          "The Nazareth scroll omitted the second half of Isaiah 61:2",
-          "He intentionally delayed judgment's final clause to inaugurate the present era of Jubilee favor first",
-          "He rejected the concept of divine justice in the prophets",
+          "Liturgical village customs limited synagogue readings prior to the Sabbath meal",
+          "The local Nazareth scroll lacked the closing clause preserved in Judean copies",
+          "He intentionally paused to open the present era of Jubilee favor before judgment",
+          "He sought to soften prophetic expectations of future divine justice in Israel",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Isa 61:2; Luke 4:19",
         explanation:
-          "Closing the scroll before 'day of vengeance' reveals the two-stage unfolding of God's Kingdom: first the extended season of grace, then final vindication at Christ's return.",
+          "Closing the scroll before 'the day of vengeance' reveals the two-stage unfolding of God's Kingdom: first the extended season of gracious Jubilee favor (eniauton kyriou dekton, G1184), then final vindication at Christ's return.",
       },
       {
         prompt:
           "What dual meaning does Luke preserve in Greek aphesis (G859) across his Gospel and Acts?",
         options: [
-          "Political revolution and military taxation",
-          "Ritual sacrifice and temple architecture",
-          "Scroll preservation and synagogue liturgy",
-          "Both whole-person Jubilee release from oppression and forgiveness of sins",
+          "Armed civic renewal coupled with reformed provincial Roman taxation policy",
+          "Seasonal sacrificial atonement paired with renewed Jerusalem sanctuary walls",
+          "Faithful scribal preservation paired with standardized synagogue liturgy",
+          "Whole-person Jubilee liberation alongside full forgiveness of human sins",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Luke 1:77; 24:47",
         explanation:
-          "Holding Luke 4:18 alongside Luke 24:47 proves Jesus heals the entire person—releasing captives from bondage and lifting guilt before God.",
+          "Holding Luke 4:18 alongside Luke 1:77 and 24:47 shows aphesis (G859) heals the entire person—releasing captives from oppression and lifting guilt before God.",
       },
     ],
     godCharacterRecap: {
@@ -891,46 +891,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Ezekiel 36:25–27 best explain Jesus' phrase 'born of water and the Spirit' in John 3:5?",
         options: [
-          "Ezekiel describes ceremonial hand-washing before entering a synagogue banquet",
-          "Jesus rebukes Nicodemus as 'Israel's teacher' (v. 10) for missing God's promised New-Covenant pairing of cleansing water and an indwelling Spirit",
-          "It refers exclusively to crossing the Jordan River under Joshua",
-          "It predicts rainstorms falling during the Feast of Tabernacles",
+          "Ezekiel legislates ceremonial hand-washing preceding shared synagogue meals",
+          "Jesus expects Israel's teacher to recognize promised cleansing water and Spirit",
+          "The phrase echoes Joshua's historic crossing through the parted Jordan River",
+          "It anticipates seasonal autumn rains arriving during the Tabernacles feast",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Ezek 36:25–27; John 3:10",
         explanation:
-          "Holding v. 5 beside v. 10 shows Jesus expects a master of Hebrew Scripture to recognize Ezekiel's promise of washing water plus Spirit-powered heart transformation.",
+          "Holding John 3:5 beside v. 10 ('Are you Israel's teacher?') shows Jesus expects a master of Hebrew Scripture to recognize Ezekiel 36:25–27's promise of washing water plus Spirit-powered heart transformation.",
       },
       {
         prompt:
           "What grammatical voice in gennēthē anōthen (John 3:3) underscores that new birth is pure divine gift?",
         options: [
-          "Passive voice—expressing something wrought upon you from above rather than achieved by self-effort",
-          "Active imperative—commanding listeners to manufacture their own rebirth",
-          "Future middle—promising gradual self-improvement over decades",
-          "Perfect active—crediting ancestral Torah heritage as sufficient",
+          "Passive voice, presenting new birth as a gift wrought upon us from above",
+          "Active imperative, summoning hearers to initiate their own spiritual renewal",
+          "Future middle, signaling steady moral cultivation unfolding across decades",
+          "Perfect active, crediting ancestral Torah heritage as sufficient standing",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "John 1:12–13; 3:3",
         explanation:
-          "Aorist passive subjunctive gennēthē reinforces John 1:13: believers are born not of human will or descent, but sovereignly of God.",
+          "Aorist passive subjunctive gennēthē (with anōthen, G509, 'again / from above') reinforces John 1:12–13: believers are born not of human will or descent, but sovereignly of God.",
       },
       {
         prompt:
           "Which Hebrew word lies behind John 3:8's deliberate double-meaning linking blowing wind and the Holy Spirit?",
         options: [
-          "Dāḇār ('word/speech')",
-          "Ḥeseḏ ('steadfast covenant love')",
-          "Šālôm ('wholeness/peace')",
-          "Rûaḥ ('wind / breath / Spirit'—as in Ezekiel 37:9)",
+          "Dāḇār spanning spoken decree and creative action",
+          "Ḥeseḏ spanning steadfast mercy and covenant bond",
+          "Šālôm spanning civic harmony and inner wholeness",
+          "Rûaḥ spanning blowing wind, breath, and Spirit",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Ezek 37:9–10",
         explanation:
-          "Both Hebrew rûaḥ and Greek pneuma hold wind, breath, and Spirit inside one noun, turning an unseen breeze into a vivid portrait of the Spirit's sovereign work.",
+          "Both Hebrew rûaḥ (H7307, Ezekiel 37:9–10) and Greek pneuma (G4151) hold wind, breath, and Spirit inside one noun, turning an unseen breeze into a vivid portrait of the Spirit's sovereign work.",
       },
     ],
     godCharacterRecap: {
@@ -1046,46 +1046,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What critical lexical distinction separates ptōchos (G4434) in Matthew 5:3 from the ordinary Greek word penēs?",
         options: [
-          "Ptōchos describes destitute, empty-handed reliance on mercy rather than modest self-supporting working poor (penēs)",
-          "Penēs refers strictly to priests serving inside the Jerusalem Temple",
-          "Ptōchos means someone who secretly hoards wealth while acting humble",
-          "The two words are unrelated synonyms borrowed from Latin poetry",
+          "The chosen word marks destitute empty-handed reliance rather than modest labor",
+          "The contrasting term applied specifically to Levitical personnel at the temple",
+          "The chosen word portrayed wealthy citizens displaying outward ascetic humility",
+          "Both terms functioned as interchangeable poetic loans adapted from Latin prose",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Matt 5:3; Isa 61:1",
         explanation:
-          "By choosing ptōchos, Jesus strips away every shred of self-leverage: Kingdom flourishing starts in honest recognition of needing grace.",
+          "Greek ptōchos (G4434) names the beggar with zero leverage—contrasting with penēs (working poor)—stripping away self-reliance so Kingdom flourishing starts in honest need of grace (echoing Isaiah 61:1).",
       },
       {
         prompt:
           "What literary function do the twin present-tense verbs estin ('is') serve in Matthew 5:3 and 5:10?",
         options: [
-          "They cancel out the six future promises sitting between them",
-          "They restrict Kingdom blessings strictly to the final end of time",
-          "They form an inclusio envelope anchoring all six future-tense promises inside present-tense Kingdom ownership right now",
-          "They indicate Matthew translated two different sermons by accident",
+          "They qualify the intervening six future verbs as conditional ethical aspirations",
+          "They postpone every promised blessing exclusively toward the end of history",
+          "They frame the six future promises inside present-tense Kingdom ownership now",
+          "They hint that Matthew joined two originally separate Galilean sermon sources",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Matt 5:3–10",
         explanation:
-          "Wrapping six future divine passives between two present-tense declarations teaches the classic 'already and not yet' rhythm of God's Kingdom.",
+          "Wrapping six future divine passives between two present-tense estin ('is') declarations forms an inclusio teaching the classic 'already and not yet' rhythm of God's Kingdom.",
       },
       {
         prompt:
           "How does Matthew 5:5 ('the meek will inherit the earth') draw directly from Psalm 37:11?",
         options: [
-          "It promises quiet military expansion over neighboring empires",
-          "It echoes Israel's wisdom hope that humble waiters trusting God—not grasping oppressors—receive His restored creation",
-          "It teaches passive withdrawal from all public mercy and justice",
-          "It reinterprets the promised land purely as an invisible abstract idea",
+          "It hints at quiet territorial gains overtaking neighboring Hellenistic realms",
+          "It echoes wisdom hope that humble trusters inherit God's restored creation",
+          "It commends silent withdrawal from civic mercy, advocacy, and public justice",
+          "It spiritualizes land promises solely into an abstract inward serenity state",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Ps 37:7–11",
         explanation:
-          "Meekness (praus) in both Psalm 37 and Matthew 5 means strength entrusted to God's justice rather than seized through ruthless retaliation.",
+          "Meekness (praus, G4239) in both Psalm 37:7–11 and Matthew 5:5 means strength entrusted to God's justice rather than seized through ruthless retaliation.",
       },
     ],
     godCharacterRecap: {
@@ -1202,46 +1202,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Matthew 24:2 illuminate the meaning of katalyō (G2647) when contrasted with plēroō (G4137) in Matthew 5:17?",
         options: [
-          "Both verbs refer specifically to carving new stone tablets at Sinai",
-          "Katalyō means literal demolition stone from stone—sharpening Jesus' claim that He came to bring the Law and Prophets to intended completion rather than dismantle them",
-          "Katalyō means memorizing Scripture while plēroō means hiding it in scrolls",
-          "It shows Jesus intended to rebuild Herod's Temple out of marble",
+          "Both verbs evoke the chiseling of renewed stone covenant tablets at Mount Sinai",
+          "Demolishing stone from stone sharpens how Jesus brings Scripture to completion",
+          "The first means rote recitation while the second means depositing scrolls safely",
+          "The pairing signals plans to rebuild Herod's sanctuary complex out of white marble",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Matt 5:17; 24:2",
         explanation:
-          "Seeing katalyō in Temple demolition removes any soft reading: Jesus brings the Hebrew Scriptures to full blossom, never smashing them into rubble.",
+          "Seeing katalyō (G2647) describe Temple demolition in Matthew 24:2 removes any soft reading: with plēroō (G4137), Jesus brings Law and Prophets to full blossom rather than smashing them.",
       },
       {
         prompt:
           "Which Old Testament letter and scribal detail lie behind Greek iōta (G2503) and keraia (G2762) in Matthew 5:18?",
         options: [
-          "The largest letter aleph and thick margin ink blots",
-          "Greek vowels painted in gold leaf atop chapter headings",
-          "Aramaic paragraph breaks separating poetic stanzas",
-          "Tiny Hebrew yod (י) and the minuscule corner pen-stroke distinguishing letters like daleth (ד) from resh (ר)",
+          "Oversized opening alephs alongside heavy decorative margin flourishes",
+          "Greek vowel markers gilded atop major liturgical chapter divisions",
+          "Standard Aramaic paragraph markers dividing prophetic poetic stanzas",
+          "Tiny Hebrew yod and the minute corner stroke distinguishing similar letters",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Matt 5:18",
         explanation:
-          "Changing one microscopic stroke could turn 'one God' (ʾeḥāḏ) into 'another god' (ʾaḥēr)—highlighting Jesus' deep confidence in Scripture's exact trustworthiness.",
+          "Greek iōta (G2503) represents Hebrew yod (י), and keraia (G2762, 'little horn') marks the serif separating dāleṯ (ד) from rēš (ר)—where one stroke turns 'One God' (ʾeḥāḏ) into 'another' (ʾaḥēr).",
       },
       {
         prompt:
           "In light of Matthew 5:21–48 and Jeremiah 31:33, what does 'surpassing righteousness' (v. 20) actually describe?",
         options: [
-          "Adding extra human rules beyond the Pharisees' existing traditions",
-          "Completely abandoning moral obedience after expressing verbal faith",
-          "Qualitative, Spirit-rooted heart righteousness fulfilling the Law's inner goal of love",
-          "Publicly broadcasting acts of fasting and charity on street corners",
+          "Multiplying protective oral fences beyond existing Pharisaic boundary rules",
+          "Relaxing concrete ethical obedience once inner verbal belief is affirmed",
+          "Spirit-rooted heart righteousness fulfilling the Law's inner goal of love",
+          "Practicing conspicuous fasting and almsgiving to inspire civic devotion",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Jer 31:31–34; Matt 5:20",
         explanation:
-          "Jesus deepens righteousness from external compliance to transformed motives—reaching all the way inside anger, desire, truthfulness, and enemy-love.",
+          "Jesus deepens righteousness (dikaiosynē, G1343) from external compliance to transformed motives—echoing Jeremiah 31:31–34 across anger, desire, truthfulness, and enemy-love.",
       },
     ],
     godCharacterRecap: {
@@ -1358,46 +1358,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What two scholarly etymologies frame the rare Greek adjective epiousios (G1967) in Matthew 6:11?",
         options: [
-          "Epi + ousia ('necessary for existence') and epi + ienai ('for the coming day')",
-          "Epi + autos ('self-baked') and epi + nous ('intellectual food')",
-          "Epi + chronos ('ancient grain') and epi + kosmos ('imperial ration')",
-          "Latin borrowings meaning 'unleavened Passover loaf' and 'Sabbath bread'",
+          "Compounds meaning necessary for existence and for the coming day",
+          "Compounds meaning self-kneaded grain and contemplative soul food",
+          "Compounds meaning ancient harvest wheat and imperial citizen ration",
+          "Latin loanwords denoting Passover loaf and weekly Sabbath bread",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Exod 16:4; Matt 6:11",
         explanation:
-          "Honest exegesis presents both viable derivations—sustenance needed for life and bread for the coming day—both teaching daily reliance like wilderness manna.",
+          "Rare adjective epiousios (G1967) invites two honest derivations—epi + ousia ('necessary for existence') and epi + ienai ('for the coming day')—both teaching daily reliance like Exodus 16:4's manna.",
       },
       {
         prompt:
           "Why does Matthew 6:12 translate 'debts' (opheilēmata) where Luke 11:4 translates 'sins' (hamartias)?",
         options: [
-          "Luke accidentally skipped the financial parable from Matthew 18",
-          "Matthew exclusively applied the prayer to Roman tax collectors",
-          "Both accurately render the single underlying Aramaic noun ḥôḇāʾ, which covers financial debt and moral guilt together",
-          "The two Gospels teach two completely unrelated forgiveness prayers",
+          "Luke likely omitted the financial forgiveness parable recorded later in Matthew",
+          "Matthew tailored the model prayer primarily toward Judean tax administrators",
+          "Both render one underlying Aramaic noun covering debt and moral guilt alike",
+          "Each evangelist preserves a distinct prayer aimed at separate synagogue settings",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Luke 11:4; Matt 6:12",
         explanation:
-          "Aramaic ḥôḇāʾ naturally holds both meanings, offering striking linguistic confirmation of Jesus' authentic spoken prayer behind both Greek texts.",
+          "Aramaic ḥôḇāʾ naturally spans financial debt (opheilēmata, G3783) and moral guilt (hamartias), giving linguistic confirmation of Jesus' authentic spoken prayer behind both Greek texts.",
       },
       {
         prompt:
           "What spiritual discipline does the structural order of Matthew 6:9–13 build into a praying heart?",
         options: [
-          "Listing personal emergencies first so God hears urgency immediately",
-          "Demanding protection from hardship as proof of strong personal merit",
-          "Replacing communal 'our' language with strictly private 'my' requests",
-          "Centering God's Name, Kingdom, and will first before voicing daily needs for bread, pardon, and rescue",
+          "Prioritizing pressing personal crises immediately to express earnest urgency",
+          "Invoking deliverance from trials as confirmation of prior covenant merit",
+          "Exchanging communal petition pronouns for focused individual confession",
+          "Honoring God's Name, Kingdom, and will first before voicing daily needs",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Ezek 36:22–23; Matt 6:9–13",
         explanation:
-          "Aligning with God's glory before bringing our needs re-anchors anxious hearts inside the Father's wider sovereign care.",
+          "Aligning with God's glory (echoing Ezekiel 36:22–23) before bringing petitions for bread, pardon, and rescue re-anchors anxious hearts inside the Father's wider sovereign care.",
       },
     ],
     godCharacterRecap: {
@@ -1514,46 +1514,46 @@ export const SCHOLAR_DEEP_ERA_9A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What is the most linguistically honest explanation for Matthew pairing masculine Petros (G4074) with feminine petra (G4073) in Matthew 16:18?",
         options: [
-          "Greek gender naturally requires masculine Petros for a man's personal name alongside feminine petra for bedrock—reflecting one repeated Aramaic word, Kēpāʾ",
-          "Petros always meant 'tiny pebble' in Koine Greek while petra always meant 'mountain'",
-          "Matthew accidentally mixed together two unrelated parables about stones",
-          "Jesus was addressing Simon's wife instead of Simon himself",
+          "Greek gender assigns masculine Petros to a man beside feminine petra for rock",
+          "Koine Greek consistently reserved Petros for small pebbles and petra for cliffs",
+          "Editorial assembly likely combined two independent Galilean rock sayings here",
+          "The feminine noun shifts Jesus' focus away from Simon toward a female disciple",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Matt 16:18; 1 Cor 1:12",
         explanation:
-          "Holding both Koine Greek gender rules and the Syriac/Aramaic Kēpāʾ pun avoids partisan overstatements while honoring how naturally Matthew preserves Jesus' voice.",
+          "Holding both Koine Greek gender rules (Petros, G4074 / petra, G4073) and the underlying repeated Aramaic word Kēpāʾ (Cephas, G2786) avoids partisan oversimplification while honoring Jesus' natural speech.",
       },
       {
         prompt:
           "Which Old Testament image explains Jesus handing Peter 'the keys of the kingdom' in Matthew 16:19?",
         options: [
-          "The golden key unlocking Noah's Ark after the flood subsided",
-          "The silver trumpets summoning Israel's tribes in Numbers 10",
-          "Eliakim receiving the royal steward's key of David's palace in Isaiah 22:22",
-          "Aaron's engraved breastplate gems worn on the Day of Atonement",
+          "The golden latch sealing Noah's Ark until the receding floodwaters cleared",
+          "The twin silver trumpets assembling Israel's tribes throughout the camp",
+          "Eliakim receiving the royal steward's key over David's palace household",
+          "The engraved gemstone breastplate borne annually by Aaron inside the veil",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Isa 22:20–22; Matt 16:19",
         explanation:
-          "Just as Eliakim exercised delegated palace stewardship—opening and shutting under the King—Jesus entrusts authorized Gospel stewardship to His apostles.",
+          "Just as Eliakim received the royal key (Hebrew maptēaḥ, LXX kleidas, G2807) in Isaiah 22:20–22—opening and shutting under the King—Jesus entrusts authorized Gospel stewardship to His apostles.",
       },
       {
         prompt:
           "Why does the military image 'the gates of Hades will not prevail' (Matthew 16:18) cast the church on offense rather than defense?",
         options: [
-          "Because 'gates' are defensive walls and locks—death's fortress cannot resist the advancing, resurrection-powered mission of Christ's church",
-          "Because early Christians built armored stone gates around Jerusalem",
-          "Because gates historically led armies into open battle",
-          "Because Hades was a neighboring Roman province threatening Galilee",
+          "Gates are defensive locks, so death cannot stop the advancing risen church",
+          "Early believers anticipated fortifying literal stone ramparts in Jerusalem",
+          "Ancient fortified gates served primarily as mobile assault lines in siege",
+          "Hades alluded metaphorically to a border province threatening northern Galilee",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Matt 16:18; Rev 1:18",
         explanation:
-          "Gates stay bolted in place; Jesus guarantees His risen authority storms right past death's locked doors rather than merely surviving behind walls.",
+          "Gates (pylai) stay bolted in place; Jesus guarantees His risen authority storms right past death's locked doors (cf. Revelation 1:18) rather than merely surviving behind walls.",
       },
     ],
     godCharacterRecap: {

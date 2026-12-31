@@ -46,15 +46,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What shift in God's Name happens between verses 1–6 and verses 7–14 of Psalm 19?",
-        options: ["Creator 'El' to covenant 'YHWH'", "No shift at all", "YHWH to Baal", "King to Judge"],
+        options: [
+          "Creator El shifts to covenant YHWH",
+          "Shepherd shifts to distant Judge",
+          "Covenant YHWH shifts to rival El",
+          "King shifts to silent Witness",
+        ],
         correctIndex: 0,
-        explanation: "David distinguishes cosmic general revelation from personal covenant revelation.",
+        explanation: "David distinguishes general revelation in creation (El) from personal covenant revelation in Scripture (YHWH, repeated seven times in vv. 7–14).",
       },
       {
         prompt: "How does Psalm 19 treat the sun compared to neighboring ancient religions?",
-        options: ["As a rival deity", "As a created servant joyfully running God's track", "As an evil omen", "As a human king"],
+        options: [
+          "As a competing sky god subordinated to Yahweh",
+          "As a created servant running God's course",
+          "As an omen of drought calling for royal fasts",
+          "As a symbol of Israel's earthly monarchy",
+        ],
         correctIndex: 1,
-        explanation: "Genesis and the Psalms strip the sun of divinity while celebrating God's handiwork.",
+        explanation: "Unlike neighbors who worshipped Shamash, David strips the sun of divinity and celebrates it as an eager creature obeying God's track.",
       },
     ],
     reflectionPrompt: "Which 'book'—creation or Scripture—has spoken loudest to you this week?",
@@ -98,15 +108,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Why is 'There is a river whose streams make glad the city of God' surprising geographically?",
-        options: ["Jerusalem actually had no great river—only the small Gihon Spring", "Jerusalem sat on an ocean island", "The Euphrates ran through it", "It rained daily all summer"],
+        options: [
+          "Jerusalem had no major river, only the Gihon Spring",
+          "Jerusalem lay along a wide coast without freshwater wells",
+          "The Euphrates branched directly through Judah's hillside",
+          "Heavy summer storms flooded Jerusalem's valley each week",
+        ],
         correctIndex: 0,
-        explanation: "The psalm contrasts God's quiet spiritual provision with mighty river-empires like Egypt and Assyria.",
+        explanation: "Unlike river-empires like Egypt or Babylon, Jerusalem depended on a modest spring—making the 'river' a vivid image of God's quiet, unfailing presence.",
       },
       {
         prompt: "What does the Hebrew imperative translated 'Be still' literally command?",
-        options: ["Fall asleep", "Let go / drop your weapons and strive no more", "Leave the city", "Whisper quietly"],
+        options: [
+          "Keep complete silence inside the temple courtyard",
+          "Let go, drop your weapons, and stop striving",
+          "Retreat quietly behind Jerusalem's inner walls",
+          "Wait peacefully until midnight watch has passed",
+        ],
         correctIndex: 1,
-        explanation: "It calls both anxious hearts and hostile armies to surrender control to the true King.",
+        explanation: "Addressed to warring nations (harpû), it commands both hostile armies and anxious hearts to surrender control to the reigning King.",
       },
     ],
     reflectionPrompt: "What 'weapon' of anxiety or self-reliance is God inviting you to set down today?",
@@ -150,15 +170,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Who wrote Psalm 90—making it the oldest psalm in the Psalter?",
-        options: ["King Solomon", "Moses", "Asaph", "Nehemiah"],
+        options: [
+          "King Solomon after completing the temple",
+          "Moses during the wilderness years",
+          "Asaph leading Levitical choirs in Zion",
+          "Nehemiah returning from Persian exile",
+        ],
         correctIndex: 1,
-        explanation: "It is titled 'A prayer of Moses the man of God' and opens Book IV of the Psalms.",
+        explanation: "Titled 'A prayer of Moses the man of God,' Psalm 90 is the oldest psalm in the Psalter and opens Book IV (Psalms 90–106).",
       },
       {
         prompt: "How does Psalm 90 respond to the brevity of human life?",
-        options: ["By giving up on meaningful work", "By asking God for wisdom to number our days and establish our work", "By denying death exists", "By seeking immortality potions"],
+        options: [
+          "By retreating from labor since earthly deeds fade away",
+          "By asking God for wisdom to number days and bless our work",
+          "By insisting disciplined virtue extends life past ninety",
+          "By focusing strictly on temple vows rather than daily toil",
+        ],
         correctIndex: 1,
-        explanation: "Mortality teaches us to invest our brief days in eternal love and joyful service.",
+        explanation: "Facing mortality honestly drives Moses to seek wise hearts, morning satisfaction in God's love, and lasting meaning in ordinary labor.",
       },
     ],
     reflectionPrompt: "If God establishes the 'work of your hands,' what small act today holds lasting value?",
@@ -202,15 +232,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which foundational Old Testament passage does David echo in Psalm 103:8?",
-        options: ["Exodus 34:6–7", "Judges 17:6", "Genesis 11:4", "Deuteronomy 28:1"],
+        options: [
+          "Exodus 34:6–7, God's covenant character creed",
+          "Judges 17:6, describing Israel's moral chaos",
+          "Genesis 11:4, recalling the pride of Babel",
+          "Deuteronomy 28:1, listing harvest blessings",
+        ],
         correctIndex: 0,
-        explanation: "God's self-revelation to Moses fuels David's song of praise.",
+        explanation: "Psalm 103:8 recites Sinai's most-quoted self-description of the LORD: compassionate, gracious, slow to anger, and abounding in steadfast love.",
       },
       {
         prompt: "What does Psalm 103:14 say God remembers about human beings?",
-        options: ["Only our failures", "That we are dust", "Our net worth", "Nothing at all"],
+        options: [
+          "Every unspoken boast hidden in our hearts",
+          "That we are formed from fragile dust",
+          "The exact measure of our temple offerings",
+          "The deeds of our ancestors across four ages",
+        ],
         correctIndex: 1,
-        explanation: "God's compassion takes our frailty fully into account.",
+        explanation: "God treats repentant sinners with a tender father's compassion (rāḥam), fully mindful of our frailty.",
       },
     ],
     reflectionPrompt: "List three specific 'benefits' (vv. 3–5) you want your soul to stop forgetting this week.",
@@ -254,15 +294,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew verb repeats six times in Psalm 121's eight verses?",
-        options: ["Bārāʾ (create)", "Šāmar (keep / watch over)", "Mālak (reign)", "Šîr (sing)"],
+        options: [
+          "Bārāʾ, meaning to create",
+          "Šāmar, meaning to keep or watch",
+          "Mālak, meaning to reign as king",
+          "Šîr, meaning to sing aloud",
+        ],
         correctIndex: 1,
-        explanation: "The drumbeat of 'keeps / watches over' wraps anxious pilgrims in assurance.",
+        explanation: "Šāmar repeats six times across Psalm 121's eight verses, wrapping anxious pilgrims in assurance of God's sleepless vigilance.",
       },
       {
         prompt: "Why did Jewish families sing Psalms 120–134 as 'Songs of Ascents'?",
-        options: ["They were literally climbing up the steep road to Jerusalem for festivals", "They lived underground", "They were climbing Mount Sinai", "They were astronomers"],
+        options: [
+          "They climbed steeply up toward Jerusalem for festivals",
+          "They climbed Mount Sinai yearly to renew the covenant",
+          "They sang while ascending the temple choir steps alone",
+          "They remembered Israel's escape up from Egypt's marshes",
+        ],
         correctIndex: 0,
-        explanation: "Jerusalem sits high in the Judean hill country (~2,550 ft elevation).",
+        explanation: "Jerusalem rises roughly 2,550 feet above sea level—pilgrims traveling from Jericho climbed about 3,400 vertical feet for the annual feasts.",
       },
     ],
     reflectionPrompt: "Where in your 'going out and coming in' do you most need to remember God stays awake?",
@@ -306,15 +356,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Proverbs 8 picture Wisdom calling out at the city gates?",
-        options: ["Gates were abandoned ruins", "City gates were the public center of commerce, courts, and daily life", "Wisdom only speaks to guards", "Gates were secret tunnels"],
+        options: [
+          "City gates served mainly as isolated watchtowers",
+          "City gates hosted commerce, courts, and public life",
+          "Wisdom addressed only soldiers guarding the walls",
+          "Merchants hid sacred scrolls beneath the gate stones",
+        ],
         correctIndex: 1,
-        explanation: "Godly wisdom belongs in everyday work, relationships, and decisions.",
+        explanation: "Multi-chambered gates at sites like Megiddo and Tel Dan functioned as courthouse, marketplace, and council hall—Wisdom belongs in everyday public life.",
       },
       {
         prompt: "How does the New Testament connect to Proverbs 8's cosmic Wisdom?",
-        options: ["It discards it", "Paul calls Christ 'the wisdom of God' (1 Cor 1:24)", "It assigns it to angels", "It equates it with Rome"],
+        options: [
+          "It limits Wisdom to Solomon's early reign",
+          "Paul calls Christ the wisdom of God",
+          "It identifies Wisdom strictly with angels",
+          "It contrasts Wisdom with Jesus' parables",
+        ],
         correctIndex: 1,
-        explanation: "Christ embodies and fulfills the creative wisdom of God.",
+        explanation: "In 1 Corinthians 1:24 (and alongside John 1 and Colossians 1), the New Testament reveals Christ Himself as the embodied Wisdom of God.",
       },
     ],
     reflectionPrompt: "What noisy 'crossroads' decision in your week needs God's public, practical wisdom?",
@@ -361,15 +421,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew poetic tool powers most of Proverbs 15?",
-        options: ["Sonnet rhyme", "Antithetic parallelism (contrasting wise vs. foolish)", "Chronological genealogy", "Acrostic letters only"],
+        options: [
+          "Layered rhyme echoing temple song lyrics",
+          "Antithetic parallelism contrasting wise and foolish",
+          "Genealogical lists tracing royal descendants",
+          "Twenty-two-letter alphabetical acrostic stanzas",
+        ],
         correctIndex: 1,
-        explanation: "Crisp contrasts sharpen memory and moral judgment.",
+        explanation: "Two-line antithetic parallelism locks opposite images side by side, making moral wisdom crisp and memorable.",
       },
       {
         prompt: "What does Proverbs 18:13 warn against?",
-        options: ["Asking questions", "Answering a matter before listening fully", "Speaking quietly", "Studying history"],
+        options: [
+          "Asking elders for advice before deciding",
+          "Answering a matter before listening fully",
+          "Speaking gently inside tense arguments",
+          "Reviewing past history during court trials",
+        ],
         correctIndex: 1,
-        explanation: "Patient listening precedes wise speech.",
+        explanation: "Interrupting and speaking before listening breeds folly and shame; patient ears precede wise speech.",
       },
     ],
     reflectionPrompt: "Where can one 'gentle answer' lower the temperature in a tense conversation this week?",
@@ -413,15 +483,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Hebrew phrase 'ʾēšeṯ ḥayil' ('noble/virtuous woman') literally echo?",
-        options: ["Timid silence", "Mighty warrior / person of valor and strength", "Royal crown", "Idle luxury"],
+        options: [
+          "Quiet restraint confined strictly to home duties",
+          "A mighty warrior marked by valor and strength",
+          "A royal priestess leading festival processions",
+          "A retired elder admired for quiet contemplation",
+        ],
         correctIndex: 1,
-        explanation: "The same word *ḥayil* describes valiant warriors in Joshua and Judges!",
+        explanation: "Hebrew ḥayil normally describes valiant warriors (like Gideon and David)—celebrating bold, resourceful strength paired with mercy.",
       },
       {
         prompt: "Which Old Testament woman is explicitly given this same title (Ruth 3:11)?",
-        options: ["Ruth", "Jezebel", "Delilah", "Athaliah"],
+        options: [
+          "Ruth, Boaz's loyal Moabite bride",
+          "Jezebel, queen of northern Israel",
+          "Delilah, living in Sorek's valley",
+          "Athaliah, usurper in Jerusalem",
+        ],
         correctIndex: 0,
-        explanation: "In the Hebrew canon, Ruth illustrates Proverbs 31 immediately after Proverbs!",
+        explanation: "In the Hebrew Bible order, Ruth immediately follows Proverbs—giving a flesh-and-blood portrait of an ʾēšeṯ ḥayil right away.",
       },
     ],
     reflectionPrompt: "How does seeing *ḥayil* as joyful strength reshape stereotypes of godly character?",
@@ -464,15 +544,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What role did the Hebrew *Gōʾēl* ('Redeemer') fulfill in ancient Israelite law?",
-        options: ["Tax collector", "Kinsman-vindicator who rescues and defends a relative", "Foreign judge", "Priest of Baal"],
+        options: [
+          "A royal tax official managing palace debts",
+          "A kinsman-vindicator who rescues a relative",
+          "A neutral mediator appointed by town elders",
+          "A temple scribe recording annual land deeds",
+        ],
         correctIndex: 1,
-        explanation: "Job trusts God to step up personally as his loving family champion.",
+        explanation: "The gōʾēl ('Redeemer') redeemed family debt, protected honor, and stepped into court to defend vulnerable kin—the very role Job trusts God to play.",
       },
       {
         prompt: "Why did Job wish his testimony were inscribed with iron and lead in rock?",
-        options: ["To hide it", "So his plea for vindication would endure permanently", "To make jewelry", "To build a wall"],
+        options: [
+          "So merchants could carry it along desert trade roads",
+          "So his plea for vindication would endure permanently",
+          "So his three friends could seal it away from the town",
+          "So priests could read it aloud at the feast of Booths",
+        ],
         correctIndex: 1,
-        explanation: "Ironically, Scripture preserved his words far longer than any stone monument!",
+        explanation: "Inlaying molten lead into chiseled stone created lasting legal decrees—though Scripture preserved Job's testimony far longer than stone.",
       },
     ],
     reflectionPrompt: "How does Job's honest lament give permission to bring real grief straight to God?",
@@ -516,15 +606,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What devastating historical event forms the backdrop of Lamentations 3?",
-        options: ["Destruction of Jerusalem & Solomon's temple (586 BC)", "Crossing the Red Sea", "Birth of Solomon", "Fall of Jericho"],
+        options: [
+          "Jerusalem's destruction and temple burning in 586 BC",
+          "Israel's hurried departure from Egypt's plagues",
+          "Solomon's split kingdom following heavy taxes",
+          "Samaria's earlier fall during Assyria's invasion",
+        ],
         correctIndex: 0,
-        explanation: "Hope shines brightest when remembered inside genuine devastation.",
+        explanation: "Lamentations 3's famous confession of daily mercy rises out of smoking rubble after Babylon destroyed Jerusalem and Solomon's Temple in 586 BC.",
       },
       {
         prompt: "What does Lamentations 3:33 say about God's heart regarding affliction?",
-        options: ["He delights in cruelty", "He does not afflict or grieve humanity from His heart", "He feels nothing", "He forgets His promises"],
+        options: [
+          "He sends sudden suffering to display absolute power",
+          "He does not afflict or grieve humanity from His heart",
+          "He remains detached from human sorrow during judgment",
+          "He imposes hardship whenever people forget daily vows",
+        ],
         correctIndex: 1,
-        explanation: "Discipline is always reluctant and purposeful; steadfast love is God's native heartbeat.",
+        explanation: "Discipline is always reluctant and purposeful; steadfast covenant love (ḥesed) is God's native heartbeat.",
       },
     ],
     reflectionPrompt: "What truth about God's character do you need to intentionally 'call to mind' on hard mornings?",
@@ -569,15 +669,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What was a typical Galilean grain yield compared to Jesus' '30, 60, and 100-fold'?",
-        options: ["About 7–10×, making 100-fold shockingly abundant", "About 500×", "About 1×", "Exact match"],
+        options: [
+          "Seven to ten-fold, making a hundred-fold astonishing",
+          "Nearly five hundred-fold along Galilee's rich shores",
+          "Rarely above one-fold during dry limestone summers",
+          "Roughly thirty-fold, matching the parable's low end",
+        ],
         correctIndex: 0,
-        explanation: "Jesus promises God's seemingly small Word produces an astonishing Kingdom harvest.",
+        explanation: "Normal Galilean yields returned roughly 7–10×; Jesus' 30-, 60-, and 100-fold harvest signals miraculous, unstoppable Kingdom abundance.",
       },
       {
         prompt: "In Mark 4's explanation, what separates the four outcomes?",
-        options: ["Different seeds", "Different sowers", "The condition and receptivity of the heart (soil)", "Weather forecasts"],
+        options: [
+          "The age and purity of each batch of seed",
+          "The skill and caution of each traveling sower",
+          "The receptivity and condition of the heart",
+          "The seasonal rainfall across Galilee's hills",
+        ],
         correctIndex: 2,
-        explanation: "Worries, deceitful wealth, and shallow roots compete with the Word.",
+        explanation: "The same generous sower scatters the exact same seed; worries, deceitful wealth, and shallow roots determine how the soil receives the Word.",
       },
     ],
     reflectionPrompt: "Which distraction—shallow hurry, worries, or competing desires—threatens to choke God's Word in your heart?",
@@ -620,15 +730,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Roughly how much is 10,000 talents compared to a day laborer's 1 denarius wage?",
-        options: ["About 60 million days' wages (~200,000 years)", "10 days' wages", "1 month's rent", "Half a denarius"],
+        options: [
+          "Roughly sixty million days of laboring wages",
+          "Roughly three hundred days, under one year",
+          "Roughly ten full years of royal tribute pay",
+          "Roughly one thousand days of vineyard toil",
+        ],
         correctIndex: 0,
-        explanation: "Jesus intentionally uses an astronomically unpayable debt to picture God's grace.",
+        explanation: "Since 1 talent equaled ~6,000 denarii (20 years' wages), 10,000 talents ≈ 60 million denarii (~200,000 years)—an intentionally unpayable sum picturing grace.",
       },
       {
         prompt: "Which Old Testament boast does 'seventy-seven times' reverse?",
-        options: ["Lamech's 77-fold revenge in Genesis 4:24", "David's psalms", "Noah's rainbow", "Solomon's proverb"],
+        options: [
+          "Lamech's seventy-seven-fold vengeance",
+          "Gideon's seventy sons guarding Ophrah",
+          "Solomon's seventy proverb collections",
+          "Pharaoh's seventy days of court mourning",
+        ],
         correctIndex: 0,
-        explanation: "The Kingdom replaces limitless vengeance with limitless forgiveness.",
+        explanation: "In Genesis 4:24 Lamech boasted of 77-fold revenge; Jesus reverses that spiral into limitless Kingdom forgiveness.",
       },
     ],
     reflectionPrompt: "How does remembering your own forgiven '10,000 talents' soften resentment toward someone today?",
@@ -671,15 +791,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What clock time was 'the eleventh hour' in Jewish daytime reckoning?",
-        options: ["5:00 PM (one hour before sunset)", "11:00 PM midnight", "11:00 AM", "5:00 AM"],
+        options: [
+          "Five in the afternoon, an hour before sunset",
+          "Eleven at night during the final watch",
+          "Eleven in the morning before midday heat",
+          "Five in the morning right before sunrise",
+        ],
         correctIndex: 0,
-        explanation: "Sunset ended the 12-hour workday, making full pay astonishingly generous.",
+        explanation: "Counting twelve daylight hours from roughly 6 AM to 6 PM made the eleventh hour ~5 PM—leaving only sixty minutes of labor before full pay.",
       },
       {
         prompt: "What did the early workers actually struggle with?",
-        options: ["Unpaid agreed wages", "Envy over the owner's generosity to latecomers", "Bad weather", "Broken tools"],
+        options: [
+          "Receiving less than the agreed daily denarius",
+          "Envy over the owner's generosity to latecomers",
+          "Sudden harvest storms ruining their morning work",
+          "Broken tools slowing their pace through the vines",
+        ],
         correctIndex: 1,
-        explanation: "Grace always unsettles scorekeeping hearts.",
+        explanation: "Nobody was cheated—the early workers got every coin agreed upon; grace shown to latecomers simply exposed stingy comparison.",
       },
     ],
     reflectionPrompt: "Do you ever secretly resent it when God shows fast, lavish grace to a 'latecomer'?",
@@ -722,15 +852,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What makes Lazarus unique among all characters in Jesus' parables?",
-        options: ["He is the only parable character given a personal name", "He was a Roman governor", "He lived on a ship", "He wrote a book"],
+        options: [
+          "He is the only parable figure given a name",
+          "He is the only beggar who owned a fine robe",
+          "He is the only character who visited Abraham",
+          "He is the only Gentile praised inside Luke",
+        ],
         correctIndex: 0,
-        explanation: "'Lazarus' (Eleazar) means 'God has helped,' honoring the overlooked poor.",
+        explanation: "While the rich man remains nameless, Jesus names the beggar Lazarus (from Eleazar, 'God has helped'), honoring the overlooked sufferer.",
       },
       {
         prompt: "What does Abraham tell the rich man would be enough to warn his brothers?",
-        options: ["A dazzling sign in the sky", "Moses and the Prophets (Scripture)", "A new temple", "A philosopher"],
+        options: [
+          "An angelic appearance shining above their rooftop",
+          "Moses and the Prophets already in Scripture",
+          "A newly rebuilt courtyard dedicated in their name",
+          "A Greek teacher explaining life after the grave",
+        ],
         correctIndex: 1,
-        explanation: "God's Word already carries sufficient light to awaken repentance and compassion.",
+        explanation: "God's written Word already provides enough light to awaken repentance and compassion—even a miraculous resurrection cannot force open hardened hearts.",
       },
     ],
     reflectionPrompt: "Who might be quietly sitting 'outside your gate' needing to be noticed by name this week?",
@@ -773,15 +913,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What profound Greek word lies behind the tax collector's plea 'Be merciful to me'?",
-        options: ["Hilasthēti (root of 'mercy seat / propitiation')", "Stratiōtēs (soldier)", "Logos (word)", "Pneuma (spirit)"],
+        options: [
+          "Hilasthēti, recalling the atoning mercy seat",
+          "Exousia, describing royal delegated command",
+          "Metanoia, emphasizing a change of outward plans",
+          "Eirēnē, greeting travelers with covenant peace",
+        ],
         correctIndex: 0,
-        explanation: "He appeals directly to God's atoning mercy rather than his own record.",
+        explanation: "The tax collector literally pleads, 'Be mercy-seated for me, the sinner'—sharing the same Greek root as hilastērion in Romans 3:25.",
       },
       {
         prompt: "Which man walked home 'justified' (declared right with God)?",
-        options: ["The disciplined Pharisee", "The humble tax collector", "Both equally", "Neither"],
+        options: [
+          "The disciplined Pharisee who tithed carefully",
+          "The humble tax collector appealing to mercy",
+          "Both men equally after finishing their prayers",
+          "Neither man until he offered a temple lamb",
+        ],
         correctIndex: 1,
-        explanation: "God welcomes humble honesty and opposes self-righteous pride.",
+        explanation: "God opposes self-righteous scorekeeping and immediately justifies the humble sinner who leans solely on His atoning grace.",
       },
     ],
     reflectionPrompt: "Where does quiet comparison ('I thank You I'm not like...') sneak into your prayers?",
@@ -824,15 +974,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Why were the six water jars at Cana carved out of stone rather than clay?",
-        options: ["Stone looked prettier", "Under Jewish ritual law, stone did not absorb ceremonial uncleanness", "Clay was outlawed", "Stone floated"],
+        options: [
+          "Stone vessels remained cooler during seven-day weddings",
+          "Stone did not contract ritual impurity under Jewish law",
+          "Clay jars were banned by Galilean synagogue elders",
+          "Stone jars were reserved strictly for royal tax wine",
+        ],
         correctIndex: 1,
-        explanation: "Excavations confirm widespread limestone vessels for ritual washing in Jesus' day.",
+        explanation: "Excavations confirm widespread limestone vessels across Judea because, unlike clay (Lev 11:33), stone did not absorb ceremonial uncleanness.",
       },
       {
         prompt: "Roughly how much wine did the six jars hold when filled?",
-        options: ["About 120–180 gallons", "2 cups", "5 gallons", "10,000 gallons"],
+        options: [
+          "Between 120 and 180 gallons",
+          "Between twelve and eighteen gallons",
+          "Roughly forty-five small cups",
+          "Nearly six hundred large barrels",
+        ],
         correctIndex: 0,
-        explanation: "Echoing prophetic promises of overflowing wine in the Messiah's joyful banquet.",
+        explanation: "Each jar held 20–30 gallons (2–3 metrētēs), echoing prophetic promises of overflowing joy at the Messiah's banquet (Amos 9:13; Isa 25:6).",
       },
     ],
     reflectionPrompt: "Where has your faith felt like dry water jars needing the joyful wine of Jesus' grace?",
@@ -875,15 +1035,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Why was waiting until the fourth day after Lazarus's death so significant?",
-        options: ["Jesus was lost", "It proved beyond any doubt that Lazarus was truly dead", "Fourth day was cheaper", "Nobody walked on day three"],
+        options: [
+          "Jesus was delayed trying to bypass Roman checkpoints",
+          "It confirmed beyond doubt that Lazarus was truly dead",
+          "Mourning laws barred opening tombs until the fourth dawn",
+          "Bethany's elders waited for Jerusalem witnesses first",
+        ],
         correctIndex: 1,
-        explanation: "Jewish mourners believed no revival was conceivable past day three.",
+        explanation: "Jewish folk belief held that a soul might linger near the body for three days; arriving on Day 4 removed every doubt that only the Creator could reverse death.",
       },
       {
         prompt: "What happens immediately when Jesus calls 'Lazarus, come out!'?",
-        options: ["Only the crowd hears", "The dead man walks out still wrapped in burial linen strips", "Nothing until sunrise", "An angel replies"],
+        options: [
+          "Only Mary and Martha hear a soft reply from inside",
+          "Lazarus walks out still wrapped in burial linens",
+          "The stone seals tighter until the following morning",
+          "Mourners hear singing before seeing the empty cloth",
+        ],
         correctIndex: 1,
-        explanation: "The very Voice that called light out of nothing calls life out of stone!",
+        explanation: "The same divine Voice that spoke light out of darkness summoned a dead man straight out of the tomb (John 11:43–44).",
       },
     ],
     reflectionPrompt: "Why does it comfort us that Jesus both *wept* AND *conquered* death at Bethany?",
@@ -926,15 +1096,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing royal title does blind Bartimaeus shout in Mark 10:47?",
-        options: ["Teacher of Law", "Son of David (Messiah-King)", "Friend of Caesar", "Carpenter"],
+        options: [
+          "Teacher of the Law from Capernaum",
+          "Son of David, a royal messianic title",
+          "Trusted envoy of Rome's governor",
+          "Master builder from Galilee's hills",
+        ],
         correctIndex: 1,
-        explanation: "He recognizes Jesus' messianic kingship better than many seeing onlookers.",
+        explanation: "By calling Jesus 'Son of David' right outside Jericho, blind Bartimaeus recognized Israel's promised Messiah-King clearer than the seeing crowd.",
       },
       {
         prompt: "Why was throwing aside his cloak such a bold gesture of faith?",
-        options: ["It was dirty", "It was his blanket, home, and livelihood—yet he trusted he wouldn't need to beg again", "It was required by law", "It was too hot"],
+        options: [
+          "Pilgrim customs required removing wool cloaks near gates",
+          "It served as his only blanket, mat, and coin-catcher",
+          "Jesus instructed him to leave old clothes behind first",
+          "Dry Jericho heat made heavy outer robes unbearable",
+        ],
         correctIndex: 1,
-        explanation: "Bartimaeus followed Jesus straight onto the road to Jerusalem.",
+        explanation: "Tossing away his only livelihood before even being healed showed eager confidence that he would never need to beg again.",
       },
     ],
     reflectionPrompt: "If Jesus asked you today, 'What do you want Me to do for you?'—what honest answer rises first?",
@@ -977,15 +1157,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What archaeological discovery directly confirmed John 5:2's 'five covered colonnades'?",
-        options: ["Twin pools north of the Temple Mount with 4 outer porticoes + 1 center divider", "A Roman theater", "A gold crown", "A sunken boat"],
+        options: [
+          "Twin pools north of the Temple with four outer porticoes and one divider",
+          "A marble Roman bathhouse dug south of Mount Zion near Siloam",
+          "A circular cistern lined with five carved limestone staircases",
+          "Five connected clay aqueducts carrying rain from Bethlehem",
+        ],
         correctIndex: 0,
-        explanation: "Eyewitness geography verified right in Jerusalem's limestone bedrock.",
+        explanation: "Archaeology confirmed John's eyewitness precision: twin trapezoidal pools framed by four outer colonnades plus a fifth central dividing portico.",
       },
       {
         prompt: "What does the Hebrew/Aramaic name 'Bethesda' mean?",
-        options: ["House of Mercy", "Tower of Gold", "Gate of Iron", "Hill of Smoke"],
+        options: [
+          "House of Mercy",
+          "Gate of Spring",
+          "Hill of Refuge",
+          "Court of Peace",
+        ],
         correctIndex: 0,
-        explanation: "The pool becomes the backdrop for Jesus' compassionate healing.",
+        explanation: "Beṯ-Ḥesdā ('House of Mercy / Outpouring') became a fitting setting for Jesus' compassionate Sabbath healing after 38 years of waiting.",
       },
     ],
     reflectionPrompt: "Why might Jesus ask a person who's suffered 38 years, 'Do you want to get well?'",
@@ -1028,15 +1218,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What unique detail links John 18:18 (Peter's denial) and John 21:9 (Peter's restoration)?",
-        options: ["The exact same Greek word for 'charcoal fire' (anthrakia)", "Same horse", "Same Roman guard", "Same time of year"],
+        options: [
+          "The exact Greek word for charcoal fire",
+          "The exact Roman cohort arresting Jesus",
+          "The exact courtyard gate opening north",
+          "The exact hymn sung after the meal",
+        ],
         correctIndex: 0,
-        explanation: "Jesus tenderly rewrites the memory of Peter's worst night.",
+        explanation: "Greek anthrakia ('charcoal fire') appears only in John 18:18 and John 21:9—tenderly linking Peter's worst failure directly to his breakfast restoration.",
       },
       {
         prompt: "How many times does Jesus ask Peter 'Do you love Me?'—and why?",
-        options: ["Three times, healing Peter's three painful denials", "Once", "Seven times", "Twelve times"],
+        options: [
+          "Three times, healing Peter's three denials",
+          "Once, sealing Peter's silent repentance",
+          "Seven times, echoing Jesus' teaching on mercy",
+          "Twelve times, restoring every apostle present",
+        ],
         correctIndex: 0,
-        explanation: "Full restoration brings complete healing and renewed leadership.",
+        explanation: "Three gentle questions and commissions undid Peter's three painful denials, returning him to leadership with full grace.",
       },
     ],
     reflectionPrompt: "What past failure do you need to let Jesus meet around His 'charcoal fire' of grace?",
@@ -1081,15 +1281,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What two traits made the Bereans 'more noble-minded' (Acts 17:11)?",
-        options: ["Eager reception of the message + daily examining of Scripture to verify it", "Wealth + political power", "Memorizing Greek philosophy only", "Rejecting every preacher"],
+        options: [
+          "Eager reception paired with daily Scripture testing",
+          "Generous funding paired with strict silence in court",
+          "Deep familiarity with Stoic and Epicurean authors",
+          "Cautious refusal to hear any traveling missionary",
+        ],
         correctIndex: 0,
-        explanation: "Warm hearts and careful Scripture study walk hand in hand!",
+        explanation: "The Bereans blended open hearts with disciplined, daily examination of the Scriptures to confirm whether Paul's message matched God's Word (Acts 17:11).",
       },
       {
         prompt: "What kind of real-world setting used the Greek word 'anakrinō' ('examining')?",
-        options: ["A courtroom cross-examination / careful investigation", "A bakery", "A sailboat race", "A wedding song"],
+        options: [
+          "A courtroom cross-examination of evidence",
+          "A merchant weighing grain inside a market",
+          "A captain charting wind before leaving port",
+          "A scribe copying hymns for festival choirs",
+        ],
         correctIndex: 0,
-        explanation: "Christian faith invites thoughtful investigation into God's Word.",
+        explanation: "Luke chose a forensic word for careful judicial inquiry—showing Christian faith welcomes honest investigation into Scripture.",
       },
     ],
     reflectionPrompt: "How can you practice 'Berean balance'—staying eager to learn while verifying everything against Scripture?",
@@ -1132,15 +1342,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What depth measurements alerted the sailors that land (Malta) was drawing dangerously close?",
-        options: ["20 fathoms (~120 ft) dropping to 15 fathoms (~90 ft)", "2 inches", "500 miles", "Zero"],
+        options: [
+          "Twenty fathoms dropping to fifteen fathoms",
+          "Ten cubits widening toward an open strait",
+          "Forty stadia stretching beyond Crete's cape",
+          "Five anchors dragging straight over deep mud",
+        ],
         correctIndex: 0,
-        explanation: "Classic Mediterranean sounding-lead navigation still confirmed off Malta.",
+        explanation: "Soundings of 20 fathoms (~120 ft) dropping to 15 fathoms (~90 ft) match the exact seabed slope approaching St. Paul's Bay, Malta.",
       },
       {
         prompt: "How many people aboard Paul's storm-tossed ship survived?",
-        options: ["Only Paul", "Half of them", "All 276 lives", "Twelve"],
+        options: [
+          "Only Paul and the Roman centurion",
+          "Roughly half of the ship's crew",
+          "All 276 people aboard",
+          "Twelve soldiers who kept the skiff",
+        ],
         correctIndex: 2,
-        explanation: "God honored His promise completely—some swimming, some clinging to planks!",
+        explanation: "Some swimming and some clinging to planks, every single one of the 276 souls reached shore safely—just as God promised Paul (Acts 27:24, 44).",
       },
     ],
     reflectionPrompt: "When life's 'storm' drags past day 14, which promise of God anchors your courage?",
@@ -1184,15 +1404,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What motivates the entire ethical call of Romans 12:1?",
-        options: ["Fear of losing status", "'In view of God's mercy' unpacked across Romans 1–11", "Roman law", "Financial reward"],
+        options: [
+          "Fear of losing standing among Rome's house churches",
+          "God's mercy unpacked across Romans 1 through 11",
+          "Imperial peace decrees protecting urban congregations",
+          "Promise of swift material blessing for generous giving",
+        ],
         correctIndex: 1,
-        explanation: "Indicative grace always precedes imperative obedience in Paul.",
+        explanation: "In Paul's theology, grace always precedes obedience: eleven chapters of 'God's mercies' launch every practical command in Romans 12.",
       },
       {
         prompt: "What does Paul say Christians should overcome evil with (v. 21)?",
-        options: ["Louder anger", "Good", "Silence only", "Withdrawal from society"],
+        options: [
+          "Firm legal petitions before Rome's courts",
+          "Good",
+          "Complete silence until enemies withdraw",
+          "Strict separation from all civic neighbors",
+        ],
         correctIndex: 1,
-        explanation: "Active, courageous goodness breaks the cycle of retaliation.",
+        explanation: "Quoting Proverbs 25:21–22, Paul frees believers to break the cycle of retaliation with stubborn, creative goodness (Rom 12:21).",
       },
     ],
     reflectionPrompt: "Which verse in Romans 12:9–21 stretches your daily habits the most this week?",
@@ -1235,15 +1465,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "How does Paul transform the common Roman political 'body' metaphor?",
-        options: ["He keeps elites in charge", "He declares the seemingly weaker parts indispensable and worthy of special honor", "He ignores unity", "He bans diversity"],
+        options: [
+          "He keeps elite voices directing smaller members",
+          "He gives weaker-seeming parts indispensable honor",
+          "He replaces visible gifts with uniform silence",
+          "He limits leadership strictly to traveling apostles",
+        ],
         correctIndex: 1,
-        explanation: "The Gospel radically re-centers dignity around mutual honor.",
+        explanation: "Unlike Roman fables urging lower classes to submit beneath elites, Paul flips the metaphor to dignify overlooked and seemingly weaker members.",
       },
       {
         prompt: "What two unhealthy attitudes does 1 Corinthians 12:15–21 confront?",
-        options: ["Joy and prayer", "Inferiority ('I don't belong') and pride ('I don't need you')", "Singing and giving", "Reading and resting"],
+        options: [
+          "Excessive singing and hurried hospitality",
+          "Inferiority and proud self-sufficiency",
+          "Careful teaching and patient discernment",
+          "Generous giving and frequent fasting",
+        ],
         correctIndex: 1,
-        explanation: "Healthy community rejects both self-erasure and self-sufficiency.",
+        explanation: "Healthy community rejects both self-pity ('I don't belong') and pride ('I don't need you')—every member matters deeply.",
       },
     ],
     reflectionPrompt: "Who is a quiet, behind-the-scenes 'indispensable part' in your community you can honor this week?",
@@ -1286,15 +1526,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What imagery sits inside the Greek verb 'may rest on me' in 2 Cor 12:9?",
-        options: ["Floating like a cloud", "Pitching a tabernacle/tent directly over Paul's weakness", "Signing a check", "Running a race"],
+        options: [
+          "Resting gently like dew upon dry fields",
+          "Pitching a tent directly over weakness",
+          "Sealing a royal debt paid in full",
+          "Anchoring a boat past stormy currents",
+        ],
         correctIndex: 1,
-        explanation: "Christ's sustaining presence literally moves into our frailest places.",
+        explanation: "Greek episkēnōsē uses the same tabernacle-tent root as John 1:14—Christ's sustaining power literally camps inside our limitations.",
       },
       {
         prompt: "How many times did Paul plead for the thorn to be removed?",
-        options: ["Once", "Three times (mirroring Jesus in Gethsemane!)", "Forty times", "Never"],
+        options: [
+          "Once before accepting silence",
+          "Three times in earnest prayer",
+          "Forty times across three years",
+          "Never, trusting quiet endurance",
+        ],
         correctIndex: 1,
-        explanation: "Honest repeated prayer receives Christ's deeper gift of sufficient grace.",
+        explanation: "Mirroring Jesus' three prayers in Gethsemane, Paul's honest pleading received Christ's deeper gift: 'My grace is sufficient for you.'",
       },
     ],
     reflectionPrompt: "Where might God be inviting you to boast in His sufficiency rather than hide your weakness?",
@@ -1337,15 +1587,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What two everyday metaphors drive Philippians 3:7–14?",
-        options: ["Sailing & baking", "An accountant's profit/loss ledger & a sprinter reaching the finish line", "Mining & farming", "Music & painting"],
+        options: [
+          "An archer's bow and a soldier's bronze helmet",
+          "An accounting ledger and a sprinter's finish line",
+          "A harvest vineyard and a builder's plumb line",
+          "A harbor lighthouse and a musician's tuned harp",
+        ],
         correctIndex: 1,
-        explanation: "Every old brag becomes loss beside the priceless privilege of knowing Christ.",
+        explanation: "In vv. 7–8 Paul writes like an accountant moving proud trophies to the loss column; in vv. 12–14 he strains forward like a sprinter eyeing the tape.",
       },
       {
         prompt: "Notice v. 12: why is Paul pressing forward?",
-        options: ["To force God to accept him", "'Because Christ Jesus has already taken hold of me'", "To outrun Peter", "Out of panic"],
+        options: [
+          "To prove his zeal surpasses earlier apostles",
+          "Because Christ Jesus has already taken hold of him",
+          "To earn a place among Rome's honored teachers",
+          "Out of fear that past sins might erase his call",
+        ],
         correctIndex: 1,
-        explanation: "Grace holds us first; joyful pursuit flows out of security.",
+        explanation: "Grace lays hold of us first; joyful pursuit springs out of security, never frantic striving to earn acceptance.",
       },
     ],
     reflectionPrompt: "What past win or past regret do you need to 'forget what lies behind' to keep running free?",
@@ -1388,15 +1648,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What ancient civic scene lies behind the Greek word 'apantēsis' ('to meet') in v. 17?",
-        options: ["Running out of town to welcome an arriving King and escort Him back inside", "Hiding in a cave", "Building a boat", "Closing the gates forever"],
+        options: [
+          "Citizens greeting an arriving king and escorting him home",
+          "Soldiers shutting city gates during an evening siege",
+          "Merchants sailing outward before winter storms hit",
+          "Family members mourning quietly outside ancient tombs",
+        ],
         correctIndex: 0,
-        explanation: "The same word appears in Matt 25:6 and Acts 28:15 for joyous welcoming escorts.",
+        explanation: "Greek apantēsis (also Matt 25:6; Acts 28:15) pictured townsfolk rushing out to greet an arriving king and joyfully escorting him back into the city.",
       },
       {
         prompt: "What does Paul say Christians should do with these truths in v. 18?",
-        options: ["Argue fiercely over dates", "Encourage one another with these words", "Keep them secret", "Stop caring about earth"],
+        options: [
+          "Calculate exact dates for the Lord's return",
+          "Encourage one another with these words",
+          "Keep the promise restricted to church elders",
+          "Withdraw from daily labor to await the sky",
+        ],
         correctIndex: 1,
-        explanation: "Biblical hope is always meant to comfort weary hearts, never fuel panic.",
+        explanation: "Biblical hope is always given to comfort grieving hearts with assurance—never to fuel panic or speculation.",
       },
     ],
     reflectionPrompt: "Who in your circle needs gentle 'encourage one another' hope during grief right now?",
@@ -1439,15 +1709,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Greek word 'theopneustos' literally emphasize about Scripture?",
-        options: ["Human poetry revised", "'God-breathed'—originating from God's own life-giving breath", "Dictated by angels only", "Hard to understand"],
+        options: [
+          "Carefully edited folklore from older nations",
+          "God-breathed, flowing from God's own breath",
+          "Dictated solely during public temple feasts",
+          "Intended mostly for trained Greek scholars",
+        ],
         correctIndex: 1,
-        explanation: "The same divine breath that animated humanity animates Scripture.",
+        explanation: "Greek theopneustos emphasizes divine origin: Scripture is literally breathed out by God, carrying life, clarity, and wisdom (2 Tim 3:16).",
       },
       {
         prompt: "What is the ultimate goal of Scripture study in 2 Timothy 3:17?",
-        options: ["Winning trivia contests", "Being thoroughly equipped for every good work", "Isolating from neighbors", "Avoiding questions"],
+        options: [
+          "Winning theological debates against rival schools",
+          "Being thoroughly equipped for every good work",
+          "Preserving cultural distance from Gentile neighbors",
+          "Replacing humble prayer with constant reading",
+        ],
         correctIndex: 1,
-        explanation: "Truth always blossoms into humble, practical love.",
+        explanation: "Sound teaching always aims at transformed character and practical love—equipping believers for every good work.",
       },
     ],
     reflectionPrompt: "Which of the four roles—teaching, rebuking, correcting, or training—is Scripture doing in you right now?",
@@ -1490,15 +1770,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What does the name 'Onesimus' mean—sparking Paul's affectionate wordplay in v. 11?",
-        options: ["'Useful'", "'Quiet'", "'Traveler'", "'Prince'"],
+        options: [
+          "Useful",
+          "Faithful",
+          "Quiet",
+          "Forgiven",
+        ],
         correctIndex: 0,
-        explanation: "God transforms 'useless' pasts into priceless brothers and sisters.",
+        explanation: "Onesimus literally means 'Useful'—sparking Paul's warm pun in v. 11: once useless, now genuinely useful to both Philemon and Paul.",
       },
       {
         prompt: "How does Paul's line 'charge that to my account' (v. 18) echo the Gospel?",
-        options: ["Like a business loan", "Just as Christ absorbs our debt and welcomes us as family", "It cancels forgiveness", "Only for rich people"],
+        options: [
+          "It functions as a temporary Roman trade loan",
+          "Christ absorbs our debt and restores us as family",
+          "It lets wealthy believers buy moral exemption",
+          "It postpones reconciliation until a later trial",
+        ],
         correctIndex: 1,
-        explanation: "Paul lives out the Great Exchange in everyday relationships.",
+        explanation: "Paul's handwritten IOU models the Great Exchange—stepping in personally to absorb Onesimus's debt so Philemon can welcome him as a brother.",
       },
     ],
     reflectionPrompt: "How does welcoming someone 'no longer as a label, but as a dear brother/sister' heal broken trust?",
@@ -1541,15 +1831,25 @@ export const INTERMEDIATE_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which three everyday images show the huge impact of the tiny tongue in James 3:3–5?",
-        options: ["Horse's bit, ship's rudder, and forest-lighting spark", "Sword, shield, and bow", "Plow, net, and jar", "Crown, robe, and ring"],
+        options: [
+          "A horse's bit, a ship's rudder, and a spark",
+          "A bronze sword, a round shield, and a bow",
+          "A wooden plow, a wide net, and a clay jar",
+          "A royal crown, a linen robe, and a ring",
+        ],
         correctIndex: 0,
-        explanation: "Small daily words quietly steer the whole course of relationships and character.",
+        explanation: "Three tiny levers steering huge realities show how small daily words direct the entire course of relationships and character (Jas 3:3–5).",
       },
       {
         prompt: "Why does James say cursing fellow humans is deeply inconsistent with praising God?",
-        options: ["Humans are made in God's own likeness (Gen 1:27)", "It wastes breath", "Nobody listens", "Only priests may speak"],
+        options: [
+          "Humans are made in God's own likeness",
+          "Cursing weakens the volume of temple songs",
+          "Only ordained elders may rebuke neighbors",
+          "Harsh speech violates Roman civic harmony",
+        ],
         correctIndex: 0,
-        explanation: "Honoring the Creator means honoring His image-bearers with our speech.",
+        explanation: "Echoing Genesis 1:27, James insists that honoring the Creator requires honoring every person who bears His image.",
       },
     ],
     reflectionPrompt: "How can you turn one careless spark into a refreshing spring in someone's day tomorrow?",

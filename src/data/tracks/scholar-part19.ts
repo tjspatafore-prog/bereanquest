@@ -42,15 +42,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What old-testament prophet does Romans 1:17 quote to anchor *'the righteous will live by faith'*?",
-        options: ["Obadiah 1:1", "Habakkuk 2:4", "Esther 4:14", "Song 2:1"],
+        options: ["Obadiah 1:1 warning proud Edom against sudden downfall", "Habakkuk 2:4 anchoring living faith across Romans", "Esther 4:14 urging courage for such a crisis hour", "Song 2:1 celebrating beauty blossoming inside Sharon"],
         correctIndex: 1,
-        explanation: "Habakkuk's *ʾĕmûnāh* (*steadfast faith/trust*) becomes the heartbeat of Romans, Galatians, and Hebrews.",
+        explanation: "Habakkuk 2:4's Hebrew ʾĕmûnāh ('steadfast faith/trust') becomes the beating heart of Romans 1:17, Galatians 3:11, and Hebrews 10:38.",
       },
       {
         prompt: "Why does *apokalyptetai* ('is revealed') stand in the **present** tense in Romans 1:17?",
-        options: ["Accident", "Because **the Gospel continually unveils God's saving righteousness right now** wherever it is heralded.", "Only in AD 70", "Purely future tense"],
+        options: ["Copyists miswrote an aorist ending while dictating quickly", "The Gospel continually unveils righteousness right now", "The revelation applied exclusively during AD 70 events", "Greek grammar treated it purely as a distant future hope"],
         correctIndex: 1,
-        explanation: "Every preaching of the cross is a fresh unveiling of *dikaiosynē theou*.",
+        explanation: "Present passive apokalyptetai shows the cross isn't merely archived history—wherever the Gospel is proclaimed, God actively unveils His saving righteousness.",
       },
     ],
     reflectionPrompt: "Where do you secretly try to graduate *beyond* faith instead of living *ek pisteōs eis pistin*?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Greek participle *katechontōn* (Romans 1:18) reveal about unbelief?",
-        options: ["Pure confusion from zero clues", "**Active suppression—holding truth down** despite clear revelation.", "Forgetfulness", "Good-faith ignorance"],
+        options: ["Honest confusion arising from lacking any natural clues", "Active suppression holding clear truth down underneath", "Accidental forgetfulness passed down through ancient clans", "Good-faith ignorance excusing ungrateful human hearts"],
         correctIndex: 1,
-        explanation: "The problem isn't intellectual emptiness; it's moral resistance.",
+        explanation: "Greek katechontōn ('holding down / suppressing') reveals humanity's crisis isn't missing evidence—it is moral resistance against clear revelation.",
       },
       {
         prompt: "What two specific failures sit at the root of darkened thinking in Romans 1:21?",
-        options: ["Low IQ & poverty", "**Refusing to glorify God & refusing to give thanks (`eucharistēsan`).**", "Lack of Latin", "Missing sacrifices"],
+        options: ["Low educational access paired with crushing material want", "Refusing to glorify God and refusing to give thanks", "Lacking familiarity with imperial Latin legal statutes", "Missing scheduled annual pilgrimage sacrifices in Zion"],
         correctIndex: 1,
-        explanation: "Unthankfulness is never tiny—it quietly opens the door to every idol.",
+        explanation: "Romans 1:21 diagnoses the twin roots of darkened thinking: neither glorifying God (edoxasan) nor offering active thanks (eucharistēsan).",
       },
     ],
     reflectionPrompt: "What concrete blessing can you turn into *eucharistia* (active thanksgiving) today?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What Old Testament sacred object does the LXX translate with the exact Greek word *hilastērion* (Romans 3:25)?",
-        options: ["Bronze laver", "**The golden Mercy Seat (`kappōreṯ`) atop the Ark of the Covenant**.", "Showbread table", "Incense tongs"],
+        options: ["The bronze washing basin standing inside the outer court", "The golden Mercy Seat atop the Ark of the Covenant", "The gilded showbread table supplying weekly holy loaves", "The brass incense tongs tending daily altar charcoal"],
         correctIndex: 1,
-        explanation: "Jesus fulfills the very place where God's presence, blood, and mercy met.",
+        explanation: "LXX translates Leviticus 16's solid-gold kappōreṯ (atonement cover / Mercy Seat) as hilastērion—the very meeting place of blood, presence, and mercy fulfilled in Jesus.",
       },
       {
         prompt: "What crucial difference separates biblical propitiation from pagan appeasement?",
-        options: ["None", "**God Himself (*proetheto ho theos*) supplies the sacrifice out of love—never bribed by humans.**", "It happens annually", "It hides behind a veil"],
+        options: ["No meaningful difference exists between those two concepts", "God Himself supplies the sacrifice out of love for us", "Biblical atonement repeats annually on every tenth month", "It remains permanently concealed behind a heavy veil"],
         correctIndex: 1,
-        explanation: "Calvary flows *from* God's love while fully honoring God's holiness.",
+        explanation: "Unlike pagan myths where frightened humans bribe angry deities, Romans 3:25 emphasizes proetheto ho theos—God's own love publicly displays Christ as Mercy Seat.",
       },
     ],
     reflectionPrompt: "How does seeing Jesus as the *publicly displayed Mercy Seat* quiet guilt when sin resurfaces?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What everyday ancient profession used *logizomai* (11× in Romans 4) constantly?",
-        options: ["Soldiers", "**Accountants & bankers posting credits/debits to a ledger.**", "Fishermen", "Bakers"],
+        options: ["Roman legionaries calculating daily grain ration routes", "Accountants and bankers posting credits to a ledger", "Galilean fishermen tallying baskets beside morning docks", "Village bakers weighing flour beside clay neighborhood ovens"],
         correctIndex: 1,
-        explanation: "Paul deliberately anchors justification in crystal-clear *ledger language*.",
+        explanation: "First-century Egyptian papyrus receipts routinely use logizomai for bank postings; Paul borrows merchant accounting Greek to clarify real legal imputation.",
       },
       {
         prompt: "Which two Old Testament giants does Romans 4:1–8 link to prove justification by faith?",
-        options: ["Samson & Elijah", "**Abraham (Gen 15:6) & David (Ps 32:1–2).**", "Jonah & Job", "Cain & Saul"],
+        options: ["Samson and Elijah illustrating sudden prophetic strength", "Abraham and David testifying to credited righteousness", "Jonah and Job wrestling through unexplained divine tests", "Cain and Saul illustrating rejected altar sacrifices"],
         correctIndex: 1,
-        explanation: "Both the father of Israel and the greatest king testify: blessed is the one *credited* by grace.",
+        explanation: "Pairing Abraham (Genesis 15:6, Torah) with David (Psalm 32:1–2, Writings) proves Israel's Scriptures agree: blessed is the one credited righteousness by grace.",
       },
     ],
     reflectionPrompt: "Do you still treat God like an employer owing *opheilēma*, or like a Father signing a *charis* credit?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "Why do ancient Greek manuscripts split between *echomen* ('we have') and *echōmen* ('let us have') in Romans 5:1?",
-        options: ["Theological war", "**In Koine pronunciation *ο* and *ω* sounded identical—a classic scribal ear-slip.**", "Missing page", "Latin translation"],
+        options: ["Rival theological schools deliberately altered the mood", "Omicron and omega sounded identical, causing ear-slips", "A torn parchment corner erased the original ending", "An early Latin translator back-translated it loosely"],
         correctIndex: 1,
-        explanation: "Understanding *itacism/homophones* takes all the fear out of textual variants.",
+        explanation: "In later Koine pronunciation, ο and ω were homophones—explaining how scribes wrote echōmen ('let us have') or echomen ('we have') without shaking any doctrine.",
       },
       {
         prompt: "What royal palace image lies behind *prosagōgē* ('access') in Romans 5:2?",
-        options: ["Locked dungeon", "**Being personally escorted past the guards straight into the King's throne room.**", "Tax toll", "Market stall"],
+        options: ["An iron dungeon sealing debtors behind locked bars", "Being escorted past palace guards into the King's court", "A steep stone tollbooth collecting imperial road taxes", "An open market stall displaying merchant trade permits"],
         correctIndex: 1,
-        explanation: "Grace isn't sneaking in the back door—it's a royal escort by the Son.",
+        explanation: "Greek prosagōgē denotes formal royal introduction—Christ personally escorts believers past every guard straight into permanent standing inside grace (hestēkamen).",
       },
     ],
     reflectionPrompt: "What current trial is God quietly forging into *hypomonē* and *dokimē* inside you?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What dramatic Greek verb-tense shift occurs right at Romans 7:14?",
-        options: ["Future → Imperative", "**Past/aorist (vv. 7–13) → Vivid present tense (vv. 14–25).**", "Greek → Hebrew", "Active → Optative"],
+        options: ["Future indicative shifts abruptly into urgent imperatives", "Past aorist in vv. 7–13 shifts to present tense in v. 14", "Paul pivots mid-paragraph from Koine Greek into Hebrew", "Active voice verbs switch unexpectedly to rare optatives"],
         correctIndex: 1,
-        explanation: "That tense shift is the single biggest grammatical clue scholars wrestle with in Romans 7.",
+        explanation: "The tense shift from past/aorist (vv. 7–13) into vivid present tense (vv. 14–25) is the key grammatical clue driving every major scholarly view of the 'I' in Romans 7.",
       },
       {
         prompt: "Regardless of which view of *egō* one holds, what decisive truth do all faithful readings agree Romans 7 proves?",
-        options: ["Law saves effortlessly", "**God's Law is holy, yet *cannot* empower victory over indwelling sin—only Christ & the Spirit rescue us.**", "Sin is harmless", "Christians have zero struggle"],
+        options: ["Torah enables effortless victory over every inward desire", "The Law is holy yet only Christ and Spirit rescue us", "Indwelling sin remains harmless once knowledge increases", "Mature believers experience zero internal conflict today"],
         correctIndex: 1,
-        explanation: "The agony of 7:24 funnels straight into the triumph of 7:25 & 8:1–4.",
+        explanation: "Across all major faithful interpretations of egō, Romans 7 agrees: God's holy Law diagnoses sin without curing it, driving us straight to Jesus Christ our Lord (v. 25).",
       },
     ],
     reflectionPrompt: "Why is admitting *'I cannot rescue myself'* actually the doorway to joyful holiness?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What word does Paul place at the very front of Romans 8:1 for electric emphasis?",
-        options: ["*Nyn* ('now')", "***Ouden* ('NONE. ZERO.')**", "*Nomos* ('law')", "*Sarx* ('flesh')"],
+        options: ["Nyn, emphasizing the present historical hour of Rome", "Ouden, meaning none or zero condemnation whatsoever", "Nomos, spotlighting the enduring goodness of Sinai's law", "Sarx, exposing the lingering weakness of mortal flesh"],
         correctIndex: 1,
-        explanation: "Greek front-loading turns *'zero condemnation.'* into a trumpet blast.",
+        explanation: "Greek front-loading throws Ouden ('NONE / ZERO') to the very opening syllable of Romans 8:1, announcing absolute judicial acquittal in Christ Jesus.",
       },
       {
         prompt: "What Levitical sacrificial phrase is echoed by *peri hamartias* in Romans 8:3?",
-        options: ["Firstfruits wave", "**The *sin offering* (LXX Leviticus 4–5).**", "Vow haircut", "Red cord"],
+        options: ["The wave sheaf of firstfruits lifted after Sabbath", "The Levitical sin offering described in LXX Leviticus", "The Nazirite vow haircut concluding days of separation", "The scarlet cord tied outside Rahab's Jericho window"],
         correctIndex: 1,
-        explanation: "God's Son stepped into the exact *sin offering* slot so sin itself got condemned.",
+        explanation: "Greek peri hamartias (Romans 8:3) is exact LXX terminology for the Levitical sin offering (Leviticus 4–5)—God condemned sin inside the Son's flesh so none falls on us.",
       },
     ],
     reflectionPrompt: "What lingering self-condemnation needs to bow today before *ouden katakrima*?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What happened legally to an adopted person's *old debts* under Roman *adoptio* (*huiothesia*)?",
-        options: ["Doubled", "**Completely cancelled—a brand-new legal identity & full inheritance began.**", "Frozen for 10 years", "Transferred to neighbors"],
+        options: ["Past obligations doubled beneath the new father's estate", "Old debts vanished completely with full irrevocable heirship", "Outstanding liens stayed frozen for ten probation years", "Unpaid balances transferred directly to village neighbors"],
         correctIndex: 1,
-        explanation: "Every single believer stands in **permanent full-heir status**, debts erased.",
+        explanation: "Under Roman adoptio (huiothesia), old debts were cancelled, a new legal identity began, and permanent full-heir status belonged to every adopted child—including women.",
       },
       {
         prompt: "Why does Paul write *Abba* (Aramaic) right next to *ho Patēr* (Greek) in Romans 8:15?",
-        options: ["Redundancy", "**Echoing Jesus' intimate prayer & uniting Jew + Gentile as one adopted family.**", "Scribal gloss", "Cipher code"],
+        options: ["Accidental stylistic redundancy dictated rapidly in Corinth", "Echoing Jesus' prayer while uniting Jew and Gentile", "A marginal scribe gloss explaining an unfamiliar loanword", "A discreet cipher code shielding letters from Roman spies"],
         correctIndex: 1,
-        explanation: "Both languages whisper the same royal privilege: *Father.*",
+        explanation: "Pairing Aramaic Abba with Greek ho Patēr echoes Jesus' Gethsemane cry and unites Jewish and Gentile believers as one bilingual adopted family.",
       },
     ],
     reflectionPrompt: "Where do you still behave like a nervous servant (*douleia*) instead of an adopted *huiothesia* heir?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What does the double-compound verb *synantilambanetai* (Romans 8:26) vividly picture?",
-        options: ["Watching from a bench", "**Stepping right opposite you to lift the other end of a heavy burden.**", "Scolding softly", "Writing notes"],
+        options: ["Observing weary runners calmly from a marble bench", "Taking hold opposite you to lift the heavy burden", "Offering stern corrections after prayer attempts stall", "Recording careful tallies of unspoken human weaknesses"],
         correctIndex: 1,
-        explanation: "The Spirit doesn't cheer from the bleachers—He shoulders the log with us.",
+        explanation: "The triple-layered verb synantilambanetai pictures the Spirit stepping right across from us to shoulder the other end of the heavy beam.",
       },
       {
         prompt: "Why does Paul remarkably place *edoxasen* ('glorified') in the **aorist (past) tense** in Romans 8:30?",
-        options: ["Mistake", "**Proleptic certainty—in God's unbreakable plan, our future glorification is as good as done.**", "Already in heaven", "Only for Paul"],
+        options: ["An unedited scribal slip copying the prior verb tense", "Proleptic certainty treating future glory as assured", "Believers already dwell physically in heaven right now", "A unique privilege reserved strictly for Paul alone"],
         correctIndex: 1,
-        explanation: "Not one single person God foreknows, calls, and justifies drops off before glory.",
+        explanation: "The proleptic (prophetic) aorist edoxasen presents God's future glorification of His people as so unbreakable it stands already signed, sealed, and delivered.",
       },
     ],
     reflectionPrompt: "How does knowing the Spirit translates *wordless groans* take pressure off exhausted prayers?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What Old Testament mountaintop sacrifice does *'did not spare his own Son'* (Romans 8:32) directly echo?",
-        options: ["Sinai calf", "**Genesis 22:16 (Abraham & Isaac on Mount Moriah).**", "Carmel bull", "Shiloh bird"],
+        options: ["The golden calf melted beneath Mount Sinai's smoke", "Genesis 22:16, Abraham and Isaac on Mount Moriah", "Elijah's water-drenched altar bull upon Mount Carmel", "Samuel's peace offering presented at ancient Shiloh"],
         correctIndex: 1,
-        explanation: "Where God spared Abraham's son, God *did not spare* His own for us.",
+        explanation: "Romans 8:32 echoes LXX Genesis 22:16 verbatim ('did not spare his own Son')—God finished on Calvary what Abraham was spared on Moriah.",
       },
       {
         prompt: "What ancient cosmic concepts did *hypsōma* ('height') and *bathos* ('depth') evoke in Romans 8:39?",
-        options: ["Ocean tides", "**Astrological zenith & nadir star-powers claiming to rule human destiny.**", "Temple steps", "Well depths"],
+        options: ["Seasonal ocean tides rising against coastal stone piers", "Astrological zenith and nadir powers ruling destiny", "Ascending stone staircases inside Herod's outer court", "Deep desert cistern shafts carved beneath limestone hills"],
         correctIndex: 1,
-        explanation: "Even the 'fate in the stars' holds zero power over Christ's covenant love.",
+        explanation: "In ancient astronomy and astrology, hypsōma and bathos named stars at zenith and nadir—proclaiming that not even cosmic fate can sever Christ's covenant love.",
       },
     ],
     reflectionPrompt: "Which item on Paul's 10-item list feels loudest in your life today—and how does v. 37 answer it?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What Greek word-order clue strongly favors reading Romans 9:5 as calling **Christ** *'God over all'*?",
-        options: ["Alphabetical order", "**Independent Pauline doxologies place *eulogētos* first—here *ho ōn* naturally refers directly back to *ho Christos*.**", "Missing accent", "Shorter manuscript"],
+        options: ["Standard alphabetic ordering used in Greek school lists", "Independent doxologies front eulogētos, not ho ōn", "A missing breathing mark preserved only in late papyri", "A shorter western manuscript dropping the final clause"],
         correctIndex: 1,
-        explanation: "Plus *to kata sarka* ('by flesh') balances perfectly against *God over all*.",
+        explanation: "Pauline independent doxologies consistently front eulogētos first; here ho ōn naturally modifies ho Christos, pairing Messiah 'by flesh' with 'God over all.'",
       },
       {
         prompt: "Which Old Testament leader's selfless intercession does Paul echo in Romans 9:3 ('wishing myself accursed')?",
-        options: ["Jonah", "**Moses (Exodus 32:32: 'blot me out of your book.')**", "Solomon", "Balaam"],
+        options: ["Jonah pleading reluctantly outside repentant Nineveh", "Moses offering to be blotted out in Exodus 32:32", "Solomon praying broadly beside the newly built altar", "Balaam pronouncing blessing across Moabite ridge tops"],
         correctIndex: 1,
-        explanation: "Deep theology never cools love—it lights a fire of tearful compassion.",
+        explanation: "Paul's wish to be accursed for Israel echoes Moses' selfless intercession in Exodus 32:32—proving high sovereignty deepens compassionate love.",
       },
     ],
     reflectionPrompt: "Do you pray for unbelievers with Romans 9:1–3's tearful love, not cold detachment?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "In Romans 10:13, Paul applies **which** Old Testament *YHWH*-text directly to calling on Jesus?",
-        options: ["Ecclesiastes 1:2", "**Joel 2:32 ('Everyone who calls on the name of YHWH will be saved.')**", "Proverbs 6:6", "Numbers 1:1"],
+        options: ["Ecclesiastes 1:2 lamenting vanity under the daily sun", "Joel 2:32 naming everyone calling on YHWH's name", "Proverbs 6:6 urging wisdom from the diligent ant", "Numbers 1:1 numbering Israel's wilderness fighting clans"],
         correctIndex: 1,
-        explanation: "Calling Jesus *Kyrios* right over Joel 2:32 proves Paul viewed Jesus as fully sharing YHWH's identity.",
+        explanation: "Quoting Joel 2:32 (MT 3:5), where LXX renders YHWH as Kyrios, Paul points Kyrios straight at Jesus—stunningly early High Christology.",
       },
       {
         prompt: "What dangerous political counter-claim did *Kyrios Iēsous* confront in the Roman Empire?",
-        options: ["Merchant guild oaths", "***Kyrios Kaisar* ('Caesar is Lord.')**", "Philosopher debates", "Weather gods"],
+        options: ["Trade oaths sworn privately inside Corinthian guilds", "Kyrios Kaisar, Caesar's own imperial lordship claim", "Academic rivalries debated inside Athenian porch schools", "Regional hymns honoring unpredictable sea and storm gods"],
         correctIndex: 1,
-        explanation: "One simple two-word confession quietly dethroned every earthly tyrant.",
+        explanation: "Roman coins heralded Kyrios Kaisar ('Caesar is Lord'); confessing Kyrios Iēsous risked status and life while quietly dethroning every earthly tyrant.",
       },
     ],
     reflectionPrompt: "Who needs to hear today that the Lord is *ploutōn*—overflowingly rich—to **everyone** who calls?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What famous Gospel event uses the exact same Greek root verb *metamorphoō* found in Romans 12:2?",
-        options: ["Feeding 5,000", "**Jesus' Transfiguration (*metemorphōthē*, Matt 17:2 / Mark 9:2).**", "Calming storm", "Empty tomb"],
+        options: ["The feeding of five thousand across grassy hillsides", "Jesus' Transfiguration described with metemorphōthē", "The sudden calming of night winds on Galilee's lake", "The stone rolled open beside Joseph's quiet garden tomb"],
         correctIndex: 1,
-        explanation: "Not outer masking—radiant *inside-out* transformation by God's Spirit.",
+        explanation: "Matthew 17:2 and Mark 9:2 use metemorphōthē for the Transfiguration—not outer masking (syschēmatizō), but radiant inside-out transformation by God's Spirit.",
       },
       {
         prompt: "Why does *oun* ('therefore') at Romans 12:1 guard us against legalism?",
-        options: ["Grammar habit", "**Ethics (*Romans 12–16*) flow strictly *OUT OF* eleven chapters of pure grace & mercy (*Romans 1–11*).**", "Optional appendix", "Old sermon note"],
+        options: ["It serves purely as a customary Greek transition habit", "Ethics in chs. 12–16 flow strictly from prior mercy", "It introduces an optional appendix of church etiquette", "It resumes an older sermon fragment appended later"],
         correctIndex: 1,
-        explanation: "Mercy *creates* worship—worship never *buys* mercy.",
+        explanation: "Eleven chapters of pure mercy (oiktirmōn) precede every imperative in Romans 12–16—mercy creates whole-life worship, never the reverse.",
       },
     ],
     reflectionPrompt: "Where is *this age* trying to squeeze you into its outer *schēma* right now?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "Which four gifts does 1 Corinthians 1:30 say **Christ Himself became** for us?",
-        options: ["Wealth, fame, health, power", "**Wisdom, righteousness, sanctification & redemption.**", "Gold, oil, grain, wine", "Law, sword, crown, seal"],
+        options: ["Prosperity, public renown, lasting vigor, and rank", "Wisdom, righteousness, sanctification, and redemption", "Gold bullion, olive oil, barley grain, and festival wine", "Torah scrolls, iron swords, royal crowns, and signets"],
         correctIndex: 1,
-        explanation: "Every tense of salvation—past, present, future—stands wrapped inside one Person.",
+        explanation: "In 1 Corinthians 1:30, Christ Himself becomes wisdom (sophia), righteousness (dikaiosynē), sanctification (hagiasmos), and redemption (apolytrōsis)—covering past, present, and future salvation.",
       },
       {
         prompt: "Which prophet does Paul quote in 1 Corinthians 1:31 ('Let the one who boasts boast in the Lord')?",
-        options: ["Obadiah", "**Jeremiah (9:23–24).**", "Nahum", "Joel"],
+        options: ["Obadiah indicting proud Edom's border watchtowers", "Jeremiah 9:23–24 redirecting boasting to the Lord", "Nahum announcing the collapse of cruel Nineveh", "Joel summoning tribes to sacred fasts on Zion"],
         correctIndex: 1,
-        explanation: "Boasting isn't deleted; it's lifted straight off ourselves onto *YHWH/Christ.*",
+        explanation: "Paul quotes Jeremiah 9:23–24 in 1 Corinthians 1:31—boasting isn't erased, it is redirected straight from human résumés onto YHWH/Christ.",
       },
     ],
     reflectionPrompt: "Which of the 4 gifts in 1 Cor 1:30 do you most need to *receive from Christ*—not manufacture—today?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What does *psychikos* (1 Cor 2:14) mean in Paul's Greek?",
-        options: ["Insane", "**'Natural / unspiritual'—operating solely on human reason without God's Spirit.**", "Poetic", "Angelic"],
+        options: ["Mentally unstable or lacking basic social awareness", "Natural or unspiritual, relying solely on human reason", "Poetically gifted, favoring vivid emotional allegory", "Angelic in nature, detached from earthly daily needs"],
         correctIndex: 1,
-        explanation: "It describes spiritual *tone-deafness*, never low intellect.",
+        explanation: "Psychikos in 1 Corinthians 2:14 never implies low intellect—it describes spiritual tone-deafness operating without the illuminating Spirit of God.",
       },
       {
         prompt: "Which prophet stands behind 1 Corinthians 2:16 (*'For who has known the mind of the Lord?'*)?",
-        options: ["Nahum", "**Isaiah 40:13.**", "Amos", "Zephaniah"],
+        options: ["Nahum mourning Assyria's ruined fortress gates", "Isaiah 40:13 asking who knows the Lord's mind", "Amos condemning hollow Bethel festival songs", "Zephaniah foreseeing quiet love over Zion"],
         correctIndex: 1,
-        explanation: "And amazingly, Paul swaps *YHWH's mind* cleanly into ***nous Christou* ('the mind of Christ').**",
+        explanation: "Quoting Isaiah 40:13, Paul remarkably shifts 'the mind of YHWH' directly to nous Christou ('the mind of Christ') shared by every believer.",
       },
     ],
     reflectionPrompt: "Do you pause *before* opening Scripture to ask the Spirit (*pneumatikos*) to open your eyes?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What vital distinction separates *naos* from *hieron* in New Testament Greek?",
-        options: ["None", "***Naos* = inner sanctuary/Holy of Holies where God dwells**; *hieron* = outer temple complex.", "Old vs. new building", "Stone vs. wood"],
+        options: ["No practical distinction separates those two Greek nouns", "Naos marks the inner sanctuary; hieron, the outer complex", "Naos describes older stone altars; hieron, newer halls", "Naos refers to cedar roofs; hieron, to marble walls"],
         correctIndex: 1,
-        explanation: "God literally moved His *innermost presence* straight into His church.",
+        explanation: "Paul chooses naos (inner Holy of Holies where God dwells), not hieron (outer courtyards)—declaring the gathered church is God's innermost dwelling.",
       },
       {
         prompt: "How does **plural** 'you' in 1 Corinthians 3:16 shape how we treat church unity?",
-        options: ["It doesn't", "**Splitting a church with cliques vandalizes God's *shared corporate* sanctuary.**", "Just personal health", "Only building repairs"],
+        options: ["It remains purely a metaphor for private quiet times", "Splitting the church vandalizes God's shared sanctuary", "It governs personal diet and physical exercise habits", "It regulates annual repair budgets for meeting houses"],
         correctIndex: 1,
-        explanation: "Paul warns with fierce *phtheirō* symmetry: *protect God's house.*",
+        explanation: "Plural este ('you all are') in 1 Corinthians 3:16 warns with fierce phtheirō symmetry: cliques and divisions vandalize God's corporate dwelling.",
       },
     ],
     reflectionPrompt: "Is one habit, word, or grudge making you a *builder*—or a *vandal*—inside God's *naos*?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What ancient Greek civic custom echoes inside *ēgorasthēte timēs* ('bought with a price')?",
-        options: ["Chariot racing", "**Temple *manumission*—a slave purchased out of bondage into permanent freedom.**", "Pottery stamps", "Tax census"],
+        options: ["Civic chariot races honoring victorious Corinthian teams", "Sacral manumission buying a slave into lasting freedom", "Stamped pottery receipts verifying imported olive oil", "Annual imperial census tallies assessing property dues"],
         correctIndex: 1,
-        explanation: "Every believer belongs solely to the Liberator who paid the infinite price.",
+        explanation: "Greek inscriptions (like Delphi's wall) record slaves 'bought for freedom' by a deity's treasury—Paul replaces silver with Christ's own blood (1 Pet 1:18–19).",
       },
       {
         prompt: "What destructive Greek philosophical error does calling the *body* God's *naos* shatter?",
-        options: ["Democracy", "**Body/soul dualism claiming physical actions don't affect spiritual holiness.**", "Geometry", "Music theory"],
+        options: ["Civic democracy elevating crowds above noble elders", "Body-soul dualism excusing bodily sin as irrelevant", "Classical geometry dividing invisible ideals from earth", "Rhythmic music theory contrasting voices and instruments"],
         correctIndex: 1,
-        explanation: "Jesus died *in* a body, rose *in* a body, and fills *your* body right now.",
+        explanation: "Calling each physical body God's naos crushes Greek dualism—Jesus died, rose, and indwells real bodies, turning physical choices into worship.",
       },
     ],
     reflectionPrompt: "How does remembering *'I am bought at infinite price'* lift dignity over shame today?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What awesome Old Testament title for **YHWH** (e.g, Deut 32:4) does Paul apply squarely to Christ in 1 Cor 10:4?",
-        options: ["The Cloud", "**The Rock (*hē petra / haṣ-Ṣûr*).**", "The Tent", "The Rod"],
+        options: ["The Cloud leading camps across Sinai's wilderness", "The Rock, hē petra mirroring Hebrew haṣ-Ṣûr", "The Tent pitched safely beside Israel's outer camp", "The Rod parting coastal waters during early Exodus"],
         correctIndex: 1,
-        explanation: "Every Exodus miracle flows straight out of *YHWH-the-Messiah* walking with His people.",
+        explanation: "Deuteronomy 32 calls YHWH 'The Rock' (haṣ-Ṣûr); applying hē petra directly to pre-incarnate Christ identifies Jesus with Israel's wilderness Savior.",
       },
       {
         prompt: "Why does Paul repeat **'all'** (*pantes*) five times in 1 Corinthians 10:1–4?",
-        options: ["Poetic rhyme", "**To warn Corinthians that sharing sacraments/blessings *never* excuses unrepentant idolatry.**", "Count the tribes", "Prove everyone entered Canaan"],
+        options: ["To sustain rhythmic poetic symmetry across four clauses", "To warn shared blessings never excuse unrepentant sin", "To enumerate each Israelite tribe marching past Sinai", "To prove every wilderness pilgrim entered Canaan safely"],
         correctIndex: 1,
-        explanation: "Privilege never replaces obedient faith—stay humble and cling to the Rock.",
+        explanation: "Repeating pantes ('all') five times sets up the sobering pivot of v. 5—most fell in the desert, warning Corinth against presuming on external rituals.",
       },
     ],
     reflectionPrompt: "Where might familiarity with church blessings tempt you to take Christ lightly?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What specific Corinthian **sin** drove Paul's warning about eating *anaxiōs* ('unworthily') in 1 Cor 11:27?",
-        options: ["Using grape juice", "**Rich members gorging & getting drunk while humiliating hungry poor believers.**", "Singing quietly", "Sitting on benches"],
+        options: ["Substituting sweet grape juice for diluted Passover wine", "Rich members feasting early while shaming poor believers", "Singing communal psalms softly without harp accompaniment", "Reclining casually upon wooden benches rather than mats"],
         correctIndex: 1,
-        explanation: "Mocking the poor shattered the very unity Christ's body died to build.",
+        explanation: "Corinthian villa layouts split wealthy hosts inside the triclinium from hungry workers in the atrium, shattering the unity of Christ's broken body (1 Cor 11:29).",
       },
       {
         prompt: "Why does *anaxiōs* being an **adverb** (not adjective) bring huge relief to tender consciences?",
-        options: ["It doesn't", "**It warns against *disrespectful manner*, not demanding sinless personal worthiness (nobody has that.)**", "Only applies to clergy", "Limits Communion to once a year"],
+        options: ["It offers little comfort to anxious church members", "It checks disrespectful manner, not sinless worthiness", "It restricts Paul's warning solely to ordained elders", "It limits Communion meals strictly to once each year"],
         correctIndex: 1,
-        explanation: "Hungry sinners come *humbly*—only proud contempt stands judged.",
+        explanation: "Because anaxiōs is an adverb ('in an unworthy manner'), it rebukes proud contempt at the table—never demanding unattainable personal perfection.",
       },
     ],
     reflectionPrompt: "Who in your church or neighborhood feels seated out in the *atrium* waiting for an invite?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising part of speech makes up **every single description** of *agapē* in Greek 1 Corinthians 13:4–7?",
-        options: ["Poetic nouns", "**Present-tense *verbs* (active ongoing choices, not adjectives.)**", "Passive participles", "Adverbs"],
+        options: ["Abstract poetic nouns celebrating inner warm feeling", "Present-tense verbs naming active ongoing choices", "Passive participles showing emotion happening to us", "Descriptive adverbs softening harsh church commands"],
         correctIndex: 1,
-        explanation: "English smooths them to adjectives, masking how *action-packed* Paul's Greek is.",
+        explanation: "English translations smooth 1 Corinthians 13:4–7 into adjectives, yet all fifteen Greek descriptors are active present-tense verbs—love is habitual action.",
       },
       {
         prompt: "What familiar Pauline ledger verb hides inside *'keeps no record of wrongs'* (1 Cor 13:5)?",
-        options: ["*Phtheirō*", "***Logizomai* (the exact accounting verb from Romans 4.)**", "*Nikao*", "*Katargeō*"],
+        options: ["Phtheirō, warning against corrupting God's sanctuary", "Logizomai, the accounting verb featured in Romans 4", "Nikaō, celebrating decisive victory over hostile foes", "Katargeō, stripping evil powers of final authority"],
         correctIndex: 1,
-        explanation: "Because God *did not log* our sins against us, *agapē* stops keeping score.",
+        explanation: "Ou logizetai to kakon reuses the exact bank-ledger verb from Romans 4: because God refuses to post our sins against us, love tears up the grudge spreadsheet.",
       },
     ],
     reflectionPrompt: "Which of the 15 *action verbs* of 1 Cor 13 is the Spirit nudging you to *practice* with one specific person today?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What linguistic clue inside 1 Corinthians 15:5 flags an ultra-early **Jerusalem Aramaic** origin?",
-        options: ["Latin verbs", "**Using *Cephas* (Aramaic for 'Rock') even when writing to Greek-speaking Corinth.**", "Egyptian dates", "Greek meter"],
+        options: ["Distinctive Latin loanwords imported from Roman troops", "Using Aramaic Cephas even when writing to Greek Corinth", "Exact Egyptian calendar dates marking spring equinoxes", "Classical Greek poetic meter echoing Attic tragedies"],
         correctIndex: 1,
-        explanation: "Combined with *parelabon/paredōka*, scholars trace this creed back to within years of Calvary.",
+        explanation: "Preserving Aramaic Cephas alongside rabbinic transmission verbs (parelabon / paredōka) marks an ultra-early Jerusalem creed dated c. AD 33–35.",
       },
       {
         prompt: "What decisive truth shines inside the **perfect passive** tense of *egēgertai* ('was raised')?",
-        options: ["He was merely resuscitated", "**He was raised AND continues permanently alive forevermore.**", "Spiritual ghost only", "Happens yearly"],
+        options: ["He was merely revived briefly like Lazarus at Bethany", "He was raised and remains permanently alive forever", "He appeared purely as a disembodied spiritual vision", "His exaltation repeats symbolically every spring feast"],
         correctIndex: 1,
-        explanation: "Not a resuscitation like Lazarus—a *new-creation victory* that never reverses.",
+        explanation: "Perfect passive egēgertai denotes a completed past resurrection with irreversible ongoing effect—Jesus stands permanently risen right now.",
       },
     ],
     reflectionPrompt: "How does knowing the Resurrection creed predates *even the earliest critics* steady your confidence?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What exact Levitical feast day did Jesus fulfill when rising as *aparchē* ('firstfruits') on the day after the Sabbath?",
-        options: ["Purim", "**Feast of Firstfruits (Leviticus 23:10–11).**", "Hanukkah", "Trumpets"],
+        options: ["Purim celebrating deliverance under Persian rule", "Feast of Firstfruits described in Leviticus 23:10–11", "Hanukkah rededicating the second Jerusalem altar", "Feast of Trumpets heralding the autumn new year"],
         correctIndex: 1,
-        explanation: "The *first sheaf* waved meant the *whole harvest* belonged to God and was guaranteed.",
+        explanation: "Waved 'on the day after the Sabbath,' the barley sheaf (aparchē) consecrated the whole crop—matching Easter Sunday as guarantee of our coming harvest.",
       },
       {
         prompt: "How does 1 Corinthians 15:26 define *death*?",
-        options: ["A gentle natural friend", "**The *last enemy* to be completely destroyed (`katargeitai`).**", "An eternal cycle", "An illusion"],
+        options: ["A gentle natural friend escorting weary souls onward", "The last enemy stripped completely of final power", "An unending cycle balancing creation and decay", "A temporary illusion dissolved by higher knowledge"],
         correctIndex: 1,
-        explanation: "Never romanticize death—Jesus hates death and kills it permanently.",
+        explanation: "In 1 Corinthians 15:26, death is never romanticized—present passive katargeitai marks it as the final enemy neutralized under Christ's feet.",
       },
     ],
     reflectionPrompt: "How does viewing Jesus as the *firstfruits* change how you grieve loved ones who died in Him?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What does *sōma pneumatikon* ('spiritual body', 1 Cor 15:44) actually mean in Greek?",
-        options: ["Floating ghost vapor", "**A *real physical body animated & powered by God's Spirit* (like risen Jesus).**", "Pure intellect", "A metaphor"],
+        options: ["Floating immaterial vapor lacking physical contours", "A real physical body animated by God's own Spirit", "Pure disembodied intellect freed from earthly limits", "A loose metaphor denoting shared church brotherhood"],
         correctIndex: 1,
-        explanation: "Greek *-ikos* adjectives tell what *powers* the body, not that it stops being physical.",
+        explanation: "Greek adjectives ending in -ikos specify what powers something, not its material; sōma pneumatikon means a tangible, Spirit-animated body like the risen Jesus.",
       },
       {
         prompt: "What practical command closes Paul's giant resurrection chapter (1 Corinthians 15:58)?",
-        options: ["Quit working", "**Stand firm—*your labor in the Lord is never in vain*.**", "Build monuments", "Memorize dates"],
+        options: ["Withdraw from daily trades to await heaven quietly", "Stand firm because labor in the Lord is never vain", "Construct enduring stone monuments honoring apostles", "Master complex genealogical dates for final return"],
         correctIndex: 1,
-        explanation: "Resurrection turns every small act of obedience into permanent investment.",
+        explanation: "Resurrection turns ordinary labor (kopos) from futility (kenos) into lasting significance—every faithful task done in Christ counts forever (1 Cor 15:58).",
       },
     ],
     reflectionPrompt: "Which quiet, unseen act of *kopos* needs the encouragement of *'never in vain'* today?",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "What dual meaning radiates inside the rare participle *katoptrizomenoi* (2 Cor 3:18)?",
-        options: ["Hearing & shouting", "**Both *'beholding (as in a mirror)'* AND *'reflecting' the Lord's glory*.**", "Buying & selling", "Walking & resting"],
+        options: ["Hearing distant voices and shouting ecstatic replies", "Both beholding in a mirror and reflecting glory", "Buying polished bronze wares and selling fine cloth", "Walking steadily forward and resting under shade"],
         correctIndex: 1,
-        explanation: "Worshipers become mirrors—what you *gaze at*, you *radiate*.",
+        explanation: "Rare Greek katoptrizomenoi blends gazing and mirroring: beholding Christ's unveiled glory steadily transforms worshipers into shining reflections.",
       },
       {
         prompt: "How does New Covenant glory (*2 Cor 3:18*) sharply contrast with Moses' Sinai veil (*Exod 34*)?",
-        options: ["Brighter lamps", "**Moses' glow *faded*; Christ's glory increases *from glory to glory* without any veil.**", "Only on Sabbaths", "Only for priests"],
+        options: ["It relies on brighter oil lamps illuminating the room", "Moses' glow faded; Christ's grows without any veil", "It shines strictly during weekly Sabbath assemblies", "It rests exclusively upon consecrated priestly lines"],
         correctIndex: 1,
-        explanation: "Welcome to unveiled access—never fading, always brightening.",
+        explanation: "Reversing Exodus 34's veiled, fading radiance, 2 Corinthians 3:18 promises unveiled transformation increasing steadily 'from glory to glory.'",
       },
     ],
     reflectionPrompt: "What occupies your daily *gazing* most—and how is it subtly shaping who you mirror?",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_19: Lesson[] = [
     quiz: [
       {
         prompt: "Why does God deliberately store His Gospel *treasure* inside cheap clay jars (*ostrakinois skeuesin*)?",
-        options: ["Shortage of gold", "**So everyone unmistakably sees the surpassing power belongs to God, not to us.**", "For decoration", "Hidden secrets"],
+        options: ["Corinth faced an acute shortage of refined gold ore", "To show surpassing power belongs to God, not us", "Cheap clay vessels offered superior decorative appeal", "Terracotta lids sealed secret apostolic writings safely"],
         correctIndex: 1,
-        explanation: "Cracked clay keeps all the spotlight cleanly on the Treasure inside.",
+        explanation: "Storing infinite treasure inside fragile, inexpensive clay jars (ostrakinois skeuesin) ensures every spotlight lands squarely on God's surpassing power.",
       },
       {
         prompt: "What Hebrew root concept shines straight through *baros doxēs* ('weight of glory', 2 Cor 4:17)?",
-        options: ["*Šālôm*", "***Kāḇôḏ* (glory literally meaning 'heaviness / substance').**", "*Bārāʾ*", "*Rûaḥ*"],
+        options: ["Šālôm, portraying quiet wholeness after long conflict", "Kāḇôḏ, where glory literally means weight or substance", "Bārāʾ, denoting divine creation out of pure nothing", "Rûaḥ, evoking rushing wind sweeping across water"],
         correctIndex: 1,
-        explanation: "Put *light temporary trouble* on one scale pan—*heavy eternal glory* launches it sky-high.",
+        explanation: "Greek baros doxēs ('weight of glory') echoes Hebrew kāḇôḏ ('heaviness / substance')—making fleeting afflictions look feather-light on the balance pan.",
       },
     ],
     reflectionPrompt: "What 'crack' in your clay jar have you been hiding that God wants to shine *right through*?",

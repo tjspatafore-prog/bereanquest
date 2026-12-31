@@ -40,15 +40,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What grammatical feature distinguishes 'ʾĕlōhîm bārāʾ' in Gen 1:1?",
-        options: ["Plural-form noun with singular verb", "Both feminine", "No verb", "Greek syntax"],
+        options: ["Plural-form noun with a singular verb", "Singular-form noun with a plural verb", "Dual-form noun with an imperfect verb", "Construct-chain noun with a participle"],
         correctIndex: 0,
-        explanation: "Singular verb asserts undivided one-God sovereignty.",
+        explanation: "The plural-form noun ʾĕlōhîm paired with the singular verb bārāʾ asserts undivided monotheistic sovereignty with royal majesty."
       },
       {
         prompt: "Where else in the Torah does mərāḥep̱eṯ ('hovering') occur?",
-        options: ["Deut 32:11 (eagle brooding over young)", "Lev 11", "Exod 14", "Num 22"],
+        options: ["Deuteronomy 32:11", "Leviticus 11:13", "Exodus 14:21", "Numbers 22:28"],
         correctIndex: 0,
-        explanation: "Portrays nurturing, attentive creative presence.",
+        explanation: "In Deuteronomy 32:11, mərāḥep̱eṯ describes an eagle brooding protectively over its young, portraying nurturing creative presence."
       },
     ],
     reflectionPrompt: "Toggle Interlinear ON and inspect ʾēṯ (H853) and rûaḥ (H7307). What nuance stands out?",
@@ -90,15 +90,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which NT phrase echoes 'ḥesed we-ʾĕmeṯ' directly?",
-        options: ["John 1:14 ('full of grace and truth')", "Matt 1:1", "Acts 1:8", "Rev 1:1"],
+        options: ["John 1:14", "Matthew 5:17", "Acts 1:8", "Romans 3:21"],
         correctIndex: 0,
-        explanation: "Jesus embodies the Sinai self-revelation in flesh.",
+        explanation: "John 1:14 directly echoes Hebrew ḥesed we-ʾĕmeṯ with the phrase 'full of grace and truth,' presenting Jesus as the embodied Sinai glory."
       },
       {
         prompt: "What does 'slow to anger' literally picture in Hebrew?",
-        options: ["Long of nostrils / slow breath", "Quiet feet", "Heavy arms", "Cold eyes"],
+        options: ["Long of nostrils, slow to exhale", "Heavy of hands, reluctant to strike", "Quiet of lips, guarded in speech", "Measured of steps, unhurried in pace"],
         correctIndex: 0,
-        explanation: "Vivid contrast to flaring rage.",
+        explanation: "Hebrew ʾerek ʾappayim literally pictures 'long of nostrils' or slow breathing, vividly contrasting patient restraint with flaring rage."
       },
     ],
     reflectionPrompt: "Compare Exodus 34:6 in interlinear with Jonah 4:2. Why does the exact same creed delight Moses yet anger Jonah?",
@@ -141,15 +141,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing archaeological discovery preserves Numbers 6:24–26 from ~600 BC?",
-        options: ["Ketef Hinnom silver amulets", "Tel Dan Stele", "Cyrus Cylinder", "Rosetta Stone"],
+        options: ["Ketef Hinnom silver amulets", "Lachish ostraca letters", "Merneptah victory stele", "Mesha Moabite basalt stele"],
         correctIndex: 0,
-        explanation: "Predates even the Dead Sea Scrolls by ~400 years.",
+        explanation: "Two tiny Ketef Hinnom silver scrolls (c. 600 BC) preserve Numbers 6:24–26, predating the Dead Sea Scrolls by roughly 400 years."
       },
       {
         prompt: "How do the three blessing lines expand in Hebrew word count?",
-        options: ["3 → 5 → 7 words culminating in šālôm", "10 → 5 → 2", "Equal 4 words", "Random"],
+        options: ["3, then 5, then 7 Hebrew words", "7, then 5, then 3 Hebrew words", "3, then 4, then 5 Hebrew words", "4, then 4, then 4 Hebrew words"],
         correctIndex: 0,
-        explanation: "Deliberate poetic crescendo into flourishing wholeness.",
+        explanation: "The blessing expands in a deliberate poetic crescendo (3 → 5 → 7 words, 15 total) culminating in šālôm—wholeness and flourishing."
       },
     ],
     reflectionPrompt: "Speak Numbers 6:24–26 slowly as a blessing over someone you love today.",
@@ -191,15 +191,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Why do the seraphim repeat 'qādōš' ('holy') three times in Hebrew?",
-        options: ["Musical filler", "Hebrew expresses superlative intensity by repetition—here absolute perfection", "Three angels only", "Echo"],
+        options: ["It marks a liturgical chant calling the congregation to respond", "Hebrew uses repetition to express superlative intensity", "It signals three distinct angelic choirs singing in sequence", "It fulfills a Levitical rule requiring triple temple declarations"],
         correctIndex: 1,
-        explanation: "The unmatched weight of God's pure majesty.",
+        explanation: "Because Hebrew lacks an '-est' suffix, repetition signals intensity. Repeating qādōš three times highlights the unmatched perfection of God's holiness."
       },
       {
         prompt: "Whose glory does John 12:41 reveal Isaiah actually saw in Isaiah 6?",
-        options: ["Solomon's", "Jesus Christ's", "David's", "Moses'"],
+        options: ["King Solomon's", "Jesus Christ's", "King David's", "Prophet Moses'"],
         correctIndex: 1,
-        explanation: "A striking NT affirmation of Christ's eternal deity.",
+        explanation: "John 12:41 cites Isaiah's vision and explicitly states Isaiah saw Jesus' glory, a striking NT affirmation of Christ's eternal deity."
       },
     ],
     reflectionPrompt: "Notice the order in Isaiah 6: awe → confession → cleansing → 'Here am I, send me.' Which step resonates most right now?",
@@ -241,15 +241,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What verb tense contrast separates the Logos from created things in John 1:1–3?",
-        options: ["ēn (imperfect) vs. egeneto (aorist)", "Present vs. future", "Passive vs. active", "None"],
+        options: ["Imperfect ēn vs. aorist egeneto", "Present estin vs. future estai", "Aorist ēn vs. perfect gegonen", "Passive ēn vs. middle egeneto"],
         correctIndex: 0,
-        explanation: "Continual eternal existence vs. coming into being.",
+        explanation: "The imperfect ēn conveys continual eternal existence for the Logos, whereas the aorist egeneto marks things coming into being in time."
       },
       {
         prompt: "What OT reality does eskēnōsen ('dwelt/tabernacled') evoke?",
-        options: ["Wilderness Tabernacle", "Tower of Babel", "Red Sea", "Ark of Noah"],
+        options: ["The wilderness Tabernacle", "The stone Temple of Herod", "The altar on Mount Moriah", "The pillar of Sinai cloud"],
         correctIndex: 0,
-        explanation: "Jesus becomes the living meeting tent between heaven and earth.",
+        explanation: "Greek eskēnōsen ('tabernacled') echoes Hebrew šākan and the wilderness meeting tent, depicting Jesus as God's living dwelling place."
       },
     ],
     reflectionPrompt: "Inspect G3056 (Logos) and G2316 (Theos) in interlinear. How does Greek word order guard Trinity orthodoxy?",
@@ -291,15 +291,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew word does Greek hilastērion translate in the LXX?",
-        options: ["kappōreṯ (golden mercy seat)", "šālôm", "bārāʾ", "dāḇār"],
+        options: ["kappōreṯ", "mizmorîm", "šəlāmîm", "miškānîm"],
         correctIndex: 0,
-        explanation: "The very cover of the Ark sprinkled on Yom Kippur.",
+        explanation: "In the Septuagint, Greek hilastērion translates Hebrew kappōreṯ—the golden mercy seat covering the Ark, sprinkled with blood on Yom Kippur."
       },
       {
         prompt: "Which three metaphors stack inside Rom 3:24–25?",
-        options: ["Law court, slave market, temple altar", "Farming, sailing, music", "Racing, boxing, war", "None"],
+        options: ["Law court, slave market, and altar", "Synagogue, harvest field, and palace", "Battlefield, banquet hall, and harbor", "Vineyard, sheepfold, and watchtower"],
         correctIndex: 0,
-        explanation: "Justified, redeemed, and propitiated all at once.",
+        explanation: "Romans 3:24–25 stacks courtroom acquittal (justified), marketplace liberation (redeemed), and temple atonement (hilastērion) in two verses."
       },
     ],
     reflectionPrompt: "Hold together Jesus' faithful obedience AND our trusting faith when reading Romans 3:22.",
@@ -341,15 +341,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "Which OT passage stating every knee bows to Yahweh alone does Paul apply to Jesus in v. 10–11?",
-        options: ["Isaiah 45:23", "Psalm 23:1", "Esther 4:14", "Genesis 12:1"],
+        options: ["Isaiah 45:23", "Psalm 110:1", "Jeremiah 31:34", "Zechariah 14:9"],
         correctIndex: 0,
-        explanation: "A monumental early confession of Jesus' full deity.",
+        explanation: "Paul applies Isaiah 45:23—originally spoken exclusively of Yahweh—directly to Jesus, confessing His full deity early in church history."
       },
       {
         prompt: "What does 'emptied Himself' (ekenōsen) primarily mean in context of v. 7?",
-        options: ["Stopped being God", "Set aside divine privilege to take the humble form of a servant", "Left heaven permanently", "Forgot Scripture"],
+        options: ["He surrendered His divine attributes during earthly ministry", "He laid aside divine privilege to take a servant's form", "He exchanged His eternal nature for a purely angelic body", "He concealed His resurrection glory until the second coming"],
         correctIndex: 1,
-        explanation: "Adding humanity and humility rather than subtracting divine nature.",
+        explanation: "In context, ekenōsen ('emptied Himself') means adding humble servant humanity without clutching privilege, not subtracting divine essence."
       },
     ],
     reflectionPrompt: "Where does Philippians 2:5–8 gently confront how we instinctively defend our own status?",
@@ -391,15 +391,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What does the 'Great Exchange' describe in 2 Corinthians 5:21?",
-        options: ["Trading money", "Christ takes our sin so in Him we become God's righteousness", "Switching temples", "None"],
+        options: ["Israel exchanges the Mosaic covenant for Gentile temple access", "Christ bears our sin so we become God's righteousness in Him", "Believers trade spiritual gifts for earthly stewardship roles", "Apostles replace angelic mediators in presenting daily prayers"],
         correctIndex: 1,
-        explanation: "The radiant heart of the Gospel of grace.",
+        explanation: "2 Corinthians 5:21 states double imputation: the sinless Christ was made a sin offering so believers become the righteousness of God in Him."
       },
       {
         prompt: "What Greek diplomatic image describes believers in v. 20?",
-        options: ["Ambassadors representing Christ's appeal", "Tax auditors", "Sailors", "Scribes"],
+        options: ["Imperial ambassadors delivering the sovereign's appeal", "Civic magistrates settling local marketplace disputes", "Military heralds announcing a fortress surrender", "Synagogue scribes reading the ancestral law"],
         correctIndex: 0,
-        explanation: "We carry the King's joyful invitation of reconciliation.",
+        explanation: "Greek presbeuō pictures an official royal envoy authorized to speak on behalf of the reigning King, carrying God's invitation of reconciliation."
       },
     ],
     reflectionPrompt: "How does acting as an 'ambassador' change your tone in difficult conversations?",
@@ -441,15 +441,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What ancient craft image lies behind Greek charaktēr ('exact representation')?",
-        options: ["A coin/seal die pressing an exact imprint", "A sailboat", "A loom", "A net"],
+        options: ["A metal die pressing an exact stamp", "A scribe copying letters onto papyrus", "A mason carving stone for a temple gate", "A potter shaping wet clay on a wheel"],
         correctIndex: 0,
-        explanation: "Jesus bears the exact stamp of God's own essence.",
+        explanation: "Greek charaktēr named the engraved die stamping coins or seals, signifying that Jesus bears the exact imprint of God's essential being (hypostasis)."
       },
       {
         prompt: "Why is Jesus *sitting down* at God's right hand (v. 3) so deeply meaningful?",
-        options: ["He was tired", "Priests had no chairs because work never ended—Jesus' sacrifice is completely finished.", "Poetry only", "None"],
+        options: ["It marks a temporary recess before returning to offer another sacrifice", "OT priests lacked chairs; sitting signals finished work", "It recalls a Levitical custom observed after each seasonal Day of Atonement", "It highlights the quiet dignity expected of elders teaching in the synagogue"],
         correctIndex: 1,
-        explanation: "Atonement is permanently accomplished.",
+        explanation: "OT priests worked continually without chairs, whereas Christ sat down at God's right hand because His purification for sins is permanently finished."
       },
     ],
     reflectionPrompt: "Where are you standing anxiously trying to finish work Jesus already sat down from?",
@@ -491,15 +491,15 @@ export const SCHOLAR_PART_1: Lesson[] = [
     quiz: [
       {
         prompt: "What OT sanctuary shape does the New Jerusalem replicate in Rev 21:16?",
-        options: ["A perfect cube—the Holy of Holies", "Pyramid", "Octagon", "Dome"],
+        options: ["The perfect cube of the Holy of Holies", "The oblong court of the bronze altar", "The terraced plaza of Herod's outer wall", "The circular plan of the ancient tent"],
         correctIndex: 0,
-        explanation: "The entire city becomes God's direct dwelling place.",
+        explanation: "Measured at 12,000 stadia cubed, the New Jerusalem mirrors the cubical Holy of Holies (1 Kings 6:20)—the whole city becomes God's direct dwelling."
       },
       {
         prompt: "What does kainos emphasize in 'new heaven and new earth'?",
-        options: ["Qualitative renewal & restoration", "Digital world", "Erased memory", "Temporary fix"],
+        options: ["Qualitative renewal and restoration", "Brand-new replacement from nothing", "Invisible spiritualized existence", "Temporary renewal pending a final age"],
         correctIndex: 0,
-        explanation: "God heals and glorifies creation rather than abandoning it.",
+        explanation: "Unlike neos (chronologically recent or unrelated), kainos emphasizes qualitative renewal—God heals and glorifies creation rather than abandoning it."
       },
     ],
     reflectionPrompt: "How does renewed-creation hope dignify faithful work, art, and love today?",

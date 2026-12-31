@@ -42,15 +42,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What sharp Greek distinction powers *heteron* vs. *allo* in Galatians 1:6–7?",
-        options: ["Big vs. small", "***Heteron* = 'different kind/species'; *allo* = 'another of the same kind'**—no second true Gospel exists.", "Old vs. young", "Short vs. long"],
+        options: ["Heteron means larger while allo marks a smaller copy", "Heteron means different kind; allo, another of same kind", "Heteron designates older teaching; allo, newer decrees", "Heteron indicates brief notes; allo, longer epistles"],
         correctIndex: 1,
-        explanation: "A counterfeit gospel isn't a *variant*—it's a *poisoned opposite*.",
+        explanation: "Paul's synonym razor in Galatians 1:6–7 shows that adding legal conditions creates a different species of message (heteron), not a genuine variant of the one Gospel (allo).",
       },
       {
         prompt: "Who stands included under Paul's *anathema* test in Galatians 1:8?",
-        options: ["Only pagans", "**Even *Paul himself* or an *angel from heaven* if preaching a twisted gospel.**", "Only Rome", "Only newcomers"],
+        options: ["Unbelieving pagans rejecting every synagogue invitation", "Even Paul himself or an angel preaching falsehood", "Roman magistrates enforcing civic imperial cult oaths", "New converts still learning basic apostolic prayers"],
         correctIndex: 1,
-        explanation: "The *revealed Gospel* sits above every single human or angelic voice.",
+        explanation: "Galatians 1:8 applies anathema (echoing Hebrew ḥērem) even to Paul or an angel from heaven—the revealed Gospel tests every messenger, never the reverse.",
       },
     ],
     reflectionPrompt: "What subtle *'Jesus plus ___'* additive tries to sneak into your peace of conscience?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What does the **perfect passive** tense of *synestaurōmai* (Galatians 2:20) emphasize?",
-        options: ["You crucify yourself daily", "**Co-crucifixion happened once in Christ AND keeps its permanent ongoing effect today.**", "Purely future hope", "Only for martyrs"],
+        options: ["Believers must repeatedly re-crucify themselves each dawn", "Co-crucifixion occurred once and remains permanently valid", "It points strictly to a distant future martyr's reward", "The verb applies exclusively to persecuted apostles"],
         correctIndex: 1,
-        explanation: "Union with Christ's cross is an *accomplished fact* you stand on every morning.",
+        explanation: "Perfect passive synestaurōmai ('I have been crucified with Christ') treats union with Christ's cross as a completed past event with ongoing present effect.",
       },
       {
         prompt: "Why does Paul write *'for **me**'* (singular) in Galatians 2:20 instead of *'for us'*?",
-        options: ["Selfishness", "**To personalize Christ's cross-love straight to every individual believer's heart.**", "He forgot the church", "Typo"],
+        options: ["To voice selfish disregard for neighboring church members", "To personalize Christ's cross-love straight to each heart", "Because Paul temporarily forgot the Galatian house churches", "Because a hurried copyist dropped the plural ending"],
         correctIndex: 1,
-        explanation: "Grace is wide as the world and intimate as your own name.",
+        explanation: "Shifting to singular 'me' (me / emou) in Galatians 2:20 reminds every believer that Calvary is as wide as the world and as intimate as one's own name.",
       },
     ],
     reflectionPrompt: "Read Gal 2:20 slowly inserting your own name—what shifts inside your chest?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What Old Testament law once convinced pre-conversion Saul that a crucified Messiah was *cursed*?",
-        options: ["Leviticus 11:7", "**Deuteronomy 21:23 ('cursed is everyone hung on a tree.')**", "Numbers 6:3", "Exodus 20:15"],
+        options: ["Leviticus 11:7 defining unclean livestock inside camp", "Deuteronomy 21:23 cursing everyone hung on a tree", "Numbers 6:3 prescribing strict Nazirite abstinence vows", "Exodus 20:15 prohibiting theft across tribal borders"],
         correctIndex: 1,
-        explanation: "Calvary flipped Deut 21:23 upside down: He hung under *our* curse to *buy us out.*",
+        explanation: "Deuteronomy 21:23 once convinced Saul a crucified Messiah stood cursed—until Damascus revealed Jesus hung on the tree bearing our curse to buy us out (exēgorasen).",
       },
       {
         prompt: "What priceless gift does Galatians 3:14 identify as the *climactic blessing of Abraham* for the nations?",
-        options: ["Land deeds", "**The promised Holy Spirit received through faith.**", "Temple tax", "Circumcision"],
+        options: ["Permanent land deeds securing territorial border claims", "The promised Holy Spirit received through trusting faith", "Exemption from annual silver temple maintenance dues", "Mandatory circumcision uniting Gentile converts to Moses"],
         correctIndex: 1,
-        explanation: "Pentecost is Abraham's Genesis 12:3 blessing exploding globally.",
+        explanation: "Galatians 3:14 equates 'the blessing of Abraham' directly with 'the promise of the Spirit'—Genesis 12:3 fulfilled globally at Pentecost.",
       },
     ],
     reflectionPrompt: "How does knowing *Christ already swallowed the curse* transform your fear of God's displeasure?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What does *exapesteilen* ('sent forth', Gal 4:4) quietly reveal about Jesus *before* Bethlehem?",
-        options: ["He began at Mary's birth", "**His *pre-existence*—the Father sent Him *out from His own side* into human flesh.**", "Adopted angel", "Symbolic idea"],
+        options: ["He first came into existence solely at Mary's conception", "His pre-existence, sent out from the Father's own side", "He served earlier among created angelic messengers", "The phrase functions purely as poetic messianic symbol"],
         correctIndex: 1,
-        explanation: "You cannot be *sent out from* somewhere unless you already existed there.",
+        explanation: "Greek exapesteilen ('sent forth out from') presupposes pre-existence—the Father sent both His eternal Son (v. 4) and the Spirit of His Son (v. 6).",
       },
       {
         prompt: "Why does Paul abruptly shift to **singular** (*'you are no longer a slave'*) in Galatians 4:7?",
-        options: ["Grammar slip", "**To look *every individual reader* in the eye and seal personal adoption.**", "Only talking to Peter", "Short scroll"],
+        options: ["An unedited grammar slip dictated quickly in Antioch", "To address each reader directly as a personal heir", "Because he turned aside to greet Peter alone in private", "To conserve narrow parchment margin space at line end"],
         correctIndex: 1,
-        explanation: "The Gospel names *you* personally—heir through God.",
+        explanation: "Switching from plural to singular ('you are no longer a slave,' Gal 4:7) grabs every reader individually, sealing full adoption and heirship.",
       },
     ],
     reflectionPrompt: "Where are you tempted to think God is *late*, when He is quietly preparing *plērōma tou chronou*?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What does *'you have fallen away from grace'* specifically mean in Galatians 5:4's context?",
-        options: ["Committed one mistake", "**Abandoned Christ-alone *justification* to rely back on *Torah circumcision*.**", "Missed church", "Doubted briefly"],
+        options: ["Stumbling briefly into a single unguarded moral lapse", "Abandoning Christ-alone grace to trust Torah circumcision", "Missing scheduled weekly assemblies across two months", "Experiencing brief private doubts amid heavy affliction"],
         correctIndex: 1,
-        explanation: "Legalism isn't 'extra safe holiness'—it *unplugs* you from the power line of grace.",
+        explanation: "In Galatians 5:4, 'fallen from grace' (exepesate) refers to swapping salvation systems—unplugging from Christ's finished credit to rely back on legal works.",
       },
       {
         prompt: "What modern English word descends directly from *energoumenē* in Galatians 5:6?",
-        options: ["Inertia", "**'Energy'—faith *actively expressing/energizing itself* through love.**", "Envy", "Engine oil"],
+        options: ["Inertia, picturing passive rest awaiting future glory", "Energy, describing faith actively working through love", "Envy, warning against bitter rivalries over status", "Engine, naming mechanical precision in temple rituals"],
         correctIndex: 1,
-        explanation: "True trust produces unmistakable active love, zero merit-hunting.",
+        explanation: "Greek energoumenē yields English 'energy'—saving faith never stays dormant theory; it actively energizes itself outward in love (agapē).",
       },
     ],
     reflectionPrompt: "Is your faith today resting *freely* on grace—and *energizing* practical love for one neighbor?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What vital lesson shines inside *karpos* ('fruit') being **singular** in Galatians 5:22?",
-        options: ["Only love counts", "**The 9 traits aren't a pick-and-choose buffet—they grow together as *one unified Christlike cluster*.**", "Greek typo", "Only one gift per person"],
+        options: ["Only love truly counts while other traits are secondary", "All nine traits grow as one unified cluster", "Copyists accidentally dropped a plural noun ending", "Each believer receives solely one distinct trait per gift"],
         correctIndex: 1,
-        explanation: "The Spirit never grows *'kindness without self-control'*—He shapes the *whole* likeness of Jesus.",
+        explanation: "Unlike the plural, fragmented 'works' (erga) of the flesh, singular karpos ('fruit') shows the Spirit shapes all nine facets of Christ's character together.",
       },
       {
         prompt: "What vivid physical image lies behind *stoichōmen* ('keep in step', Gal 5:25)?",
-        options: ["Floating downstream", "**Marching cleanly in formation line right behind the Spirit's cadence.**", "Sleeping", "Jumping fences"],
+        options: ["Floating passively downstream without guiding oars", "Marching in formation line behind the Spirit's cadence", "Sleeping quietly while awaiting seasonal harvest rains", "Leaping recklessly past marked border stones in haste"],
         correctIndex: 1,
-        explanation: "Life begins by grace (*zōmen*); daily beauty grows by marching in step (*stoichōmen*).",
+        explanation: "Military-formation verb stoichōmen ('keep in step,' Gal 5:25) calls those made alive by the Spirit to fall into His daily marching cadence.",
       },
     ],
     reflectionPrompt: "Which of the nine flavors in the single *karpos* cluster feels weakest—and what *step* keeps you in cadence with the Spirit?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What beautiful English literary word descends directly from *poiēma* (Ephesians 2:10)?",
-        options: ["Prose", "**'Poem' (crafted work of art / masterpiece).**", "Plot", "Pamphlet"],
+        options: ["Prose, emphasizing plain legal records of debt relief", "Poem, meaning a handcrafted work of art or masterpiece", "Plot, charting historical events inside Roman archives", "Pamphlet, naming brief decrees circulated in markets"],
         correctIndex: 1,
-        explanation: "Outside Rom 1:20 (God's cosmos), the only *poiēma* in the NT is *redeemed humanity in Christ.*",
+        explanation: "Greek poiēma gives English 'poem'; used only twice in the NT (Rom 1:20 for the cosmos and Eph 2:10 for believers), it calls redeemed people God's artisan masterpiece.",
       },
       {
         prompt: "How do Ephesians 2:9 and 2:10 fit *good works* smoothly together without contradicting?",
-        options: ["They cancel out", "**Never *BY* good works (root), always *UNTO* good works (fruit) prepared beforehand.**", "Works only for Jews", "Optional extra credit"],
+        options: ["Both verses contradict and cancel one another outright", "Never by works as root, always unto works as fruit", "Good works apply strictly to Jewish-born house churches", "Good works remain optional extra credit after conversion"],
         correctIndex: 1,
-        explanation: "Grace is the *engine*; good works are the *poem* it writes.",
+        explanation: "Ephesians 2:8–10 sequences grace cleanly: saved not by works (v. 9), yet created unto good works (epi ergois agathois, v. 10) prepared beforehand.",
       },
     ],
     reflectionPrompt: "What specific good work might God have *pre-prepared* (`proētoimasen`) right in front of your feet today?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What delightful wordplay vanishes in English at Ephesians 3:14–15?",
-        options: ["Time pun", "***Patēr* ('Father') → *patria* ('every family/fatherhood').**", "River pun", "Color pun"],
+        options: ["A chronological pun linking ancient years to present", "Patēr meaning Father and patria meaning every family", "A geographical pun echoing Ephesus's winding river", "A visual pun contrasting dark ink with bright dye"],
         correctIndex: 1,
-        explanation: "God is the *original*, flawless Father whose name echoes inside every faithful family.",
+        explanation: "Ephesians 3:14–15 links patēr ('Father') directly to patria ('family / fatherhood'), declaring God is the original archetype from whom every family takes its name.",
       },
       {
         prompt: "How does *katoikēsai* ('dwell', Eph 3:17) differ from *paroikeō* ('sojourn')?",
-        options: ["No difference", "***Katoikeō* = settle down permanently as rightful homeowner**, not passing hotel guest.", "Only in tents", "Seasonal stay"],
+        options: ["Both verbs carry identical nuance with zero distinction", "Katoikeō means permanent homeowner; paroikeō, visitor", "Katoikeō denotes brief travel inside desert tent camps", "Paroikeō describes lasting ownership across generations"],
         correctIndex: 1,
-        explanation: "He wants the master key to every hallway, closet, and quiet room.",
+        explanation: "Paul prays Christ will settle down permanently (katoikēsai) as rightful owner of the whole house, never merely visiting like a weekend tourist (paroikeō).",
       },
     ],
     reflectionPrompt: "Which 'locked room' in your heart haven't you yet turned over to *katoikeō* ownership?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What vital distinction shines inside *tērein* ('maintain/guard') in Ephesians 4:3?",
-        options: ["Invent from scratch", "**We don't *create* Christian unity—we diligently *GUARD* the unity the Spirit already created.**", "Ignore doctrine", "Force uniformity"],
+        options: ["Inventing fresh harmony from scratch via new rules", "Guarding the unity the Spirit has already created", "Ignoring historic doctrine to prevent tense disputes", "Enforcing rigid outer uniformity across house churches"],
         correctIndex: 1,
-        explanation: "Unity is a *Spirit-given gift* protected by *lowliness, patience, and bearing in love.*",
+        explanation: "Greek tērein ('keep / guard') in Ephesians 4:3 shows Christian unity is a Spirit-forged gift protected by humility, gentleness, and patient forbearance.",
       },
       {
         prompt: "How did pagan Greco-Roman writers view *tapeinophrosynē* ('humility') before the Gospel?",
-        options: ["Top kingly virtue", "**As a scorned slave-trait / cowardice—until Christ redeemed it into beauty.**", "Priestly dress", "Musical harmony"],
+        options: ["As the supreme virtue celebrated by Roman emperors", "As a scorned slave-trait until Christ redeemed it", "As specialized linen garb reserved for temple priests", "As poetic harmony uniting ancient choral lyre strings"],
         correctIndex: 1,
-        explanation: "Calvary flipped the ancient empire's entire honor-shame scoreboard upside down.",
+        explanation: "Pagan Greco-Roman writers used tapeinos as an insult for powerless slaves; Christ transformed tapeinophrosynē ('humility') into the crown jewel of church unity.",
       },
     ],
     reflectionPrompt: "Who is currently hardest for you to *bear with in love*—and what humble step guards *tērein*?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What two vivid everyday trades used the Greek root *katartismos* ('equipping', Eph 4:12)?",
-        options: ["Bakers & soldiers", "**Doctors *setting dislocated bones* & fishermen *mending torn nets* (Matt 4:21).**", "Lawyers & kings", "Scribes & miners"],
+        options: ["Village bakers kneading dough and soldiers sharpening iron", "Doctors setting broken bones and fishermen mending nets", "Civic lawyers drafting wills and kings issuing edicts", "Temple scribes copying ink and miners quarrying stone"],
         correctIndex: 1,
-        explanation: "Equipping isn't cold lectures—it's hands-on *restoring for effective mission.*",
+        explanation: "Greek katartismos denoted resetting dislocated bones in medicine and mending torn fishing nets (cf. Matt 4:21)—leaders restore saints for active service.",
       },
       {
         prompt: "What colorful street-slang word hides inside *'craftiness/trickery'* in Ephesians 4:14?",
-        options: ["Pickpocketing", "***Kybeia* ('loaded dice-throwing / gambling trickery').**", "Shipwreck", "Poison"],
+        options: ["Stealthy pickpocketing amid crowded market festivals", "Kybeia, meaning crooked dice-throwing trickery", "Reckless shipwrecks caused by ignoring autumn winds", "Concealed poison slips blended into banquet wine"],
         correctIndex: 1,
-        explanation: "Rooted doctrine + loving maturity keep us steady when dice-cheaters blow through.",
+        explanation: "Derived from kybos ('cube / die'), kybeia exposes false teachers as loaded-dice cheats tossing gullible believers around until mature truth steadies them.",
       },
     ],
     reflectionPrompt: "Where in the body of Christ is God calling you off the spectator bench into *ergon diakonias*?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "Which **five concrete traits** trail straight off *plērousthe* ('be filled with the Spirit') in Eph 5:19–21?",
-        options: ["Fasting, silence, isolation, wealth, titles", "**Speaking truth in song, singing, making heart-melody, always giving thanks & mutually submitting.**", "Argue, shout, flee, judge, boast", "Only miracles"],
+        options: ["Fasting, silent solitude, wealth, titles, and isolation", "Song, singing, heart-melody, thanksgiving, mutual service", "Debating, shouting, retreating, judging, and boasting", "Healing, prophecy, tongues, visions, and outer miracles"],
         correctIndex: 1,
-        explanation: "Spirit-filling shows up **out loud in singing & gratitude**, and **quietly in humble service.**",
+        explanation: "Five present participles hang directly off plērousthe ('be filled with the Spirit,' Eph 5:18–21): speaking in psalms, singing, heart-melody, thanking, and mutual submission.",
       },
       {
         prompt: "Why does *present continuous passive* matter inside *plērousthe*?",
-        options: ["One-time event only", "**Keep continuously yielding yourself to be filled fresh every day (never running on last year's tank.)**", "Only for apostles", "Passive means effortless sleep"],
+        options: ["It signals a single finished event never needing renewal", "Keep yielding continually to be filled fresh every day", "The command addresses appointed apostles exclusively", "Passive voice promises effortless growth while asleep"],
         correctIndex: 1,
-        explanation: "Sailboats don't generate wind—they *hoist the sail* again every morning.",
+        explanation: "Present continuous passive plērousthe urges ongoing receptivity—like hoisting the sail each morning rather than trying to live off last year's tank.",
       },
     ],
     reflectionPrompt: "Which of the 5 Spirit-filled participles (singing, heart-melody, thanking, deferring) is most muted in your week?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "Which Old Testament book originally pictured **YHWH Himself** putting on the breastplate of righteousness and helmet of salvation?",
-        options: ["Joshua", "**Isaiah 59:17 (plus 11:5 & 52:7).**", "Nahum", "Judges"],
+        options: ["Joshua describing brass shields borne around Jericho", "Isaiah 59:17 alongside 11:5 and 52:7 on YHWH's armor", "Nahum portraying Nineveh's crimson siege chariots", "Judges depicting Gideon's modest clay torch vessels"],
         correctIndex: 1,
-        explanation: "Every piece of *Christian armor* was *first worn by the Divine Warrior Himself.*",
+        explanation: "Paul borrows the LXX armor of YHWH Himself—Isaiah 11:5 (belt), 59:17 (breastplate and helmet), and 52:7 (feet shod with peace)—to clothe ordinary believers.",
       },
       {
         prompt: "Why does choosing *thyreos* (4-foot door-shaped shield) sharpen Ephesians 6:16?",
-        options: ["Easy to throw", "**It protects head-to-toe AND interlocks with brothers & sisters shoulder-to-shoulder.**", "Hidden dagger inside", "Light silver"],
+        options: ["Light weight made it effortless to hurl across walls", "It shielded head-to-toe and locked beside fellow soldiers", "A concealed iron dagger tucked securely behind its grip", "Reflective silver plating blinded opposing archers"],
         correctIndex: 1,
-        explanation: "No Christian fights flaming darts alone—lock shields in community.",
+        explanation: "The four-foot door-shaped thyreos smothered pitch-tipped darts and interlocked shoulder-to-shoulder (testudo)—reminding believers nobody fights alone.",
       },
     ],
     reflectionPrompt: "Which piece of *panoplia* did you step outside *without* this morning?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What encouraging contrast connects *enarxamenos* and *epitelesei* in Philippians 1:6?",
-        options: ["Human effort vs. rest", "**The exact same God who *began* the good work personally *carries it all the way to final completion*.**", "Start fast, fade slow", "Law vs. grace"],
+        options: ["Human striving contrasted against effortless quiet rest", "The God who began the work brings it to completion", "Early zeal gradually fades unless stricter laws intervene", "Old covenant beginnings yielded to newer church rituals"],
         correctIndex: 1,
-        explanation: "God never walks away from His own scaffolding—trust the Finisher.",
+        explanation: "Both enarxamenos ('having begun') and epitelesei ('will bring to completion') echo liturgical/building terms—God never leaves His own work half-finished.",
       },
       {
         prompt: "What finish-line date sits at the end of Philippians 1:6?",
-        options: ["Next Pentecost", "**The *Day of Christ Jesus* (His glorious return).**", "Your 65th birthday", "End of Rome"],
+        options: ["Next Pentecost feast completing Jerusalem's spring cycle", "The Day of Christ Jesus marking His glorious return", "The believer's final retirement after faithful labor", "The approaching collapse of Rome's western empire"],
         correctIndex: 1,
-        explanation: "His grip doesn't expire in a bad season—it runs straight to the *Parousia.*",
+        explanation: "Philippians 1:6 anchors perseverance all the way to achri hēmeras Christou Iēsou—the literal Day Christ returns, never expiring during hard seasons.",
       },
     ],
     reflectionPrompt: "Where do you feel 'half-built & messy' today—and how does *epitelesei* quiet discouragement?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What nautical / traveler image lies inside *analysai* ('to depart', Philippians 1:23)?",
-        options: ["Sinking ship", "**Untying a ship's mooring ropes / taking down tent-pegs to head Home.**", "Locking doors", "Dropping weapons"],
+        options: ["A sinking merchant ship abandoned amid winter reefs", "Untying mooring ropes or striking tents to head home", "Barring wooden harbor doors before nocturnal storms", "Dropping rusted armor weapons after concluding siege"],
         correctIndex: 1,
-        explanation: "Death simply loosens earthly ropes so the ship glides straight to *syn Christō.*",
+        explanation: "Greek analysai was used for loosening a ship's mooring ropes or pulling up tent-pegs—portraying death as casting off smoothly toward syn Christō.",
       },
       {
         prompt: "Why does *kerdos* ('gain/profit') fail if anything *other* than Christ fills the first blank of Phil 1:21?",
-        options: ["Bad grammar", "**Because money, fame, or pleasure all get *lost* at death—only *Christ* multiplies at death.**", "Too poetic", "Not Greek"],
+        options: ["Classical grammar rejects abstract nouns in mottos", "Earthly prizes vanish at death; only Christ multiplies", "Poetic exaggeration blurs Paul's normal ledger style", "The noun kerdos never entered standard Koine trade"],
         correctIndex: 1,
-        explanation: "Only the Treasure that waits on the far side turns death into pure *profit.*",
+        explanation: "Wealth, status, and comfort all drop to zero at the grave; only placing Christ in the first blank makes dying pure commercial profit (kerdos).",
       },
     ],
     reflectionPrompt: "If someone filled in *'For me to live is ____'* from your calendar this week, what word would show up?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What raw, blunt real-world meaning sits inside *skybala* (Philippians 3:8)?",
-        options: ["Fine silver", "**Refuse / dog-scraps / dung—worthless trash compared to knowing Christ.**", "Ancient coins", "Olive branches"],
+        options: ["Fine hammered silver reserved for temple offerings", "Refuse, dog-scraps, or dung worthless beside Christ", "Rare ancient coins traded inside Philippi's forum", "Dried olive branches swept aside after harvest press"],
         correctIndex: 1,
-        explanation: "English polite translations soften a deliberately *unforgettable* Pauline street word.",
+        explanation: "Blunt street Greek skybala ('scraps thrown to dogs / dung') reflects how radically Damascus re-priced Paul's entire trophy shelf next to knowing Christ.",
       },
       {
         prompt: "What exact righteousness contrast divides Philippians 3:9 cleanly down the middle?",
-        options: ["Jewish vs. Roman", "**My *own* righteousness from Law vs. *God's* righteousness through faith in Christ.**", "Past vs. future", "Rich vs. poor"],
+        options: ["Jewish ancestry compared against adopted Roman rights", "My own Law-righteousness versus God's gift by faith", "Past youthful obedience weighed beside future glory", "Wealthy patrons compared against humble urban poor"],
         correctIndex: 1,
-        explanation: "Drop the handmade trophy—receive the *alien, flawless gift* straight from God.",
+        explanation: "Philippians 3:9 pivots cleanly on two prepositional sources: righteousness of my own (ek nomou) versus righteousness from God resting on faith in Christ.",
       },
     ],
     reflectionPrompt: "What subtle *'asset line'* on your spiritual résumé still whispers you deserve God's smile?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What vivid civic/military picture did Roman veteran readers in Philippi immediately see in *phrourēsei* (4:7)?",
-        options: ["A quiet hammock", "**An armed *garrison / sentry* standing continuous guard outside the gate.**", "A warm bath", "A harvest wagon"],
+        options: ["A quiet linen hammock resting inside shaded courtyards", "An armed garrison sentry standing guard over the gate", "A heated civic bath soothing sore veterans after march", "A wooden harvest wagon carrying grain down main roads"],
         correctIndex: 1,
-        explanation: "God's peace isn't fragile—it **patrols** your *hearts* and *thoughts* right in Christ Jesus.",
+        explanation: "For Roman veterans in Philippi, phrourēsei evoked an armed sentry patrolling the city—God's peace guards both hearts (kardias) and racing thoughts (noēmata).",
       },
       {
         prompt: "What vital attitude must ride *right alongside* every request in Philippians 4:6?",
-        options: ["Flattery", "**Thanksgiving (*meta eucharistias*).**", "Volume", "Perfection"],
+        options: ["Polished flattery honoring heaven's royal majesty", "Thanksgiving, recalling past mercies while asking", "Elevated volume proving sincere inner urgency", "Spotless behavior eliminating lingering guilt first"],
         correctIndex: 1,
-        explanation: "Recalling yesterday's faithfulness steadies today's prayer.",
+        explanation: "Philippians 4:6 pairs every petition with meta eucharistias ('with thanksgiving')—gratitude unlocks the garrison gate by remembering God's proven faithfulness.",
       },
     ],
     reflectionPrompt: "Write one concrete *aitēma* worry—and wrap it inside *two* specific lines of *eucharistia*.",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial Greek distinction proves *prōtotokos* (Col 1:15) means *supreme rank/heir*, not *first created*?",
-        options: ["Alphabetical order", "**Paul avoided *prōtoktistos* ('first-created'), echoing *Ps 89:27* ('highest king/heir')—AND v. 16 says He created *all* things.**", "Old spelling", "Latin loanword"],
+        options: ["Alphabetic ordering dictated which title appeared first", "Paul avoided prōtoktistos, echoing Psalm 89:27 rank", "Prōtotokos reflects an outdated spelling of creator", "It entered Pauline Greek as a neutral Latin loanword"],
         correctIndex: 1,
-        explanation: "The Creator of *ta panta* ('all things') stands *outside* the created category.",
+        explanation: "If Paul meant 'first created,' Greek offered prōtoktistos. Instead, prōtotokos echoes Psalm 89:27 (royal rank/heir), and v. 16 says He created all things (ta panta).",
       },
       {
         prompt: "What striking claim lives inside *synestēken* ('hold together', Col 1:17)?",
-        options: ["Started once & walked away", "**Every molecule & star actively coheres *in Him* right this very second.**", "Only holds churches", "Purely poetic"],
+        options: ["He launched creation once before stepping away to rest", "Every atom and galaxy actively coheres in Him now", "His sustaining reach covers solely gathered churches", "The verb serves solely as vivid poetic exaggeration"],
         correctIndex: 1,
-        explanation: "Jesus isn't a retired clockmaker—He is the active *gravity* of creation.",
+        explanation: "Perfect tense synestēken ('hold together') declares Jesus is no retired clockmaker—every molecule owes its continuing existence to Him right this moment.",
       },
     ],
     reflectionPrompt: "Where in your week is Jesus treated as an *add-on*, instead of *prōteuōn* (first place in everything)?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Colossian error did Paul crush by stating *'all the fullness (`plērōma`) was pleased to dwell in Him'*?",
-        options: ["Worshipping Caesar", "**Believing Jesus was *incomplete* and needed extra angels, visions, or ascetic rules.**", "Missing sacrifices", "Too much joy"],
+        options: ["Offering secret incense oaths honoring Emperor Nero", "Viewing Christ as incomplete, needing angels or asceticism", "Neglecting annual Passover pilgrimages across Judea", "Expressing excessive outward joy inside house churches"],
         correctIndex: 1,
-        explanation: "Where *all* fullness dwells, adding anything *shrinks* Him.",
+        explanation: "Colossian teachers offered extra angelic mediators and ascetic ladders to reach 'fullness' (plērōma)—Paul declares all God's fullness already dwells gladly in Jesus.",
       },
       {
         prompt: "Why does Paul clarify *'if indeed you continue in the faith'* (Col 1:23) right after v. 20's cosmic reconciliation?",
-        options: ["Salvation is fragile", "**To show *cosmic reconciliation* never implies automatic *universalism* without trusting Christ.**", "Only Jews qualify", "Old rule"],
+        options: ["To suggest salvation vanishes after any single mistake", "To guard against universalism apart from trusting faith", "To restrict reconciliation strictly to Judean converts", "To reinstate older Mosaic festival purity requirements"],
         correctIndex: 1,
-        explanation: "Calvary pacifies the *entire cosmos* under Christ's throne—and *faith* embraces the peace.",
+        explanation: "Colossians 1:20 proclaims cosmic scope (all things brought under Christ's peace), while v. 23 clarifies personal peace is received by continuing steadfast in faith.",
       },
     ],
     reflectionPrompt: "Do you quietly hunt for *'extra spiritual fullness'* outside the simple, sufficient Jesus?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What vital truth jumps off the **present tense** verb *katoikei* ('dwells') in Colossians 2:9?",
-        options: ["Only during Galilee years", "**Full deity *continues right now* dwelling inside Christ's *glorified bodily* form.**", "Purely metaphorical", "Ended at Ascension"],
+        options: ["Deity dwelled in Him solely during Galilean ministry", "Full deity still dwells in Christ's risen bodily form", "The adverb denotes purely figurative spiritual presence", "Bodily dwelling ended permanently at the Ascension"],
         correctIndex: 1,
-        explanation: "The Incarnation isn't a temporary costume—Jesus stays *God-with-us* in flesh forever.",
+        explanation: "Present tense katoikei ('dwells') paired with sōmatikōs ('bodily') proves the Incarnation was no temporary costume—Jesus remains God-with-us in risen flesh right now.",
       },
       {
         prompt: "What Greek wordplay links Colossians 2:9 (*plērōma*) straight to Colossians 2:10 (*peplērōmenoi*)?",
-        options: ["Time pun", "**Because *fullness* dwells in Him, you stand *already filled/complete* in Him.**", "River metaphor", "Military rank"],
+        options: ["A chronological pun linking past epochs with present", "Because fullness dwells in Him, you stand filled in Him", "A river metaphor tracing springs out toward dry plains", "A military rank promoting recruits into veteran officers"],
         correctIndex: 1,
-        explanation: "Stop hunting spiritual 'DLC upgrades'—you already hold the *Full Edition* in Christ.",
+        explanation: "Paul hooks plērōma (v. 9, fullness in Christ) straight to perfect passive peplērōmenoi (v. 10, filled/complete in Him)—leaving zero need for spiritual upgrades.",
       },
     ],
     reflectionPrompt: "Where do you feel pressured to chase *'secret upgrades'* instead of resting in *peplērōmenoi*?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What lively Greek stadium role hides inside *brabeuetō* ('let the peace of Christ rule', Col 3:15)?",
-        options: ["Ticket seller", "**The *umpire / head referee* blowing the whistle & deciding the call.**", "Chariot builder", "Trumpeter"],
+        options: ["A ticket vendor greeting crowds outside stadium arches", "The umpire or head referee calling decisive rulings", "A chariot craftsman inspecting wooden wheel spokes", "A brass trumpeter signaling opening procession marches"],
         correctIndex: 1,
-        explanation: "Peace doesn't whisper shyly—it *umpire-rules* conflicting passions & church tensions.",
+        explanation: "At Greek athletic games, the brabeus served as head judge; Colossians 3:15 commands Christ's peace to act as referee settling conflict inside hearts and churches.",
       },
       {
         prompt: "Which root word hides inside Paul's *forgive* command (*charizomenoi*, Col 3:13)?",
-        options: ["*Nomos* ('law')", "***Charis* ('grace')—*freely grace-forgiving* just as Christ forgave you.**", "*Ergon* ('work')", "*Bathos* ('depth')"],
+        options: ["Nomos, emphasizing strict legal compliance over mercy", "Charis, calling us to grace-forgive as Christ forgave", "Ergon, measuring painstaking effort before granting peace", "Bathos, describing deep sorrow over lingering wrongs"],
         correctIndex: 1,
-        explanation: "Remember *how freely* you were forgiven—then pass that exact *charis* onward.",
+        explanation: "Greek charizomenoi grows directly out of charis ('grace')—forgiving others freely out of the exact undeserved grace Jesus lavished on us.",
       },
     ],
     reflectionPrompt: "Where do you need to hand the *referee whistle* (`brabeuetō`) cleanly back to Christ's peace today?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What muscular action-noun does Paul pair directly with **love** (*agapē*) in 1 Thessalonians 1:3?",
-        options: ["Poetry", "**Sweating, exhausting toil (*kopos*).**", "Silence", "Comfort"],
+        options: ["Lyrical poetry expressing warm sentimental devotion", "Exhausting, sweating toil, named kopos in Greek", "Quiet contemplative silence detached from busy crowds", "Gentle domestic comfort avoiding exhausting burdens"],
         correctIndex: 1,
-        explanation: "Faith *works*, love *labors to weariness*, hope *endures under fire.*",
+        explanation: "First Thessalonians 1:3 links three muscular phrases: faith's work (ergon), love's exhausting labor (kopos), and hope's steel endurance (hypomonē).",
       },
       {
         prompt: "What nautical image sits inside *plērophoria* ('full conviction', 1 Thess 1:5)?",
-        options: ["Broken rudder", "**Sails *completely filled & bulging* with strong wind.**", "Sunken anchor", "Empty harbor"],
+        options: ["A snapped wooden rudder drifting past coastal reefs", "Sails bulging completely full with steady driving wind", "A rusted anchor buried deep inside muddy seabed clay", "An empty calm harbor awaiting overdue grain freight"],
         correctIndex: 1,
-        explanation: "The Spirit fills Gospel words like wind snaps canvas.",
+        explanation: "Nautical term plērophoria ('full conviction,' 1 Thess 1:5) pictures canvas sails swollen tight with wind—the Spirit filling Gospel words with unmistakable assurance.",
       },
     ],
     reflectionPrompt: "Which leg of the triad—*working faith*, *sweating love*, or *enduring hope*—is weakest right now?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What famous **Roman Empire slogan** does *'Peace and security.'* (1 Thess 5:3) directly challenge?",
-        options: ["*Carpe Diem*", "***Pax et Securitas* / *Pax Romana* (Caesar's boast of permanent empire peace).**", "*Veni Vidi Vici*", "*Memento Mori*"],
+        options: ["Carpe Diem, urging reckless pleasure before nightfall", "Pax et Securitas, Caesar's boast of imperial peace", "Veni Vidi Vici, celebrating swift Gallic conquests", "Memento Mori, warning senators of fleeting mortality"],
         correctIndex: 1,
-        explanation: "Every empire bragging of *eternal security* wakes up suddenly to the Day of the Lord.",
+        explanation: "Coins and inscriptions blasted Rome's slogan Pax et Securitas (eirēnē kai asphaleia); Paul warns that self-congratulating earthly peace breaks suddenly like labor pains.",
       },
       {
         prompt: "What warm assurance anchors Christians facing the Day of the Lord in 1 Thessalonians 5:9?",
-        options: ["Hide underground", "**God appointed us *not* for wrath, but to obtain salvation through our Lord Jesus Christ.**", "Predict the month", "Save yourself"],
+        options: ["Retreat underground until approaching tribulations pass", "Appointed not to wrath, but salvation through Jesus", "Calculate exact months forecasting the sky's opening", "Prove moral sufficiency prior to the King's arrival"],
         correctIndex: 1,
-        explanation: "Biblical prophecy isn't horror fiction—it's fuel for **sober courage and encouragement.**",
+        explanation: "First Thessalonians 5:9 turns prophecy from panic into encouragement: God appointed believers not for wrath (orgē), but to obtain salvation through Christ.",
       },
     ],
     reflectionPrompt: "Where do you lean on fragile *'Pax Romana'* comfort instead of *living as a child of daylight*?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishingly *effortless* weapon does Jesus use to defeat the 'lawless one' in 2 Thess 2:8 (quoting Isa 11:4)?",
-        options: ["A 1,000-year siege", "**The mere *breath of His mouth* & the radiance of His coming.**", "Human armies", "Gold walls"],
+        options: ["A thousand-year siege wearing down fortified gates", "The breath of His mouth and radiance of His coming", "Allied human armies marching under Davidic banners", "Unbreachable golden walls enclosing heavenly Zion"],
         correctIndex: 1,
-        explanation: "Good and evil are *not* equal forces—evil survives *only* until Jesus exhales.",
+        explanation: "Quoting Isaiah 11:4 in 2 Thessalonians 2:8, Paul rejects dualism—Christ ends the lawless one effortlessly with one single breath from His lips.",
       },
       {
         prompt: "Why do scholars wisely stay *humble* naming *ho katechōn* ('the restrainer') in 2 Thess 2:6–7?",
-        options: ["It doesn't exist", "**Paul relied on *prior oral teaching* ('do you not remember?'), leaving both a *neuter force* & *masculine person*.**", "Scroll burned", "Not in Greek"],
+        options: ["The title reflects a late medieval margin addition", "Paul relied on oral teaching, leaving neuter and masculine", "The original papyrus burned before reaching Macedonia", "No Greek equivalent existed for restraining authority"],
         correctIndex: 1,
-        explanation: "The church in Thessalonica *knew*—today we weigh *law/empire, Spirit, Gospel, or Michael* humbly.",
+        explanation: "Because Thessalonians already heard Paul's oral explanation ('do you not remember?'), interpreters wisely weigh law/order, Spirit, Gospel, and Michael humbly.",
       },
     ],
     reflectionPrompt: "Do you cultivate a genuine **affection (`agapē`)** for truth—not merely winning debates?",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What poetic pattern lights up all 6 Greek lines of 1 Timothy 3:16?",
-        options: ["Alphabet acrostic", "**Six aorist passive verbs ending in *-thē*, arranged in 3 balanced *earth/heaven* couplets.**", "Question & answer", "12-line sonnet"],
+        options: ["A classic Hebrew alphabet acrostic opening each line", "Six aorist passive verbs ending in -thē in three couplets", "Alternating liturgical questions and congregational cues", "A twelve-line sonnet borrowed from Alexandrian verse"],
         correctIndex: 1,
-        explanation: "Easy to memorize, thrilling to sing—the whole Gospel arc in 18 Greek words.",
+        explanation: "All six lines end in -thē (ephanerōthē, edikaiōthē, ōphthē, ekērychthē, episteuthē, anelēmphthē), paired into three heaven-and-earth couplets praising Christ.",
       },
       {
         prompt: "What tiny visual difference explains why early Greek manuscripts read *ΟC* ('Who') vs. later *ΘC* ('God')?",
-        options: ["Different chapter", "**Just one horizontal ink crossbar inside the capital uncial *omicron* (and a line above).**", "Latin translation", "Torn margin"],
+        options: ["Byzantine copies inserted an entire alternate paragraph", "One crossbar inside uncial omicron shifts ΟC into ΘC", "An early Latin scribe loosely glossed the pronoun", "A torn outer margin hid the original opening consonant"],
         correctIndex: 1,
-        explanation: "And even *'He who was revealed in flesh'* shouts **Christ's divine pre-existence.**",
+        explanation: "Just one tiny ink crossbar separates ΟC (hos, 'Who') from ΘC (theos, 'God')—and either reading affirms pre-existent deity manifested in real flesh.",
       },
     ],
     reflectionPrompt: "Which of the 6 lines of this AD 60s hymn warms your worship most today?",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_20: Lesson[] = [
     quiz: [
       {
         prompt: "What exact direction does the Greek compound *theopneustos* (2 Tim 3:16) describe?",
-        options: ["Human poets breathing up to God", "**God *breathing OUT* (*ex-spiring*) Scripture at its very origin.**", "God reviving dusty books later", "Angelic dictation only"],
+        options: ["Human poets breathing lofty inspiration upward to God", "God breathing out Scripture at its very origin", "God later reviving dusty scrolls through church councils", "Mechanical angelic dictation erasing every human voice"],
         correctIndex: 1,
-        explanation: "Every word carries the **living breath** of the Maker of heaven and earth.",
+        explanation: "An NT hapax legomenon, theopneustos literally means 'God-breathed-out' (ex-spired, echoing Psalm 33:6)—marking Scripture's source as God's own breath.",
       },
       {
         prompt: "What practical road-map picture unites **all four uses** of Scripture in 2 Timothy 3:16?",
-        options: ["History quiz", "**Shows the path (*teaching*), flags wrong turns (*reproof*), sets upright (*correction*), trains daily (*righteousness*).**", "Hidden ciphers", "Ancient grammar"],
+        options: ["A dry history quiz verifying ancient imperial borders", "Showing path, flagging wrong turns, straightening, training", "Unlocking hidden numeric ciphers concealed in genealogy", "Mastering classical Greek syntax purely for debate"],
         correctIndex: 1,
-        explanation: "God's Word didn't stop at *information*—it outfits us (`exērtismenos`) for **every good work.**",
+        explanation: "Second Timothy 3:16–17 unites teaching, reproof, correction (epanorthōsis, setting upright), and training so every believer stands fully outfitted (exērtismenos).",
       },
     ],
     reflectionPrompt: "Do you approach your daily Bible reading as a *dry assignment*—or catching the **living breath of God**?",

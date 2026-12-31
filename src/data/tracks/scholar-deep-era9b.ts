@@ -118,46 +118,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Mark's structural 'sandwich' (intercalation) in Mark 2:1–12 strengthen the theological point of the miracle?",
         options: [
-          "It hides the healing so readers focus solely on Capernaum house architecture",
-          "It nests the invisible claim of forgiving sins inside the visible proof of the man walking out, validating Jesus' authority on earth",
-          "It implies Mark accidentally spliced two unrelated manuscripts together",
-          "It contrasts the four friends' unbelief with the scribes' welcoming hospitality",
+          "It sidelines the healing so listeners attend mainly to modest Capernaum masonry",
+          "It wraps invisible pardon in visible healing, verifying authority",
+          "It suggests editorial assembly accidentally interlaced two separate traditions",
+          "It highlights the friends' skepticism beside the scribes' initial hospitality",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Mrk 2:5–12",
         explanation:
-          "By framing vv. 5–10 between the lowered mat (vv. 1–4) and the carried mat (vv. 11–12), Mark uses the verifiable physical cure as the receipt confirming Jesus' unseen authority to forgive.",
+          "By framing vv. 5–10 between the lowered mat (vv. 1–4) and the carried mat (vv. 11–12), Mark's intercalation uses the verifiable physical cure as the receipt confirming Jesus' unseen authority to forgive.",
       },
       {
         prompt:
           "What precise lexical distinction separates exousia (G1849) in Mark 2:10 from dynamis (G1411)?",
         options: [
-          "Exousia refers exclusively to angelic messengers, while dynamis refers to human kings",
-          "Dynamis means written scripture, while exousia means spoken parables",
-          "Exousia denotes physical stamina, while dynamis denotes emotional courage",
-          "Dynamis denotes raw power or capability, whereas exousia denotes rightful legal authority and jurisdiction",
+          "The first labels heavenly angelic ranks, whereas the second labels human monarchs",
+          "The second denotes inscribed Scripture, whereas the first denotes spoken parables",
+          "The first stresses physical endurance, whereas the second stresses moral courage",
+          "The second marks raw power, whereas the first marks rightful legal jurisdiction",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Dan 7:13–14",
         explanation:
-          "Jesus does not merely showcase miracle-working energy; He exercises lawful courtroom jurisdiction echoing Daniel 7's Aramaic šolṭān.",
+          "Dynamis (G1411) denotes raw power or capability, whereas exousia (G1849) denotes rightful legal authority and courtroom jurisdiction—echoing Daniel 7:13–14's Aramaic šolṭān.",
       },
       {
         prompt:
           "Why did the scribes immediately charge blasphemy when Jesus uttered the present passive verb aphientai ('are forgiven', v. 5)?",
         options: [
-          "It operated as a divine passive pronouncing God's own present pardon directly from Jesus' lips, bypassing the temple system",
-          "It used a forbidden Latin verb copied from Roman tax decrees",
-          "It accidentally declared the man's sins permanently unforgivable",
-          "It denied that the God of Israel ever forgives moral transgressions",
+          "It acts as a divine passive pronouncing God's present pardon without the temple",
+          "It adapts an unauthorized Latin legal idiom borrowed from provincial tax edicts",
+          "It carried a harsh aspect warning that the man's guilt remained unpardonable",
+          "It implied the God of Israel withheld direct forgiveness prior to that Sabbath",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Isa 43:25",
         explanation:
-          "Knowing only God can blot out sins (Isa 43:25), the scribes heard the divine passive aphientai as an unprecedented personal claim to divine prerogative.",
+          "Knowing only God blots out transgressions (Isaiah 43:25), the scribes heard present passive aphientai ('are forgiven', G863) as an unprecedented personal claim to divine prerogative.",
       },
     ],
     reflectionPrompt:
@@ -274,31 +274,31 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does a careful exegete distinguish John 8:58's egō eimi from ordinary uses like the healed man saying 'I am [the one]' in John 9:9?",
         options: [
-          "By claiming the Greek spelling of egō eimi changes completely in John 9",
-          "By denying that the Old Testament Septuagint ever uses egō eimi",
-          "By reading context and syntax: in 8:58 there is no implied predicate, it clashes against Abraham's aorist genesthai, and it triggers stoning",
-          "By asserting that Jesus spoke Latin rather than Aramaic or Greek",
+          "By positing an alternate orthography for the self-identifier used in John 9",
+          "By arguing that the Greek Septuagint avoids absolute I am declarations entirely",
+          "By weighing context: zero predicate, clash with Abraham, and lethal stones",
+          "By attributing the tense dissonance to translation from spoken Roman Latin",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Jhn 8:58–59",
         explanation:
-          "Lexical honesty recognizes egō eimi can serve as an ordinary self-identifier; context—temporal clash with Abraham, zero predicate, LXX Isaiah parallels, and v. 59's stones—marks 8:58 as a direct deity claim.",
+          "Lexical honesty notes egō eimi (G1510) serves as an ordinary self-identifier in John 9:9; context—lack of predicate, clash against Abraham's aorist genesthai, LXX Isaiah parallels, and v. 59's stones—marks 8:58 as a direct deity claim.",
       },
       {
         prompt:
           "Which verb-tense pair in John 1:1–3 mirrors the exact contrast between genesthai and eimi in John 8:58?",
         options: [
-          "The eternal Word 'was' (ēn) versus all created things that 'came into being' (egeneto)",
-          "The darkness 'shone' versus the light 'comprehended'",
-          "John 'baptized' versus the priests 'questioned'",
-          "Grace 'increased' versus truth 'departed'",
+          "The Word already was over against created things that came into being",
+          "The light kept shining over against darkness failing to comprehend it",
+          "John kept baptizing over against temple delegates questioning him",
+          "Covenant grace abounded over against fading Mosaic shadow realities",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Jhn 1:1–3",
         explanation:
-          "John maintains a disciplined ontological boundary: created realities belong to ginomai (becoming), while the eternal Word and 'I AM' belong to eimi (being).",
+          "John maintains a disciplined ontological boundary: created realities belong to ginomai (egeneto/genesthai, G1096, 'came into being'), while the eternal Word and 'I AM' belong to eimi (ēn/eimi, G1510, 'was/am').",
       },
       {
         prompt:
@@ -307,13 +307,13 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
           "Proverbs",
           "Ecclesiastes",
           "Esther",
-          "Isaiah (especially chapter 43)",
+          "Isaiah",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Isa 43:10–13",
         explanation:
-          "Deutero-Isaiah's courtroom refrain 'I am He' (ʾănî hûʾ) becomes verbatim egō eimi in Greek, echoing loudly beneath Jesus' temple-court claim.",
+          "Deutero-Isaiah's courtroom refrain ʾănî hûʾ ('I am He')—especially across Isaiah 43:10, 13, and 25—becomes verbatim egō eimi in Greek, echoing loudly beneath Jesus' temple-court claim.",
       },
     ],
     reflectionPrompt:
@@ -430,46 +430,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Paul's compound word antilytron in 1 Timothy 2:6 confirm the meaning of 'ransom for many' (lytron anti pollōn) in Mark 10:45?",
         options: [
-          "It replaces the cross with a purely symbolic moral example",
-          "It merges anti ('in place of') and lytron ('ransom') while clarifying 'for all'—echoing the inclusive Semitic sense of Isaiah 53's 'many'",
-          "It restricts salvation strictly to Roman citizens living in Ephesus",
-          "It proves the Greek preposition anti always meant 'against' rather than 'in place of'",
+          "It reframes Calvary mainly as an inspiring civic example of nonviolent courage",
+          "It fuses in-place-of and ransom while clarifying the inclusive scope for all",
+          "It narrows covenant emancipation primarily to Roman citizens inside Ephesus",
+          "It demonstrates that the Greek preposition anti uniformly denotes opposition",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "1Ti 2:5–6",
         explanation:
-          "Paul explicitly combines Mark's two words into antilytron ('substitutionary ransom') and confirms 'the many' contrasts with 'the One,' welcoming all people.",
+          "In 1 Timothy 2:5–6, Paul combines Mark 10:45's anti ('in place of', G473) and lytron ('ransom', G3083) into antilytron ('substitutionary ransom') and confirms 'the many' (rabbîm/pollōn) contrasts with 'the One,' welcoming all people.",
       },
       {
         prompt:
           "What makes Jesus' opening phrase 'Even the Son of Man did not come to be served' so startling against Daniel 7:13–14?",
         options: [
-          "Daniel 7 never mentions the Son of Man at all",
-          "Daniel 7 describes the Son of Man as a forgotten Roman slave",
-          "Daniel 7 depicts all nations serving the Son of Man—so Jesus deliberately fuses royal dominion with Isaiah 53's humble, suffering service",
-          "Daniel 7 forbids anyone from offering sacrificial prayers in Aramaic",
+          "Daniel's vision never actually invokes the title or motif of a Son of Man",
+          "Daniel casts the Son of Man initially as a forgotten exilic household slave",
+          "All nations serve Daniel's figure, yet Jesus joins rule with humble service",
+          "Daniel forbids royal figures from receiving reverent honor inside Aramaic",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Dan 7:13–14; Isa 53:10–12",
         explanation:
-          "The One whom every nation rightly owes service enters history first as a Servant paying the guilt-offering price for many.",
+          "In Daniel 7:13–14 all nations serve the Son of Man; Jesus deliberately fuses royal dominion with Isaiah 53:10–12's Suffering Servant paying the guilt-offering price for many.",
       },
       {
         prompt:
           "How does Matthew 2:22 help pin down the exact force of the Greek preposition anti (G473) in Mark 10:45?",
         options: [
-          "Archelaus ruling 'in place of' (anti) Herod demonstrates anti's everyday sense of direct substitution and exchange",
-          "Archelaus fleeing 'near' Herod proves anti means geographic proximity",
-          "Herod writing 'about' Archelaus proves anti means literary authorship",
-          "Joseph traveling 'after' Archelaus proves anti always means future delay",
+          "Archelaus ruling in place of Herod shows everyday substitution and exchange",
+          "Archelaus fleeing alongside Herod shows the preposition denotes nearness",
+          "Herod's correspondence regarding Archelaus shows literary thematic focus",
+          "Joseph's delayed return after Archelaus shows strict chronological sequence",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Mat 2:22",
         explanation:
-          "Comparing non-theological usage in the same era confirms anti denotes 'instead of / in place of,' sharpening the substitutionary logic of the ransom.",
+          "Comparing non-theological usage in Matthew 2:22 confirms anti (G473) denotes 'instead of / in place of,' sharpening the substitutionary logic of the ransom.",
       },
     ],
     reflectionPrompt:
@@ -586,46 +586,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What Old Testament narrative shares the exact Greek verb sequence—ran, fell on his neck, and kissed—found in Luke 15:20?",
         options: [
-          "Pharaoh pursuing Israel to the edge of the Red Sea (Exodus 14)",
-          "David hiding from Saul inside the cave at En-gedi (1 Samuel 24)",
-          "Solomon welcoming the Queen of Sheba with gold gifts (1 Kings 10)",
-          "Esau running to embrace and kiss his estranged brother Jacob (Genesis 33:4)",
+          "Pharaoh pursuing escaping Israelites right up to the Red Sea shoreline",
+          "David sheltering from King Saul inside the shadowed cave at En-gedi",
+          "Solomon greeting the visiting Queen of Sheba with royal tribute gifts",
+          "Esau running to embrace and kiss his estranged brother Jacob",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Gen 33:4",
         explanation:
-          "LXX Genesis 33:4 uses the identical emotional choreography of running, falling on the neck, and kissing—recalling reconciliation where revenge was expected.",
+          "LXX Genesis 33:4 uses the identical emotional choreography—running, falling on the neck, and kissing—recalling reconciliation where revenge was expected.",
       },
       {
         prompt:
           "How does comparing Luke 15:19 with v. 21 reveal the radical nature of the father's grace?",
         options: [
-          "The father agrees to hire the son on a six-month unpaid probation contract",
-          "The father interrupts before the son can finish asking to be made 'like a hired servant,' clothing him in full sonship instead",
-          "The son refuses the father's embrace until the village council approves",
-          "The father sends the servants to inspect the son's empty pockets first",
+          "The father consents to test the son through an extended unpaid probation",
+          "The father interrupts the hired-servant plea and restores full sonship",
+          "The son declines the father's robe pending review by village elders",
+          "The father instructs servants to audit remaining funds prior to feasting",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Luk 15:17–22",
         explanation:
-          "Grace blocks the son's attempt to downgrade his identity from beloved heir to anxious wage-earner, answering shame with robe, ring, sandals, and feast.",
+          "Comparing Luke 15:19 with v. 21 shows grace blocking the son's attempt to downgrade his identity to 'hired servant,' answering shame with robe (stolēn tēn prōtēn), ring, sandals, and feast.",
       },
       {
         prompt:
           "Which Hebrew concept echoes directly behind Greek esplagchnisthē (G4697) in Luke 15:20?",
         options: [
-          "Šālôm meaning civic treaty stability",
-          "Bārāʾ meaning effortless creation out of nothing",
-          "Raḥămîm meaning tender, gut-deep 'womb-compassion' (Jeremiah 31:20)",
-          "Tōhû meaning unformed desert emptiness",
+          "Šālôm denoting civic peace and durable treaty stability",
+          "Bārāʾ denoting effortless creation formed out of nothing",
+          "Raḥămîm denoting tender, gut-deep maternal compassion",
+          "Tōhû denoting unformed emptiness prior to ordered light",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Jer 31:20",
         explanation:
-          "Splagchnizomai captures visceral, stomach-deep mercy mirroring Hebrew raḥămîm—the signature compassion of Israel's God and Jesus' own ministry.",
+          "Greek esplagchnisthē (from splagchnizomai, G4697) captures visceral, stomach-deep mercy mirroring Hebrew raḥămîm (H7356, 'womb-compassion', Jeremiah 31:20).",
       },
     ],
     reflectionPrompt:
@@ -742,46 +742,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How should a disciplined scholar handle the lexical distinction between allos ('another', G243) and heteros ('different', G2087) in John 14:16?",
         options: [
-          "Avoid relying solely on a rigid word-level wall; confirm the 'same-kind' claim directly from context—especially 1 John 2:1 calling Jesus Himself Paraklētos",
-          "Ignore context completely and assert allos never overlaps heteros anywhere in Koine Greek",
-          "Claim the Spirit replaces Jesus permanently because Jesus forfeited divine nature",
-          "Translate Paraklētos strictly as 'silent stone monument'",
+          "Confirm same-kind advocacy from context, especially calling Jesus Advocate",
+          "Treat the lexical boundary as absolute with zero Koine semantic overlap",
+          "Read the promise as transferring divine status away from the departing Son",
+          "Render the Greek noun strictly as a commemorative witness stone or plaque",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "1Jn 2:1",
         explanation:
-          "Sound exegesis pairs lexical nuance with immediate context: 1 John 2:1 and John 14:18–23 firmly establish that the Spirit continues Jesus' own divine advocacy.",
+          "Sound exegesis pairs lexical nuance (allos, G243 vs. heteros, G2087) with context: 1 John 2:1 calling Jesus Himself Paraklētos (G3875) and John 14:18–23 confirm the Spirit continues Jesus' own divine advocacy.",
       },
       {
         prompt:
           "What promise in Ezekiel 36:26–27 finds direct realization in the preposition shift from par' ('with') to en ('in') in John 14:17?",
         options: [
-          "Israel would rebuild Solomon's cedar palace twice as tall",
-          "The Mediterranean Sea would permanently turn into dry pasture",
-          "God would place His own Spirit inside His people rather than dwelling only alongside them externally",
-          "Priests would discontinue reading the Torah aloud on Sabbaths",
+          "Restored Israel would raise Solomon's cedar house twice its earlier height",
+          "The arid coastal basin would bloom into fertile irrigated pastureland",
+          "God places His Spirit within believers rather than only beside them",
+          "Priestly guilds would discontinue weekly Sabbath readings of the Torah",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Ezk 36:26–27",
         explanation:
-          "Moving from external companionship (par') to internal indwelling (en) fulfills Ezekiel's new-covenant promise of God's Spirit placed within human hearts.",
+          "Moving from external companionship (par' hymin, 'with you') to internal indwelling (en hymin, 'in you', G1722) fulfills Ezekiel 36:26–27's new-covenant promise of God's Spirit placed within human hearts.",
       },
       {
         prompt:
           "How does John 14:26 ('He will remind you of everything I have told you') shape how Christians trust the four Gospels?",
         options: [
-          "It implies Jesus never taught verbally prior to His ascension",
-          "It limits Jesus' promise exclusively to people who memorized Greek poetry",
-          "It instructs churches to discard the Old Testament once Pentecost arrived",
-          "It grounds apostolic witness in the Spirit's active work recalling and clarifying Christ's authentic words decades later",
+          "It implies Jesus withheld verbal teaching prior to His final ascension",
+          "It confines spiritual recall mainly to learners trained in Greek verse",
+          "It advises communities to retire Old Testament scrolls following Pentecost",
+          "It anchors apostolic witness in the Spirit faithfully recalling His words",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Jhn 14:25–26",
         explanation:
-          "Jesus specially promises the Spirit's reminding ministry (hypomimnēskō) to guard and illuminate the disciples' eyewitness testimony across the coming decades.",
+          "Jesus specially promises the Spirit's reminding ministry (hypomimnēskō, G5279) to guard and illuminate the disciples' eyewitness testimony decades later.",
       },
     ],
     reflectionPrompt:
@@ -898,46 +898,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why do modern critical editions (and BSB) omit the word 'new' before 'covenant' in Matthew 26:28 while keeping it in Luke 22:20 and 1 Corinthians 11:25?",
         options: [
-          "Because Matthew rejected Jeremiah 31's promise of forgiven sins",
-          "Because the earliest Alexandrian witnesses (א, B, L, Z, Θ) read 'blood of the covenant'—echoing Exodus 24:8 verbatim—and scribes likely harmonized later copies toward Luke/Paul",
-          "Because ancient papyrus scrolls lacked room for a five-letter adjective",
-          "Because Jesus spoke about a separate treaty made with Rome",
+          "Because Matthew stepped back from Jeremiah's pledge of forgiven covenant sins",
+          "Because earliest witnesses omit new, matching Exodus, before later harmonizing",
+          "Because tight papyrus column widths trimmed optional modifying adjectives",
+          "Because the saying addressed a distinct bilateral treaty forged with Rome",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Exo 24:8; Luk 22:20",
         explanation:
-          "Scribes far more commonly added harmonizing adjectives from familiar parallels than deleted them; the shorter reading anchors Matthew directly in Exodus 24:8.",
+          "Earliest Alexandrian witnesses (א, B, L, Z, Θ) read 'blood of the covenant' (diathēkēs, G1242)—echoing LXX Exodus 24:8 verbatim; later scribes likely harmonized Matthew toward Luke 22:20 and 1 Corinthians 11:25 by adding kainēs ('new').",
       },
       {
         prompt:
           "Which three Old Testament streams converge inside Jesus' single sentence in Matthew 26:28?",
         options: [
-          "Genesis 11 (Babel), Judges 4 (Deborah), and Esther 7 (Haman)",
-          "Leviticus 11 (dietary lists), Ezra 2 (genealogy), and Proverbs 6 (ants)",
-          "Song of Songs 2 (vineyards), Daniel 2 (statue), and Jonah 4 (plant)",
-          "Exodus 24 (covenant blood), Jeremiah 31 (forgiveness of sins), and Isaiah 53 ('for many')",
+          "Babel's scattered builders, Deborah's song, and Haman's banquet decree",
+          "Levitical dietary boundaries, Ezra's roster, and Proverbs on diligence",
+          "Canticles' vineyard poetry, Nebuchadnezzar's statue, and Jonah's shade plant",
+          "Sinai covenant blood, Jeremiah's pardon, and Isaiah's Servant for many",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Exo 24:8; Jer 31:34; Isa 53:12",
         explanation:
-          "Within one breath, Jesus welds Sinai's blood oath, Jeremiah's new-covenant pardon, and Isaiah's Suffering Servant sacrifice into His own death.",
+          "Within one breath, Jesus welds Exodus 24:8 (Sinai's blood oath), Jeremiah 31:34 (new-covenant pardon), and Isaiah 53:12 ('for many', peri pollōn) into His own death.",
       },
       {
         prompt:
           "What theological horizon does Matthew's choice of kainon ('new', G2537) rather than neos unveil in v. 29?",
         options: [
-          "A qualitatively transformed New-Creation kingdom banquet rather than merely freshly pressed seasonal grapes",
-          "That the Passover cup had spoiled during the upper-room meal",
-          "A vow never to eat bread with any Gentile convert",
-          "A warning that forgiveness would remain postponed until after Elijah returns",
+          "A qualitatively renewed creation banquet rather than merely fresh seasonal wine",
+          "Concern that the Passover wine had soured during the prolonged evening meal",
+          "A temporary pledge restricting shared table fellowship solely to Judea",
+          "A delay postponing covenant forgiveness until Elijah's visible arrival",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Isa 25:6–9; Rev 19:9",
         explanation:
-          "Kainos denotes qualitative newness belonging to God's renewed creation, pointing the Last Supper straight ahead to the joyful Messianic wedding banquet.",
+          "Greek kainon (G2537) denotes qualitative newness (distinct from neos, 'young in age') belonging to God's renewed creation—pointing the Last Supper ahead to Isaiah 25:6–9's and Revelation 19:9's wedding banquet.",
       },
     ],
     reflectionPrompt:
@@ -1054,46 +1054,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How should a disciplined scholar relate first-century Egyptian tax receipts stamped tetelestai to John 19:30?",
         options: [
-          "Claim Roman soldiers literally handed Jesus a clay tax bill while He hung on the cross",
-          "Deny that teleō ever carried commercial payment nuances anywhere in ancient Greek",
-          "Anchor John's primary focus in completion of Jesus' mission and Scripture (v. 28), while honoring the vivid 'paid in full' receipt resonance in Koine culture",
-          "Translate John 19:30 as 'I have run out of time'",
+          "Treat the scene as depicting Roman guards presenting an actual clay tax bill",
+          "Dismiss any commercial paid-in-full resonance throughout ancient Koine usage",
+          "Center on mission fulfillment first while honoring paid-in-full resonance",
+          "Render the perfect passive verb simply as running short of allotted time",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Jhn 19:28–30; Col 2:14",
         explanation:
-          "The threefold tel- cluster in vv. 28–30 highlights mission/Scripture fulfillment first, while papyrus receipts confirm the commercial 'settled in full' resonance first-century ears knew well.",
+          "The threefold tel- cluster in John 19:28–30 highlights mission/Scripture fulfillment first, while Egyptian papyrus receipts stamped tetelestai (G5055) confirm the 'paid in full' resonance first-century ears knew well (Colossians 2:14).",
       },
       {
         prompt:
           "What distinct theological signal does John's unusual phrase paredōken to pneuma ('handed over His spirit', v. 30) transmit?",
         options: [
-          "Jesus remained fully sovereign, laying down His life voluntarily (cf. John 10:18) rather than dying as a helpless victim",
-          "Jesus fell unconscious without truly dying at Golgotha",
-          "Roman soldiers stole Jesus' breath before He could speak",
-          "John forgot the standard Greek verb for physical death",
+          "Jesus laid down His life voluntarily in full sovereignty, never helplessly",
+          "Jesus slipped into deep unconsciousness without experiencing physical death",
+          "Imperial soldiers forcibly terminated His breathing before final utterance",
+          "John substituted an imprecise verb for ordinary Classical Greek expiration",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Jhn 10:17–18",
         explanation:
-          "Paradidōmi ('hand over') portrays active, deliberate surrender—matching John 10:18 and hinting gently at the coming outpouring of the Spirit.",
+          "Paredōken to pneuma (from paradidōmi, G3860, 'hand over') portrays active, deliberate surrender—matching John 10:17–18 and hinting gently at the coming outpouring of the Spirit.",
       },
       {
         prompt:
           "Why does John specifically note a stalk of hyssop (hyssōpō, v. 29) instead of the generic 'reed' mentioned in Mark and Matthew?",
         options: [
-          "To prove Roman soldiers grew medicinal gardens directly on Golgotha",
-          "To link the dying Jesus directly with Exodus 12:22's Passover lamb blood brushed onto Israel's doorposts",
-          "To argue that Mark and Matthew mistakenly described the wrong season of the year",
-          "To show Jesus rejected the fulfillment of Psalm 69:21",
+          "To note that legionaries cultivated medicinal herb plots near the hillside",
+          "To connect the crucified Jesus with Passover lamb blood on Israel's doors",
+          "To imply the Synoptic Gospels misdated the execution to a different season",
+          "To soften any echoing connection between Golgotha and righteous lament psalms",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Exo 12:21–23",
         explanation:
-          "Hyssop served as Israel's brush for Passover blood and cleansing rituals, reinforcing John's steady portrait of Jesus as the true Passover Lamb.",
+          "Hyssop (hyssōpō, G5301) brushed Passover blood onto Israel's doorposts in Exodus 12:21–23 and sprinkled purification (Psalm 51:7), reinforcing John's steady portrait of Jesus as the true Passover Lamb.",
       },
     ],
     reflectionPrompt:
@@ -1210,46 +1210,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How should a careful reader describe the grammatical relationship between poreuthentes ('go') and mathēteusate ('make disciples') in Matthew 28:19?",
         options: [
-          "Mathēteusate is the lone finite imperative—the centerpiece goal—while poreuthentes is an attendant-circumstance participle carrying genuine outward thrust serving it",
-          "Poreuthentes is the sole imperative, making physical international relocation the only mission Jesus commands",
-          "Both verbs stand in the future passive tense predicting an angelic harvest",
-          "Neither verb applies to believers after the first generation of apostles",
+          "Make disciples is the lone imperative; go launches it with real outward thrust",
+          "Go is the sole imperative, turning distant relocation into the central mandate",
+          "Both verbs stand in future passive voice predicting an unmediated angel harvest",
+          "Neither verbal command extends past the initial circle of eleven eyewitnesses",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Mat 28:19–20",
         explanation:
-          "Nuanced Greek syntax honors both truths: 'make disciples' commands the core goal, while the preceding aorist participle genuinely launches outward movement rather than passive waiting.",
+          "Nuanced Greek syntax honors both truths: mathēteusate (G3100) commands the core goal ('make disciples'), while the preceding attendant-circumstance aorist participle poreuthentes ('going') genuinely launches outward movement.",
       },
       {
         prompt:
           "Which Old Testament bookend matches Matthew's opening promise ('Immanuel') and closing phrase ('I am with you all the days', v. 20)?",
         options: [
-          "Proverbs 31:10–31",
-          "Ruth 1:1–2",
-          "Daniel 1:1–5",
-          "Matthew 1:23 echoing Isaiah 7:14's promise of 'God with us'",
+          "Proverbs 31's acrostic portrait of the capable household matriarch",
+          "Ruth's opening departure account traveling westward toward Bethlehem",
+          "Daniel's initial exile chapter serving inside Nebuchadnezzar's court",
+          "Matthew 1:23 quoting Isaiah's promise of God abiding directly with us",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Mat 1:22–23; 28:20",
         explanation:
-          "Matthew frames his entire Gospel with the Immanuel inclusio—Christ's birth and Christ's ascension promise both unveil God actively abiding with His people.",
+          "Matthew frames his entire Gospel with the Immanuel inclusio—Christ's birth (1:22–23, quoting Isaiah 7:14) and Christ's ascension promise (28:20, 'all the days') both unveil God actively abiding with His people.",
       },
       {
         prompt:
           "What classic Trinitarian nuance sits inside Matthew 28:19's Greek phrase eis to onoma ('into the Name')?",
         options: [
-          "Onoma is plural ('names'), pointing to three unrelated deities cooperating",
-          "Onoma is singular—one shared divine Name—joined to three distinct Persons each marked by its own definite article",
-          "Onoma omits the Holy Spirit entirely from the baptismal formula",
-          "Onoma refers solely to the city of Jerusalem rather than God's character",
+          "It appears plural, naming three independent powers acting in harmony",
+          "It stands singular, uniting one Name across three articulated Persons",
+          "It leaves the Holy Spirit implicit inside the wider liturgical context",
+          "It designates Jerusalem's sanctuary rather than God's shared essence",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Mat 28:19",
         explanation:
-          "Singular onoma guards strict monotheism while the repeated definite articles (tou… tou… tou…) distinguish Father, Son, and Holy Spirit co-equally.",
+          "Singular onoma (G3686) guards strict monotheism while the repeated definite articles (tou Patros… tou Huiou… tou Hagiou Pneumatos) distinguish Father, Son, and Holy Spirit co-equally.",
       },
     ],
     reflectionPrompt:
@@ -1366,46 +1366,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do the twin occurrences of dianoigō ('open wide', G1272) in Luke 24:31–32 work together with diēnoixen in v. 45?",
         options: [
-          "They describe disciples literally unlocking heavy iron temple gates before sunset",
-          "They show divine revelation moving across Scripture, sight, and mind—Word and risen Lord unlocking understanding together",
-          "They prove the travelers discovered a hidden attic library inside Emmaus",
-          "They contrast Jesus' silence on the road with Peter's preaching in Acts",
+          "They portray disciples unlocking heavy iron temple doors prior to evening",
+          "They link opened Scripture, eyes, and minds as the Lord's unlocking work",
+          "They hint that the travelers located a hidden scroll archive inside Emmaus",
+          "They contrast quiet roadside teaching with bold public preaching in Acts",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Luk 24:31–32, 45",
         explanation:
-          "Luke deliberately repeats dianoigō to unite Christ's opening of the Scriptures with His sovereign opening of human eyes and minds.",
+          "Luke deliberately repeats dianoigō (G1272, 'open wide') across vv. 31, 32, and 45 to unite Christ's opening of the Scriptures with His sovereign opening of human eyes and minds.",
       },
       {
         prompt:
           "Which earlier meal in Luke shares the exact four-verb sequence—took, blessed, broke, and gave—found at Emmaus in Luke 24:30?",
         options: [
-          "Martha serving guests in Bethany (Luke 10)",
-          "Tax collectors feasting with Levi (Luke 5)",
-          "The Passover Last Supper (Luke 22:19), as well as the feeding of the 5,000 (Luke 9:16)",
-          "Herod's birthday banquet described by Mark",
+          "Martha hurrying to serve evening guests inside the home at Bethany",
+          "Tax collectors reclining at a welcoming celebration hosted by Levi",
+          "The Passover Last Supper as well as the feeding of the five thousand",
+          "Herod's lavish birthday banquet remembered in the Gospel of Mark",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Luk 22:19",
         explanation:
-          "Luke's unmistakable four-verb cadence turns the humble Emmaus supper into a recognition moment echoing Christ's self-giving table.",
+          "Luke's unmistakable four-verb cadence—took, blessed, broke, and gave (echoing Luke 9:16 and 22:19)—turns the humble Emmaus supper into a recognition moment echoing Christ's self-giving table.",
       },
       {
         prompt:
           "What expectation did Jesus gently overturn using the little verb edei ('Was it not necessary…?', v. 26)?",
         options: [
-          "The belief that Israel's Messiah would triumph without enduring suffering before entering glory",
-          "The conviction that Moses actually authored the Torah scrolls",
-          "The hope that Roman occupiers would ever depart Judea",
-          "The custom of walking seven miles on the first day of the week",
+          "Expecting Messiah to conquer without suffering before entering His glory",
+          "Assuming Moses personally dictated every canonical prophetic scroll",
+          "Hoping Roman garrisons would withdraw peacefully during Passover week",
+          "Following the custom of walking seven miles on the opening weekday",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Luk 24:25–27; Isa 53",
         explanation:
-          "By stressing divine necessity (edei), Jesus re-centered the travelers' expectations around Isaiah 53's pattern: suffering first, glory second.",
+          "By stressing divine necessity with edei (from dei, G1163), Jesus re-centered the travelers' expectations around Isaiah 53's pattern: suffering first, glory second.",
       },
     ],
     reflectionPrompt:
@@ -1522,46 +1522,46 @@ export const SCHOLAR_DEEP_ERA_9B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the historical context of Emperor Domitian (AD 81–96) sharpen the impact of Thomas's words in John 20:28?",
         options: [
-          "Domitian insisted on the title Dominus et Deus ('Lord and God'), making Thomas's confession a bold claim reserving that honor solely for the scarred Jesus",
-          "Domitian personally financed the writing and distribution of John's Gospel across Rome",
-          "Domitian invented the Greek word kyrios for use in Ephesian theaters",
-          "Domitian banned disciples from meeting behind unlocked doors on Sundays",
+          "Domitian claimed Lord and God, making Thomas's cry bold exclusive loyalty",
+          "Domitian sponsored the copying and circulation of John's Gospel in Rome",
+          "Domitian coined the title kyrios specifically for public Ephesian theater",
+          "Domitian outlawed Sunday assemblies meeting behind unlocked house doors",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Jhn 20:28",
         explanation:
-          "Against imperial court propaganda demanding worship of Caesar as 'Lord and God,' John places that exact title exclusively on the lips of a disciple before the risen Christ.",
+          "Against imperial propaganda demanding worship of Caesar as Dominus et Deus noster ('Our Lord and God'), John places ho kyrios mou kai ho theos mou exclusively on a disciple's lips before the scarred, risen Christ.",
       },
       {
         prompt:
           "Why does Revelation 22:8–9 provide such a decisive comparison test for Jesus' response to Thomas in John 20:28–29?",
         options: [
-          "Because Revelation confirms angels accept divine titles whenever humans speak in Hebrew",
-          "Because John deletes Thomas's confession from all manuscripts circulated in Asia Minor",
-          "Because righteous angels strictly refuse worship ('Do not do that!'), whereas Jesus warmly accepts and blesses Thomas's confession as true faith",
-          "Because both scenes occur on the exact same island inside the Aegean Sea",
+          "Because Revelation portrays angels receiving divine honor when addressed in Hebrew",
+          "Because early Asian copies trimmed Thomas's confession from the closing chapter",
+          "Because holy angels refuse worship, whereas Jesus welcomes and blesses Thomas",
+          "Because both episodes unfold upon the same rocky island inside the Aegean Sea",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Rev 22:8–9",
         explanation:
-          "Comparing holy beings who reject worship with Jesus accepting 'my Lord and my God' confirms Thomas's words were genuine worship rather than a careless exclamation.",
+          "Comparing righteous beings who strictly refuse worship ('Do not do that!' in Revelation 22:8–9) with Jesus accepting 'my Lord and my God' confirms Thomas's words were genuine worship rather than a startled exclamation.",
       },
       {
         prompt:
           "What two complementary pastoral purposes emerge from the early textual variant between pisteuēte and pisteusēte in John 20:31?",
         options: [
-          "Abandoning written Scripture versus memorizing only Aramaic proverbs",
-          "Ongoing perseverance ('keep on believing,' present subjunctive) and initial faith ('come to believe,' aorist subjunctive)",
-          "Rejecting Thomas's testimony versus doubting Jesus' bodily wounds",
-          "Separating John's prologue from the closing chapter entirely",
+          "Setting aside written scrolls versus memorizing spoken Aramaic proverbs",
+          "Ongoing perseverance in belief alongside initial entry into saving faith",
+          "Discounting Thomas's report versus verifying Christ's bodily nail marks",
+          "Detaching the prologue hymn from the Gospel's concluding chapter frame",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Jhn 20:30–31",
         explanation:
-          "Whether the original read present or aorist subjunctive, John wrote credible eyewitness signs so both seekers and seasoned disciples enjoy enduring life in Jesus' name.",
+          "Whether the original read present subjunctive pisteuēte ('keep on believing', P66vid, א*, B) or aorist subjunctive pisteusēte ('come to believe', A, C, D, W), John wrote credible eyewitness signs so both seekers and disciples enjoy enduring life in Jesus' name.",
       },
     ],
     reflectionPrompt:

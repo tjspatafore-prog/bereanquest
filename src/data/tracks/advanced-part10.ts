@@ -47,15 +47,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What unique insight does Matthew 11:29 give us compared to the rest of the four Gospels?",
-        options: ["Jesus' exact height", "It is the *only* place in the Gospels where Jesus directly describes His own inner heart ('gentle and humble').", "His carpentry rates", "His favorite psalm"],
+        options: ["It records Jesus' height and Galilean dialect in rare detail", "It is the sole Gospel passage where Jesus describes his own heart", "It preserves a list of carpentry wages supporting his household", "It reveals the psalm Jesus recited nightly before public ministry"],
         correctIndex: 1,
-        explanation: "His deepest instinct toward weary sinners is tenderness, never irritation.",
+        explanation: "Matthew 11:29 is the only Gospel verse where Jesus directly describes his own inner heart—'gentle and humble'—offering weary sinners rest rather than irritation.",
       },
       {
         prompt: "What 'Sign of Jonah' does Jesus promise skeptical religious leaders in Matthew 12:39–40?",
-        options: ["A giant ship", "Three days and nights in the heart of the earth—His burial and resurrection.", "Rain on Nineveh", "A new temple"],
+        options: ["A towering storm ship arriving on Galilee to validate his authority publicly", "Three days inside the earth, pointing to his burial and resurrection", "Forty days of sudden rain falling upon unrepentant towns across northern Galilee", "A grand marble temple rebuilt in three days by angelic craftsmen"],
         correctIndex: 1,
-        explanation: "Just as Jonah emerged alive to save Gentiles, Jesus rises alive to save the world.",
+        explanation: "In Matthew 12:39–40, just as Jonah emerged alive after three days to preach to Gentiles, Jesus rises from the grave to save the world.",
       },
     ],
     reflectionPrompt: "Where are you carrying a heavy *self-made* yoke right now instead of accepting Jesus' gentle pace?",
@@ -101,15 +101,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "Roughly how extreme is the debt comparison in Jesus' parable (10,000 talents vs. 100 denarii)?",
-        options: ["Equal debts", "About 600,000 times larger (~200,000 years' wages vs. ~100 days' wages.)", "10 times larger", "Half as big"],
+        options: ["Roughly equal sums designed to test fairness between two loyal peers", "About six hundred thousand times larger, contrasting unpayable and modest debts", "Exactly ten times larger, echoing Israel's traditional tithe upon annual grain", "Half as large, illustrating how petty bitterness exaggerates minor daily losses"],
         correctIndex: 1,
-        explanation: "No human injury ever comes close to what God canceled freely at the cross.",
+        explanation: "Ten thousand talents equals roughly 60 million denarii (~200,000 years' wages) versus 100 days' wages—proving no human offense rivals God's cross-sized pardon.",
       },
       {
         prompt: "Which Genesis figure's infamous boast ('77 times') does Jesus reverse in Matthew 18:22?",
-        options: ["Noah", "Lamech's boast of 77-fold vengeance in Genesis 4:24.", "Abraham", "Joseph"],
+        options: ["Noah's solemn warning issued to violent tribes before the ark was sealed", "Lamech's boast of seventy-seven-fold vengeance recorded in early Genesis", "Abraham's courageous plea bargaining down the judgment pronounced on Sodom's plain", "Joseph's generous allotment supplying his estranged brothers during seven famine years"],
         correctIndex: 1,
-        explanation: "Kingdom mercy breaks humanity's ancient cycle of escalating payback.",
+        explanation: "In Matthew 18:22, Jesus turns Lamech's violent boast (Gen 4:24) inside out—replacing unlimited payback with unlimited kingdom forgiveness.",
       },
     ],
     reflectionPrompt: "Whose '100-denarii' debt feels hardest to release—and how does glancing back at your canceled ledger soften your grip?",
@@ -155,15 +155,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "Which two Old Testament commands does Jesus fuse as the twin foundation of the entire Law and Prophets (Matt 22:37–40)?",
-        options: ["Sabbath and tithe", "Deuteronomy 6:5 (love God wholly) and Leviticus 19:18 (love your neighbor as yourself).", "Circumcision and Passover", "Honor kings and fast"],
+        options: ["Strict sabbath keeping paired with bringing the tenth each harvest", "Wholehearted love for God joined with loving one's neighbor as oneself", "Circumcision practiced alongside keeping the annual Passover meal", "Honor toward civil rulers combined with disciplined weekly fasting"],
         correctIndex: 1,
-        explanation: "Vertical love for God and horizontal love for neighbors cannot be pulled apart.",
+        explanation: "Matthew 22:37–40 fuses Deuteronomy 6:5 and Leviticus 19:18 as the twin hinges on which the entire Law and Prophets hang.",
       },
       {
         prompt: "What psalm does Jesus quote to warn the tenants right after telling the vineyard parable (Matt 21:42)?",
-        options: ["Psalm 1", "Psalm 118:22 ('The stone the builders rejected has become the cornerstone').", "Psalm 23", "Psalm 150"],
+        options: ["Psalm 1, warning tenants they resemble chaff blown by wind", "Psalm 118: the rejected stone becoming the cornerstone", "Psalm 23, promising the shepherd rescues sheep from enemies", "Psalm 150, calling breathing creatures to celebrate the harvest"],
         correctIndex: 1,
-        explanation: "Rejecting the Son doesn't derail God's temple—it turns the cross into its cornerstone.",
+        explanation: "Quoting Psalm 118:22 in Matthew 21:42, Jesus reveals that rejecting the Son cannot thwart God's building—the cross becomes its very cornerstone.",
       },
     ],
     reflectionPrompt: "Do your weekly priorities swing balanced on *both* hinges—love for God *and* practical love for nearby neighbors?",
@@ -209,15 +209,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What exact theological bookend ties Matthew 1:23 to the Gospel's final sentence (28:20)?",
-        options: ["Both name Bethlehem", "'Immanuel — God WITH us.' (1:23) and 'Surely I am WITH you always.' (28:20).", "Both quote Malachi", "Both mention tax"],
+        options: ["Both name Bethlehem explicitly as the center of messianic rule", "God promised with us opens and closes the entire Gospel narrative", "Both cite Malachi's warning about refining priests in the temple", "Both spotlight tax collectors entering joyful covenant fellowship"],
         correctIndex: 1,
-        explanation: "Presence—not distance—defines the entire Christian mission.",
+        explanation: "Matthew frames all 28 chapters with presence: 'Immanuel—God with us' (1:23) and 'Surely I am with you always' (28:20).",
       },
       {
         prompt: "In the Greek of Matthew 28:19, which verb is the sole main imperative command?",
-        options: ["Travel far", "'Make disciples' (*mathēteusate*)—surrounded by participles: going, baptizing, teaching.", "Build cathedrals", "Wait in Jerusalem"],
+        options: ["Travel widely across foreign lands until every frontier hears", "Make disciples, supported by going, baptizing, and teaching obediently", "Construct permanent houses of worship within major imperial capitals", "Wait inside Jerusalem until signs compel reluctant nations inward"],
         correctIndex: 1,
-        explanation: "Every believer's calling is lifelong apprenticeship and passing faith onward.",
+        explanation: "In the Greek of Matthew 28:19, *mathēteusate* ('make disciples') is the lone main imperative—surrounded by supporting participles: going, baptizing, and teaching.",
       },
     ],
     reflectionPrompt: "How does knowing *'all authority'* + *'always with you'* steady you when sharing faith feels intimidating?",
@@ -263,15 +263,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Mark's scribes accuse Jesus of 'blasphemy' in Mark 2:7?",
-        options: ["He healed too fast", "Because they rightly knew *only God alone* has authority to forgive sins—and Jesus claimed that authority.", "He charged denarii", "He broke Roman law"],
+        options: ["He bypassed the waiting period required before healing chronic illness", "Only God holds authority to forgive sins, yet Jesus claimed it directly", "He accepted denarii from spectators watching inside the courtyard", "He violated Roman decrees banning large gatherings in Capernaum"],
         correctIndex: 1,
-        explanation: "Healing the man's legs proved Jesus really holds God's authority to pardon sin.",
+        explanation: "The scribes' logic in Mark 2:7 was exact: only God forgives sins. Healing the paralyzed man visibly verified Jesus' invisible divine authority.",
       },
       {
         prompt: "How does Jesus restore the original heart of the Sabbath in Mark 2:27?",
-        options: ["Abolishing rest", "'The Sabbath was made *for* humanity, not humanity for the Sabbath'—rescuing God's blessing from legalistic oppression.", "Moving it to Tuesday", "Adding 39 rules"],
+        options: ["Abolishing weekly rest so followers prioritize kingdom labor", "The Sabbath was made for humanity, not legalistic burdens", "Transferring the rest day permanently to honor his resurrection", "Adding thirty-nine rules guarding synagogue purity from careless work"],
         correctIndex: 1,
-        explanation: "God's commands always exist to bless and liberate human life.",
+        explanation: "In Mark 2:27, Jesus frees God's rest-gift from suffocating human additions—commands always exist to bless and restore human life.",
       },
     ],
     reflectionPrompt: "Who in your circle needs four faithful friends willing to tear through barriers and carry them in prayer to Jesus?",
@@ -317,15 +317,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What Psalm 107 echo caused the disciples' *even greater* awe in Mark 4:41?",
-        options: ["Jesus knew sailing knots", "In Scripture, *only YHWH* rebukes raging seas into dead calm—revealing Jesus' divine identity.", "The storm ended early", "They saw Elijah"],
+        options: ["They were startled that a carpenter from Nazareth understood seasoned sailors' knots", "Scripture reserves rebuking raging seas for YHWH alone, revealing Jesus' identity", "They noticed the storm ended far earlier than Galilee's usual evening squalls", "They briefly mistook the calming voice for Elijah returning from heaven"],
         correctIndex: 1,
-        explanation: "'Who then is this, that even the wind and sea obey Him?' answers itself.",
+        explanation: "Echoing Psalm 107:29, Mark 4:41 answers its own question—'Who then is this?'—by unveiling Jesus exercising YHWH's sole sovereignty over chaos.",
       },
       {
         prompt: "What astonishing role did Jesus give the formerly possessed man of the Decapolis (Mark 5:19)?",
-        options: ["Stay hidden in a cave", "Go home to your own people and tell them how much mercy the Lord has shown you.", "Travel to Rome immediately", "Move to Capernaum"],
+        options: ["Stay concealed in mountain caves until Judea's opposition faded", "To return home and tell his people about the Lord's mercy", "Sail for Rome to testify before the Senate about deliverance", "Move to Capernaum and join the Galilean boat crew permanently"],
         correctIndex: 1,
-        explanation: "He became the very first Gentile witness spreading Christ's mercy across the Decapolis.",
+        explanation: "Mark 5:19 commissions the healed man as Jesus' first Gentile witness, spreading news of Christ's mercy across all ten pagan cities of the Decapolis.",
       },
     ],
     reflectionPrompt: "When life's squalls hit unexpectedly, what truth about *who sits in your boat* steadies panic?",
@@ -371,15 +371,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What vital shift occurs at Mark 8:31 across the Gospel's structure?",
-        options: ["Moving to Egypt", "From revealing Jesus' miraculous power (chs. 1–8) to revealing His suffering cross and call to costly discipleship (chs. 9–16).", "Ending miracles", "Replacing Peter"],
+        options: ["Ministry relocates from northern Galilee permanently down into hostile Egyptian exile", "The story pivots from miraculous power toward suffering cross and costly discipleship", "Jesus concludes all public miracles to focus exclusively upon written rabbinic commentary", "Peter steps aside permanently so James can assume leadership over the disciples"],
         correctIndex: 1,
-        explanation: "True Messianic glory cannot be understood apart from self-giving love at the cross.",
+        explanation: "Mark 8:31 is the Gospel's structural hinge: chs. 1–8 ask 'Who is Jesus?' while chs. 9–16 unveil his identity as the crucified Servant.",
       },
       {
         prompt: "Why did Moses and Elijah appear alongside Jesus during the Transfiguration (Mark 9:4)?",
-        options: ["By coincidence", "They embody the Law and the Prophets testifying to—and pointing straight to—God's Beloved Son.", "To build booths", "To fight Rome"],
+        options: ["Surveying mountain peaks suitable for future Passover gatherings", "They embody the Law and Prophets testifying to God's beloved Son", "Directing the construction of three lasting stone memorial booths", "Summoning ancient armies to overthrow Roman provincial governors"],
         correctIndex: 1,
-        explanation: "That explains why the Father's sole command is: 'Listen to Him.'",
+        explanation: "Moses and Elijah in Mark 9:4 represent all of Old Testament Scripture handing focus permanently to Jesus—explaining the Father's command: 'Listen to him.'",
       },
     ],
     reflectionPrompt: "What subtle pressure tempts us to want *Transfiguration mountaintops* without *Mark 8:34's daily cross*?",
@@ -422,15 +422,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What does Joseph and Mary's offering of two doves/pigeons (Luke 2:24) reveal under Leviticus 12:8?",
-        options: ["They forgot the lamb", "They belonged to Israel's humble working poor unable to afford a lamb.", "They were priests", "It was a Passover law"],
+        options: ["They misplaced their sacrificial lamb on the crowded Nazareth road", "They belonged to Israel's working poor unable to afford a lamb", "Priestly lineage let them substitute birds at temple dedications", "Galilean custom required poultry offerings for firstborn Passover sons"],
         correctIndex: 1,
-        explanation: "The King of kings entered life squarely among ordinary working-class families.",
+        explanation: "Under Leviticus 12:8, two doves or pigeons (Luke 2:24) were the explicit poverty provision—showing the eternal King entered life in a humble working-class home.",
       },
       {
         prompt: "Who served as the earliest prophetic witnesses announcing the infant Jesus inside the Temple?",
-        options: ["Herod's generals", "Aged Simeon and the 84-year-old widow Anna.", "The high priest Caiaphas", "Roman centurions"],
+        options: ["Decorated officers detached from Herod's palace guard to inspect temple crowds", "Aged Simeon and the elderly widowed prophet Anna waiting faithfully", "The presiding high priest Caiaphas accompanied by senior Sanhedrin council members", "Sympathetic Roman centurions posted temporarily beside the outer courtyard stone gate"],
         correctIndex: 1,
-        explanation: "Luke consistently spotlights faithful elders and women overlooked by society.",
+        explanation: "In Luke 2:25–38, aged Simeon and the 84-year-old widow Anna announce the Messiah—highlighting how Luke spotlights faithful elders and overlooked women.",
       },
     ],
     reflectionPrompt: "What long-held promise are you still waiting on faithfully—like Simeon and Anna—in quiet daily trust?",
@@ -476,15 +476,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What shocking financial detail about Jesus' traveling ministry appears in Luke 8:1–3?",
-        options: ["Rome paid them", "A group of faithful women—including Mary Magdalene, Joanna, and Susanna—supported them out of their own means.", "Tax collectors barred them", "It was self-funded by coins in fish"],
+        options: ["Imperial stipends granted quietly through sympathetic Roman officials", "Faithful women patrons supporting the traveling group from their own means", "Surplus temple coins gathered from prosperous Galilean fishing guilds", "Miraculous Roman coins found inside fish along Capernaum's shore"],
         correctIndex: 1,
-        explanation: "Luke consistently honors the vital partnership and leadership of women in Jesus' mission.",
+        explanation: "Luke 8:1–3 notes that Mary Magdalene, Joanna (wife of Herod's steward), Susanna, and many others financially funded Jesus' traveling mission.",
       },
       {
         prompt: "Why did Simon the Pharisee love 'little' compared to the weeping woman in Luke 7:47?",
-        options: ["He was busier", "He assumed he had only small debt needing pardon—whereas she knew how deeply she had been forgiven.", "He knew no Torah", "He didn't own perfume"],
+        options: ["Demanding synagogue duties left little energy for evening hospitality", "He saw little personal need for pardon, unlike the deeply forgiven woman", "He lacked familiarity with texts describing overflowing gratitude to God", "He owned no alabaster jars suited for honoring traveling Galilean teachers"],
         correctIndex: 1,
-        explanation: "Awareness of grace—not moral arrogance—produces overflowing devotion.",
+        explanation: "In Luke 7:47, awareness of vast grace sparks lavish love—Simon's low estimation of his own debt left him polite, detached, and slow to honor Jesus.",
       },
     ],
     reflectionPrompt: "Does your daily gratitude look more like polite Simon—or unashamed, overflowing love for how much Jesus forgave?",
@@ -527,15 +527,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "How does Luke purposefully balance the Good Samaritan story (vv. 25–37) with Mary & Martha (vv. 38–42)?",
-        options: ["They contradict", "Pairing active, boundary-crossing *love of neighbor* right beside unhurried, listening *devotion to Jesus*.", "Both condemn service", "Both condemn Samaritans"],
+        options: ["Incompatible redactions pitting compassion against contemplative prayer", "They pair active neighbor-love beside unhurried, attentive devotion to Jesus", "Cautioning zealous disciples against wasting energy on household tasks", "Portraying Samaritan outsiders as models unsuited for temple worship"],
         correctIndex: 1,
-        explanation: "Service without communion grows anxious; communion without service grows sterile.",
+        explanation: "Luke intentionally links vv. 25–37 and vv. 38–42: compassionate service without communion grows anxious, while listening without love grows sterile.",
       },
       {
         prompt: "What cultural barrier did Jesus affirm when praising Mary sitting 'at His feet' (Luke 10:39)?",
-        options: ["Skipping dinner", "Welcoming a woman into the formal *disciple's learning posture* normally reserved for male pupils.", "Leaving Bethany", "Ignoring Torah"],
+        options: ["Excusing her permanently from ordinary hospitality owed to exhausted traveling guests", "Affirming a woman in the formal disciple posture reserved for male pupils", "Urging her to depart Bethany immediately so she could preach across Samaria", "Permitting disciples to disregard traditional Sabbath meal customs when teachers visited"],
         correctIndex: 1,
-        explanation: "Jesus consistently treated women as full intellectual and spiritual apprentices.",
+        explanation: "Sitting 'at the Lord's feet' (Luke 10:39) was technical language for a rabbi's apprentice (cf. Acts 22:3)—affirming women as full learners in Jesus' kingdom.",
       },
     ],
     reflectionPrompt: "Do you tilt more toward anxious *Martha-busyness* or passive isolation—and how does Luke 10 pull you back into rhythm?",
@@ -581,15 +581,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable Old Testament root sits inside the tax collector's plea 'Have mercy on me.' (Luke 18:13)?",
-        options: ["Paying cash", "Greek *hilaskomai*—linked directly to the **Mercy Seat / atonement** covering sin.", "Military surrender", "Fast twice a week"],
+        options: ["Commercial wording describing settling tariffs before entering temple", "A Greek atonement verb linked directly to the mercy seat covering sin", "Military language signaling surrender beneath a conquering banner", "A devotional vow committing the sinner to fast twice every week"],
         correctIndex: 1,
-        explanation: "He threw himself wholly on God's atoning mercy—and walked home justified.",
+        explanation: "In Luke 18:13, *hilaskomai* echoes the Day-of-Atonement mercy seat (*hilastērion*, Rom 3:25). Throwing himself wholly on God's mercy, he went home justified.",
       },
       {
         prompt: "How did Zacchaeus prove his repentance went far beyond words in Luke 19:8?",
-        options: ["Moving away", "Giving half his possessions to the poor and paying *fourfold* restitution to anyone cheated.", "Closing the road", "Hiring soldiers"],
+        options: ["Resigning quietly and moving anonymously beyond Judea's borders", "Giving half his wealth to the poor and repaying cheated neighbors fourfold", "Closing Jericho's trade corridor until officials lowered unjust taxes", "Hiring guards to stop subordinates from skimming caravan tolls"],
         correctIndex: 1,
-        explanation: "Joyful salvation turns greedy hands wildly generous.",
+        explanation: "Grace transformed Zacchaeus first; in Luke 19:8, joyous generosity and Exodus 22:1's fourfold restitution proved repentance reached his checkbook.",
       },
     ],
     reflectionPrompt: "Do you pray more often listing your *resume*—or resting in Luke 18:13's honest mercy-seat simplicity?",
@@ -635,15 +635,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing truth about salvation shines in Jesus' promise to the dying thief (Luke 23:43)?",
-        options: ["He earned it slowly", "Salvation is 100% pure grace received by faith—with zero chance for good works, rituals, or probation.", "Paradise takes 100 years", "Only kings enter"],
+        options: ["He earned incremental merit by rebuking the mocking criminal during crucifixion", "Salvation comes purely by grace through faith, apart from works or ritual", "Entrance into Paradise normally requires a century of purifying exile beforehand", "Royal rulers alone bypass ordinary judgment through unmediated sovereign prerogative"],
         correctIndex: 1,
-        explanation: "Faith grabs hold of Jesus, and He opens Eden's door *that very day.*",
+        explanation: "With zero chance for baptism, tithes, or probation, the dying thief trusted King Jesus—and Luke 23:43 promised Paradise that very day.",
       },
       {
         prompt: "What golden rule of reading the Old Testament did Jesus model on the Emmaus road (Luke 24:27)?",
-        options: ["Skip Leviticus", "Beginning with Moses and all the Prophets, He explained what was said *in all the Scriptures concerning Himself.*", "Read only Proverbs", "Ignore history"],
+        options: ["Setting aside Leviticus while reading prophetic visions exclusively", "Tracing Moses, the Prophets, and all Scripture toward himself as climax", "Prioritizing Proverbs wisdom over older histories of Israel's kings", "Treating historical settings loosely for private moral inspiration"],
         correctIndex: 1,
-        explanation: "The entire 66-book library tells one unified Christ-centered story.",
+        explanation: "In Luke 24:27, Jesus models Christ-centered hermeneutics—showing the entire Old Testament library converges on his suffering and glory.",
       },
     ],
     reflectionPrompt: "When you read older books like Genesis or Isaiah, what helps you trace them toward Emmaus' *burning heart*?",
@@ -689,15 +689,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What does John symbolically highlight by turning *six stone purification jars* into ~150 gallons of fine wedding wine?",
-        options: ["Alcohol boosts health", "Jesus replaces incomplete external purification rituals with the overflowing joy of the Messianic wedding banquet.", "Cana lacked grapes", "Six represents Rome"],
+        options: ["Celebratory wine restores health faster than ceremonial washings during long weddings", "Incomplete purification rituals yield to abundant joy at the messianic banquet", "Cana's dry hillsides lacked vineyards capable of supplying ordinary banquet guests", "Six stone vessels symbolize Rome's six western provinces awaiting future conquest"],
         correctIndex: 1,
-        explanation: "Every 'sign' in John announces a greater spiritual reality arriving in Christ.",
+        explanation: "In John 2:1–11, six stone jars (symbolic incompleteness) becoming ~120–180 gallons of fine wine announce the overflowing New Creation feast arriving in Jesus.",
       },
       {
         prompt: "Who receives Jesus' very first explicit 'I, the one speaking to you—I AM' Messiah confession in John?",
-        options: ["Caiaphas", "The Samaritan woman at Jacob's well in John 4:26.", "Pontius Pilate", "Herod Antipas"],
+        options: ["The high priest Caiaphas presiding over the formal Sanhedrin inquiry council", "The Samaritan woman drawing water alone beside Jacob's well at noon", "The Roman prefect Pontius Pilate questioning Jesus inside the Praetorium courtyard", "Herod Antipas interrogating the prisoner hoping to witness a dazzling sign"],
         correctIndex: 1,
-        explanation: "God loves placing world-changing truth into the most surprising hands.",
+        explanation: "In John 4:26, Jesus gives his first explicit 'I AM' messianic disclosure not to elite insiders, but to a marginalized Samaritan woman.",
       },
     ],
     reflectionPrompt: "What dry 'empty jar' area of life needs Jesus' transforming joy instead of trying harder on your own?",
@@ -743,15 +743,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What Genesis echo lies behind Jesus spitting on the ground and shaping clay over the blind man's eyes (John 9:6)?",
-        options: ["Noah's flood", "Genesis 2:7—God forming humanity from the dust, unveiling Jesus as the living Creator.", "Babel's mudbricks", "Jacob's stone"],
+        options: ["Noah's floodwaters cleansing soil so survivors could farm again", "Genesis forming humanity from dust, revealing Jesus as the living Creator", "Babel's mudbricks symbolizing proud empires reaching toward heaven", "Jacob's stone pillar marking the threshold of heaven's ladder"],
         correctIndex: 1,
-        explanation: "He doesn't just patch broken eyes—He performs New Creation right in Jerusalem.",
+        explanation: "Shaping clay over blind eyes in John 9:6 echoes Genesis 2:7—showing Jesus does not merely patch sight, he performs New Creation.",
       },
       {
         prompt: "Why is 'Jesus wept' (John 11:35) so remarkable right before raising Lazarus?",
-        options: ["He doubted He could raise him", "Even knowing resurrection was moments away, Jesus genuinely entered human grief and hated death.", "He forgot the tomb", "He feared the crowd"],
+        options: ["He feared his delay had permanently ended any hope of reviving Lazarus", "He truly entered human grief and anger at death despite imminent resurrection", "He forgot the stone tomb stood sealed just beyond Bethany's village border", "He felt unsettled by hostile leaders plotting to arrest him after Passover"],
         correctIndex: 1,
-        explanation: "God never dismisses our sorrow simply because He holds the victory.",
+        explanation: "John 11:35 proves God never brushes aside our sorrow just because he holds the victory—Jesus weeps real tears before defeating the grave.",
       },
     ],
     reflectionPrompt: "How does knowing Jesus *weeps beside you* AND *holds resurrection power* comfort your hardest griefs?",
@@ -797,15 +797,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Greek clue links Peter's threefold restoration (John 21:9) directly to his betrayal (John 18:18)?",
-        options: ["The same boat", "The rare word *anthrakia* ('charcoal fire') appears *only* in those two scenes across the entire NT.", "The same fish", "The same rooster"],
+        options: ["The exact wooden fishing boat borrowed previously along Capernaum's north shore", "The rare Greek word for charcoal fire appears only in those two scenes", "A matching miraculous catch weighing identical shekels of lake silver", "A rooster crowing twice as dawn broke quietly across the eastern hills"],
         correctIndex: 1,
-        explanation: "Jesus walks straight back into the exact sensory trigger of Peter's shame to heal it completely.",
+        explanation: "Greek *anthrakia* ('charcoal fire') occurs only in John 18:18 (betrayal) and 21:9 (breakfast)—Jesus returns to the sensory trigger of shame to heal it.",
       },
       {
         prompt: "How does Thomas' confession in John 20:28 ('My Lord and my God.') bookend the entire Gospel of John?",
-        options: ["By ending miracles", "By answering John 1:1 ('the Word was God') with explicit worship from an eyewitness apostle.", "By correcting Luke", "By leaving Galilee"],
+        options: ["By concluding the sign miracles abruptly before turning toward Galilean parables", "By answering John's opening declaration with direct worship of Christ's deity", "By revising Luke's shorter ascension chronicle written for Greek civic officials", "By relocating apostolic headquarters permanently away from Jerusalem's temple"],
         correctIndex: 1,
-        explanation: "A former skeptic becomes the clearest voice of Jesus' full deity in all four Gospels.",
+        explanation: "Thomas' cry 'My Lord and my God' (John 20:28) forms an inclusion with John 1:1 ('the Word was God')—a former skeptic voices the Gospel's climax.",
       },
     ],
     reflectionPrompt: "Is there a painful 'charcoal-fire memory' of failure where Jesus wants to cook breakfast and whisper *'Follow Me'* again?",
@@ -850,15 +850,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What unmistakable proof convinced Peter and his Jewish companions that God had fully welcomed Gentiles (Acts 10:44–47)?",
-        options: ["A signed letter from Rome", "The Holy Spirit fell on Cornelius' household *mid-sermon*, speaking in tongues just like Pentecost.", "Cornelius paid a tax", "An earthquake"],
+        options: ["A signed dispatch issued by Rome guaranteeing equal civic rights for converts", "The Spirit falling mid-sermon with tongues just as happened at Pentecost", "A substantial temple tax offering donated voluntarily by Cornelius' loyal garrison", "A sudden midnight earthquake shaking Caesarea's coastal stone barracks wide open"],
         correctIndex: 1,
-        explanation: "God skipped every human gatekeeper and stamped Gentile believers with His own Spirit.",
+        explanation: "In Acts 10:44–47, God bypassed human gatekeepers altogether—confirming uncircumcised Gentiles were already accepted by faith alone.",
       },
       {
         prompt: "Why did Peter need the rooftop vision *three times* in Acts 10?",
-        options: ["He was sleeping", "Deeply ingrained cultural boundaries don't vanish easily—God patiently broke Peter's prejudice so he'd enter Cornelius' home.", "He wanted food", "Luke forgot"],
+        options: ["Midday exhaustion on Simon's flat rooftop briefly clouded his initial focus", "Deeply ingrained cultural walls required patient repetition to break his prejudice", "Persistent hunger caused him to misread the vision as ordinary dietary advice", "Luke tripled the sequence purely as a stylistic device mirroring Roman rhetoric"],
         correctIndex: 1,
-        explanation: "Often the Gospel has to convert *our assumptions* before we reach *new neighbors.*",
+        explanation: "Often the Gospel has to convert our assumptions before sending us to new neighbors—three repetitions broke 1,400 years of boundary reflex.",
       },
     ],
     reflectionPrompt: "Whose 'Cornelius living room' feels slightly uncomfortable to step across—yet God may already be preparing hearts there?",
@@ -901,15 +901,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What core truth did Peter defend at the Jerusalem Council (Acts 15:11)?",
-        options: ["Gentiles need double rules", "Both Jews *and* Gentiles are saved strictly through the *grace of the Lord Jesus*—not law-keeping.", "Split into two churches", "Drop Moses publicly"],
+        options: ["Gentile converts observing stricter holiness rules than Jews", "Both Jews and Gentiles are saved strictly through Jesus' grace alone", "Separate ethnic churches preserving distinct dietary customs forever", "Jewish believers abandoning Moses' law before sharing communion"],
         correctIndex: 1,
-        explanation: "Adding cultural prerequisites to the cross empties the Gospel of grace.",
+        explanation: "Peter argued in Acts 15:11 that adding cultural prerequisites to the cross empties the Gospel—everyone enters solely by the grace of the Lord Jesus.",
       },
       {
         prompt: "Which Old Testament prophet did James cite in Acts 15:16–17 to prove Gentile inclusion was God's plan all along?",
-        options: ["Nahum", "Amos 9:11–12 ('rebuilding David's fallen tent… so the rest of humanity may seek the Lord').", "Obadiah", "Jonah"],
+        options: ["Nahum, proclaiming deliverance for lands beyond Judah's frontier", "Amos, foreseeing David's fallen tent rebuilt so all humanity seeks God", "Obadiah, promising Edom's heights would belong to restored Zion", "Jonah, recounting how Nineveh's repentance spared a foreign city"],
         correctIndex: 1,
-        explanation: "Scripture confirmed what the Holy Spirit was visibly doing across the Roman world.",
+        explanation: "James cited Amos 9:11–12 (Acts 15:16–17) from the Greek Septuagint, confirming Scripture aligned seamlessly with the Spirit's Gentile harvest.",
       },
     ],
     reflectionPrompt: "How do you keep a clear line between *non-negotiable Gospel grace* and *flexible cultural preferences*?",
@@ -955,15 +955,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Paul not quote Old Testament verses explicitly during his Mars Hill sermon in Athens (Acts 17)?",
-        options: ["He forgot them", "Pagan Greek philosophers didn't recognize Jewish Scripture—so Paul started with Creation and quoted their own poets as a bridge to Christ.", "It was banned", "He only preached to Jews"],
+        options: ["Prolonged travel strain briefly separated him from his Greek reference scrolls", "His pagan audience lacked Jewish Scripture, so he bridged via their poets", "Athenian magistrates prohibited foreign speakers from citing Hebrew historical writings", "He reserved Old Testament exposition strictly for Sabbath synagogue instruction"],
         correctIndex: 1,
-        explanation: "Timeless contextual wisdom: meet listeners *where they stand*, then walk them straight to the Resurrection.",
+        explanation: "In Acts 17:22–34, Paul models wise contextualization—meeting Stoic and Epicurean thinkers at Creation and their poets before proclaiming the Resurrection.",
       },
       {
         prompt: "What kept the Philippian jailer from taking his own life after the midnight earthquake (Acts 16:28)?",
-        options: ["A bribe", "Paul stayed inside and shouted: 'Don't harm yourself. We are all here.'—protecting his captor's life.", "The doors re-locked", "Lydia intervened"],
+        options: ["A swift promise of silver bribery guaranteeing leniency from Philippian magistrates", "Paul stayed inside and assured him every prisoner was still accounted for", "The heavy iron cell doors spontaneously slammed shut behind fleeing captives", "Lydia's influential household petitioned the Roman praetors for immediate pardon"],
         correctIndex: 1,
-        explanation: "Sacrificial love inside suffering opens hearts faster than any argument.",
+        explanation: "In Acts 16:28, because Roman jailers faced execution if prisoners escaped, Paul sacrificed his own escape to save his captor's life.",
       },
     ],
     reflectionPrompt: "What shared song, story, or honest longing among friends around you could serve as an 'Unknown God' bridge to Jesus?",
@@ -1009,15 +1009,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What single Greek word dramatically closes the entire book of Acts (28:31)?",
-        options: ["'Defeated'", "'Unhindered / without hindrance' (*akōlytōs*)—showing Rome's chains could not stop the Gospel.", "'Farewell'", "'Wait'"],
+        options: ["A tragic word lamenting defeat as chains silenced the apostle", "Unhindered—declaring Roman chains could never halt the Gospel", "A quiet farewell signaling Luke's chronicle ends at Rome", "A cautious plea urging distant churches to wait for safer times"],
         correctIndex: 1,
-        explanation: "Luke ends open-ended because the Spirit's mission marches right into our own era.",
+        explanation: "Acts 28:31 ends abruptly on *akōlytōs* ('completely unhindered')—leaving the story open because the Spirit's mission continues today.",
       },
       {
         prompt: "How did God's unconditional promise ('no life will be lost') interact with practical choices in Acts 27?",
-        options: ["Everyone jumped off", "Paul insisted soldiers block fleeing sailors and told everyone to eat—so sovereignty worked *through* wise human action.", "They ignored the ship", "They turned back"],
+        options: ["Passengers leaped overboard immediately trusting angels to carry them ashore safely", "Paul secured wise action—halting fleeing sailors and urging everyone to eat", "The crew abandoned the rudder completely so storms steered God's chosen vessel", "Officers ordered the Alexandrian freighter back toward Crete until winter passed"],
         correctIndex: 1,
-        explanation: "Trusting God's promises energizes calm, wise action—never passive carelessness.",
+        explanation: "In Acts 27, divine sovereignty worked through prudent human choices—trusting God's promise energized calm, practical wisdom rather than carelessness.",
       },
     ],
     reflectionPrompt: "Where do you feel 'chained' by circumstances—yet invited to proclaim Christ *unhindered* right inside your current room?",
@@ -1063,15 +1063,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What motivates the entire ethical call of Romans 12 ('offer your bodies as a living sacrifice')?",
-        options: ["Fear of Rome", "'In view of *God's mercy*'—eleven whole chapters of finished grace coming first.", "Earning higher status", "Escaping earth"],
+        options: ["Caution over Rome's crackdowns against unregistered assemblies", "God's mercy unfolded across eleven chapters of finished grace", "Ambition to earn higher status inside fractured Roman churches", "Desire to escape physical creation via disciplined self-denial"],
         correctIndex: 1,
-        explanation: "Christian ethics always flow *out* of grace received, never toward grace earned.",
+        explanation: "Romans 12:1 hinges on 'in view of God's mercy'—Christian ethics always flow gratefully out of grace received, never toward grace earned.",
       },
       {
         prompt: "How does Paul prove in Romans 15:9–12 that Jewish and Gentile believers belong together in one chorus?",
-        options: ["By dropping the OT", "By quoting all three divisions of the Hebrew Bible—Law, Prophets, and Writings—predicting nations praising God together.", "By building two halls", "Only citing Homer"],
+        options: ["Retiring Israel's Scriptures once Gentile missions outpaced synagogues", "By quoting Law, Prophets, and Psalms predicting united praise from all nations", "Recommending separate halls preserving distinct ancient meal rituals", "Invoking Greek poets endorsing harmony across imperial provinces"],
         correctIndex: 1,
-        explanation: "All of Scripture was racing toward a multi-ethnic worship choir.",
+        explanation: "Romans 15:9–12 stitches together Deut 32 (Law), Isa 11 (Prophets), and Pss 18 & 117 (Writings) to show one multi-ethnic choir singing together.",
       },
     ],
     reflectionPrompt: "Who is hardest to 'welcome as Christ welcomed you' (15:7)—and what small good could overcome tension this week?",
@@ -1117,15 +1117,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What single test governs every spiritual gift in 1 Corinthians 14?",
-        options: ["How loud it sounds", "Whether it lovingly *builds up* (*oikodomeō*) and instructs the church in clarity.", "How rare it is", "Only apostles' approval"],
+        options: ["How unmistakably forceful and memorable the outward display appears during worship", "Whether it builds up and instructs the whole church in clarity", "How rare and exclusive the manifestation seems compared with ordinary service", "Whether visiting apostolic delegates formally certify the utterance inside Corinth"],
         correctIndex: 1,
-        explanation: "True Spirit-maturity always puts neighbors' understanding above personal spotlight.",
+        explanation: "In 1 Corinthians 14, *oikodomē* ('building up') governs every gift—true Spirit-maturity prizes neighbors' understanding above personal spotlight.",
       },
       {
         prompt: "How does Paul's 'body' metaphor subvert typical Roman social hierarchy (1 Cor 12:22–24)?",
-        options: ["Ignoring weak parts", "Declaring the seemingly weaker, less-visible members *indispensable* and worthy of greater honor.", "Putting feet on top", "Removing diversity"],
+        options: ["Instructing quieter members to defer whenever leaders speak", "By honoring weaker, less visible members as indispensable to the body", "Flipping hierarchy upside down by putting feet above the head", "Eliminating distinct gifts until every believer serves identically"],
         correctIndex: 1,
-        explanation: "In Christ, zero believers are disposable extras.",
+        explanation: "Unlike Roman fables urging lower classes to stay quiet, 1 Corinthians 12:22–24 bestows greater honor on unseen parts—nobody in Christ is disposable.",
       },
     ],
     reflectionPrompt: "Do you tend more toward *'the foot feeling invisible'* or *'the eye ignoring others'*—and what changes when ch. 13 leads?",
@@ -1171,15 +1171,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What ultimate purpose does Paul discover inside his painful comfort-cycle in 2 Corinthians 1:4?",
-        options: ["To prove superiority", "So that we can comfort others in *any* trouble with the exact comfort we ourselves received from God.", "To write fewer letters", "To avoid cities"],
+        options: ["To demonstrate that endured hardship proves apostolic superiority over rival teachers", "To comfort others with the same comfort received from God", "To justify reducing exhausting correspondence directed toward troubled regional churches", "To discourage future missionary teams from entering volatile provincial urban centers"],
         correctIndex: 1,
-        explanation: "Healing received turns straight into compassion shared.",
+        explanation: "In 2 Corinthians 1:4, God never wastes a scar—healing received becomes medicine passed straight along to others facing any trouble.",
       },
       {
         prompt: "What vivid sanctuary image hides behind 'so that Christ's power may *rest on me*' (2 Cor 12:9)?",
-        options: ["A steel shield", "Greek *episkēnoō*—literally 'pitch its tent / tabernacle' right over Paul's weakness.", "A marble column", "A crown"],
+        options: ["A forged steel shield deflecting enemy arrows during spiritual warfare", "Pitching a sanctuary tent directly over Paul's ongoing human weakness", "A polished marble column supporting the roof of a grand civic temple", "A golden laurel crown awarded swiftly once difficult endurance finally concludes"],
         correctIndex: 1,
-        explanation: "God's glory dwells inside fragile cracked tents—never merely polished palaces.",
+        explanation: "Greek *episkēnoō* in 2 Corinthians 12:9 literally means 'pitch its tabernacle tent'—Christ's power moves right inside Paul's limp.",
       },
     ],
     reflectionPrompt: "What 'thorn' have you prayed God would erase—and how might His *tabernacle grace* meet you right *inside* it?",
@@ -1225,15 +1225,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What grammatical clue highlights how the nine traits of Galatians 5:22–23 grow together?",
-        options: ["They are ranked 1–9", "'Fruit' (*karpos*) is **singular**—meaning the Spirit grows *all nine* as one unified harvest of Christlikeness.", "Only apostles get all nine", "They change monthly"],
+        options: ["They appear in strict descending sequence from highest virtue to minor habit", "The word fruit is singular, depicting one unified harvest of Christlikeness", "All nine mature simultaneously only within appointed apostolic leadership teams", "Different traits predominate seasonally depending upon external local opposition"],
         correctIndex: 1,
-        explanation: "You don't cherry-pick 'kindness' without 'self-control'—one healthy tree produces the full cluster.",
+        explanation: "Because *karpos* ('fruit') in Galatians 5:22–23 is singular, the Spirit grows one organic cluster—not a buffet for cherry-picking favorite virtues.",
       },
       {
         prompt: "What alone truly matters according to Galatians 6:15?",
-        options: ["Circumcision", "Being a **new creation** in Christ.", "Roman citizenship", "Keeping feasts"],
+        options: ["Maintaining covenant circumcision as the enduring seal of Abrahamic belonging", "Being transformed into a new creation through union with Christ", "Holding Roman provincial citizenship enabling protected cross-border gospel travel", "Observing Israel's seasonal pilgrimage feasts alongside Gentile table-fellowship"],
         correctIndex: 1,
-        explanation: "New Creation outranks every religious pedigree or cultural label.",
+        explanation: "In Galatians 6:15, external tribal badges collapse completely—new creation in Christ alone defines true belonging.",
       },
     ],
     reflectionPrompt: "Which facet of the Spirit's single *fruit* feels slightly under-ripened right now—and how can you invite the Spirit there?",
@@ -1279,15 +1279,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What literal architectural structure in Jerusalem inspired Paul's 'dividing wall of hostility' in Ephesians 2:14?",
-        options: ["The Damascus Gate", "The Temple *soreg* stone barrier posting death-penalty signs forbidding Gentiles from entering inner courts.", "Solomon's stable", "Herod's pool"],
+        options: ["The massive fortified limestone barrier framing Jerusalem's northern Damascus Gate", "The temple soreg barrier warning Gentiles with death from inner courts", "The thick masonry partition dividing Solomon's royal stables from outer plazas", "The recessed stone parapet shielding Herod's ritual immersion pool from crowds"],
         correctIndex: 1,
-        explanation: "Two real inscriptions survive—proving how shockingly radical Jesus' cross-reconciliation felt.",
+        explanation: "Two real *soreg* inscriptions survive verbatim from Jerusalem—underscoring how radically Jesus demolished that death-wall in Ephesians 2:14.",
       },
       {
         prompt: "What paradox does Paul pray for believers in Ephesians 3:19?",
-        options: ["Never read books", "To *know* the love of Christ *that surpasses knowledge*—experiencing His vast 4-dimensional heart.", "Memorize Latin", "Leave Asia Minor"],
+        options: ["To abandon written study entirely in favor of unmediated mystical silence", "To know the love of Christ that surpasses bare intellectual knowledge", "To translate sacred apostolic scrolls cleanly into formal imperial Latin prose", "To relocate persecuted Ephesus assemblies away from volatile Asia Minor harbors"],
         correctIndex: 1,
-        explanation: "God's love stretches wider, longer, higher, and deeper than human minds ever finish measuring.",
+        explanation: "Ephesians 3:19 prays for lived experience of Christ's four-dimensional love—stretching wider, longer, higher, and deeper than textbooks finish measuring.",
       },
     ],
     reflectionPrompt: "What subtle 'soreg wall' of prejudice, politics, or annoyance needs Christ's peace-making cross today?",
@@ -1333,15 +1333,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "Which Old Testament YHWH declaration does Philippians 2:10–11 boldly apply to Jesus?",
-        options: ["Genesis 10", "Isaiah 45:23 ('every knee will bow… every tongue confess'—exclusive loyalty to YHWH.).", "Judges 5", "Ruth 4"],
+        options: ["Genesis 10, charting seventy nations dispersed across post-flood coastal plains", "Isaiah 45, reserving every bowing knee and confessing tongue for YHWH", "Judges 5, celebrating Deborah's victory over Canaanite iron chariots by Kishon", "Ruth 4, securing David's royal lineage through a humble kinsman-redeemer"],
         correctIndex: 1,
-        explanation: "The earliest Christian hymn worships Jesus plainly as the one true Lord (*Kyrios*).",
+        explanation: "Applying Isaiah 45:23 directly to Jesus in Philippians 2:10–11 proves the earliest Christian hymn worshiped him plainly as the one true Lord (*Kyrios*).",
       },
       {
         prompt: "What special resonance did 'our citizenship is in heaven' (Phil 3:20) carry for Philippian Christians?",
-        options: ["They had no boats", "Philippi was a proud Roman colony exporting Rome's culture abroad—Paul told the church to live as Heaven's colony on earth.", "They disliked Athens", "No roads existed"],
+        options: ["Believers lacked reliable coastal vessels to return home across Aegean waters", "Philippi modeled Rome abroad, so the church modeled heaven on earth", "Local residents resented Athenian philosophical pretensions inside Macedonian civic assemblies", "Unpaved mountain roads cut Macedonian cities off from eastern trade hubs"],
         correctIndex: 1,
-        explanation: "Believers bring heaven's humility and joy directly into their local city.",
+        explanation: "Because Philippi was a proud Roman *colonia* projecting Rome's culture into Greece, *politeuma* ('citizenship') in Philippians 3:20 sounded thrillingly subversive.",
       },
     ],
     reflectionPrompt: "What 'status ladder' are you tempted to climb—when Jesus invites you one step *downward* in joyful service?",
@@ -1384,15 +1384,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What does Philippians 4:13 ('I can do all things through Him who strengthens me') mean in its actual paragraph?",
-        options: ["Winning every competition", "Being strengthened by Christ to stay content and faithful through *both* feast and famine.", "Flying", "Avoiding all trials"],
+        options: ["Guaranteeing decisive triumph whenever believers strive hard in competitive arenas", "Enduring both feast and famine with contentment through Christ's strengthening", "Granting extraordinary abilities that transcend ordinary limits of human nature", "Shielding faithful churches completely from poverty, imprisonment, and sudden grief"],
         correctIndex: 1,
-        explanation: "Context turns a misused slogan into a rock-solid anchor for real-life suffering and blessing.",
+        explanation: "In Philippians 4:11–13, Paul isn't chasing trophies—he testifies that Christ supplies resilience in both abundance and empty cupboards.",
       },
       {
         prompt: "What vivid military picture sits inside 'the peace of God… will *guard* your hearts and minds' (Phil 4:7)?",
-        options: ["A drifting ship", "A Roman soldier garrison keeping watch at the fortress gate (*phroureō*).", "A shepherd's flute", "A merchant's coin"],
+        options: ["A merchant vessel drifting safely beyond rocky harbors under steady wind", "A Roman soldier garrison standing watch over the fortress gate", "A quiet shepherd flute calming restless flocks inside dark mountain ravines", "A stamped silver coin guaranteeing royal protection along imperial trade roads"],
         correctIndex: 1,
-        explanation: "Paul watched Roman sentries every day—and pictured God's peace patrolling his anxious thoughts.",
+        explanation: "Chained to Caesar's guards, Paul uses the military verb *phroureō* in Philippians 4:7—picturing God's peace patrolling the wall around anxious thoughts.",
       },
     ],
     reflectionPrompt: "What single recurring anxiety can you hand over in *thankful* prayer today—and what *v. 8* thought can replace it?",
@@ -1438,15 +1438,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What athletic metaphor powers Paul's phrase 'let the peace of Christ *rule* in your hearts' (Col 3:15)?",
-        options: ["Running fast", "Greek *brabeuō*—acting as the *umpire/referee* deciding conflicts.", "Throwing javelins", "Lifting weights"],
+        options: ["Sprinting relentlessly forward to claim an imperishable stadium laurel wreath", "Acting as the umpire or referee who settles competing conflicts", "Hurling a heavy bronze javelin accurately past rival athletic competitors", "Building disciplined muscular strength through austere daily gymnasium endurance"],
         correctIndex: 1,
-        explanation: "Letting Christ's peace blow the whistle stops petty grudges before they wreck unity.",
+        explanation: "Greek *brabeuō* in Colossians 3:15 pictures Christ's peace blowing the whistle as referee—ending petty grudges before they fracture community.",
       },
       {
         prompt: "Why did Paul single out 'Scythians' alongside Greeks, Jews, slaves, and free in Colossians 3:11?",
-        options: ["They were richest", "Greeks regarded Scythians as the wildest outsiders—showing Christ erases *even the deepest* cultural prejudice.", "They lived in Rome", "They wrote hymns"],
+        options: ["They ranked among the wealthiest equestrian landowners funding Anatolian synagogues", "Greeks viewed them as wildest outsiders, showing Christ erases deepest prejudice", "They controlled major maritime lanes linking Colossae straight toward Rome", "They authored widely sung apocalyptic hymns circulated among Lycus Valley churches"],
         correctIndex: 1,
-        explanation: "No ethnicity or status class holds higher rank at the foot of the Cross.",
+        explanation: "Naming nomadic Scythians in Colossians 3:11 declared that even the harshest cultural divide collapses at the foot of the Cross.",
       },
     ],
     reflectionPrompt: "Which single piece of Christ's wardrobe (*compassion, kindness, humility, gentleness, patience*) do you most need to *zip on* tomorrow morning?",
@@ -1492,15 +1492,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What pastoral pastoral problem led Paul to write 1 Thessalonians 4:13–18?",
-        options: ["Disputes about fasting", "Young believers feared friends who had already died would *miss out* when Jesus returns.", "Fighting over choirs", "Temple taxes"],
+        options: ["Sharp disputes regarding whether Gentile converts must keep weekly fasting calendars", "Fear that believers who died early would miss Christ's return", "Rival factions quarreling over who should lead congregational psalm singing", "Confusion over whether distant diaspora believers still owed temple taxes"],
         correctIndex: 1,
-        explanation: "Paul assures them the dead in Christ actually rise *first* so zero believers miss the welcome.",
+        explanation: "1 Thessalonians 4:13–18 wasn't written to fuel apocalyptic speculation, but to comfort grieving believers—the dead in Christ rise first.",
       },
       {
         prompt: "What practical test closes Paul's entire teaching on Christ's return in 1 Thessalonians 4:18?",
-        options: ["Sell everything today", "'Encourage/comfort one another with these words.'", "Hide on mountains", "Stop mourning completely"],
+        options: ["Liquidate every earthly possession promptly before the final trumpet sounds", "Encourage and comfort one another with these words of hope", "Withdraw quietly to fortified mountain villages awaiting Christ's sudden descent", "Suppress outward mourning completely so pagans notice only unemotional resolve"],
         correctIndex: 1,
-        explanation: "True biblical hope always builds steady courage and comfort.",
+        explanation: "The closing line of 1 Thessalonians 4:18 sets the test for all prophecy teaching: it must build steady courage and mutual comfort.",
       },
     ],
     reflectionPrompt: "How does resurrection hope change the way you sit beside a friend walking through fresh bereavement?",
@@ -1546,15 +1546,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What unhealthy behavior arose because some Thessalonians thought Christ's return meant quitting normal life?",
-        options: ["Moving to Egypt", "Idleness—refusing to work and living off neighbors' generosity while stirring gossip.", "Canceling music", "Refusing baptism"],
+        options: ["Moving to Egypt until Macedonian persecution subsided across Greece", "Quitting honest work to live off neighbors while stirring gossip", "Suspending musical worship until delegates confirmed the timeline", "Refusing baptism until Christ returned to judge imperial Rome"],
         correctIndex: 1,
-        explanation: "Healthy expectation of heaven always energizes responsible, loving work today.",
+        explanation: "2 Thessalonians 3 corrects misguided apocalyptic idleness—healthy expectation of Jesus' return always energizes faithful, responsible Monday labor.",
       },
       {
         prompt: "How does Paul instruct the church to view a believer needing gentle correction (2 Thess 3:15)?",
-        options: ["Publicly ruin them", "Never as an enemy, but admonishing them as a *brother or sister*.", "Ignore forever", "Charge a fine"],
+        options: ["Exposing their failings publicly to deter lax discipline across neighboring assemblies", "Not as an enemy, but warning them like family", "Severing every tie permanently until they complete formal restitution vows", "Levying a corrective fine donated directly toward the common relief fund"],
         correctIndex: 1,
-        explanation: "Redemptive community corrects to *restore*, never to crush.",
+        explanation: "In 2 Thessalonians 3:15, firm Christian discipline stays wrapped in sibling affection—aimed always at restoration, never crushing rejection.",
       },
     ],
     reflectionPrompt: "Where are you tempted to 'grow weary of doing good'—and how does 2 Thess 3:16 renew steady peace?",
@@ -1597,15 +1597,15 @@ export const ADVANCED_PART_10: Lesson[] = [
     quiz: [
       {
         prompt: "What profound Gospel picture shines right inside Paul's promise in Philemon 1:18?",
-        options: ["Legal loophole", "*Substitutionary grace*: 'If he owes you anything, **charge it to my account**—I will repay it.' (mirroring Christ absorbing our debt.)", "A loan contract", "Roman amnesty"],
+        options: ["A clever legal loophole canceling Roman property statutes without public outcry", "Substitutionary grace: charging any owed debt directly to Paul's account", "A formal commercial loan schedule repaid gradually through tentmaking profits", "An imperial amnesty document absolving runaway laborers inside Colossae's province"],
         correctIndex: 1,
-        explanation: "Just like Jesus transfers our debt onto Himself and wraps us in His welcome.",
+        explanation: "Philemon 1:18 mirrors the Cross in one sentence: Paul asks Philemon to put Onesimus' entire debt onto his own bill—just as Christ absorbs ours.",
       },
       {
         prompt: "What clever name-pun does Paul weave around Onesimus in Philemon 1:11?",
-        options: ["Means 'strong'", "*Onesimus* means 'Useful'—formerly useless, now transformed by Christ into someone genuinely useful.", "Means 'swift'", "Means 'builder'"],
+        options: ["The name means strong, underscoring unexpected endurance under brutal Roman chains", "The name means useful, turning former uselessness into transformed usefulness", "The name means swift, recalling how rapidly he crossed Aegean waters", "The name means builder, foreshadowing new house churches across western Asia"],
         correctIndex: 1,
-        explanation: "Grace redeems broken stories into honored purpose.",
+        explanation: "In Philemon 1:11, Paul playfully puns on *Onesimus* ('Useful')—grace rewrites a runaway's broken story into honored brotherhood and service.",
       },
     ],
     reflectionPrompt: "Where might Jesus be nudging you to welcome someone back 'as a beloved brother or sister' instead of keeping score?",

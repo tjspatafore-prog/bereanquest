@@ -44,15 +44,15 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which New Testament verse identifies the wilderness rock at Rephidim typologically with Christ?",
-        options: ["1 Corinthians 10:4", "Philemon 1:3", "Acts 1:1", "Jude 1:5"],
+        options: ["1 Corinthians 10:4", "Hebrews 11:29", "Romans 9:17", "Galatians 4:25"],
         correctIndex: 0,
-        explanation: "Paul sees living water from the struck rock foreshadowing Calvary's grace.",
+        explanation: "Paul writes that the spiritual rock accompanying Israel was Christ, seeing living water from the struck rock foreshadowing Calvary's grace.",
       },
       {
         prompt: "What does the altar name *YHWH-Nissî* mean in Exodus 17:15?",
-        options: ["Mountain of Water", "The LORD Is My Banner", "River of Rest", "Gate of Gold"],
+        options: ["The Lord Is My Shepherd", "The Lord Is My Banner", "The Lord Is My Provider", "The Lord Is My Fortress"],
         correctIndex: 1,
-        explanation: "Victory in the valley rests on looking up to God's faithful banner.",
+        explanation: "YHWH-Nissî means 'The LORD Is My Banner'—victory in the valley rests on looking up to God's faithful standard.",
       },
     ],
     reflectionPrompt: "Who in your life needs you to act like Aaron or Hur—quietly holding up their tired arms this week?",
@@ -95,15 +95,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What blunt advice did Jethro offer Moses after watching him judge disputes all day?",
-        options: ["'Double your hours'", "'What you are doing is not good—you and the people will wear yourselves out!'", "'Charge higher fees'", "'Quit leadership'"],
+        options: [
+          "'Increase your daily hours to settle cases faster'",
+          "'What you are doing is not good; share the burden'",
+          "'Send minor disputes back to each clan elder alone'",
+          "'Wait until Sinai before appointing any helpers'",
+        ],
         correctIndex: 1,
-        explanation: "Delegation isn't laziness—it's loving stewardship of both leader and people.",
+        explanation: "Jethro warned that Moses and the people would wear themselves out—delegation is loving stewardship of both leader and community.",
       },
       {
         prompt: "Which trait headed Jethro's qualifications for newly appointed judges (v. 21)?",
-        options: ["Wealthiest clan", "God-fearing, trustworthy, hating dishonest gain", "Tallest warrior", "Oldest cousin"],
+        options: [
+          "Wealthy landowners who owned large herds",
+          "God-fearing, trustworthy, hating dishonest gain",
+          "Senior warriors who fought Amalek with Joshua",
+          "Levites trained to carry tabernacle furnishings",
+        ],
         correctIndex: 1,
-        explanation: "Integrity matters far more than charisma when sharing authority.",
+        explanation: "Jethro placed moral integrity far above status or charisma when sharing judicial authority.",
       },
     ],
     reflectionPrompt: "Where are you silently acting like 'morning-to-evening Moses' instead of inviting wise help?",
@@ -146,15 +156,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Which iconic command quoted by Jesus originates right inside Leviticus 19:18?",
-        options: ["'Do not worry'", "'Love your neighbor as yourself'", "'Blessed are the meek'", "'Turn the cheek'"],
+        options: [
+          "'Do not repay evil for evil'",
+          "'Love your neighbor as yourself'",
+          "'Blessed are the peacemakers'",
+          "'Forgive seventy times seven'",
+        ],
         correctIndex: 1,
-        explanation: "Leviticus 19 joins holiness directly to everyday compassion.",
+        explanation: "Jesus quoted Leviticus 19:18 as the Second Great Commandment, joining holiness directly to everyday compassion.",
       },
       {
         prompt: "Why were Israelite farmers instructed not to harvest the very edges of their fields?",
-        options: ["Bad soil", "To leave dignified food provision for the poor and the foreigner", "For wild horses", "Lack of baskets"],
+        options: [
+          "The outer soil carried less rain and grain",
+          "To leave dignified food for the poor and foreigner",
+          "To mark boundary lines between neighboring tribes",
+          "To store leftover sheaves for temple incense",
+        ],
         correctIndex: 1,
-        explanation: "Later enacted vividly by Boaz welcoming Moabite widow Ruth!",
+        explanation: "Leaving field edges (pēʾāh) unharvested built dignity-preserving provision into law, later enacted vividly by Boaz welcoming Ruth.",
       },
     ],
     reflectionPrompt: "What does leaving 'margin at the edges' of your schedule or budget look like for someone in need?",
@@ -197,15 +217,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle danger does Moses warn prosperity brings in Deuteronomy 8:11–17?",
-        options: ["Running out of stone", "Forgetting the LORD and boasting 'My own power produced this wealth'", "Traveling too far", "Writing too much"],
+        options: [
+          "Growing weary of cultivating rocky vineyards",
+          "Forgetting God and crediting wealth to oneself",
+          "Trading too freely with nearby coastal nations",
+          "Replacing tabernacle feasts with local shrines",
+        ],
         correctIndex: 1,
-        explanation: "Gratitude guards the heart when prayers get answered!",
+        explanation: "Abundance can tempt hearts to boast 'my own power produced this wealth'—gratitude guards us when prayers are answered.",
       },
       {
         prompt: "Where in the Gospels did Jesus quote Deuteronomy 8:3 ('Man does not live on bread alone')?",
-        options: ["During His wilderness temptation (Matthew 4:4)", "Wedding at Cana", "Before Pilate", "On the boat"],
+        options: [
+          "His wilderness temptation in Matthew 4",
+          "The Sermon on the Mount in Matthew 5",
+          "The feeding of five thousand in Mark 6",
+          "His conversation with Nicodemus in John 3",
+        ],
         correctIndex: 0,
-        explanation: "The faithful Son relies utterly on the Father's Word.",
+        explanation: "In Matthew 4:4, the faithful Son echoes Deuteronomy 8:3, relying utterly on the Father's Word where Israel stumbled.",
       },
     ],
     reflectionPrompt: "Which season tests your trust *harder*—desert scarcity or comfortable abundance?",
@@ -248,15 +278,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable request did 85-year-old Caleb make instead of choosing flat, easy farmland?",
-        options: ["A retirement villa", "'Give me this hill country'—fortified Hebron where giants once terrified Israel!", "Return to Egypt", "Tax exemption"],
+        options: [
+          "A fertile lowland parcel near the Jordan River",
+          "The fortified hill country around Hebron",
+          "A quiet pasture allotted to the Levites",
+          "A coastal harbor overlooking the Great Sea",
+        ],
         correctIndex: 1,
-        explanation: "Wholehearted trust keeps courage young in every decade.",
+        explanation: "Caleb asked for giant-guarded Hebron—wholehearted trust kept his courage young even at eighty-five.",
       },
       {
         prompt: "What phrase repeats three times summing up Caleb's lifelong legacy (vv. 8, 9, 14)?",
-        options: ["'Walked carefully'", "'Followed the LORD wholeheartedly'", "'Won every debate'", "'Built high walls'"],
+        options: [
+          "'Kept every statute faithfully'",
+          "'Followed the Lord wholeheartedly'",
+          "'Judged the tribes with wisdom'",
+          "'Guarded the ark without fear'",
+        ],
         correctIndex: 1,
-        explanation: "Steady loyalty outlasts flashy sprints every time.",
+        explanation: "Three times (vv. 8, 9, 14) Scripture praises Caleb for steady, wholehearted loyalty that outlasts flashy sprints.",
       },
     ],
     reflectionPrompt: "How can you stay hopeful—like Caleb—when *other* people's delays slow down a promise?",
@@ -299,15 +339,20 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What famous Messianic title in Isaiah 9:6 echoes the Angel's self-description *peliʾî* (Judges 13:18)?",
-        options: ["Branch of Jesse", "'Wonderful' Counselor", "Prince of Peace", "Morning Star"],
+        options: ["Everlasting Father", "Wonderful Counselor", "Mighty God", "Prince of Peace"],
         correctIndex: 1,
-        explanation: "God's Name stands gloriously beyond human comprehension.",
+        explanation: "Hebrew peliʾî ('beyond understanding / wonderful') shares the exact root of Peleʾ Yôʿēṣ ('Wonderful Counselor') in Isaiah 9:6.",
       },
       {
         prompt: "How did Manoah's wife calm his terror that seeing God meant instant death (v. 23)?",
-        options: ["She laughed", "Noting God wouldn't have accepted their offering and promised good news just to destroy them!", "She fled Zorah", "She blamed priests"],
+        options: [
+          "She reminded him prophets often saw angels safely",
+          "God would not accept their offering just to kill them",
+          "She argued the visitor was merely a human priest",
+          "She urged him to flee Zorah before the flames faded",
+        ],
         correctIndex: 1,
-        explanation: "Clear, grace-anchored reasoning steadies trembling hearts.",
+        explanation: "Clear, grace-anchored reasoning steadied Manoah's fear by pointing to God's accepted offering and promised good news.",
       },
     ],
     reflectionPrompt: "Where do you sense God's quiet mercy visiting you *even before* you found words to ask?",
@@ -350,15 +395,20 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What does the monument name 'Ebenezer' (*ʾEḇen hā-ʿĒzer*) literally mean?",
-        options: ["Sword of Gold", "Stone of Help", "Gate of Peace", "Hill of Smoke"],
+        options: ["Altar of Peace", "Stone of Help", "Rock of Refuge", "Pillar of Light"],
         correctIndex: 1,
-        explanation: "Marking concrete moments where God stepped straight into trouble.",
+        explanation: "ʾEḇen hā-ʿĒzer means 'Stone of Help,' marking concrete moments where God stepped straight into trouble.",
       },
       {
         prompt: "What tragic earlier event occurred at the *exact same* location named Ebenezer?",
-        options: ["Israel lost the battle and the Ark was captured (1 Sam 4:1)", "Babel fell", "Joshua crossed Jordan", "David sang"],
+        options: [
+          "Israel was defeated and the ark captured",
+          "Eli's sons built an altar for Baal",
+          "Saul panicked before facing Goliath",
+          "The tribe of Benjamin fled to Mizpah",
+        ],
         correctIndex: 0,
-        explanation: "God loves rewriting old failure ground into testimonies of grace!",
+        explanation: "In 1 Samuel 4:1, Israel suffered defeat and lost the ark at that exact site—showing God loves rewriting failure ground into testimonies of grace.",
       },
     ],
     reflectionPrompt: "What 'Stone of Help' moment from the last year deserves to be written down and remembered today?",
@@ -401,15 +451,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What famous declaration of faith inspired Jonathan and his armor-bearer to climb Michmash?",
-        options: ["'We own sharper spears'", "'Nothing can hinder the LORD from saving, whether by many or by few!'", "'Saul ordered us'", "'Let's ambush at night'"],
+        options: [
+          "'Our surprise attack will scatter their camp'",
+          "'Nothing hinders God from saving by many or few'",
+          "'The priest assured us the wind favors our climb'",
+          "'My father's army waits just across the canyon'",
+        ],
         correctIndex: 1,
-        explanation: "God never needs bloated human odds to break through!",
+        explanation: "Jonathan knew God never needs bloated human odds to break through.",
       },
       {
         prompt: "What makes Jonathan's word 'Perhaps' (*ʾûlay*) spiritually healthy?",
-        options: ["It denies God's power", "It steps out boldly while leaving sovereign outcomes humbly in God's hands", "It means quitting", "It doubts Scripture"],
+        options: [
+          "It shows lingering doubt about God's ability",
+          "It pairs bold action with humble trust in God's will",
+          "It signals hesitation before entering battle",
+          "It questions whether the covenant still stands",
+        ],
         correctIndex: 1,
-        explanation: "Courageous faith never tries to boss God around.",
+        explanation: "Courageous faith steps out boldly while leaving sovereign outcomes humbly in God's hands.",
       },
     ],
     reflectionPrompt: "Are you waiting under a 'pomegranate tree' where one humble 'perhaps' step is calling you upward?",
@@ -452,13 +512,23 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What catastrophic mistake did wise Abigail prevent David from committing?",
-        options: ["Surrendering to Philistines", "Vengefully slaughtering Nabal's entire household in anger", "Building an idol", "Stealing sheep"],
+        options: [
+          "Forming a hasty treaty with Philistine lords",
+          "Killing Nabal's entire household out of anger",
+          "Seizing the royal crown before Saul's death",
+          "Abandoning his men inside the southern desert",
+        ],
         correctIndex: 1,
-        explanation: "Leaving vengeance in God's hands kept David's future throne clean.",
+        explanation: "Abigail stepped between anger and regret so David could leave vengeance in God's hands and keep his future throne clean.",
       },
       {
         prompt: "How did David respond to Abigail's bold correction (vv. 32–33)?",
-        options: ["Arrested her", "Praised God for sending her and blessed her good judgment!", "Ignored her", "Kept riding"],
+        options: [
+          "He dismissed her warning and pressed toward Maon",
+          "He thanked God and blessed her wise judgment",
+          "He demanded Nabal surrender twice as much food",
+          "He sent her back under armed guard to her home",
+        ],
         correctIndex: 1,
         explanation: "True greatness stays humble enough to thank God for wise interruption.",
       },
@@ -503,13 +573,23 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial Torah rule (Numbers 4:15) did David finally obey on his second joyful attempt to move the Ark?",
-        options: ["Carrying it by poles on Levites' shoulders instead of a Philistine-style cart", "Painting it gold", "Leaving it in Shiloh", "Moving it only at night"],
+        options: [
+          "Carrying the ark by poles on Levites' shoulders",
+          "Wrapping the ark in scarlet cloth during travel",
+          "Moving the ark strictly at dusk on festival days",
+          "Assigning soldiers from Judah to lead the cart",
+        ],
         correctIndex: 0,
-        explanation: "Reverence honors God's own instructions rather than convenient shortcuts.",
+        explanation: "Instead of a Philistine-style ox cart, David obeyed Numbers 4:15—honoring God's own instructions over convenient shortcuts.",
       },
       {
         prompt: "What contrasting reaction to David's dancing exposed cynical pride?",
-        options: ["Trumpeters left", "Michal looked out a window and despised him in her heart", "Priests stopped", "Soldiers fled"],
+        options: [
+          "Zadok warned that the procession moved too slowly",
+          "Michal despised David in her heart from a window",
+          "Joab objected to pausing every six paces to offer",
+          "Abishai urged David to wear full royal armor",
+        ],
         correctIndex: 1,
         explanation: "Standing aloof judging worshipers drains joy right out of the heart.",
       },
@@ -554,15 +634,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "Why was God sending Elijah to Zarephath (near Sidon) such a striking theological statement?",
-        options: ["Shortest walk", "It sat straight inside Jezebel's Phoenician homeland—the heart of Baal worship!", "It had giant temples", "It was Israel's capital"],
+        options: [
+          "It offered the safest trade route back to Jerusalem",
+          "It lay inside Phoenicia, the heartland of Baal worship",
+          "It housed the largest synagogue outside northern Israel",
+          "It stood closest to the kings of Damascus and Aram",
+        ],
         correctIndex: 1,
-        explanation: "Yahweh effortlessly provides right inside Baal's supposed backyard!",
+        explanation: "Sending Elijah into Jezebel's Phoenician homeland demonstrated that Yahweh effortlessly provides even inside Baal's supposed backyard.",
       },
       {
         prompt: "What biblical 'first' occurs in 1 Kings 17:21–22?",
-        options: ["First flood", "First recorded resurrection of a dead person back to life!", "First king crowned", "First psalm sung"],
+        options: [
+          "The first recorded fast during a national drought",
+          "The first recorded resurrection of a dead person",
+          "The first miracle involving a foreign army commander",
+          "The first altar built beyond Israel's tribal borders",
+        ],
         correctIndex: 1,
-        explanation: "Demonstrating God rules over death itself—anticipating Easter!",
+        explanation: "Raising the widow's son demonstrated God's rule over death itself, anticipating Easter.",
       },
     ],
     reflectionPrompt: "Where are you afraid 'sharing your last little cake' will leave you empty—instead of trusting God's daily refill?",
@@ -605,15 +695,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What stopped the miraculous olive oil from flowing in 2 Kings 4:6?",
-        options: ["The oil flask cracked", "They ran out of empty borrowed jars to fill!", "Night fell", "Elisha stopped praying"],
+        options: [
+          "The original flask ran dry before dusk",
+          "They ran out of empty borrowed jars",
+          "A neighbor reclaimed the vessels too soon",
+          "Elisha instructed her to close the door",
+        ],
         correctIndex: 1,
-        explanation: "God's supply always matches—and outpaces—expectant capacity!",
+        explanation: "The oil stopped only when there were no empty jars left—God's supply always matches and outpaces expectant capacity.",
       },
       {
         prompt: "What painful tragedy did the miracle prevent for the widow's two sons?",
-        options: ["Exile to Rome", "Being seized as debt-slaves by a creditor", "Conscription", "Famine abroad"],
+        options: [
+          "Losing their home to a neighboring landlord",
+          "Her sons being taken as debt slaves",
+          "Being exiled from Israel during the famine",
+          "Forfeiting their father's land to the crown",
+        ],
         correctIndex: 1,
-        explanation: "God personally defends vulnerable families and orphans.",
+        explanation: "Clearing the debt protected her two fatherless boys from debt bondage, showing God defends vulnerable families.",
       },
     ],
     reflectionPrompt: "What 'small jar of oil' already sits in your house waiting to be handed over to God in trust?",
@@ -658,15 +758,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What perspective turned Israel's massive temple offering into a joyful celebration (v. 14)?",
-        options: ["Tax penalties", "Realizing everything already comes from God—giving back only from His own hand!", "Royal threats", "Winning prizes"],
+        options: [
+          "David promised lower taxes for every generous clan",
+          "Recognizing everything comes from God's own hand",
+          "Leaders competed to outgive rival tribal elders",
+          "Priests announced that offerings secured military peace",
+        ],
         correctIndex: 1,
-        explanation: "Gratitude kills stinginess at the root.",
+        explanation: "Gratitude kills stinginess at the root when we realize we give back only what already came from God.",
       },
       {
         prompt: "Which familiar Christian prayer echoes David's closing praise in 1 Chronicles 29:11?",
-        options: ["The Lord's Prayer doxology ('kingdom, power, glory')", "Jonah's prayer", "Hannah's vow", "Daniel 9"],
+        options: [
+          "The Lord's Prayer closing doxology",
+          "The Song of Zechariah in Luke 1",
+          "Mary's Magnificat in Luke 1",
+          "Paul's prayer in Ephesians 1",
+        ],
         correctIndex: 0,
-        explanation: "Scriptural worship echoes smoothly across both Testaments!",
+        explanation: "The kingdom, power, and glory doxology echoes 1 Chronicles 29:11 smoothly across both Testaments.",
       },
     ],
     reflectionPrompt: "How does shifting from 'owner' to 'grateful steward' loosen tension around giving this month?",
@@ -709,15 +819,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What exact three-step sequence shaped Ezra's heart in Ezra 7:10?",
-        options: ["Teach → debate → guess", "Study (*dāraš*) → practice/obey → teach others!", "Memorize → boast → retire", "Copy → hide → forget"],
+        options: [
+          "Memorize, debate, and then record the law",
+          "Study, obey, and then teach God's law",
+          "Teach, copy, and then enforce the decrees",
+          "Translate, preach, and then judge disputes",
+        ],
         correctIndex: 1,
-        explanation: "Living the truth turns knowledge into credible wisdom.",
+        explanation: "Ezra set his heart to study (dāraš), practice, and then teach—living the truth turns knowledge into credible wisdom.",
       },
       {
         prompt: "What recurring phrase describes God's faithful blessing backing Ezra's journey?",
-        options: ["'The king's gold'", "'The gracious hand of his God was on him'", "'Fast horses'", "'Clear skies'"],
+        options: [
+          "'The decree of Artaxerxes stood unopposed'",
+          "'The gracious hand of his God was on him'",
+          "'The elders of Babylon supplied every escort'",
+          "'The scribes of Judah carried royal favor'",
+        ],
         correctIndex: 1,
-        explanation: "Every safe step flowed straight from God's enabling grace.",
+        explanation: "Every safe step of Ezra's journey flowed straight from God's enabling grace.",
       },
     ],
     reflectionPrompt: "Pick one truth you learned this week and ask honestly: how am I moving it from step 1 (*study*) to step 2 (*do*)?",
@@ -760,15 +880,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What single supreme request crowns David's heart in Psalm 27:4?",
-        options: ["Ten armies", "To dwell in the LORD's house and gaze on His beauty", "Double silver", "An ivory throne"],
+        options: [
+          "Victory over the armies camped around Zion",
+          "To dwell in God's house and see His beauty",
+          "Long life ruling securely from Jerusalem's throne",
+          "Wisdom to judge every dispute among the tribes",
+        ],
         correctIndex: 1,
-        explanation: "Loving God's beauty cures a thousand competing anxieties.",
+        explanation: "Single-minded love for God's beauty cures a thousand competing anxieties.",
       },
       {
         prompt: "Where does David confidently expect to see God's goodness (v. 13)?",
-        options: ["Only in distant myths", "'In the land of the living'—right inside real earthly life!", "Nowhere", "Only in old age"],
+        options: [
+          "Inside the rebuilt temple after the exile",
+          "In the land of the living during this life",
+          "Only beyond death in a future resurrection",
+          "Across the surrounding nations of the earth",
+        ],
         correctIndex: 1,
-        explanation: "Hope sustains courage inside today's real story!",
+        explanation: "Psalm 27:13 grounds hope inside today's real earthly story, not merely distant future escape.",
       },
     ],
     reflectionPrompt: "If God asked you today for your single 'one thing' prayer, what honest desire sits at the center?",
@@ -811,15 +941,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What real emotional reality shapes the famous opening line 'As the deer pants for streams'?",
-        options: ["A leisurely forest walk", "Desperate, survival-level thirst during exile and spiritual anguish", "Hunting victory", "Winter snow"],
+        options: [
+          "Calm nostalgia for quiet countryside streams",
+          "Deep, urgent thirst during exile and grief",
+          "Quiet gratitude after escaping a dry desert",
+          "Joyful anticipation of a harvest festival",
+        ],
         correctIndex: 1,
-        explanation: "God treasures honest thirst far more than polished pretending.",
+        explanation: "The opening image depicts survival-level thirst in exile—God treasures honest longing far more than polished pretending.",
       },
       {
         prompt: "How does the psalmist gently fight back against despair in vv. 5 and 11?",
-        options: ["Ignoring pain", "Speaking truth directly to his own downcast soul: 'Put your hope in God!'", "Blaming neighbors", "Quitting worship"],
+        options: [
+          "Recounting the failures of his foreign captors",
+          "Urging his own soul to put its hope in God",
+          "Withdrawing into silence until sorrow fades",
+          "Replacing lament songs with joyful royal psalms",
+        ],
         correctIndex: 1,
-        explanation: "Martyn Lloyd-Jones famously noted: *stop listening to yourself and start talking to yourself!*",
+        explanation: "Rather than merely listening to despair, the psalmist talks truth directly to his downcast soul—as Martyn Lloyd-Jones famously noted.",
       },
     ],
     reflectionPrompt: "What simple verse from God's *ḥesed* helps you gently preach hope to your soul on heavy days?",
@@ -862,13 +1002,23 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What stunning comparison opens David's praise in Psalm 63:3?",
-        options: ["'Silver shines brighter'", "'Because Your steadfast love (*ḥesed*) is better than life!'", "'Silence is safest'", "'Kings rule forever'"],
+        options: [
+          "'Your temple courts outshine every palace'",
+          "'Your steadfast love is better than life'",
+          "'Your justice endures longer than empires'",
+          "'Your wisdom exceeds all earthly counsel'",
+        ],
         correctIndex: 1,
-        explanation: "God's covenant love holds higher worth than mere physical survival.",
+        explanation: "Psalm 63:3 places God's covenant love (ḥesed) higher in worth than mere physical survival.",
       },
       {
         prompt: "How did David transform sleepless night watches in v. 6?",
-        options: ["Counting enemies", "Remembering and meditating on God's faithfulness!", "Planning revenge", "Worrying"],
+        options: [
+          "Planning how to escape Saul's scouting parties",
+          "Remembering and meditating on God's faithfulness",
+          "Reviewing the promises made to his ancestors",
+          "Counting the days until the drought would end",
+        ],
         correctIndex: 1,
         explanation: "Gratitude turns midnight insomnia into peaceful sanctuary.",
       },
@@ -913,15 +1063,20 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What happens spiritually when pilgrims whose hearts are set on God pass through the dry Valley of Baca (v. 6)?",
-        options: ["They give up", "They turn it into a place of springs and refreshing pools!", "They skip it", "They complain"],
+        options: [
+          "They bypass the ravine by choosing higher trails",
+          "They turn it into a place of refreshing springs",
+          "They camp there quietly until the rains return",
+          "They raise a stone marker naming their sorrow",
+        ],
         correctIndex: 1,
-        explanation: "Godly hope transforms grief valleys into fountains of mercy for others.",
+        explanation: "Godly hope transforms grief valleys into fountains of mercy and refreshment for others.",
       },
       {
         prompt: "What comforting double metaphor describes God in Psalm 84:11?",
-        options: ["River and boat", "A sun and a shield (giving favor, honor, and every good thing!)", "Wall and moat", "Mountain and cave"],
+        options: ["A fortress and a river", "A sun and a shield", "A crown and a staff", "A lamp and a shelter"],
         correctIndex: 1,
-        explanation: "Light for the road AND defense from every storm!",
+        explanation: "Calling God a sun and a shield promises both guiding light for the road and defense from every storm.",
       },
     ],
     reflectionPrompt: "Do you believe God truly *'withholds no good thing'* (v. 11) from those walking honestly with Him?",
@@ -964,15 +1119,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What vital sentence in Psalm 91:15 defines God's real promise during hardship?",
-        options: ["'Zero storms ever arrive'", "'I will be with him in trouble; I will deliver and honor him'", "'Never leave home'", "'Money solves danger'"],
+        options: [
+          "'No sorrow will ever approach your doorway'",
+          "'I will be with him in trouble and deliver him'",
+          "'Your harvest will never fail during drought'",
+          "'Your enemies will flee before a battle starts'",
+        ],
         correctIndex: 1,
-        explanation: "Presence in the valley beats empty promises of a pain-free map.",
+        explanation: "God's presence in the valley beats empty promises of a pain-free map.",
       },
       {
         prompt: "How did Satan misuse Psalm 91:11–12 when tempting Jesus (Matthew 4:6)?",
-        options: ["Translating poorly", "Quoting it out of context to encourage reckless testing of God rather than humble trust!", "Reading backwards", "Skipping v. 1"],
+        options: [
+          "Replacing the angel verse with an unrelated psalm",
+          "Twisting the promise into reckless testing of God",
+          "Applying Israel's royal promise to private wealth",
+          "Quoting a later prophet instead of Psalm 91",
+        ],
         correctIndex: 1,
-        explanation: "Always read every Bible promise inside its full context!",
+        explanation: "In Matthew 4:6, Satan quoted Psalm 91:11–12 out of context—reminding us always to read promises inside their full scriptural setting.",
       },
     ],
     reflectionPrompt: "Are you merely visiting God's shelter during emergencies—or actively *dwelling* there day by day?",
@@ -1015,15 +1180,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What real-world trait of ancient clay oil lamps makes Psalm 119:105 so comforting?",
-        options: ["They shot lasers miles away", "They softly lit just the next couple of steps—teaching daily step-by-step trust!", "They burned underwater", "They lasted 50 years"],
+        options: [
+          "They illuminated distant roads from far hilltop towers",
+          "They lit only the next step or two ahead",
+          "They burned through windstorms without needing oil",
+          "They hung high on poles to mark whole valleys",
+        ],
         correctIndex: 1,
-        explanation: "God gives clarity for today's obedience, inviting ongoing fellowship.",
+        explanation: "Palm-sized clay lamps gave clarity for today's step, teaching ongoing daily dependence rather than ten-year control.",
       },
       {
         prompt: "How is Psalm 119's epic 176-verse structure organized in Hebrew?",
-        options: ["Chronologically", "22 alphabetic stanzas (Aleph–Tav) of 8 verses each!", "By king names", "By cities"],
+        options: [
+          "Seven sections matching the days of creation",
+          "Twenty-two alphabetic stanzas of eight verses",
+          "Twelve clusters honoring each tribe of Israel",
+          "Ten cycles mirroring the Sinai commandments",
+        ],
         correctIndex: 1,
-        explanation: "The ultimate Hebrew poetry celebration of loving God's Word.",
+        explanation: "Psalm 119 weaves an epic Aleph-to-Tav acrostic celebrating God's Word.",
       },
     ],
     reflectionPrompt: "What single 'next step' is God's lamp clearly illuminating today while you release the rest of the trail?",
@@ -1066,15 +1241,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What unique textual treasure appears inside the Hebrew word *šalhebetyāh* ('mighty flame', Song 8:6)?",
-        options: ["The name of Babylon", "The abbreviated covenant Name of God (*Yah* — 'flame of the LORD')!", "A river name", "A coin weight"],
+        options: [
+          "A reference to Lebanon's sacred cedar groves",
+          "A shortened form of God's covenant name Yah",
+          "A poetic term for Jerusalem's eternal altar",
+          "A royal title borrowed from Solomon's court",
+        ],
         correctIndex: 1,
-        explanation: "True covenant love originates in God's very own radiant love!",
+        explanation: "Šalhebetyāh ('flame of Yah') is the only explicit appearance of God's Name in Song of Songs, tracing true love to God's heart.",
       },
       {
         prompt: "Why does Song 8:7 say offering all the wealth of one's house to buy love would be despised?",
-        options: ["Gold didn't exist", "Authentic covenant love is a priceless free gift—never a commercial purchase!", "Houses were tiny", "No banks"],
+        options: [
+          "Ancient brides refused gifts made of silver",
+          "Covenant love cannot be bought like merchandise",
+          "Royal wealth belonged solely to the temple",
+          "Family estates were legally tied to inheritance",
+        ],
         correctIndex: 1,
-        explanation: "Echoing the free, unpurchasable love of Christ for His church!",
+        explanation: "Authentic love is a priceless free gift, echoing Christ's unpurchasable love for His church.",
       },
     ],
     reflectionPrompt: "How does viewing faithful love as *'unquenchable flame from God'* dignify real daily loyalty?",
@@ -1117,15 +1302,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What shockingly radical command did Jeremiah give deported Jews living in enemy Babylon (v. 7)?",
-        options: ["Burn crops", "Seek and pray for the peace (*šālôm*) and prosperity of the city!", "Hide underground", "Refuse to eat"],
+        options: [
+          "Refuse all trade until the return date arrives",
+          "Seek and pray for the peace of the city",
+          "Build secret walls around each Jewish quarter",
+          "Prepare immediately to depart within two years",
+        ],
         correctIndex: 1,
-        explanation: "God's people bless even imperfect cities while waiting for ultimate home!",
+        explanation: "Seeking Babylon's peace (šālôm) called exiles to bless even an imperfect city while awaiting their ultimate home.",
       },
       {
         prompt: "How does reading Jeremiah 29:4–10 enrich the famous promise of Jeremiah 29:11?",
-        options: ["It cancels hope", "It reveals God's steady hope operates even across a 70-year exile—never mere instant comfort!", "It restricts it to kings", "No change"],
+        options: [
+          "It limits the promise exclusively to Josiah's line",
+          "It shows hope holds firm even through long exile",
+          "It shifts fulfillment entirely past the return",
+          "It reverses the warning of seventy hard years",
+        ],
         correctIndex: 1,
-        explanation: "Real context makes God's faithfulness vastly stronger and more honest.",
+        explanation: "Reading Jeremiah 29:11 inside the 70-year exile makes God's faithfulness far stronger and more honest than mere instant comfort.",
       },
     ],
     reflectionPrompt: "What concrete way can you pray for and seek the *šālôm* of your own town or workplace this week?",
@@ -1168,15 +1363,25 @@ export const INTERMEDIATE_PART_5: Lesson[] = [
     quiz: [
       {
         prompt: "What historical sequel connects the prophet Nahum directly back to Jonah?",
-        options: ["Both lived in Egypt", "A century after repenting under Jonah, Nineveh returned to brutal cruelty and finally fell in 612 BC", "Nahum was Jonah's son", "No connection"],
+        options: [
+          "Nahum warned Nineveh only a single year after Jonah",
+          "After repenting under Jonah, Nineveh fell back to cruelty",
+          "Nahum prophesied salvation to Nineveh's second king",
+          "Jonah and Nahum preached together inside the palace",
+        ],
         correctIndex: 1,
-        explanation: "God's patience is vast—yet justice never retires permanently.",
+        explanation: "Over a century after Jonah, Nineveh returned to brutal cruelty and finally fell in 612 BC—God is patient, yet justice never retires.",
       },
       {
         prompt: "What reassuring anchor shines out of Nahum 1:7 inside a chapter of judgment?",
-        options: ["'Hide in fear'", "'The LORD is good, a stronghold in the day of trouble, caring for those who trust in Him'", "'Gold protects best'", "'Leave Judea'"],
+        options: [
+          "'The empire will collapse before sunrise arrives'",
+          "'The Lord is good, a stronghold in trouble'",
+          "'The righteous must flee north to safety'",
+          "'The nations will rebuild Nineveh's high walls'",
+        ],
         correctIndex: 1,
-        explanation: "Goodness and justice stand hand in hand inside God's nature.",
+        explanation: "Nahum 1:7 anchors goodness and justice side by side, promising God cares for all who take refuge in Him.",
       },
     ],
     reflectionPrompt: "Why is God's promise of final justice actually *comforting* ('Nahum') to a world scarred by cruelty?",

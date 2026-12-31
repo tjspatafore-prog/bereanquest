@@ -108,46 +108,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does verse 7 reshape our expectation of what 'be strong and very courageous' chiefly requires of Joshua?",
         options: [
-          "Launching surprise midnight raids without consulting Israel's elders",
-          "Expanding Israel's chariot corps to rival Egypt's northern border",
-          "Replacing Moses' written scrolls with new oral proverbs",
-          "Carefully observing the entire Law without turning to the right or to the left",
+          "Executing rapid surprise assaults across the Jordan valley",
+          "Expanding chariot defenses along Canaan's northern border",
+          "Adapting Moses' legal scrolls into shorter oral summaries",
+          "Observing the entire Law without turning right or left",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Josh 1:7",
         explanation:
-          "Verse 7 surprisingly links 'very courageous' directly to faithful obedience to Moses' Law—showing that spiritual integrity under pressure takes deeper courage than battlefield aggression.",
+          "Joshua 1:7 surprises expectations by tying 'very courageous' directly to wholehearted obedience to Moses' Law—showing moral integrity under pressure requires deeper courage than battle.",
       },
       {
         prompt:
           "Why does pairing Joshua 1:8 with Psalm 1:2 reflect a deliberate canonical bridge in the Hebrew Bible?",
         options: [
-          "Both passages share the exact verb hāgāh (H1897), linking the opening of the Prophets to the opening of the Writings",
-          "Both passages were written exclusively during the Babylonian exile in Aramaic",
-          "Psalm 1 explicitly revokes Joshua's command to read Scripture aloud",
-          "Joshua 1:8 and Psalm 1:2 both predict the exact date of Solomon's Temple dedication",
+          "Both share hāgāh, linking the Prophets and Writings",
+          "Both reflect Aramaic editorial shaping during exile",
+          "Psalm 1 intentionally replaces vocal reading with silence",
+          "Both anchor temple dedication inside a shared calendar",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Psa 1:2",
         explanation:
-          "Jewish and Christian canonical scholars note how hāgāh ('murmur/meditate day and night') ties Joshua 1:8 directly to Psalm 1:2 as twin portals into daily covenant fidelity.",
+          "Canonical scholars note how hāgāh (H1897, 'murmur/meditate day and night') binds Joshua 1:8 (opening the Prophets) to Psalm 1:2 (opening the Writings) as twin gateways to covenant life.",
       },
       {
         prompt:
           "What grammatical caution keeps a scholar from misreading taśkîl (H7919) in Joshua 1:8 as a shallow wealth guarantee?",
         options: [
-          "It is an Aramaic loanword referring strictly to silver currency",
-          "It appears only in negative warnings about losing battles",
-          "Its core Hiphil sense highlights acting with discerning wisdom aligned with God's reality, not luxury",
-          "It was added by medieval scribes and is absent from all Hebrew manuscripts",
+          "It is an Aramaic trade term denoting weighed silver profit",
+          "It occurs primarily inside warnings about military defeat",
+          "Its Hiphil stresses wise discernment, not material luxury",
+          "It represents a later gloss absent from earlier scrolls",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Josh 1:8",
         explanation:
-          "Recognizing śāḵal's emphasis on wise, discerning action protects Joshua 1:8 from prosperity-gospel distortion while preserving its authentic promise of grounded fruitfulness.",
+          "Śāḵal / taśkîl (H7919) emphasizes acting with discerning wisdom aligned with God's reality—guarding Joshua 1:8 against prosperity-gospel distortion.",
       },
     ],
     reflectionPrompt:
@@ -264,46 +264,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the repetition of the Hebrew root ʿ-ḇ-ḏ in Joshua 24:17 create deliberate irony around Israel's liberation?",
         options: [
-          "It argues that Egypt treated Israel better than Canaan's kings ever did",
-          "It proves the Israelites should abolish all forms of physical work in the Promised Land",
-          "It uses the exact same root for Egypt's forced 'house of slavery' and Israel's chosen joyful service to Yahweh",
-          "It restricts worship exclusively to Levites while leaving tribes uninvolved",
+          "It softens Egyptian bondage by contrasting it with Canaanite war",
+          "It critiques ordinary physical labor after crossing the Jordan",
+          "It uses the same root for Egypt's slavery and serving YHWH",
+          "It confines active service solely to Levitical temple clans",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Josh 24:17",
         explanation:
-          "Bêṯ ʿăḇāḏîm (forced slavery) and naʿăḇōḏ ʾeṯ-YHWH (glad covenant service) share the root ʿ-ḇ-ḏ—proving redemption transfers loyalty from a cruel tyrant to a loving Redeemer.",
+          "Bêṯ ʿăḇāḏîm ('house of slavery') and naʿăḇōḏ ʾeṯ-YHWH ('serve the LORD') share ʿ-ḇ-ḏ—highlighting that redemption transfers allegiance from tyranny to joyful covenant loyalty.",
       },
       {
         prompt:
           "Which New Testament passage most directly echoes Joshua 24's insight that human beings are never spiritually neutral?",
         options: [
-          "1 Corinthians 15:5 (Christ appearing to Cephas and the Twelve)",
-          "Romans 6:16–18 (you are slaves to whatever master you obey—either sin or righteousness)",
-          "Acts 17:1 (Paul traveling through Amphipolis to Thessalonica)",
-          "Philemon 1:22 (preparing a guest room in Colossae)",
+          "1 Corinthians 15:5, listing Christ's witnesses",
+          "Romans 6:16–18, serving either sin or righteousness",
+          "Acts 17:1, traveling west toward Thessalonica",
+          "Philemon 1:22, requesting a quiet guest room",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Rom 6:16–18",
         explanation:
-          "Paul carries Joshua's exact two-master realism into the gospel: freedom is never serving nothing, but serving the true Lord of grace.",
+          "Romans 6:16–18 echoes Joshua 24's realism that humanity is never neutral: true freedom comes not from having zero master, but from serving the Lord of grace.",
       },
       {
         prompt:
           "Why does Joshua tell the enthusiastically cheering Israelites in verse 19, 'You are not able to serve the LORD'?",
         options: [
-          "Because he wanted the tribes to leave Canaan and return to Ur",
-          "Because he forgot that Yahweh forgives penitent sinners",
-          "Because only priests could legally speak the covenant name aloud",
-          "To shatter glib, superficial vows while hidden idols remained, exposing the need for deeper heart transformation",
+          "He urged reluctant tribes to settle east rather than Canaan",
+          "He doubted covenant mercy covered lapses after Sinai's oath",
+          "He reserved direct verbal vows exclusively for high priests",
+          "To confront glib enthusiasm while hidden idols still remained",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Josh 24:19, 23",
         explanation:
-          "Joshua refuses emotional lip-service; genuine ʿāḇaḏ requires throwing away rival gods and relying on God's holy grace (ultimately fulfilled by the Spirit in Ezek 36:27).",
+          "Joshua 24:19 and 23 pierce superficial emotion: genuine ʿāḇaḏ requires discarding rival gods and leaning on God's transforming grace (ultimately fulfilled by the Spirit in Ezek 36:27).",
       },
     ],
     reflectionPrompt:
@@ -420,46 +420,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What do archaic grammatical features such as zēh Sînāy (v. 5) and prefixed ša- (v. 7) indicate to Hebrew linguists?",
         options: [
-          "Judges 5 preserves genuinely early Iron Age I poetry composed close to the historical event",
-          "Judges 5 was translated into Hebrew from Latin during the Roman occupation",
-          "The poem was forged entirely by Persian-era scribes unfamiliar with Sinai",
-          "Israel possessed no written or oral poetic traditions prior to the exile",
+          "They attest early Iron Age I poetry near the event",
+          "They mirror late translation shaped under Roman rule",
+          "They suggest exilic authors improvised northern style",
+          "They prove oral hymns arose mainly after the monarchy",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Jdg 5:5, 7",
         explanation:
-          "Archaic northern dialect markers and rare demonstratives like zēh Sînāy mark Deborah's hymn as one of the oldest linguistic strata surviving inside the Hebrew Bible.",
+          "Archaic dialect features such as zēh Sînāy (v. 5) and prefixed ša- (v. 7) mark Judges 5 as one of the earliest linguistic strata surviving in the Hebrew Bible.",
       },
       {
         prompt:
           "Which other Old Testament hymn preserves the nearly identical Sinai march and 'One of Sinai' title found in Judges 5:4–5?",
         options: [
-          "Psalm 137 (By the rivers of Babylon)",
-          "Psalm 68:7–8 (God marching out of Sinai before His people)",
-          "Psalm 1 (The two ways of wisdom)",
-          "Psalm 23 (The Lord is my shepherd)",
+          "Psalm 137, lamenting beside Babylon's canals",
+          "Psalm 68:7–8, echoing the march from Sinai",
+          "Psalm 1, contrasting two ways of wisdom",
+          "Psalm 23, honoring the shepherd's guidance",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Psa 68:7–8",
         explanation:
-          "Psalm 68 directly echoes Deborah's archaic epithet zēh Sînāy and storm-theophany language, confirming its enduring authority in Israel's worship.",
+          "Psalm 68:7–8 echoes Judges 5:4–5's archaic title zēh Sînāy and storm-theophany imagery, testifying to its enduring place in Israel's worship.",
       },
       {
         prompt:
           "What did Deborah's proud title 'a mother in Israel' (ʾēm bǝ-Yiśrāʾēl, v. 7) signify in ancient Israelite civic life?",
         options: [
-          "A ceremonial title strictly limited to women who never entered public courts",
-          "A poetic lament over abandoning Israel's tribal villages to Midian",
-          "A royal claim asserting her biological descent from Pharaoh's dynasty",
-          "Fierce, protective communal leadership restoring safety and order when public roads had collapsed",
+          "An honorary term for matriarchs kept outside civic courts",
+          "A mournful refrain signaling collapse of village families",
+          "A royal claim asserting ancestry tied to northern kings",
+          "Protective civic leadership restoring safety in chaos",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Jdg 5:7; 2 Sam 20:19",
         explanation:
-          "Far from domestic weakness, 'mother in Israel' denotes authoritative shelter, wisdom, and fierce restoration of vulnerable communities.",
+          "In Israel's civic idiom (cf. 2 Sam 20:19), ʾēm bǝ-Yiśrāʾēl ('a mother in Israel') conveys authoritative shelter, wisdom, and fierce restoration when roads lay deserted.",
       },
     ],
     reflectionPrompt:
@@ -576,46 +576,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why is the location where Gideon threshed wheat (a sunken stone winepress) essential to understanding the Angel's greeting in Judges 6:12?",
         options: [
-          "Winepresses offered stronger wind currents than hilltops for blowing away grain chaff",
-          "It was a royal garrison reserved exclusively for Israel's decorated commanders",
-          "Threshing underground exposed Gideon's raw terror of Midianite raiders, highlighting the grace inside calling him 'mighty warrior'",
-          "Israelite law required wheat harvests to be processed strictly inside grape vats",
+          "Sunken stone vats channeled steadier breezes than hillsides",
+          "Stone presses served as designated outposts for local leaders",
+          "Hiding underground highlights Gideon's fear met by pure grace",
+          "Wartime purity statutes moved grain processing into grape vats",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Jdg 6:11–12",
         explanation:
-          "Winepresses had no breeze; hiding inside one shows Gideon was anything but fearless—making 'mighty warrior' a pure gift of God's accompanying presence.",
+          "Winepresses offered zero winnowing wind; threshing inside one betrays Gideon's terror of Midianite raiders—magnifying the grace in calling him 'mighty warrior' (Jdg 6:11–12).",
       },
       {
         prompt:
           "Which earlier biblical call scene does Gideon's protest ('how can I save Israel?') and God's reply ('Surely I will be with you') deliberately mirror?",
         options: [
-          "Noah building the ark in Genesis 6",
-          "Solomon praying for wisdom at Gibeon in 1 Kings 3",
-          "Jonah fleeing toward Tarshish in Jonah 1:3",
-          "Moses protesting at the burning bush in Exodus 3:11–12",
+          "Noah preparing timber for the ark in Genesis 6",
+          "Solomon requesting discernment at Gibeon in 1 Kings 3",
+          "Jonah fleeing westward toward Tarshish in Jonah 1:3",
+          "Moses protesting at the burning bush in Exodus 3",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Exod 3:11–12",
         explanation:
-          "Both Moses and Gideon plead inadequacy, and God answers both objections not by praising their strength, but by pledging His own presence.",
+          "Both Moses (Exod 3:11–12) and Gideon protest inadequacy, and God answers both not by flattering their capability, but by pledging 'Surely I will be with you.'",
       },
       {
         prompt:
           "What deeper meaning lives inside Hebrew šālôm (H7965) inside Gideon's altar name YHWH-Shalom (6:24)?",
         options: [
-          "Restored wholeness, safety, and harmonious well-being flowing from mercy rather than mere absence of noise",
-          "A permanent military non-aggression treaty signed between Manasseh and Midian",
-          "Total isolation from every neighboring Israelite tribe",
-          "A seasonal harvest tax paid annually to the tabernacle",
+          "Restored wholeness, safety, and peace grounded in mercy",
+          "A regional truce negotiated between Manasseh and Midian",
+          "Protective separation apart from neighboring hill tribes",
+          "Annual grain offerings presented at Shiloh's sanctuary",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Isa 9:6; Eph 2:14",
         explanation:
-          "Šālôm signifies comprehensive flourishing and reconciled peace—ultimately embodied in Christ, the Prince of Peace who removes our terror before a holy God.",
+          "Šālôm (H7965) encompasses whole-life flourishing and reconciled peace—ultimately embodied in Christ, the Prince of Peace (Isa 9:6; Eph 2:14).",
       },
     ],
     reflectionPrompt:
@@ -732,46 +732,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Ruth 3:9 playfully turn Boaz's own Hebrew wording from Ruth 2:12 back into a challenge?",
         options: [
-          "By quoting the exact noun kānāp (H3671), which means both God's sheltering 'wings' (2:12) and the 'corner' of Boaz's robe (3:9)",
-          "By reminding Boaz that Moabite barley harvests belonged to Pharaoh",
-          "By replacing Yahweh's covenant name with the Moabite deity Chemosh",
-          "By demanding gold coins instead of leaving gleaned stalks in the field",
+          "It echoes kānāp—both God's wings and Boaz's robe corner",
+          "It cites Moabite harvest customs granting widow priority",
+          "It trades Israel's covenant name for regional honor titles",
+          "It asks formal silver payment beyond normal field gleaning",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Ruth 3:9",
         explanation:
-          "One shared Hebrew noun welds Boaz's theological blessing straight to his human responsibility—calling him to answer his own prayer as kinsman-redeemer.",
+          "One Hebrew noun—kānāp (H3671)—links Boaz's blessing (2:12) directly to Ruth's bold appeal (3:9), inviting him to become the human answer to his own prayer.",
       },
       {
         prompt:
           "What legal covenant meaning did spreading the corner of one's cloak over a woman carry in ancient Israel (confirmed by Ezekiel 16:8)?",
         options: [
-          "Dismissing a foreign laborer from the harvest crew",
-          "Settling an unpaid grain tax with village elders",
-          "Declaring formal commitment to marriage protection, belonging, and redemption",
-          "Signing a vow of lifelong silence at the city gate",
+          "Formally releasing a seasonal worker from field duties",
+          "Confirming settled grain debts before village elders",
+          "Pledging marriage protection, belonging, and redemption",
+          "Sealing an oath of silence inside the town threshold",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Ezek 16:8",
         explanation:
-          "Spreading a garment corner over someone functioned as a tender, legally recognized symbol of covenant marriage and protective shelter.",
+          "Ezekiel 16:8 confirms that spreading the corner of a cloak symbolized a formal, tender vow of covenant marriage and protective shelter.",
       },
       {
         prompt:
           "Which earlier patriarchal figure does Boaz subtly echo when praising Ruth in verse 11 for leaving 'father and mother and the land of your birth'?",
         options: [
-          "Lot fleeing Sodom under angelic warning",
-          "Jacob wrestling by the Jabbok river at night",
-          "Noah closing the door of the ark before rain",
-          "Abraham departing Haran for an unknown land and people under Yahweh's promise",
+          "Lot departing Sodom ahead of sudden morning fire",
+          "Jacob wrestling beside the Jabbok stream at night",
+          "Noah sealing the timber door prior to floodwaters",
+          "Abraham leaving Haran for an unknown promised land",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Gen 12:1",
         explanation:
-          "Boaz recognizes Abraham-sized faith inside a Moabite widow—a Gentile outsider abandoning birthplace and old gods to shelter solely beneath Yahweh.",
+          "Boaz's praise in Ruth 2:11 deliberately echoes Genesis 12:1—honoring Abraham-sized faith inside a Moabite widow sheltering beneath YHWH's wings.",
       },
     ],
     reflectionPrompt:
@@ -878,46 +878,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What literary inclusio (opening and closing bookend) binds Hannah's personal miracle to global royal prophecy in 1 Samuel 2:1–10?",
         options: [
-          "Opening and closing with the Hebrew noun qeren ('horn')—first Hannah's dignity (v. 1), then the Messiah's strength (v. 10)",
-          "Repeating the exact names of all twelve tribes in both verses 1 and 10",
-          "Listing the sacrifices required for the Day of Atonement in both lines",
-          "Warning Israel against traveling back across the Jordan River",
+          "Opening and closing with qeren, from Hannah to Messiah",
+          "Listing every tribal banner inside both outer stanzas",
+          "Recalling Yom Kippur rites at the start and conclusion",
+          "Warning Israel against returning east past the Jordan",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "1 Sam 2:1, 10",
         explanation:
-          "Hannah's song deliberately expands qeren from personal vindication in v. 1 to the worldwide triumph of God's Anointed King in v. 10.",
+          "Hannah's song forms a tight inclusio on qeren ('horn'), broadening personal vindication (1 Sam 2:1) into the global victory of God's Anointed King (v. 10).",
       },
       {
         prompt:
           "Why is the appearance of mǝšîḥô ('His Anointed,' H4899) in 1 Samuel 2:10 historically and canonically remarkable?",
         options: [
-          "It is borrowed verbatim from an Egyptian coronation papyrus",
-          "It marks Scripture's very first use of 'Anointed/Messiah' for a global royal ruler—before Israel even had a king",
-          "It restricts the title exclusively to priests serving at Shiloh",
-          "It denies that any future king would ever arise from Judah",
+          "It borrows title syntax from Egyptian royal decrees",
+          "It is Scripture's first royal 'Anointed' before kings",
+          "It confines the noun solely to priests serving Shiloh",
+          "It leaves open whether Judah would supply later kings",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Luke 1:69",
         explanation:
-          "Long before Saul or David, Hannah anticipates a global anointed King—the very thread Zechariah picks up in Luke 1:69.",
+          "Long before Saul or David, mǝšîḥô (H4899) in 1 Samuel 2:10 marks the Bible's first reference to a global anointed King—echoed directly in Luke 1:69.",
       },
       {
         prompt:
           "Which New Testament figure directly echoes Hannah's great-reversal song ('bringing down the proud, exalting the humble') when praising the arrival of Christ?",
         options: [
-          "Nicodemus speaking by night in John 3",
-          "Cornelius welcoming Peter in Acts 10",
-          "Stephen addressing the Sanhedrin in Acts 7",
+          "Nicodemus inquiring secretly during Passover night",
+          "Cornelius greeting Peter warmly inside Caesarea",
+          "Stephen defending Scripture before the Sanhedrin",
           "Mary singing the Magnificat in Luke 1:46–55",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Luke 1:46–55",
         explanation:
-          "Mary's Magnificat intentionally mirrors Hannah's hymn, announcing that God's ultimate reversal has arrived in the incarnate Messiah.",
+          "Mary's Magnificat intentionally mirrors Hannah's great-reversal song—exalting the humble and bringing down the proud—as Christ enters history.",
       },
     ],
     reflectionPrompt:
@@ -1034,46 +1034,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Hebrew lēḇāḇ (H3824, 'heart') in 1 Samuel 16:7 differ from the typical modern English sense of 'heart'?",
         options: [
-          "It refers strictly to fleeting romantic feelings and aesthetic taste",
-          "It denotes physical courage shown exclusively on the battlefield",
-          "It describes the integrated inner command center of mind, intellect, values, and decisive will",
-          "It serves purely as a synonym for physical stamina and height",
+          "It centers chiefly on fleeting affection and sentiment",
+          "It denotes bold temperament displayed only in warfare",
+          "It names the inner center of mind, values, and will",
+          "It serves idiomatically for physical vigor and stature",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "1 Sam 16:7",
         explanation:
-          "In biblical Hebrew, lēḇāḇ encompasses thought, motive, allegiance, and choice—explaining why God examines the heart beneath outward polish.",
+          "In biblical Hebrew, lēḇāḇ (H3824) integrates intellect, motive, allegiance, and decisive choice—explaining why God assesses character beneath outward appearance.",
       },
       {
         prompt:
           "What detail in Jesse's household dramatically illustrates how thoroughly human eyes underestimated God's choice?",
         options: [
-          "Jesse had not even bothered inviting David in from the sheep pasture for the sacrificial feast",
-          "Eliab refused to stand beside Samuel during the anointing",
-          "Samuel ran out of olive oil before reaching the youngest brother",
-          "David arrived dressed in royal Saul's borrowed bronze armor",
+          "Jesse left David out in the pasture during the feast",
+          "Eliab declined to stand forward for Samuel's blessing",
+          "Samuel lacked enough oil to finish all eight sons",
+          "David arrived wearing Saul's borrowed bronze armor",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "1 Sam 16:11",
         explanation:
-          "David was so invisible to his own family's expectations that Samuel had to halt dinner and send someone out to fetch him.",
+          "David was so thoroughly overlooked by his own family (1 Sam 16:11) that Samuel had to pause the sacrificial meal until someone fetched him from the sheep.",
       },
       {
         prompt:
           "Which key theological rhythm connects David's anointing (1 Sam 16:13) to Jesus' baptism in Matthew 3:16–17?",
         options: [
-          "Both bypassed public ministry completely to reign immediately in marble palaces",
-          "Both received the empowering descent of God's Spirit long before entering public royal vindication, passing through testing first",
-          "Both rejected the written Scriptures of Moses upon receiving the Spirit",
-          "Both inherited Israel's throne automatically by primogeniture as oldest sons",
+          "Both moved straight from anointing into palace dominion",
+          "Both received the Spirit before testing and public rule",
+          "Both reframed Mosaic custom immediately after anointing",
+          "Both secured dynastic title through firstborn succession",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Matt 3:16–17",
         explanation:
-          "God anoints His chosen shepherd-king with the Spirit prior to suffering and wilderness testing, establishing the pattern fulfilled perfectly in Christ.",
+          "Just as David received the Spirit long before claiming Zion's throne (1 Sam 16:13), Jesus received the Spirit at baptism (Matt 3:16–17) before wilderness testing and the cross.",
       },
     ],
     reflectionPrompt:
@@ -1190,46 +1190,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the repeated Hebrew noun bayiṯ (H1004) execute a theological reversal in 2 Samuel 7?",
         options: [
-          "David intends to sell his cedar palace in order to purchase land beside the Jordan",
-          "David offers to build God a stone temple-house, and God responds by promising to build David an eternal royal dynasty-house",
-          "Nathan forbids Israel from ever worshipping inside any fixed city after Shiloh",
-          "Solomon builds a movable tent replacing Moses' original wilderness Tabernacle",
+          "David sells his cedar palace to purchase sanctuary land",
+          "David offers a temple; God pledges an eternal dynasty",
+          "Nathan discourages fixed shrines outside Shiloh's hill",
+          "Solomon replaces stone plans with a fresh desert tent",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "2 Sam 7:5, 11",
         explanation:
-          "Because bayiṯ means both 'physical building' and 'dynasty/lineage,' God cleanly turns human initiative upside down: grace always initiates first.",
+          "Playing on bayiṯ ('house' and 'dynasty', H1004), 2 Samuel 7:5 and 11 invert human initiative: before David builds a house for God, God promises to build a lasting house for David.",
       },
       {
         prompt:
           "What significant archaeological inscription discovered at Tel Dan in 1993 independently echoes the Hebrew idiom of 2 Samuel 7?",
         options: [
-          "The Cyrus Cylinder mentioning Jerusalem's rebuilt altar",
-          "The Rosetta Stone comparing Egyptian and Greek decrees",
-          "The ~840 BC Aramaic Tel Dan Stele bearing the phrase bytdwd ('House of David')",
-          "The Gezer Calendar listing Canaanite agricultural months",
+          "The Cyrus Cylinder recording Jerusalem's altar return",
+          "The Rosetta Stone aligning Egyptian and Greek scripts",
+          "The Tel Dan Stele bearing the phrase House of David",
+          "The Gezer Calendar marking regional harvest seasons",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "2 Sam 7:11, 16",
         explanation:
-          "The Tel Dan Stele confirms that rival kingdoms openly referred to Judah's royal line as the 'House of David' barely a century and a half after David's lifetime.",
+          "Discovered in 1993, the ~840 BC Aramaic Tel Dan Stele preserves bytdwd ('House of David'), confirming neighboring kingdoms knew Judah's dynasty by that exact idiom.",
       },
       {
         prompt:
           "Why does repeating ʿaḏ-ʿôlām ('forever') three times across 2 Samuel 7:13–16 push the covenant promise decisively beyond Solomon?",
         options: [
-          "Solomon's mortal reign ended and Judah's visible monarchy eventually fell, requiring a deathless Davidic King as Luke 1:32–33 proclaims",
-          "Ancient Hebrew possessed no number word larger than forty years",
-          "Solomon never actually began constructing Jerusalem's Temple",
-          "The phrase applied solely to David's private cedar residence on Mount Zion",
+          "Mortal reigns ended, pointing to an undying Davidic King",
+          "Archaic Hebrew lacked precise words past forty years",
+          "Solomon delayed construction past the end of his reign",
+          "The term applied only to David's private Zion home",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Luke 1:32–33",
         explanation:
-          "The triple 'forever'—sealed by neʾĕman ('made firm/Amen')—demands an everlasting reign fulfilled finally in Jesus Christ.",
+          "Repeating ʿaḏ-ʿôlām ('forever') three times—sealed by neʾĕman ('made firm')—pushes 2 Samuel 7:13–16 decisively beyond Solomon to Jesus Christ (Luke 1:32–33).",
       },
     ],
     reflectionPrompt:
@@ -1346,46 +1346,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the passive participle šāṯûl (H8362, 'planted') in Psalm 1:3 enrich the picture of the righteous life?",
         options: [
-          "It portrays a wild desert shrub surviving accidentally with zero external help",
-          "It pictures a tree intentionally transplanted beside irrigated water channels to stay fruitful through drought",
-          "It describes dry cut timber reserved for building Jerusalem's gates",
-          "It refers specifically to wheat husks tossed upward on breezy hilltops",
+          "A wild shrub enduring drought solely by deep taproots",
+          "A tree deliberately planted by irrigated water channels",
+          "Seasoned cedar prepared for beams in Zion's gateway",
+          "Light chaff lifted rapidly across breezy ridge tops",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Psa 1:3; Jer 17:8",
         explanation:
-          "Šāṯûl stresses deliberate transplantation and sustained nourishment beside irrigation canals—flourishing is rooted in God's care, never self-generated grit.",
+          "The passive participle šāṯûl (H8362, 'transplanted/planted') emphasizes intentional care and steady nourishment beside irrigation channels (Jer 17:8), not self-generated grit.",
       },
       {
         prompt:
           "What literary progression shapes the warning inside Psalm 1:1 ('walks… stands… sits')?",
         options: [
-          "Rapid movement away from sin toward deeper prayer",
-          "Three equal synonyms with zero shift in intensity or posture",
-          "A subtle slowing from casual exposure into settled cynicism inside the seat of mockers",
-          "A literal pilgrimage itinerary from Shiloh down to Jericho",
+          "Swift progression fleeing cynicism toward quiet prayer",
+          "Three parallel verbs adding minimal shift in intensity",
+          "Gradual slowing from casual contact into settled mockery",
+          "A literal pilgrim route descending from Shiloh to Jericho",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Psa 1:1",
         explanation:
-          "Both the verbs (walk → stand → sit) and the companions (wicked → sinners → mockers) intensify steadily, illustrating how small compromises harden into settled posture.",
+          "Psalm 1:1 tightens both verb (walk → stand → sit) and company (wicked → sinners → mockers), tracing how small compromises harden into settled posture.",
       },
       {
         prompt:
           "How do Psalm 1:1 and Psalm 2:12 work together as a deliberate editorial frame for the entire Book of Psalms?",
         options: [
-          "Both use the identical exclamation ʾašrê ('Blessed!'), uniting Torah delight with taking refuge in God's Son",
-          "Both strictly forbid non-Israelites from reading David's royal songs",
-          "Psalm 2 cancels the wisdom portrait offered in Psalm 1",
-          "Both were composed as mourning dirges after Babylon burned the Temple",
+          "Both open and close with ʾašrê, joining Word and Son",
+          "Both limit Psalter worship strictly to Israelite clans",
+          "Psalm 2 softens the moral contrast drawn in Psalm 1",
+          "Both reflect exilic lament after Jerusalem's temple fell",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Psa 2:12",
         explanation:
-          "The twin ʾašrê bookend frames the whole Psalter as one invitation: love God's Word and shelter in His anointed King.",
+          "The twin ʾašrê ('Blessed') bookend frames the whole Psalter as one invitation: delight in God's instruction (Ps 1:1) and shelter in His anointed Son (Ps 2:12).",
       },
     ],
     reflectionPrompt:
@@ -1502,46 +1502,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the Masoretic Hebrew reading of Psalm 2:12 compare honestly with the ancient Greek Septuagint (LXX)?",
         options: [
-          "Both MT and LXX read identically word for word as 'flee toward Babylon'",
-          "MT reads 'kiss the Son' (naššǝqû-ḇar, using Aramaic bar), while LXX reads 'take hold of discipline' (draxasthe paideias)",
-          "LXX reads 'kiss the Son' while MT omits verse 12 completely",
-          "MT quotes classical Latin poetry while LXX follows Aramaic",
+          "Both witnesses preserve identical verbs urging flight",
+          "MT reads kiss the Son; LXX reads take hold of discipline",
+          "LXX preserves Aramaic bar while MT omits the final line",
+          "MT adapts Latin phrasing while LXX reflects pure Hebrew",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Psa 2:7, 12",
         explanation:
-          "Weighing MT and LXX transparently confirms why scholars favor MT's bar ('son'): it links seamlessly back to v. 7's 'You are My Son' while explaining the international code-switch.",
+          "Comparing MT (naššǝqû-ḇar, using Aramaic bar) with LXX (draxasthe paideias) shows why scholars favor MT: it links straight back to verse 7's 'You are My Son.'",
       },
       {
         prompt:
           "Why is Psalm 2:12's closing blessing—'take refuge in Him'—such striking royal Christology inside the Psalter?",
         options: [
-          "It warns Israel never to trust Davidic kings for protection",
-          "It limits God's global inheritance strictly to Judah's desert borders",
-          "It borrows Aramaic terms exclusively to honor Persian tax collectors",
-          "Throughout the Psalms, the verb ḥāsāh ('take refuge') is directed almost exclusively to Yahweh Himself, now extended to the Son",
+          "It cautions Judah against relying on earthly monarchs",
+          "It restricts royal heritage strictly to Judean hills",
+          "It uses Aramaic simply to honor imperial tribute law",
+          "Psalms direct ḥāsāh to YHWH, here shared with the Son",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Psa 2:12; 91:4",
         explanation:
-          "Sharing Yahweh's own refuge language directly with the enthroned Son plants a bold seed later unpacked plainly in the New Testament.",
+          "Across the Psalter, ḥāsāh ('take refuge', e.g., Ps 91:4) almost exclusively takes YHWH as its object; extending it to the Son plants bold royal Christology in Psalm 2:12.",
       },
       {
         prompt:
           "How did the apostolic church in Acts 13:33 apply Yahweh's royal decree from Psalm 2:7 ('today I have begotten You')?",
         options: [
-          "To Jesus' triumphal resurrection and enthronement as the true Davidic King",
-          "To King Herod expanding Jerusalem's outer limestone walls",
-          "To Paul's birth in the Roman province of Cilicia",
-          "To Joshua's crossing of the dry Jordan riverbed",
+          "To Christ's resurrection and enthronement as true King",
+          "To Herod enlarging Jerusalem's outer limestone courts",
+          "To Paul's Roman citizenship earned in Cilicia's capital",
+          "To Joshua crossing the parted riverbed into Canaan",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Acts 13:33",
         explanation:
-          "Paul connects Psalm 2:7 straight to the empty tomb, declaring that God publicly vindicated and enthroned His Son over every earthly power.",
+          "In Acts 13:33, Paul reads Psalm 2:7 ('today I have begotten You') directly as God's public vindication and enthronement of the risen Son.",
       },
     ],
     reflectionPrompt:
@@ -1658,46 +1658,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How should a careful student explain why some translations read 'lower than God/heavenly beings' while BSB and Hebrews 2:7 read 'lower than the angels' in Psalm 8:5?",
         options: [
-          "Medieval printers accidentally deleted the entire verse from all Hebrew scrolls",
-          "Hebrews 2 corrects an error committed by David while copying Babylonian myths",
-          "Two unrelated psalms were fused together during the Roman captivity",
-          "Hebrew uses ʾĕlōhîm (God or heavenly council beings), while the pre-Christian Greek LXX rendered it angelous ('angels'), which Hebrews 2:7 quotes",
+          "Late print editions dropped the disputed Hebrew line",
+          "Hebrews 2 revises David's reliance on regional myth",
+          "Two separate hymns merged clumsily during captivity",
+          "MT reads ʾĕlōhîm while LXX uses angelous cited in Heb",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Psa 8:5; Heb 2:7",
         explanation:
-          "Transparent witness comparison reveals how both MT ʾĕlōhîm and LXX angelous affirm humanity's exalted dignity right beneath heaven.",
+          "Transparent comparison shows MT ʾĕlōhîm ('God / heavenly beings') alongside pre-Christian LXX angelous ('angels'), which Hebrews 2:7 cites accurately while keeping humanity exalted.",
       },
       {
         prompt:
           "How does the author of Hebrews 2:7–9 utilize the double nuance of Greek brachy ti when quoting Psalm 8?",
         options: [
-          "To argue that Jesus never possessed a genuine physical human body",
-          "To highlight Jesus' temporary Incarnation—made lower than angels 'for a little while'—before being crowned with glory through suffering",
-          "To restrict Psalm 8's dominion promise exclusively to Israel's kings",
-          "To claim angels created the sun, moon, and stars in place of God",
+          "To argue Christ's humanity remained purely symbolic",
+          "To highlight temporary lowering before crowned glory",
+          "To narrow dominion hopes exclusively to royal lines",
+          "To assign cosmic creation primarily to angelic orders",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Heb 2:7–9",
         explanation:
-          "Because brachy ti spans both rank ('a little') and time ('a little while'), Hebrews illuminates Christ's temporary descent and permanent exaltation.",
+          "Because Greek brachy ti spans both rank ('a little') and duration ('a little while'), Hebrews 2:7–9 frames Jesus' Incarnation as brief descent crowned in glory through suffering.",
       },
       {
         prompt:
           "What radical social claim did Psalm 8 make compared to neighboring Egyptian and Babylonian royal ideologies?",
         options: [
-          "Only kings and priests could look upward at stars during night festivals",
-          "Humanity existed merely as exhausted labor created to feed hungry gods",
-          "Every frail mortal (ʾĕnôš)—not solely an emperor—bears God-loaned royal glory, honor, and caring stewardship",
-          "Animals exercised moral authority above human caretakers",
+          "Only monarchs held right to watch celestial movements",
+          "Mortals existed mainly as weary labor serving hungry gods",
+          "Every frail human bears God-loaned dignity and care",
+          "Beasts carried higher moral standing than field keepers",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Psa 8:4–6; Gen 1:26",
         explanation:
-          "Psalm 8 democratizes royal image-bearing dignity straight from Genesis 1 across all human beings, grounding universal human worth.",
+          "Echoing Genesis 1:26, Psalm 8:4–6 democratizes royal dignity beyond emperors to every frail mortal (ʾĕnôš), grounding universal human value.",
       },
     ],
     reflectionPrompt:
@@ -1804,46 +1804,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do Masoretic Ketiv and Qere illuminate the spelling question inside Psalm 16:10 ('Your Holy/Faithful One')?",
         options: [
-          "The Masoretes secretly burned older manuscripts to hide the singular reading",
-          "Written consonants (Ketiv) appear plural in some codices, while the traditional spoken Qere, majority MSS, LXX, and Acts 2:27 read singular ḥăsîḏǝḵā",
-          "Both Ketiv and Qere read plural 'your enemies'",
-          "The verse appears only in the Aramaic Targum and never in Hebrew",
+          "Scribes suppressed older copies showing singular grammar",
+          "Ketiv shows plural in spots; Qere and LXX read singular",
+          "Both marginal notes preserve plural 'faithful enemies'",
+          "Only Aramaic targums transmit the line outside Hebrew",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Psa 16:10; Acts 2:27",
         explanation:
-          "Masoretic marginal honesty preserves both written consonants and spoken reading, letting students see why singular 'Holy One' stands on rock-solid footing.",
+          "Masoretic Ketiv/Qere transparency preserves both textual variants while showing why the singular ḥăsîḏǝḵā ('Your Holy One') stands firmly across majority MSS, LXX, and Acts 2:27.",
       },
       {
         prompt:
           "What forensic point did Peter highlight in Acts 2:29–31 when preaching Psalm 16:10 at Pentecost?",
         options: [
-          "Nobody knew where King David had ever been buried",
-          "David composed Psalm 16 exclusively about the fall of Babylon",
-          "David's own tomb still stood in Jerusalem proving he saw decay—so his words pointed prophetically to Messiah's resurrection",
-          "Peter denied that Psalm 16 carried any historical setting in David's life",
+          "David's burial location stayed forgotten by his era",
+          "David composed the line strictly about exilic return",
+          "David's tomb proved decay, pointing beyond to Messiah",
+          "David lacked any personal stake inside the lament",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Acts 2:29–31",
         explanation:
-          "David's decaying tomb proved the ultimate horizon of 'will not let Your Holy One see decay' could only be fulfilled by the risen Christ.",
+          "In Acts 2:29–31, Peter points straight to David's standing tomb: because David himself saw decay, 'not let Your Holy One see decay' finds fulfillment only in the risen Christ.",
       },
       {
         prompt:
           "Which Hebrew noun links Psalm 16:10's 'Pit' (šaḥaṯ, H7845) semantically to the Septuagint's Greek diaphthora ('corruption/decay')?",
         options: [
-          "The phonetic/semantic overlap with šāḥaṯ ('ruin, corrupt, decay')",
-          "An Egyptian loanword for embalmed cedar coffins",
-          "A standard synonym for agricultural irrigation canals",
-          "A musical notation indicating lowered trumpet pitch",
+          "Semantic overlap with šāḥaṯ meaning ruin or decay",
+          "An Egyptian loanword naming sealed wooden coffins",
+          "A standard noun describing dry irrigation channels",
+          "A liturgical cue signaling lowered trumpet timbre",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Psa 16:10",
         explanation:
-          "While etymologically linked to sinking down into the grave-pit, Hebrew šaḥaṯ resonated naturally with ruin and decay—captured cleanly by LXX diaphthora.",
+          "Though rooted in sinking into the pit, Hebrew šaḥaṯ (H7845) resonated naturally with ruin/corruption (šāḥaṯ)—bridging cleanly to Greek diaphthora in the LXX and Acts 2.",
       },
     ],
     reflectionPrompt:
@@ -1960,46 +1960,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What deeper meaning rings inside Hebrew tāmîm (H8549, 'perfect') in Psalm 19:7 beyond mere freedom from factual errors?",
         options: [
-          "Brief length suited strictly for hasty morning recitation",
-          "Unblemished wholeness and completeness—the exact Torah quality describing spotless sacrificial lambs",
-          "Encrypted numerical puzzles hidden beneath every third letter",
-          "Exclusive relevance to royal temple musicians rather than ordinary families",
+          "Concise wording crafted for swift morning prayers",
+          "Unblemished wholeness, echoing spotless lambs",
+          "Coded patterns layered beneath every third word",
+          "Instructions tailored mainly for temple singers",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Psa 19:7; Exod 12:5",
         explanation:
-          "Tāmîm signifies integral soundness and wholeness—explaining why God's instruction restores tired souls instead of crushing them.",
+          "Tāmîm (H8549) conveys soundness and unblemished wholeness—the very term Exodus 12:5 uses for spotless Passover lambs—explaining why God's instruction restores tired souls.",
       },
       {
         prompt:
           "Which surprising phrase sits right inside the six parallel Scripture titles across Psalm 19:7–9?",
         options: [
-          "'The throne of Egypt'",
-          "'The silver trumpets of Shiloh'",
-          "'The clouds of Sinai'",
-          "'The fear of the LORD' (yirʾaṯ YHWH, v. 9)",
+          "The throne of Egypt",
+          "The silver trumpets of Shiloh",
+          "The clouds of Sinai",
+          "The fear of the LORD",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Psa 19:9",
         explanation:
-          "Placing 'the fear of the LORD' right beside Torah, precepts, and judgments reveals that reverent awe flows directly from encountering God's Word.",
+          "Psalm 19:9 inserts yirʾaṯ YHWH ('the fear of the LORD') right among Scripture's parallel titles, showing reverent awe springs directly from encountering God's Word.",
       },
       {
         prompt:
           "How does Psalm 19:4–8 subtly contrast Israel's theology with ancient Mesopotamian law codes such as Hammurabi's stele?",
         options: [
-          "It instructs Israel to build solar ziggurats facing eastward toward Babylon",
-          "It demotes the sun from supreme justice-god into a created servant, giving true moral radiance strictly to Yahweh's spoken Word",
-          "It borrows Babylonian names for seven planetary law-givers",
-          "It denies that natural creation displays any witness to God's glory",
+          "It models sanctuary layout on eastern solar temples",
+          "It demotes the sun, giving moral radiance to Torah",
+          "It adapts planetary lawgiver names into Hebrew verse",
+          "It limits natural skies from bearing any true witness",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Psa 19:4–8",
         explanation:
-          "Rather than receiving law from the sun god Shamash, Israel honors Yahweh as the Creator commanding both joyful sky and radiant Torah.",
+          "Whereas Hammurabi received law from the sun-god Shamash, Psalm 19:4–8 casts the sun as a joyful created servant while reserving moral radiance solely for YHWH's spoken Word.",
       },
     ],
     reflectionPrompt:
@@ -2116,46 +2116,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which key paleographic and manuscript evidence explains the reading 'they pierced' in Psalm 22:16 alongside MT's 'like a lion'?",
         options: [
-          "Greek LXX (~200 BC) and the 1st-century Judean Hebrew scroll 5/6ḤevPs preserve 'they pierced/dug,' differing from MT by a tiny stroke between י (yōḏ) and ו (wāw)",
-          "Only Latin translations written after AD 1200 support 'they pierced'",
-          "The Dead Sea Scrolls completely omit Psalm 22 from the biblical Psalter",
-          "MT explicitly writes a Greek verb inside the middle of the Hebrew sentence",
+          "LXX and 5/6ḤevPs read pierced via a tiny yōḏ-wāw shift",
+          "Medieval Latin copies solely witness the verb reading",
+          "Qumran scrolls omit Psalm 22 across surviving caves",
+          "MT inserts a Greek gloss inside the Hebrew colon",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Psa 22:16",
         explanation:
-          "Two independent Jewish witnesses predating or contemporary with the earliest church—LXX and Nahal Hever 5/6ḤevPs—confirm the verb reading without Christian tampering.",
+          "Both pre-Christian Greek LXX (~200 BC) and the Judean Hebrew scroll 5/6ḤevPs attest 'they pierced/dug,' differing from MT's 'like a lion' by a single stroke between yōḏ (י) and wāw (ו).",
       },
       {
         prompt:
           "Why does remembering Jesus' cross quote of Psalm 22:1 alongside ancient Jewish liturgy unlock the fuller meaning of His cry?",
         options: [
-          "It implies Jesus forgot all verses after line two of the psalm",
-          "It argues that ancient Israelites rejected praising God after sorrow",
-          "Quoting a psalm's opening line invoked the entire composition—spanning agony (vv. 1–18) straight through global victory (vv. 22–31)",
-          "It meant Romans recited David's songs before every execution",
+          "It reflects momentary lapse obscuring verses beyond line one",
+          "It signals exilic grief supplanting earlier joyful praise",
+          "Opening lines invoked whole psalms from agony to victory",
+          "Roman guards recited Davidic incipits prior to judgment",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Psa 22:1, 22–31",
         explanation:
-          "While expressing genuine suffering, opening Psalm 22 sweeps straight toward vindication, resurrection praise, and worldwide worship.",
+          "In Jewish liturgical practice, quoting a psalm's incipit summoned the entire composition—holding Psalm 22's real suffering (vv. 1–18) together with its global triumph (vv. 22–31).",
       },
       {
         prompt:
           "Which closing Hebrew declaration in Psalm 22:31 strongly anticipates Jesus' triumphant final cry (tetelestai) in John 19:30?",
         options: [
-          "'Wait until tomorrow'",
-          "'Silence has conquered'",
-          "'The throne is broken'",
-          "'He has done it!' (kî ʿāśāh)",
+          "Wait until morning",
+          "Silence has prevailed",
+          "The throne is fallen",
+          "He has done it",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Psa 22:31; John 19:30",
         explanation:
-          "Kî ʿāśāh seals Psalm 22 in accomplished victory—proclaimed directly over 'a people yet unborn,' matching Christ's finished work on Calvary.",
+          "Kî ʿāśāh (Ps 22:31) crowns the psalm in accomplished victory for a people yet unborn, anticipating Jesus' triumphant tetelestai ('It is finished') in John 19:30.",
       },
     ],
     reflectionPrompt:
@@ -2272,46 +2272,46 @@ export const SCHOLAR_DEEP_ERA_4_5A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What subtle grammatical shift occurs right at the mathematical midpoint of Psalm 23 inside verse 4?",
         options: [
-          "Every verb switches into past-tense lament over lost battles",
-          "David addresses the sheep directly rather than speaking of Yahweh",
-          "The language abruptly shifts from biblical Hebrew into imperial Aramaic",
-          "Third-person description ('He leads… He restores') shifts intimately to second-person prayer ('For YOU are with me')",
+          "Verbs pivot sharply into past lament over defeat",
+          "David turns to address the sheep directly instead",
+          "The poem transitions briefly into imperial Aramaic",
+          "Third-person talk shifts into second-person prayer",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Psa 23:1–4",
         explanation:
-          "Dark canyons move faith from talking *about* God into intimate prayer directly *to* Him—the structural heartbeat of the entire psalm.",
+          "At Psalm 23's exact midpoint (v. 4), 'He leads… He restores' yields to 'You are with me'—dark valleys draw faith from speaking about God into speaking directly to Him.",
       },
       {
         prompt:
           "How does knowing the forceful range of Hebrew rāḏap̄ (H7291) reshape English 'follow' in Psalm 23:6?",
         options: [
-          "It means drifting cautiously far behind at a polite distance",
-          "It refers exclusively to sheep retreating back toward dry pastures",
-          "It describes active, relentless pursuit—goodness and ḥesed literally chasing the believer down every day",
-          "It forbids dwelling near Jerusalem's temple courtyard",
+          "Drifting gently behind at a respectful distance",
+          "Retreating quietly toward safer lowland pastures",
+          "Relentless pursuit actively chasing us home",
+          "Stepping back discreetly outside temple gates",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Psa 23:6; Exod 14:8",
         explanation:
-          "Using the same pursuit verb applied to armies chasing foes flips fear inside out: God's faithful love tirelessly tracks His children home.",
+          "Rāḏap̄ (H7291) normally describes forceful pursuit (e.g., Exod 14:8); Psalm 23:6 flips military dread upside down as goodness and ḥesed tirelessly track God's children home.",
       },
       {
         prompt:
           "What dual significance lives inside the two ancient shepherd tools named in Psalm 23:4 (šēḇeṭ and mišʿeneṯ)?",
         options: [
-          "A heavy defensive club deterring predators paired with a guiding staff steadying and rescuing stumbling sheep",
-          "Two identical measuring sticks used for taxing harvested barley",
-          "A bronze trumpet and silver bowl carried exclusively by temple priests",
-          "Farming sickles borrowed from seasonal wheat reapers",
+          "A defensive club paired with a steady guiding staff",
+          "Two measuring rods used to apportion harvested barley",
+          "A bronze horn and bowl carried by sanctuary priests",
+          "Iron sickles loaned from seasonal hillside reapers",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Psa 23:4; John 10:11",
         explanation:
-          "Both fierce protection and tender guidance belong to the Good Shepherd—giving comfort even where shadows drop darkest.",
+          "Šēḇeṭ (club deterring predators) and mišʿeneṯ (staff steadying sheep) unite fierce protection with gentle guidance in the Good Shepherd (Ps 23:4; John 10:11).",
       },
     ],
     reflectionPrompt:

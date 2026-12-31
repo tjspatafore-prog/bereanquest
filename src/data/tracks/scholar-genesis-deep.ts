@@ -57,21 +57,21 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "Where does the untranslated Hebrew word *ʾēṯ* (Aleph-Tav, `אֵת`) appear in the 7-word Hebrew opening of Genesis 1:1?",
-        options: ["First word", "**Exact center (Word 4 of 7, right between 'God' and 'the heavens').**", "Last word", "It does not appear in Genesis 1:1"],
+        options: ["As the opening word before the temporal clause", "At the exact center, word four of seven", "As the closing word immediately after the earth", "Twice at the start, framing the subject and verb"],
         correctIndex: 1,
-        explanation: "Word 4 of 7 sits like the center stem of a menorah — grammatically marking the definite object while echoing first-and-last *Alpha & Omega*.",
+        explanation: "Word four of seven sits at the exact center of Genesis 1:1, grammatically marking 'the heavens' as a definite direct object while echoing the first-and-last letters of the Hebrew alphabet (compare Rev 1:8).",
       },
       {
         prompt: "What Hebrew word is formed when *Vav* (`ו`) stands between *Aleph* (`א`) and *Tav* (`ת`) — `אוֹת` (*ʾôṯ*, `H226`)?",
-        options: ["Mountain", "**'Sign / covenant mark / token'.**", "River", "Crown"],
+        options: ["A boundary stone marking tribal land", "A sign or covenant token", "A priestly trumpet sounded at feasts", "A royal seal stamped in wet clay"],
         correctIndex: 1,
-        explanation: "*ʾÔṯ* (`H226`) marks God's covenant signs across Genesis and Exodus — from the rainbow to the Passover.",
+        explanation: "Inserting Vav (ו) between Aleph and Tav forms ʾôṯ (H226), the standard Hebrew noun for God's covenant signs across Genesis and Exodus—from Noah's rainbow to the Passover blood.",
       },
       {
         prompt: "Which Old Testament prophecy places *ʾēṯ* right beside the Hebrew verb *dāqar* ('pierced'), fulfilled in John 19:37?",
-        options: ["Obadiah 1:4", "**Zechariah 12:10 ('They will look on Me, whom they have pierced.')**", "Song 2:1", "Ecclesiastes 3:1"],
+        options: ["Isaiah 53:5, describing stripes that bring peace", "Zechariah 12:10, mourning the one pierced", "Psalm 22:16, circling the sufferer's hands", "Daniel 9:26, cutting off an anointed prince"],
         correctIndex: 1,
-        explanation: "YHWH speaking of Himself being *pierced* ties Creation's Creator directly to Calvary's Cross.",
+        explanation: "Zechariah 12:10 reads 'They will look on Me, ʾēṯ whom they have pierced,' placing ʾēṯ directly beside dāqar (H1856). John 19:37 cites this passage at the crucifixion.",
       },
     ],
     reflectionPrompt: "How does seeing the **Pierced Messiah** quietly woven from *Genesis 1:1* to *Zechariah 12:10* to *Revelation 1:8* deepen your awe when opening the Bible?",
@@ -120,15 +120,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "How does the **6-day structure** of Genesis 1 directly answer the twin conditions of *tōhû* ('unformed') and *bōhû* ('unfilled')?",
-        options: ["Days 1–6 ignore verse 2", "**Days 1–3 *form* the 3 realms (solving *tōhû*), and Days 4–6 *fill* those exact 3 realms (solving *bōhû*).**", "Only Day 7 addresses them", "It describes a war against dragons"],
+        options: ["It depicts a primeval defeat that Days 1–6 only partially repair", "Days 1–3 form the three realms and Days 4–6 fill them", "Days 1–6 address only tōhû while Day 7 resolves bōhû through rest", "It narrates a cosmic battle establishing boundaries over rival gods"],
         correctIndex: 1,
-        explanation: "Every single Hebrew word in Genesis 1:2 sets up a symmetrical literary masterpiece.",
+        explanation: "The rhyming pair tōhû wā-ḇōhû ('unformed and unfilled', H8414 + H922) establishes a balanced two-triad architecture: Days 1–3 form the three habitats (solving tōhû), and Days 4–6 fill each habitat (solving bōhû).",
       },
       {
         prompt: "What tender **Deuteronomy 32:11** animal picture shares the exact rare Hebrew verb *mǝraḥepeṯ* ('hovering', Gen 1:2)?",
-        options: ["A roaring lion", "**A mother *eagle* fluttering protectively over her nestlings.**", "A charging warhorse", "A desert snake"],
+        options: ["A lion crouching silently over captured prey", "A mother eagle hovering over her young", "A desert wind scattering dry wilderness dust", "A shepherd watching quietly beside still streams"],
         correctIndex: 1,
-        explanation: "The Holy Spirit wasn't a cold breeze — He brooded over raw earth with vibrant, nurturing anticipation.",
+        explanation: "The rare Piel participle mǝraḥepeṯ (H7363) appears only three times in the Old Testament—including Deuteronomy 32:11, where an eagle flutters protectively over her nestlings.",
       },
     ],
     reflectionPrompt: "Where in your life right now feels *tōhû wā-ḇōhû*—and how does picturing the **Spirit fluttering over it like an eagle** change your prayer?",
@@ -178,15 +178,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "What vital **theological statement** shines through God creating **light on Day 1** three days *before* creating the sun on Day 4?",
-        options: ["Moses forgot astronomy", "**God Himself — not the sun worshipped by Egypt & Babylon — is the ultimate source of light (bookended in Rev 21:23).**", "Darkness wasn't real", "Stars made Day 1"],
+        options: ["Light initially operated as a temporary glow until stars could form", "God alone is the source of light, independent of the sun", "Moses arranged the days strictly by poetic meter rather than order", "Ancient Israel viewed the sun merely as a secondary night lamp"],
         correctIndex: 1,
-        explanation: "From Genesis 1:3 to Revelation 21:23, light belongs to the Creator, never to pagan solar deities.",
+        explanation: "Placing light on Day 1 before the sun on Day 4 demotes the solar deities worshipped by Egypt and Babylon; Revelation 21:23 bookends Scripture by showing God's glory illuminating the New Creation without a sun.",
       },
       {
         prompt: "Where else does Genesis 1's key separation verb *bāḏal* (`H914`) play a major liturgical role in the Torah?",
-        options: ["Counting census taxes", "**Separating sacred temple spaces & holy from common (Exod 26:33; Lev 10:10).**", "Building chariots", "Digging wells"],
+        options: ["Distinguishing clean from unclean land borders after conquest", "Separating sacred space and holy from common", "Dividing tribal inheritances by lot east of the Jordan", "Sorting priestly tithes between Levites and Aaron's sons"],
         correctIndex: 1,
-        explanation: "Genesis 1 quietly frames the entire universe as **God's holy cosmic sanctuary.**",
+        explanation: "Bāḏal (H914) recurs prominently at the Tabernacle veil (Exod 26:33) and in priestly instruction (Lev 10:10), quietly casting Genesis 1 as God's ordered cosmic sanctuary.",
       },
     ],
     reflectionPrompt: "Where in your week do you need to welcome God's sacred *bāḏal* boundaries so light doesn't blur into dark?",
@@ -236,15 +236,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "What exact liturgical role does *mōʿăḏîm* (`H4150`, 'seasons/appointed times') in Genesis 1:14 point toward?",
-        options: ["Zodiac astrology", "**God's *appointed worship festivals* (Leviticus 23 — Passover, Pentecost, Yom Kippur, Tabernacles).**", "Tax collection dates", "Military campaigns"],
+        options: ["Calculating agricultural tax cycles across lunar years", "Marking God's appointed worship festivals", "Scheduling royal processions during the spring equinox", "Determining auspicious dates for crossing borders in battle"],
         correctIndex: 1,
-        explanation: "Even the orbits of sun and moon serve God's redemptive calendar.",
+        explanation: "Mōʿăḏîm (H4150) is the exact term Leviticus 23 uses for Israel's redemptive festival calendar—Passover, Pentecost, Day of Atonement, and Tabernacles—aligning cosmic time with covenant worship.",
       },
       {
         prompt: "How did Genesis 1:27 radically overturn Egyptian and Babylonian ideas of *ṣelem* ('image of a god')?",
-        options: ["Made statues taller", "**Where empires called only the king 'the god's image,' Genesis crowns *every single man and woman* with royal Image-of-God dignity.**", "Reserved it for priests", "Removed human stewardship"],
+        options: ["It restricted the title strictly to Israel's anointed high priests", "It extended royal image-bearing dignity to all humanity", "It replaced earthly kingship with angelic guardianship over nations", "It reserved divine likeness exclusively for male heads of households"],
         correctIndex: 1,
-        explanation: "Every human being carries sacred, irreplaceable worth from Day 6.",
+        explanation: "While Egyptian and Babylonian empires called only the monarch 'the image of the god,' Genesis 1:27 democratizes ṣelem across every man and woman equally.",
       },
     ],
     reflectionPrompt: "Who in your path today is easy to overlook—yet carries the full royal *ṣelem ʾĔlōhîm*?",
@@ -294,15 +294,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "What do the paired Hebrew verbs *ʿāḇaḏ* (`H5647`) and *šāmar* (`H8104`) in Genesis 2:15 consistently describe everywhere else they appear together in the Torah?",
-        options: ["Building ships", "**Levitical priests *ministering in and guarding* the Tabernacle sanctuary (Num 3:7–8; 18:5–6).**", "Baking bread", "Weaving tents"],
+        options: ["Israelite farmers plowing fields and guarding granaries", "Levitical priests serving in and guarding the Tabernacle", "Royal officials administering deeds and protecting city walls", "Elders adjudicating disputes and preserving written treaties"],
         correctIndex: 1,
-        explanation: "Eden wasn't merely a farm — it was **Earth's very first Temple-Sanctuary.**",
+        explanation: "When ʿāḇaḏ ('serve/work', H5647) and šāmar ('keep/guard', H8104) appear together elsewhere in the Pentateuch (Num 3:7–8; 18:5–6), they consistently describe priestly ministry in the Tabernacle—framing Eden as Earth's first sanctuary.",
       },
       {
         prompt: "Who else is repeatedly called *ʿēzer* (`H5828`, 'helper') across the Psalms and Old Testament?",
-        options: ["Junior servants", "**YHWH Himself as Israel's strong rescuing ally (e.g, Ps 33:20; 121:1–2).**", "Foreign kings", "Merchants"],
+        options: ["Apprentice artisans assisting master builders in the court", "YHWH Himself as Israel's strong rescuing ally", "Junior Levites stationed outside the inner sanctuary veil", "Foreign envoys supplying grain treaties during drought"],
         correctIndex: 1,
-        explanation: "*ʿĒzer kǝneḡdô* honors woman as a strong, face-to-face equal partner — never inferior.",
+        explanation: "Far from implying inferiority, ʿēzer (H5828) repeatedly describes God Himself delivering Israel (e.g., Ps 33:20; 121:1–2). Paired with kǝneḡdô ('corresponding to him'), it honors woman as an equal, strong partner.",
       },
     ],
     reflectionPrompt: "Do you enter God's *šāḇaṯ* rest as a sacred gift of grace—or treat rest like guilt-ridden laziness?",
@@ -352,15 +352,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "What pointed Hebrew wordplay links Genesis 2:25 straight into Genesis 3:1?",
-        options: ["Tree & river", "***ʿĂrûmmîm* ('naked & unashamed', 2:25) vs. *ʿārûm* ('crafty / shrewd', 3:1).**", "Gold & dust", "Day & night"],
+        options: ["The garden tree contrasted with the river of exile", "Unashamed nakedness contrasted directly with crafty shrewdness", "The breath of life contrasted with the dust of return", "The spoken blessing contrasted with the silent serpent"],
         correctIndex: 1,
-        explanation: "Without chapter breaks, the phonetic pun hits immediately: innocence met by cunning.",
+        explanation: "Genesis 2:25 describes Adam and Eve as ʿărûmmîm ('naked and unashamed'), immediately juxtaposed with the serpent described as ʿārûm ('crafty/shrewd') in Genesis 3:1—a sharp phonetic pun bridging innocence and temptation.",
       },
       {
         prompt: "Why is *'the Seed (`zeraʿ`) of the woman'* in Genesis 3:15 so astonishing in ancient Hebrew literature?",
-        options: ["Plants don't have seeds", "**In biblical Hebrew, *zeraʿ* ('seed/offspring') consistently traces through the *father* — hinting uniquely at the Virgin-born Messiah (`hûʾ`, singular 'HE').**", "It meant angels", "It meant animals"],
+        options: ["Hebrew poetry normally traces every royal line through the mother", "Hebrew lineage tracks the father, spotlighting a singular male heir", "The noun refers collectively to humanity without signaling an individual", "The phrase echoes Canaanite myths of goddesses conquering serpents"],
         correctIndex: 1,
-        explanation: "Every line of the Old Testament — Seth, Noah, Abraham, Judah, David — watches for **that singular Seed.**",
+        explanation: "In biblical Hebrew, zeraʿ ('seed/offspring') routinely follows the paternal line. Pairing 'her seed' with the singular masculine pronoun hûʾ ('he') introduces a striking anomaly pointing toward the Virgin-born Messiah.",
       },
     ],
     reflectionPrompt: "What subtle *'Did God really say?'* whisper tries to paint God as stingy rather than generous in your life today?",
@@ -410,15 +410,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "What profound Gospel contrast separates Adam & Eve's **fig leaves** (3:7) from YHWH's **tunics of skin** (3:21)?",
-        options: ["Warmer weather", "**Human self-covering withers; God Himself sheds innocent blood to provide a lasting substitutionary covering.**", "Better color", "Bigger pockets"],
+        options: ["Animal skins provided practical warmth outside the garden climate", "Self-made covering gives way to God's costly substitutionary covering", "Fig leaves signaled royal status while skins marked humble servitude", "Adam crafted the tunics himself as a penance for disobedience"],
         correctIndex: 1,
-        explanation: "Every later sacrifice in Leviticus — and Calvary itself — echoes Genesis 3:21.",
+        explanation: "Where humanly stitched fig leaves wither, YHWH Himself provides durable koṯnôṯ ʿôr ('tunics of skin') at the cost of innocent life—foreshadowing both Leviticus's sacrifices and Christ's atonement.",
       },
       {
         prompt: "Where do Eden's **Cherubim** (`H3742`, Gen 3:24) reappear in Israel's later Tabernacle and Temple?",
-        options: ["On the bronze sea", "**Woven directly onto the *veil* guarding the Holy of Holies (Exod 26:31) and overshadowing the Mercy Seat.**", "On Moses' sandals", "On city gates"],
+        options: ["Carved in relief around the outer bronze laver in the courtyard", "Woven into the sanctuary veil and above the mercy seat", "Engraved on the silver trumpets carried by marching priests", "Painted across the wooden doorposts of Israel's tribal homes"],
         correctIndex: 1,
-        explanation: "When that Cherubim-woven veil tore top-to-bottom at Jesus' death, the gate back to God swung open.",
+        explanation: "Eden's cherubim (H3742) reappear woven directly onto the curtain guarding the Holy of Holies (Exod 26:31) and overshadowing the kappōreṯ—visually marking the guarded path back to God's presence.",
       },
     ],
     reflectionPrompt: "What self-made *'fig leaves'* (hiding, excuses, perfectionism) do you still reach for instead of letting God clothe you?",
@@ -468,15 +468,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing chronological fact emerges when you add **Methuselah's** genealogy numbers (`187 + 182 + 600`) in Genesis 5 & 7?",
-        options: ["He survived the Flood", "**They sum to *969* — Methuselah's exact lifespan, meaning he died the *exact year the Flood began*.**", "He died 100 years early", "He built the Ark"],
+        options: ["He outlived the Flood by more than sixty years after leaving the ark", "They sum to 969, placing his death during the exact year the Flood began", "He died roughly forty years before Noah began constructing the ark", "They align his death precisely with the birth of Noah's eldest son"],
         correctIndex: 1,
-        explanation: "The longest life in Scripture is a striking display of God's mercy holding back judgment as long as possible.",
+        explanation: "In the Masoretic chronology, Methuselah fathered Lamech at 187, Lamech fathered Noah at 182, and the Flood arrived when Noah was 600: 187 + 182 + 600 = 969, Methuselah's exact lifespan.",
       },
       {
         prompt: "What do the Hebrew roots of **Mahalalel**, **Jared**, and **Noah** (`H5146`) mean?",
-        options: ["King, Tower, Sea", "**'The Blessed/Praised God', 'Descend/Come Down', and 'Rest / Comfort'.**", "Fire, Rain, Wind", "Sword, Shield, Gate"],
+        options: ["Ruler of Nations, Watchman, and Strong Deliverer", "Praised God, Come Down, and Rest or Comfort", "Mortal Sorrow, Appointed One, and Dwelling Place", "Light of Dawn, Covenant Sign, and Faithful Witness"],
         correctIndex: 1,
-        explanation: "Even Genesis 5's family tree quietly points ahead to the God who *comes down* to give His people *rest.*",
+        explanation: "While scholars weigh debated etymologies across the full list of ten names, Mahalalel ('praised God'), Jared ('descend/come down'), and Noah ('rest/comfort', H5146) reflect well-attested Hebrew roots.",
       },
     ],
     reflectionPrompt: "Where have you skimmed past a 'genealogy chapter' in Scripture—and how does Genesis 5 inspire slower, closer reading?",
@@ -526,15 +526,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "Which is the **only other story** in the entire Old Testament that uses the exact Hebrew word *tēḇāh* (`H8392`, 'ark/chest')?",
-        options: ["Solomon's fleet", "**Baby Moses' pitch-coated basket floating on the Nile (Exodus 2:3, 5).**", "Jonah's ship", "The Ark of the Covenant (which uses *ʾărôn*)"],
+        options: ["Solomon's merchant fleet sailing from Ezion-geber toward Ophir", "Infant Moses' pitch-sealed basket floating on the Nile", "Jonah's wooden vessel departing from Joppa toward Tarshish", "The golden Ark of the Covenant resting in the inner sanctuary"],
         correctIndex: 1,
-        explanation: "Notice the Ark of the Covenant uses *ʾărôn*; *tēḇāh* links **Noah's Flood rescue** directly to **Moses' Exodus rescue.**",
+        explanation: "The Ark of the Covenant uses ʾărôn ('chest'), whereas tēḇāh (H8392) appears exclusively for Noah's Flood vessel and baby Moses' basket (Exod 2:3, 5)—linking two watershed rescues through perilous waters.",
       },
       {
         prompt: "What does the absence of a **rudder or sail** on Noah's *tēḇāh* spiritually teach?",
-        options: ["Noah forgot wood", "**Deliverance through judgment rests 100% in God's sovereign hands, not human self-steering.**", "No wind existed", "It stayed on land"],
+        options: ["Moses simplified the blueprint to emphasize rapid construction", "Deliverance depends wholly on God's sovereign hand, not human control", "Ancient Mesopotamian flood barges universally lacked steering gear", "The vessel was meant to remain moored over the Edenic foothills"],
         correctIndex: 1,
-        explanation: "Noah obeyed, stepped through the **one door**, and trusted **YHWH** to steer the waters.",
+        explanation: "Without rudder, oar, or sail, Noah's tēḇāh teaches radical reliance: Noah entered through the one door and entrusted navigation through judgment entirely to YHWH.",
       },
     ],
     reflectionPrompt: "Where are you gripping an imaginary *rudder* instead of resting safely inside Christ's *tēḇāh*?",
@@ -588,15 +588,15 @@ export const SCHOLAR_GENESIS_DEEP: Lesson[] = [
     quiz: [
       {
         prompt: "Why is Moses' choice of **`kāpar` (`H3722`) and `kōper` (`H3724`)** for 'pitch' in Genesis 6:14 so profoundly significant?",
-        options: ["It was cheaper than tar", "**Instead of normal bitumen (*ḥēmār*), Moses used the *same Hebrew root of Yom Kippur (Atonement / Ransom / Mercy Seat)*.**", "It was painted gold", "Only used on roofs"],
+        options: ["Standard bitumen remained unavailable outside southern Mesopotamia", "It evokes the Hebrew root behind atonement and the mercy seat", "It described a hardened pine resin used solely on temple roofs", "The term functioned as a technical loanword borrowed from Egypt"],
         correctIndex: 1,
-        explanation: "The Ark literally survived judgment waters because it was *atoned/covered* inside and out.",
+        explanation: "Moses uses ordinary bitumen (ḥēmār) in Genesis 11:3 and Exodus 2:3; choosing kāpar (H3722) and kōper (H3724) here deliberately resonates with Yom Kippur ('atonement/ransom/mercy seat').",
       },
       {
         prompt: "What remarkable New Testament date aligns with the **17th day** in Genesis 8:4 once Exodus 12:2 shifted Israel's religious calendar?",
-        options: ["Pentecost", "**Nisan 17 — Resurrection Sunday, three days after Passover (Nisan 14).**", "Day of Trumpets", "Hanukkah"],
+        options: ["Pentecost, fifty days after the Passover sheaf offering", "Nisan 17, corresponding to Resurrection Sunday", "Tishri 10, observed as the annual Day of Atonement", "Abib 14, marking the evening sacrifice of Passover"],
         correctIndex: 1,
-        explanation: "Noah stepped into a **washed new world** on the very calendar day **Jesus walked out of the tomb.**",
+        explanation: "When Exodus 12:2 shifted Israel's religious calendar so Nisan became the first month, the seventh month's 17th day aligned with Nisan 17—three days after Passover (Nisan 14), when Christ rose from the dead.",
       },
     ],
     reflectionPrompt: "How does knowing you are sealed **both inside (`conscience`) AND outside (`standing`)** with Christ's *kōper* quiet fear of judgment?",

@@ -9,6 +9,18 @@ import {
 import { LEVELS, BADGES, type TrackId } from "../src/lib/gamification";
 import { GOAL_PATHS } from "../src/data/goals";
 import { parseScriptureRef } from "../src/lib/scripture-ref";
+import {
+  GOD_CODEX_CARDS,
+  getCodexCardById,
+  getLessonCodexCardIds,
+} from "../src/data/god-codex";
+import {
+  WORD_STUDY_TOPICS,
+  WORD_STUDY_TOPIC_MAP,
+} from "../src/data/word-study-topics";
+import { MORNING_DEVOTIONALS } from "../src/data/devotionals";
+import { MOOD_REFUGE_ITEMS } from "../src/data/mood-refuge";
+import { getLessonLiveItOut } from "../src/data/live-it-out";
 
 const lex = JSON.parse(fs.readFileSync("data/bsb/lexicon.json", "utf8")) as Record<string, unknown>;
 const bookCache = new Map<string, Record<string, { v: number; t: string }[]>>();
@@ -80,6 +92,9 @@ for (const track of ["beginner", "intermediate", "advanced", "scholar", "word-st
   let prevEra = 0;
   const dist = [0, 0, 0, 0];
   let totalQ = 0;
+  let longestCorrect = 0;
+  let parenTells = 0;
+  let exclTells = 0;
   for (const l of ls) {
     const pos = getChronologicalPosition(l);
     if (pos.eraIndex < prevEra) {
@@ -93,10 +108,32 @@ for (const track of ["beginner", "intermediate", "advanced", "scholar", "word-st
         dist[q.correctIndex]++;
         totalQ++;
       }
+      const lens = q.options.map((o) => o.length);
+      const maxLen = Math.max(...lens);
+      if (
+        lens.filter((x) => x === maxLen).length === 1 &&
+        lens[q.correctIndex] === maxLen
+      ) {
+        longestCorrect++;
+      }
+      const cOpt = q.options[q.correctIndex] ?? "";
+      const others = q.options.filter((_, i) => i !== q.correctIndex);
+      if (cOpt.includes("(") && others.every((o) => !o.includes("("))) {
+        parenTells++;
+      }
+      if (cOpt.includes("!") && others.every((o) => !o.includes("!"))) {
+        exclTells++;
+      }
     }
   }
   const pcts = dist.map((c) => ((c / Math.max(totalQ, 1)) * 100).toFixed(1) + "%");
-  console.log(`Quiz key distribution [${track}]:`, dist, `(${pcts.join(", ")})`);
+  const longestPct = (longestCorrect / Math.max(totalQ, 1)) * 100;
+  const parenPct = (parenTells / Math.max(totalQ, 1)) * 100;
+  console.log(
+    `Quiz key distribution [${track}]:`,
+    dist,
+    `(${pcts.join(", ")}) | longest=${longestCorrect}/${totalQ} (${longestPct.toFixed(1)}%) | parenTells=${parenTells} | exclTells=${exclTells}`
+  );
   dist.forEach((c, idx) => {
     const share = c / Math.max(totalQ, 1);
     if (totalQ >= 40 && (share < 0.18 || share > 0.32)) {
@@ -105,6 +142,21 @@ for (const track of ["beginner", "intermediate", "advanced", "scholar", "word-st
       );
     }
   });
+  if (totalQ > 0 && longestPct > 35) {
+    issues.push(
+      `Quiz length bias in ${track}: correct answer is strictly longest ${longestPct.toFixed(1)}% (${longestCorrect}/${totalQ}) — target <= 35%`
+    );
+  }
+  if (exclTells > 0) {
+    issues.push(
+      `Quiz exclamation tell in ${track}: ${exclTells} questions have '!' only in the correct answer`
+    );
+  }
+  if (totalQ > 0 && parenPct > 2) {
+    issues.push(
+      `Quiz parenthesis tell in ${track}: ${parenTells}/${totalQ} (${parenPct.toFixed(1)}%) have '(' only in the correct answer`
+    );
+  }
 }
 
 for (const l of ALL_LESSONS) {
@@ -494,6 +546,92 @@ for (const g of GOAL_PATHS) {
     }
   }
 }
+
+// Validate God Codex cards & 100% active lesson mapping
+for (const card of GOD_CODEX_CARDS) {
+  try {
+    const chs = getBook(card.anchorRef.bookCode);
+    const vs = (chs[String(card.anchorRef.chapter)] || []).filter(
+      (v) => v.v === card.anchorRef.verse
+    );
+    if (vs.length === 0) {
+      issues.push(`Codex card bad anchorRef: ${card.id} -> ${card.anchorRef.label}`);
+    }
+  } catch {
+    issues.push(`Codex card missing book: ${card.id} -> ${card.anchorRef.bookCode}`);
+  }
+}
+for (const l of LESSONS) {
+  if (getLessonCodexCardIds(l).length === 0) {
+    issues.push(`Active lesson unmapped to any God Codex card: ${l.id}`);
+  }
+  if (!getLessonLiveItOut(l).trim()) {
+    issues.push(`Active lesson missing liveItOut step: ${l.id}`);
+  }
+}
+
+// Validate Word Study topic tags (all 282 active lessons)
+const validWsTopics = new Set(WORD_STUDY_TOPICS.map((t) => t.id));
+for (const l of getLessonsByTrack("word-study")) {
+  const tags = WORD_STUDY_TOPIC_MAP[l.id];
+  if (!tags || tags.length === 0) {
+    issues.push(`Word Study lesson missing topic tags: ${l.id}`);
+  } else {
+    for (const t of tags) {
+      if (!validWsTopics.has(t)) {
+        issues.push(`Word Study lesson ${l.id} has invalid topic tag: ${t}`);
+      }
+    }
+  }
+}
+
+// Validate Morning Spark devotionals (60)
+const activeSlugs = new Set(LESSONS.map((l) => l.slug));
+for (const d of MORNING_DEVOTIONALS) {
+  try {
+    const chs = getBook(d.anchorRef.bookCode);
+    const vs = (chs[String(d.anchorRef.chapter)] || []).filter(
+      (v) => v.v >= d.anchorRef.startVerse && v.v <= d.anchorRef.endVerse
+    );
+    if (vs.length === 0) {
+      issues.push(`Devotional bad anchorRef: ${d.id} -> ${d.anchorRef.label}`);
+    }
+  } catch {
+    issues.push(`Devotional missing book: ${d.id} -> ${d.anchorRef.bookCode}`);
+  }
+  if (!activeSlugs.has(d.relatedLessonSlug)) {
+    issues.push(`Devotional bad relatedLessonSlug: ${d.id} -> ${d.relatedLessonSlug}`);
+  }
+  if (!getCodexCardById(d.godAttributeId)) {
+    issues.push(`Devotional bad godAttributeId: ${d.id} -> ${d.godAttributeId}`);
+  }
+}
+
+// Validate Mood Refuge items (10 moods, 30 cards)
+for (const mood of MOOD_REFUGE_ITEMS) {
+  for (const c of mood.cards) {
+    try {
+      const chs = getBook(c.anchorRef.bookCode);
+      const vs = (chs[String(c.anchorRef.chapter)] || []).filter(
+        (v) => v.v >= c.anchorRef.startVerse && v.v <= c.anchorRef.endVerse
+      );
+      if (vs.length === 0) {
+        issues.push(`Mood card bad anchorRef: ${c.id} -> ${c.anchorRef.label}`);
+      }
+    } catch {
+      issues.push(`Mood card missing book: ${c.id} -> ${c.anchorRef.bookCode}`);
+    }
+    if (!activeSlugs.has(c.relatedLessonSlug)) {
+      issues.push(`Mood card bad relatedLessonSlug: ${c.id} -> ${c.relatedLessonSlug}`);
+    }
+    if (!getCodexCardById(c.godAttributeId)) {
+      issues.push(`Mood card bad godAttributeId: ${c.id} -> ${c.godAttributeId}`);
+    }
+  }
+}
+console.log(
+  `Student packs verified: ${GOD_CODEX_CARDS.length} Codex cards, ${MORNING_DEVOTIONALS.length} devotionals, ${MOOD_REFUGE_ITEMS.length} moods (${MOOD_REFUGE_ITEMS.reduce((a, m) => a + m.cards.length, 0)} cards), ${getLessonsByTrack("word-study").length} tagged Word Studies.`
+);
 
 console.log("Issues found:", issues.length);
 if (issues.length > 0) {

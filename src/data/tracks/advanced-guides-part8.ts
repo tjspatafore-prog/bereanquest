@@ -79,14 +79,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Jesus name-drop 'Balaam' in Pergamum (Rev 2:14) and 'Jezebel' in Thyatira (Rev 2:20)?",
       options: [
-        "To claim that two ancient figures had literally resurrected and moved to Asia Minor",
-        "To condemn only private dietary allergies rather than public worship",
-        "As covenantal shorthand identifying real teachers inside those churches urging believers to blend idol-feast compromise with faith in Jesus",
-        "To instruct churches to copy pagan trade-guild rituals so outsiders feel comfortable",
+        "To hint that two historic false teachers still held lingering spiritual influence over local synagogues in Asia Minor",
+        "To warn believers chiefly against minor dietary disagreements that threatened unity during shared church fellowship meals",
+        "As typological shorthand exposing real teachers inside those churches who pressed believers toward idol-feast compromise",
+        "To illustrate how faithful churches should distinguish harmless civic guild banquets from genuine imperial worship",
       ],
       correctIndex: 2,
       explanation:
-        "In apocalyptic letters, OT arch-compromisers serve as typological labels for contemporary errors. Both Balaam and Jezebel pressed God's people to join idolatrous meals and sexual immorality—mirroring the exact civic and guild pressure facing Pergamum and Thyatira.",
+        "In apocalyptic letters, OT arch-compromisers serve as typological labels for contemporary errors. Both Balaam (Num 25:1–3) and Jezebel (1 Ki 16:31) pressed God's people into idolatrous meals and immorality—mirroring the exact civic and guild pressure facing Pergamum and Thyatira.",
       kind: "hermeneutics",
       connectionRef: "Num 25:1–3",
     },
@@ -150,14 +150,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader says, 'Rev 3:8 proves the open door in Philadelphia belongs to wealthy, influential megachurches, while small churches are ineffective.' How does the text overturn that reading?",
       options: [
-        "Jesus explicitly praises Philadelphia for having 'only a little strength,' yet keeping His word and not denying His name—showing Christ's authority, not human size, guarantees the open door",
-        "The Greek word for 'door' actually refers to a locked fortress gate reserved for soldiers",
-        "Jesus promises to close the door until Philadelphia doubles its budget and attendance",
-        "Philadelphia was actually the wealthiest imperial capital in Roman Asia Minor",
+        "Jesus praises Philadelphia for having little strength yet keeping His word, showing His authority opens the door",
+        "The open door anticipates rapid civic expansion once the congregation gains stronger wealth and public influence",
+        "Christ promises lasting influence strictly to historic churches situated along major imperial trade corridors",
+        "The key of David rewards numerical growth first, confirming outward stability as the chief proof of faithfulness",
       ],
       correctIndex: 0,
       explanation:
-        "In Rev 3:7–8, the One who holds the Key of David sovereignly opens the door precisely for a faithful, vulnerable congregation with 'little strength.' Power flows from Christ's fidelity, not civic clout.",
+        "In Rev 3:7–8, the One who holds the Key of David (Isa 22:22) sovereignly opens the door precisely for a faithful, vulnerable congregation with 'little strength' that did not deny His name. Power flows from Christ's fidelity, not civic clout.",
       kind: "hermeneutics",
       connectionRef: "Isa 22:22",
     },
@@ -227,14 +227,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many sermons claim Rev 3:15–16 means 'Jesus prefers passionate atheists over halfway Christians.' What historical-contextual mistake drives that claim?",
       options: [
-        "Laodicea had no water supply of any kind and imported ice exclusively from Rome",
-        "The word 'lukewarm' in Greek literally meant 'hostile to authority'",
-        "Jesus was addressing Roman tax collectors outside the city rather than believers inside the church",
-        "It misses the Lycus Valley water contrast: Hierapolis's hot springs healed and Colossae's cold snowmelt refreshed—so both hot and cold are beneficial, whereas Laodicea's tepid aqueduct water was useless and nauseating",
+        "It assumes hot refers strictly to outward zeal while overlooking how Laodicea prized steady civic moderation",
+        "It reduces the rebuke to private emotional enthusiasm instead of calling out self-satisfied wealth inside the church",
+        "It misses that Jesus addresses lukewarmness chiefly as an invitation to intellectual clarity rather than repentance",
+        "It misses the Lycus Valley water contrast: hot healed and cold refreshed, while tepid aqueduct water was useless",
       ],
       correctIndex: 3,
       explanation:
-        "Neither 'hot' nor 'cold' represents spiritual death here. Both extremes serve real good (medicinal heat, refreshing cold), while lukewarmness mirrors Laodicea's smug, flat, unrefreshing self-sufficiency.",
+        "Hierapolis's hot springs healed and Colossae's cold snowmelt refreshed—so neither 'hot' nor 'cold' represents spiritual death here. Laodicea's mineral-heavy tepid aqueduct water was flat and nauseating, mirroring its smug self-sufficiency.",
       kind: "hermeneutics",
       connectionRef: "Rev 3:15–16",
     },
@@ -313,14 +313,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why is the 'Hear vs. See' shift between Rev 5:5 and 5:6 considered a master hermeneutical key for the whole book of Revelation?",
       options: [
-        "It shows John had failing eyesight and needed the elder to describe a completely different figure",
-        "It reveals how Jesus reinterprets Old Testament messianic victory through His cross: the Lion triumphs by self-sacrificial slaughter as the Lamb, governing how we read every later war symbol in Revelation",
-        "It proves the Lion replaces the Lamb after chapter 6 so mercy ends once seals break",
-        "It teaches that Old Testament prophecies like Genesis 49:9 were canceled and irrelevant to Jesus",
+        "It marks a transition where gentle mercy in the early chapters gives way to militant conquest after the seals open",
+        "It shows how the Lion conquers through sacrificial slaughter as the Lamb, shaping how every war symbol reads",
+        "It suggests the Old Testament promise of a Davidic Lion proved insufficient and required replacement by a new image",
+        "It treats the two titles as alternating roles Jesus assumes in different eras rather than one unified victory",
       ],
       correctIndex: 1,
       explanation:
-        "Revelation consistently interprets what John hears with what he sees (again in Rev 7:4/9). The Lion of Judah does not abandon kingship; He achieves cosmic victory through sacrificial love—so Revelation's warfare imagery is fundamentally cruciform.",
+        "Revelation consistently interprets what John hears with what he sees (again in Rev 7:4/9). Judah's Lion (Gen 49:9–10) does not abandon kingship; He wins cosmic victory through self-sacrificial love as the slain Lamb (Isa 53:7)—making Revelation's warfare imagery fundamentally cruciform.",
       kind: "hermeneutics",
       connectionRef: "Gen 49:9–10",
     },
@@ -399,14 +399,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone sees the white horse in Rev 6:2 and immediately assumes it is Jesus returning—ignoring the red, black, and pale horses that follow. What careful reading corrects this?",
       options: [
-        "The white horse actually belongs to Moses leading the Exodus army",
-        "Horses in Revelation always symbolize angels delivering harvest grain",
-        "Only the fifth seal comes from the Lamb's scroll; the first four are broken by Satan",
-        "All four horses come from the same group (echoing Zechariah's patrolling horses) and receive a crown/bow to depict recurring imperial conquest, followed immediately by war, famine, and death—whereas Christ appears later in Rev 19:11 with unambiguous titles and no bow",
+        "White imagery always identifies Christ directly, leaving the remaining three horses to depict opposing forces",
+        "The first horse portrays an early spread of the Gospel that gradually triggers backlash across the other seals",
+        "Only the fifth seal operates under God's sovereign control while the four horsemen ride independently of the Lamb",
+        "All four ride together as Zechariah-like symbols of fallen conquest, unlike Christ's unambiguous return in chapter 19",
       ],
       correctIndex: 3,
       explanation:
-        "Seal 1 mimics Christ superficially ('white'), yet John withholds Jesus' titles and pairs it directly with war, famine, and death—all under the passive limit 'was given'—exposing fallen conquest before the true White Rider arrives in Rev 19:11.",
+        "Seal 1 mimics Christ superficially ('white'), yet John withholds Jesus' titles and pairs it directly with war, famine, and death—all under the passive limit 'was given.' The true White Rider arrives unambiguously in Rev 19:11 without a bow.",
       kind: "hermeneutics",
       connectionRef: "Rev 19:11",
     },
@@ -476,14 +476,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What literary device links the '144,000' John hears in Rev 7:4 with the 'multitude too large to count' he sees in Rev 7:9?",
       options: [
-        "The exact same 'Hear then See' apocalyptic re-imaging used in Rev 5:5–6 (hearing Lion, seeing Lamb), portraying the single covenant people as both a complete symbolic army (12×12×1,000) and an uncountable global family",
-        "A chronological contradiction proving two different editors spliced unrelated poems together",
-        "A strict census requiring believers to relocate to Jerusalem before worshiping together",
-        "A distinction claiming the 144,000 stand outside heaven while only Gentiles enter the temple",
+        "The same hear-then-see twist as chapter 5, imaging one covenant people as a symbolic army and global family",
+        "A sequential distinction placing a loyal Jewish remnant in heaven first before inviting Gentile nations afterward",
+        "A literal wartime enrollment describing those who escape earthly tribulation while the multitude endures it",
+        "Two separate groups gathered from unrelated covenants who unite only during the closing songs around the throne",
       ],
       correctIndex: 0,
       explanation:
-        "Just as the Lion IS the slain Lamb in Rev 5, the numbered covenant army heard in 7:4 IS the boundless multinational crowd seen in 7:9—celebrating Sukkot under God's sheltering tent (skēnōsei).",
+        "Just as the Lion heard in Rev 5:5 IS the slain Lamb seen in 5:6, the numbered covenant army heard in 7:4 (12×12×1,000) IS the uncountable multinational crowd seen in 7:9—celebrating Sukkot under God's sheltering tent (skēnōsei).",
       kind: "hermeneutics",
       connectionRef: "Lev 23:40",
     },
@@ -562,14 +562,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A sensationalist commentary treats the first four trumpets (Rev 8:7–12) as random natural disasters completely unrelated to the prayers in 8:3–5 or the Exodus. What does a literary reading reveal?",
       options: [
-        "Trumpets and incense share no link because the censer is thrown away before angels appear",
-        "The one-third fraction means angels ran out of power and failed to reach the rest of the earth",
-        "The angel hurls fire straight from the prayer altar to launch the trumpets—and their hail, blood, bitter water, and darkness intentionally replay Egypt's warning plagues at 'one-third' intensity to call nations to repentance before final judgment",
-        "The eagle in 8:13 announces that God's mercy is permanently revoked before the fifth trumpet sounds",
+        "The incense scene ends before the judgments start, separating quiet intercession from the unfolding cosmic crises",
+        "The one-third scope highlights a partial victory where evil temporarily resists the fullness of heavenly judgment",
+        "Fire from the prayer altar launches Exodus-like warning plagues scaled to one-third to call nations toward repentance",
+        "Each trumpet maps straight onto a modern technological disaster detached from Israel's earlier deliverance story",
       ],
       correctIndex: 2,
       explanation:
-        "Rev 8 ties the altar prayers directly to world history (8:5). Just like Exodus's escalating plagues, the limited one-third scope warns stubborn empires loudly while preserving space to repent.",
+        "Rev 8 ties the altar prayers directly to world history (8:5). Just like Exodus's escalating plagues (hail, blood, bitter water, darkness), the limited one-third scope warns stubborn empires loudly while preserving space to repent.",
       kind: "hermeneutics",
       connectionRef: "Ps 141:2",
     },
@@ -648,14 +648,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Rev 11:4 specifically identify the Two Witnesses as 'the two olive trees and the two lampstands'?",
       options: [
-        "To teach that literal agricultural crops would replace sermons during the final era",
-        "It merges Zechariah 4's Spirit-supplied olive trees with Revelation 1:20's lampstands (churches)—portraying the Spirit-empowered witnessing community carrying Law-and-Prophets testimony like Moses and Elijah",
-        "To argue that only two isolated individuals on earth are permitted to preach",
-        "Because olive wood was used exclusively to build Roman siege engines",
+        "To hint that miraculous agricultural signs will accompany final prophetic proclamation across the nations",
+        "It merges Zechariah's olive trees and Revelation's church lampstands to portray the Spirit-empowered witnessing church",
+        "To limit authoritative end-time testimony strictly to two isolated individuals working outside local congregations",
+        "To contrast Israel's past temple furnishings with a wholly new sanctuary detached from Moses and the prophets",
       ],
       correctIndex: 1,
       explanation:
-        "John already defined lampstands in Rev 1:20 as churches. Layering Zechariah 4's olive trees and Moses/Elijah's signs onto Deuteronomy 19:15's two-witness courtroom law paints the faithful witnessing church.",
+        "John already defined lampstands in Rev 1:20 as churches. Layering Zechariah 4's Spirit-supplied olive trees and Moses/Elijah's signs onto Deuteronomy 19:15's two-witness courtroom law paints the faithful witnessing church.",
       kind: "hermeneutics",
       connectionRef: "Zech 4:2–6",
     },
@@ -734,14 +734,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many readers view Rev 12:1–5 solely as a literal futuristic space battle still waiting to happen. What textual clues anchor this chapter in Israel's story and Christ's first coming?",
       options: [
-        "The mention of 1,260 days proves the child cannot be Jesus",
-        "The dragon explicitly succeeds in stopping the child from ruling the nations",
-        "The title 'ancient serpent' refers to a sea creature unrelated to Genesis 3",
-        "The woman's sun-moon-twelve-star imagery mirrors Joseph's dream of Israel (Gen 37:9), while she gives birth to the male Child who rules with an iron scepter (Ps 2:9) and is caught up to God's throne (Ascension)",
+        "The wilderness refuge of 1,260 days places every event in the chapter beyond the horizon of first-century history",
+        "The heavenly battle portrays a conflict awaiting completion before the Accuser loses standing before God's throne",
+        "The dragon imagery derives purely from pagan myth without echoing Genesis' promise concerning the ancient serpent",
+        "Sun, moon, and twelve stars echo Israel bearing the royal Child caught up to God's throne",
       ],
       correctIndex: 3,
       explanation:
-        "Rev 12 retells Israel's messianic story, Christ's birth/ascension, and Satan's courtroom expulsion ('the Accuser thrown down')—showing why believers overcome not by sword but by the Lamb's blood and faithful witness (12:11).",
+        "Rev 12 retells Israel's messianic story (Gen 37:9), Christ's birth and Ascension (Ps 2:9), and Satan's courtroom expulsion ('the Accuser thrown down')—showing why believers overcome by the Lamb's blood and faithful witness (12:11).",
       kind: "hermeneutics",
       connectionRef: "Gen 3:15",
     },
@@ -820,14 +820,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which combination of historical and biblical clues keeps readers from turning the 'mark' and '666' (Rev 13:16–18) into anxious modern barcode or microchip conspiracies?",
       options: [
-        "The hand-and-forehead placement parodies Deut 6:8's Shema (allegiance of deeds and mind), seven stands for perfection so 666 triples falling short, and Hebrew gematria for 'Nero Caesar' equals 666 (while the Latin-spelled variant equals 616)",
-        "John wrote in English using modern retail UPC numbers",
-        "The beast explicitly forbids owning scrolls or speaking Greek in public",
-        "Because 666 is a blessing number honoring King Solomon's annual gold tribute without any warning",
+        "It parodies Deuteronomy's Shema seal, triples falling short of seven, and sums Nero Caesar in Hebrew gematria",
+        "It forecasts an inevitable commercial system tied directly to modern digital identification and global banking",
+        "It records a cryptic curse aimed strictly at first-century local trade guilds with little relevance to allegiance",
+        "It uses six as an emblem of royal wisdom recalling Solomon's annual gold tribute without carrying any warning",
       ],
       correctIndex: 0,
       explanation:
-        "John explicitly calls readers to 'wisdom' and 'insight'—recognizable to first-century Jewish Christians versed in Daniel 7, Deuteronomy 6:8, and Hebrew gematria (NRWN QSR = 666; NRW QSR = 616). The core test is always allegiance, never accidental technology.",
+        "Hand-and-forehead placement parodies Deut 6:8's Shema (loyal deeds and mind), 666 triples falling short of perfection (7), and Hebrew gematria for 'Nero Caesar' equals 666 (Latin variant 616). The core test is always allegiance, never accidental technology.",
       kind: "hermeneutics",
       connectionRef: "Deut 6:8",
     },
@@ -906,14 +906,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does John place the Lamb standing on Mount Zion (Rev 14:1) and the angel proclaiming the 'eternal gospel' (14:6) RIGHT after the terrifying beasts of chapter 13?",
       options: [
-        "Because the beasts actually converted and stepped aside willingly",
-        "To announce that only first-century residents of Judea can hear the Gospel",
-        "To reassure pressured believers that the Lamb's redeemed community stands unshaken under God's true Seal—and that God's saving Gospel flies out to every nation before judgment falls",
-        "To show that believers escape earthly suffering by living permanently on a physical mountain today",
+        "It marks a chronological pause proving beastly persecution ends entirely once the church retreats to safety",
+        "It narrows the eternal gospel promise to first-century Judea before the final plagues sweep across the nations",
+        "It assures pressured saints that the Lamb's people stand secure and the gospel reaches every nation before judgment",
+        "It suggests the faithful escape spiritual conflict by relocating physically away from empire toward Mount Zion",
       ],
       correctIndex: 2,
       explanation:
-        "Apocalyptic juxtaposition cures fear: beastly power looks overwhelming in ch. 13, so ch. 14 immediately lifts believers' eyes to the Lamb's unshakeable ownership (firstfruits wearing the Father's name) and global gospel grace.",
+        "Apocalyptic juxtaposition cures fear: beastly power looks overwhelming in ch. 13, so ch. 14 immediately lifts believers' eyes to the Lamb's unshakeable ownership (firstfruits wearing the Father's name) and global gospel grace (14:6).",
       kind: "hermeneutics",
       connectionRef: "Ps 2:6",
     },
@@ -992,14 +992,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many pop-culture timelines imagine Rev 16:16 ('Armageddon') as a massive, drawn-out human tank battle that decides whether God wins. What textual fact overturns that idea?",
       options: [
-        "The kings explicitly refuse to leave the Euphrates riverbanks",
-        "Rev 16 invokes Megiddo—classic OT shorthand for God's decisive rescue (Judges 4–7)—and skips straight from gathering the kings (16:16) to God simply speaking 'It is done!' (16:17) with zero protracted fight",
-        "The Song of Moses in Rev 15:3 predicts that human armies will rebuild Solomon's temple first",
-        "John says the word Armageddon means 'treaty of peace' in Aramaic",
+        "The kings gather to negotiate an uneasy truce, postponing decisive judgment until later visions complete the story",
+        "Megiddo recalls God's decisive rescue, moving straight from gathering kings to 'It is done' with no drawn-out battle",
+        "The bowl sequence hints that human coalitions can momentarily stall heavenly victory before reinforcements arrive",
+        "The title Armageddon functions primarily as a literal military forecast detailing tactics for final earthly conflict",
       ],
       correctIndex: 1,
       explanation:
-        "Notice how restrained Scripture is compared to modern thrillers: evil gathers arrogantly, Christ warns believers to stay awake (16:15), and God's sovereign verdict ends the rebellion instantly.",
+        "Notice how restrained Scripture is compared to modern thrillers: invoking Megiddo (Judg 4–7; 5:19–21), evil gathers arrogantly, Christ warns believers to stay awake (16:15), and God's sovereign verdict ('It is done!', 16:17) ends rebellion instantly.",
       kind: "hermeneutics",
       connectionRef: "Judg 5:19–21",
     },
@@ -1087,14 +1087,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does John adapt Ezekiel 27's lament over Tyre and cap Babylon's 28-item shipping manifest with 'bodies and souls of slaves' (Rev 18:13)?",
       options: [
-        "To forbid all craftsmanship, music, and honest trade inside Christian communities forever",
-        "To give Roman merchants a financial blueprint for avoiding future shipping losses",
-        "To praise Babylon's cultural achievements as innocent losses unrelated to justice",
-        "To expose how proud empires—from Tyre to Babylon to Rome and beyond—fuel glittering luxury by reducing image-bearers to disposable commodities, calling believers out of complicity",
+        "To discourage honest craftsmanship, maritime commerce, and music inside faithful communities opposing luxury",
+        "To portray Tyre and Rome strictly as cautionary economic failures detached from moral accountability before God",
+        "To mourn the loss of glittering cultural achievements as neutral treasures swept away by sudden natural disaster",
+        "To expose empires that fuel luxury by treating image-bearers as cargo, calling God's people out of complicity",
       ],
       correctIndex: 3,
       explanation:
-        "Notice Rev 18:22–23 mourns the loss of craft, music, lamps, and weddings—good gifts ruined by greed. What God condemns is an economic idol built on slavery and the blood of saints (18:24).",
+        "Rev 18:22–23 mourns the loss of craft, music, lamps, and weddings—good gifts ruined by greed. Capping the 28-item manifest with 'bodies and souls of slaves' (18:13) condemns an economic idol built on slavery and the blood of saints (18:24).",
       kind: "hermeneutics",
       connectionRef: "Jer 51:63–64",
     },
@@ -1173,14 +1173,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader treats Rev 19:13–15 as depicting Jesus winning a physical sword-fight in literal armor. Which details inside those exact verses demand a symbolic, theological reading?",
       options: [
-        "His robe is dipped in blood BEFORE the clash even begins, His name is 'The Word of God,' and His sole weapon proceeds from His mouth—signaling sovereign truth, echoing Isa 11:4 and 2 Thess 2:8",
-        "The white horses are described as armored tanks imported from Persia",
-        "The angel explicitly forbids John from treating the sword symbolically",
-        "Jesus discards the sword in verse 15 and relies solely on the armies behind Him to fight",
+        "His robe is bloody beforehand, His name is Word of God, and His sole weapon issues from His mouth as truth",
+        "The heavenly armies ride behind Him equipped with steel swords to execute judgment alongside their returning King",
+        "The crimson garment anticipates wounds suffered during a fierce physical duel that settles the fate of the nations",
+        "John frames the clash literally to stress that spoken proclamation yields to physical force at history's close",
       ],
       correctIndex: 0,
       explanation:
-        "Note also Rev 19:14: the heavenly armies wear bright clean linen, carrying no steel weapons at all! Christ's victory is wrought entirely by His faithful Word (and blood already shed at Calvary / Isa 63).",
+        "Even the heavenly armies wear bright clean linen with no steel weapons (19:14)! Christ's robe is stained before battle begins (Calvary / Isa 63), and the sword from His mouth symbolizes His decisive spoken Word (Isa 11:4; 2 Thess 2:8).",
       kind: "hermeneutics",
       connectionRef: "Isa 11:4",
     },
@@ -1259,14 +1259,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Christians hold differing faithful views on the 'thousand years' (Rev 20:1–6). Which hermeneutical posture best honors Scripture's text and Christian unity?",
       options: [
-        "Splitting fellowships immediately over millennial charts while neglecting the Great White Throne",
-        "Reading the thousand years as proving Jesus shares equal authority with Satan forever",
-        "Holding secondary timeline questions with humble charity while uniting firmly on Rev 20's unmistakable core: Satan is bound and doomed, Death itself dies forever, final justice is spotless, and grace in the Book of Life saves",
-        "Skipping Rev 20 entirely because apocalyptic numbers carry zero theological meaning",
+        "Treating one exact millennial diagram as essential to orthodoxy while setting aside disputes over final judgment",
+        "Avoiding the chapter entirely in church teaching because apocalyptic numbers defy any reliable spiritual meaning",
+        "Holding secondary timelines with charity while uniting on Christ's victory, final justice, and grace in the Book of Life",
+        "Reading the thousand years as a tense standoff granting Satan recurring equal authority over the redeemed creation",
       ],
       correctIndex: 2,
       explanation:
-        "Whether read as pre-, a-, or post-millennial, orthodox believers agree completely on the towering theological centers of Rev 20: Christ's total victory over Satan, universal accountability before the White Throne, the abolition of Death, and security in the Book of Life.",
+        "Whether read as pre-, a-, or post-millennial, orthodox believers agree firmly on Rev 20's towering core: Satan is bound and doomed, Death itself dies forever, White Throne justice is spotless, and salvation rests in the Book of Life.",
       kind: "hermeneutics",
       connectionRef: "1 Cor 15:24–26",
     },
@@ -1345,14 +1345,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone reads Rev 21:16 ('12,000 stadia in length, width, and height') strictly as a literal real-estate measurement without checking Solomon's temple. What crucial biblical echo gets missed?",
       options: [
-        "12,000 stadia simply means the city is smaller than first-century Ephesus",
-        "Israel's temple had round walls designed to mirror Roman amphitheaters",
-        "Ezekiel 48 excluded all tribal names from the city's gates",
-        "A perfect cube mirrors the 20×20×20-cubit Holy of Holies (1 Ki 6:20)—proclaiming that the entire Bride-City IS God's unbarriered inner sanctuary, explaining why John sees zero separate temple building in 21:22",
+        "The vast measurements simply underline real-estate grandeur, leaving earlier temple proportions behind as obsolete",
+        "The cubic frame adapts Greco-Roman urban planning ideals portraying civic symmetry as heaven's highest aesthetic",
+        "John highlights identical dimensions mainly to show how every tribal district shares equal commercial prosperity",
+        "A perfect cube mirrors the Holy of Holies, declaring the whole Bride-City is God's unbarriered inner sanctuary",
       ],
       correctIndex: 3,
       explanation:
-        "12 × 1,000 cubed multiplies covenant fullness into cosmic scale. Together with Exodus 28's foundation jewels and Ezekiel 48's tribal gates, the cube reveals God's people dwelling wholly inside the Holy of Holies forever.",
+        "A cube of 12,000 stadia scales up the 20×20×20-cubit Holy of Holies (1 Ki 6:20) to cosmic fullness—explaining why John sees zero separate temple building in 21:22. Together with Exod 28's jewels and Ezek 48's gates, God's people dwell wholly inside His presence.",
       kind: "hermeneutics",
       connectionRef: "1 Ki 6:20",
     },
@@ -1446,14 +1446,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Notice the sharp contrast between Dan 12:4 ('seal up the words') and Rev 22:10 ('Do not seal up the words of prophecy'). What covenant shift explains that opposite command?",
       options: [
-        "John forgot Daniel's instruction and accidentally contradicted earlier prophecy",
-        "With Messiah's death, resurrection, and Spirit outpouring already launched, 'the time is near'—God's decisive end-time era has dawned, so the gospel-prophecy stays wide open for the church to proclaim right now",
-        "Daniel's prophecy applied only to Babylon, whereas Revelation applies only after the literal city sinks",
-        "Revelation is sealed until readers compute secret calendar dates for the end",
+        "John modifies Daniel's caution mainly because late apocalyptic writings prized open circulation over careful secrecy",
+        "With Messiah's work launched, the time is near—so the gospel-prophecy stays wide open for the church to proclaim",
+        "Daniel sealed prophecies meant for Babylon alone while Revelation speaks solely to final events beyond human history",
+        "Keeping the scroll unsealed encourages readers to calculate hidden dates before the appointed hour arrives",
       ],
       correctIndex: 1,
       explanation:
-        "Daniel looked far ahead across centuries; John writes inside the already-inaugurated last days launched by Jesus' resurrection. Thus Revelation is meant to be read aloud, kept, and lived immediately—not locked away.",
+        "Daniel (12:4) looked far ahead across centuries; John writes inside the already-inaugurated last days launched by Jesus' resurrection and Spirit outpouring. Thus Revelation is meant to be read aloud, kept, and lived immediately—not locked away.",
       kind: "hermeneutics",
       connectionRef: "Dan 12:4",
     },
@@ -1523,14 +1523,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A summary calls Revelation 21–22 'just pressing Ctrl+Z to rewind humanity back to Genesis 2.' What vital canonical nuance does that oversimplify?",
       options: [
-        "Scripture does not merely rewind to an unpopulated garden; it consummates history into a glorified garden-city enriched with the healed glory of every nation and Christ's unveiled face",
-        "Genesis 1–2 contains no trees, rivers, or human calling to compare with Revelation 22",
-        "Revelation 22 completely deletes all earthly geography and physical resurrection",
-        "Genesis 1:1–5 only concerns Israel's exodus rather than cosmic creation",
+        "It consummates history in a glorified garden-city holding healed nations' glory and Christ's unveiled face",
+        "It emphasizes pure recovery of Eden's original simplicity, leaving later cultural history outside the New Creation",
+        "It pictures final renewal strictly as heavenly worship detached from renewed earth, rivers, and physical bodies",
+        "It uses garden imagery loosely without tracing real continuity back to humanity's royal calling in Genesis",
       ],
       correctIndex: 0,
       explanation:
-        "Redemption is never bare repair. Every major Gen 1–3 motif returns elevated—garden becomes city, raw creation becomes glorified New Creation, and humanity steps back into Gen 1:26's royal vocation forever (Rev 22:5).",
+        "Redemption is never bare Ctrl+Z repair. Every major Gen 1–3 motif returns elevated—garden becomes city, raw creation becomes glorified New Creation, nations bring healed glory in, and humanity resumes Gen 1:26's royal vocation forever (Rev 22:5).",
       kind: "hermeneutics",
       connectionRef: "Rev 22:1–5",
     },
@@ -1609,14 +1609,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A Bible teacher insists, 'The scarlet cord Rahab hung out (Josh 2:18) proves every red object in the Old Testament secretly encodes the cross, regardless of historical context.' What typology guardrail is being broken?",
       options: [
-        "Red objects are strictly banned from typological teaching under Hebrews 10:1",
-        "The teacher forgot to quote Genesis 1:1 alongside Joshua 2",
-        "Sound typology demands real historical grounding, clear textual correspondence, and escalation in Christ—never detached color-coding or private allegory that ignores the original context",
-        "Typology applies only to the book of Romans and never to Old Testament narratives",
+        "It relies on Old Testament narrative imagery when typology belongs solely inside explicit apostolic epistles",
+        "It elevates New Testament clarity too early without acknowledging shadows hidden across ordinary material colors",
+        "Sound typology requires historical grounding, clear correspondence, and escalation in Christ—not arbitrary color codes",
+        "It overlooks how every concrete object in Joshua functions as a coded picture waiting for private spiritual discovery",
       ],
       correctIndex: 2,
       explanation:
-        "Arbitrary allegory ignores authorial intent; sound typology honors what actually happened in history (e.g., Adam, Passover, Yom Kippur) and tracks God's escalating pattern culminating in Jesus.",
+        "Arbitrary allegory ignores authorial intent; sound typology honors real historical events (Adam, Passover, Yom Kippur) and tracks God's escalating pattern culminating in Jesus.",
       kind: "hermeneutics",
       connectionRef: "Rom 5:14",
     },
@@ -1686,14 +1686,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone cites a single proverb as an airtight, exception-free mechanical guarantee and condemns a suffering friend whose life looks different. Which literary reality from Prov 26:4–5 corrects this error?",
       options: [
-        "Proverbs are secretly written to contradict each other so readers ignore the book",
-        "Hebrew wisdom literature skips poetry entirely and functions like modern statute law",
-        "Narratives always command readers to copy every flaw their heroes commit",
-        "Proverbs express general wisdom truths requiring discernment for the right situation—shown vividly when Prov 26:4 and 26:5 sit side by side—and must be balanced alongside Job and Ecclesiastes",
+        "Proverbs carry conflicting advice because ancient editors compiled competing sayings without resolving the tension",
+        "Hebrew wisdom statements operate like binding covenant statutes whose outcomes apply mechanically in every case",
+        "Biblical narrative and wisdom genres share identical rules, allowing readers to extract uniform promises from either",
+        "Proverbs express general wisdom calling for discernment, balanced beside Job and Ecclesiastes in real life",
       ],
       correctIndex: 3,
       explanation:
-        "Good readers never read a poem like a traffic ticket or a proverb like an unconditional prophecy. Genre shapes how every inspired sentence delivers truth.",
+        "Prov 26:4 and 26:5 sit side by side to teach situational discernment. Good readers never read a poem like a traffic ticket or a proverb like an unconditional guarantee—genre shapes how every inspired sentence delivers truth.",
       kind: "hermeneutics",
       connectionRef: "Prov 26:4–5",
     },
@@ -1763,14 +1763,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does Jesus' pause in Luke 4:19–20 (stopping right before Isa 61:2b's 'day of vengeance') illustrate about Old Testament prophecy?",
       options: [
-        "That Jesus rejected God's justice permanently and deleted Isaiah 61:2b from the canon",
-        "Prophetic foreshortening: prophets often saw Messiah's First and Second Comings like twin mountain peaks stacked together, without showing the vast valley of gospel grace spanning between them",
-        "That Nazareth's synagogue scroll was accidentally torn right before the vengeance clause",
-        "That Hebrew punctuation literally contains a 2,000-year-long comma symbol",
+        "Jesus postponed divine justice permanently, reading vengeance as a superseded expectation replaced by mercy",
+        "Prophetic foreshortening stacks First and Second Comings like twin peaks, hiding the gospel valley spanning between",
+        "The pause simply reflects synagogue reading custom, concluding each Sabbath excerpt before harsher concluding lines",
+        "Isaiah wrote two unrelated oracles combined later, allowing Jesus to select the comforting half without tension",
       ],
       correctIndex: 1,
       explanation:
-        "The '2,000-year comma' is a vivid teaching illustration—not literal Hebrew punctuation—explaining Already/Not Yet theology: the Kingdom's favor arrived in Jesus' First Coming, while final vengeance awaits His Second.",
+        "Prophetic foreshortening explains Already/Not Yet theology: prophets viewed Christ's First and Second Comings stacked together without showing the vast valley of gospel grace spanning between Isa 61:2a (favor) and 61:2b (vengeance).",
       kind: "hermeneutics",
       connectionRef: "Isa 61:1–2",
     },
@@ -1849,14 +1849,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A critic claims, 'Old Testament covenant theology is pure legalism—obey first, and maybe God will rescue you later.' What structural fact in Exodus 19–20 disproves this?",
       options: [
-        "Grace/rescue always comes FIRST ('I carried you on eagles' wings,' 'who brought you out of Egypt'), and stipulations follow strictly as grateful covenant loyalty—matching 2nd-millennium Hittite treaty form",
-        "Exodus 19 contains curses only, with no promise of blessing or priestly calling",
-        "The Ten Commandments were given in Egypt before Passover to earn the plagues",
-        "Deuteronomy 28 promises blessing to every empire regardless of loyalty to YHWH",
+        "Rescue always comes first, and stipulations follow as grateful covenant loyalty matching ancient treaty form",
+        "Exodus 19 pairs obedience and rescue evenly, making Israel's continued blessing depend on earning redemption first",
+        "Sinai's commandments precede Passover deliverance, establishing legal merit as the foundation of Israel's calling",
+        "Hittite treaty patterns merely shape literary style without carrying any implication for grace preceding obligation",
       ],
       correctIndex: 0,
       explanation:
-        "Biblical order is non-negotiable: deliverance precedes demand (indicative before imperative). Understanding ancient suzerain treaty prologues guards against distorting Sinai into cold legalism.",
+        "Biblical order is non-negotiable: deliverance precedes demand (indicative before imperative). Exodus 19:4 ('I carried you on eagles' wings') and 20:2 ('who brought you out of Egypt') mirror 2nd-millennium Hittite suzerain treaty prologues, refuting cold legalism.",
       kind: "hermeneutics",
       connectionRef: "Exod 19:4–6",
     },
@@ -1941,14 +1941,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which linguistic clue in Gen 2:15 confirms Eden functioned as humanity's first temple-sanctuary, launching the arc fulfilled in Rev 21:22?",
       options: [
-        "Genesis 2:15 explicitly lists Solomon's marble pillars standing beside the river",
-        "The Greek Septuagint calls the Euphrates the 'Jordan'",
-        "Eden was located west of the Mediterranean Sea without any eastern entrance",
-        "Hebrew 'cultivate and keep' (ʿāḇaḏ & šāmar) are the exact paired verbs used later in Numbers 3:7–8 for Levitical priests guarding and serving the sanctuary",
+        "The garden narrative includes architectural stonework mirroring Solomon's later porch pillars beside the river",
+        "Eden's river system follows the identical geographical route described later in Ezekiel's restored sanctuary",
+        "Genesis 2 opens the gate toward the west to distinguish Eden's layout sharply from Moses' eastward tabernacle",
+        "The paired Hebrew verbs cultivate and keep match the exact verbs Levites use guarding the sanctuary",
       ],
       correctIndex: 3,
       explanation:
-        "Add eastward access, cherubim guardians (Gen 3:24), precious stones, and the tree/menorah lampstand: Genesis 2 portrays Adam and Eve as priests tending God's first dwelling place—opening the golden spine toward Rev 21.",
+        "Hebrew ʿāḇaḏ and šāmar ('serve/cultivate and guard/keep') in Gen 2:15 are the exact paired verbs used in Numbers 3:7–8 for Levitical priests guarding the sanctuary—alongside eastward access, cherubim (Gen 3:24), and precious stones, opening the arc fulfilled in Rev 21:22.",
       kind: "hermeneutics",
       connectionRef: "Num 3:7–8",
     },
@@ -2027,14 +2027,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader treats Yom Kippur's two goats (Lev 16) as if Israel worshiped a rival desert deity alongside YHWH. How does canonical context refute that misread?",
       options: [
-        "Hebrew rituals actually required two goats only during famine years",
-        "The live goat only represented the sins of neighboring Gentile nations",
-        "Together the two goats dramatize ONE unified saving act of God—Goat #1 clears sanctuary guilt by blood (propitiation), and Goat #2 visibly carries confessed sin far away (expiation)—both fulfilled completely in Christ (Heb 9:12–14)",
-        "Hebrews 9 says Aaron never entered the Most Holy Place with blood",
+        "The two goats served rival local traditions combined later to preserve harmony between priests and wilderness clans",
+        "The live goat carried strictly accidental transgressions while the slaughtered goat addressed deliberate covenant rebellion",
+        "Together they picture one saving act: clearing sanctuary guilt by blood and carrying confessed sin far away in Christ",
+        "Hebrews treats the wilderness goat as obsolete folklore unrelated to Christ's finished atonement beyond the camp",
       ],
       correctIndex: 2,
       explanation:
-        "Notice no blood is offered to the wilderness; the man simply leads the confessed-upon goat out of sight. Both goats together give Israel a rich two-frame picture of Calvary removing both debt and shame.",
+        "No blood is offered to the wilderness; the goat simply carries confessed sin out of sight (Ps 103:12). Together, Goat #1 (propitiation clearing sanctuary guilt) and Goat #2 (expiation removing sin) prefigure Christ's unified atonement (Heb 9:12–14).",
       kind: "hermeneutics",
       connectionRef: "Ps 103:12",
     },
@@ -2104,14 +2104,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: How does pairing Genesis 49:8–12 with Revelation 5:5–10 safeguard our understanding of messianic kingship?",
       options: [
-        "It proves Jacob's blessing in Genesis 49 failed and was replaced by Rome",
-        "It prevents readers from disconnecting Christ's royal authority (Gen 49's Lion/scepter) from His sacrificial humility (Rev 5's slain Lamb who shares His reign with redeemed priests)",
-        "It teaches that Jesus stops being King once His blood is shed",
-        "It limits Christ's kingdom strictly to one ancient tribe without including the nations",
+        "It signals that Jacob's tribal promise gave way to a purely spiritual kingdom divorced from royal authority",
+        "It unites Christ's royal Lion authority with His slain-Lamb humility, preventing either side from displacing the other",
+        "It marks a transition from active kingship during Israel's history toward priestly intercession alone after Easter",
+        "It confines messianic sovereignty to Judah's historic borders while reserving global rule for the final age",
       ],
       correctIndex: 1,
       explanation:
-        "Two millennia separate Jacob's blessing from Patmos, yet Rev 5:5–6 unites both frames in one Person: Judah's royal Lion conquers sin and empire precisely by bleeding as the Lamb, then shares His throne with redeemed priests (5:10).",
+        "Two millennia separate Gen 49:8–12 from Patmos, yet Rev 5:5–10 unites both frames in one Person: Judah's royal Lion conquers sin and empire precisely by bleeding as the Lamb, then shares His reign with redeemed priests.",
       kind: "hermeneutics",
       connectionRef: "2 Sam 7:12–16",
     },
@@ -2181,14 +2181,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Mark open his Gospel (Mark 1:2–3) by fusing Exod 23:20, Mal 3:1, and Isa 40:3 under Isaiah's name?",
       options: [
-        "To announce immediately that Israel's long-awaited New Exodus has begun in Jesus—identifying Him as the returning LORD whose rescue eclipses Egypt's",
-        "To claim John the Baptist literally came down from Mount Sinai",
-        "To restrict the 'gospel' solely to desert road-construction workers",
-        "Because Mark confused Exodus with Isaiah and had no access to scrolls",
+        "To announce Israel's New Exodus has dawned in Jesus, identifying Him as the returning LORD whose rescue eclipses Egypt's",
+        "To emphasize John the Baptist's prophetic continuity with Moses while keeping Jesus' mission distinct from Exodus themes",
+        "To borrow poetic desert language purely as backdrop introducing Jesus' travels around the wilderness of Judea",
+        "To cite Isaiah loosely from memory because exact distinctions between prophetic scrolls mattered little to first-century readers",
       ],
       correctIndex: 0,
       explanation:
-        "First-century Jewish writers routinely combined complementary texts under the major prophet's name. Merging Exod 23:20 + Mal 3:1 + Isa 40:3 signals unmistakably: Jesus leads the ultimate Exodus—and notice Luke 9:31 literally calls His cross His exodos!",
+        "First-century Jewish writers routinely fused complementary texts under the major prophet's name. Merging Exod 23:20, Mal 3:1, and Isa 40:3 announces the ultimate Exodus—and Luke 9:31 literally names Jesus' cross His exodos.",
       kind: "hermeneutics",
       connectionRef: "Luke 9:31",
     },
@@ -2258,14 +2258,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What vital theological connection sits behind blowing the 50th-year Jubilee horn specifically on Yom Kippur (the Day of Atonement, Lev 25:9)?",
       options: [
-        "Because Israel had no other holidays in the autumn calendar",
-        "To let wealthy landowners buy back extra servants before winter began",
-        "Because Yom Kippur occurred only once every fifty years in Leviticus",
-        "Social liberation flows straight out of divine atonement: people reconciled and forgiven by God extend debt-release and freedom to their neighbors",
+        "Scheduling release during autumn harvest ensured landowners could settle accounts comfortably before winter arrived",
+        "Pairing the horn with atonement limited debt forgiveness strictly to sincere worshipers who offered extra sacrifices",
+        "It marked the feast as a quiet reminder that spiritual cleansing matters far more than addressing economic debt",
+        "Social liberation flows from divine atonement: forgiven people extend debt-release and freedom to their neighbors",
       ],
       correctIndex: 3,
       explanation:
-        "Vertical grace (Yom Kippur) and horizontal justice (Jubilee) belong inseparably together. No human may hoard land or trap neighbors in endless debt when God Himself forgives us and owns the earth.",
+        "Vertical grace (Yom Kippur) and horizontal justice (Jubilee, Lev 25:9) belong inseparably together. Because God forgives His people and owns the land, no human may hoard property or trap neighbors in endless debt (cf. Luke 4:18–19).",
       kind: "hermeneutics",
       connectionRef: "Luke 4:18–19",
     },
@@ -2335,14 +2335,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone claims, 'God cared only about Israel in the Old Testament and pivoted to Gentiles as Plan B after the Gospels.' Which pair of observations demolishes that claim?",
       options: [
-        "Abraham's covenant wasn't actually made until after the Babylonian exile",
-        "Genesis 12:3 only mentions nations inside Canaan, excluding the wider earth",
-        "Already in Gen 12:3—one chapter after Babel's scattered nations—God vows all families of the earth will be blessed through Abraham, echoing through Ruth, Rahab, Ps 67, and Isa 49:6 straight into Rev 7:9",
-        "Revelation 7:9 removes all distinct languages so only Greek survives in heaven",
+        "Abraham's covenant originally concerned land alone, leaving wider blessing for the nations until later prophets spoke",
+        "Ruth and Rahab stood as rare personal exceptions rather than signaling any enduring covenant welcome for outsiders",
+        "Genesis 12 already vows blessing to all nations after Babel, echoing through Ruth, Isaiah, and into Revelation 7",
+        "Global inclusion emerges only after Israel's national story concludes and gives way to a separate Gentile mission",
       ],
       correctIndex: 2,
       explanation:
-        "Global mission is the spine of the whole Bible, not a late emergency pivot. Gal 3:8 even calls Genesis 12:3 'the gospel announced in advance to Abraham.'",
+        "Global mission is the spine of the whole Bible, not a Plan B pivot. One chapter after Babel's scattered nations, Gen 12:3 promises blessing to 'all families of the earth'—echoed in Ruth, Rahab, Ps 67, Isa 49:6, and Rev 7:9. Gal 3:8 calls Gen 12:3 'the gospel announced in advance.'",
       kind: "hermeneutics",
       connectionRef: "Gal 3:8",
     },
@@ -2421,14 +2421,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why did Jesus refute the Sadducees' rejection of the resurrection using Exodus 3:6 (Matt 22:32) instead of a clearer verse like Daniel 12:2?",
       options: [
-        "Because Jesus had never read the book of Daniel",
-        "Because Sadducees accepted only the five books of Moses (Torah) as authoritative—so Jesus met them on their own Scripture ground, showing present-tense covenant union ('I AM') beats death",
-        "Because Daniel 12:2 denies bodily resurrection",
-        "Because Pharisees forbade quoting prophetic books inside the temple courts",
+        "Because Daniel's vision remained disputed among ordinary pilgrims who preferred short sayings drawn from Genesis",
+        "Because Sadducees accepted only the Torah, so Jesus met them on their own ground using present-tense covenant union",
+        "Because Daniel 12 addressed spiritual memory alone rather than affirming bodily resurrection for the righteous",
+        "Because rabbinic debate rules prohibited quoting later prophets during courtroom arguments inside the Temple courts",
       ],
       correctIndex: 1,
       explanation:
-        "Understanding the 400 intertestamental years turns flat reading into 4K clarity: Jesus knew Sadducean canon boundaries and proved resurrection directly from the Torah itself.",
+        "Understanding Second-Temple factions clarifies the Gospel immediately: Sadducees recognized only the five books of Moses (Torah). Jesus met them on their own canon ground with Exod 3:6 ('I AM'), showing God's covenant union outlasts death.",
       kind: "hermeneutics",
       connectionRef: "Exod 3:6",
     },
@@ -2492,14 +2492,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Comparing Ps 40:6 ('ears You have opened') with Heb 10:5 ('a body You prepared'), a skeptic alleges the author of Hebrews misquoted the Bible carelessly. What real textual history resolves this?",
       options: [
-        "Hebrews cites the Septuagint (LXX)—the widely read Greek OT translation of early Christianity—which dynamically rendered the Hebrew idiom of 'opened ears' (total obedience) as 'a prepared body,' highlighting the exact embodied obedience fulfilled in Jesus",
-        "Hebrews invented Psalm 40 from scratch with no Hebrew original",
-        "Psalm 40 was originally written in Latin and translated badly into Hebrew",
-        "Apostles never read Greek translations of the Old Testament",
+        "Hebrews cites the Septuagint, which rendered opened ears dynamically as a prepared body pointing to Christ's obedience",
+        "Later copyists adjusted Psalm 40 in Hebrew manuscripts after noticing how early Christian sermons applied the verse",
+        "The author paraphrased Isaiah and Psalms freely from memory without consulting any recognized Greek translation",
+        "Apostolic writers treated Greek translations as unreliable stopgaps used only when Hebrew scrolls were unavailable",
       ],
       correctIndex: 0,
       explanation:
-        "Far from shaking confidence, comparing the Masoretic Hebrew (MT), Dead Sea Scrolls, and Septuagint (LXX) deepens confidence—illuminating both reliable transmission and faithful dynamic translation.",
+        "Comparing the Masoretic Hebrew (MT), Dead Sea Scrolls, and Septuagint (LXX) strengthens confidence in reliable transmission. The LXX rendered the Hebrew idiom of 'opened ears' (total obedience) dynamically as 'a prepared body,' highlighting the embodied obedience fulfilled in Jesus (Heb 10:5).",
       kind: "hermeneutics",
       connectionRef: "Heb 10:5",
     },
@@ -2578,14 +2578,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What hidden Western blind spot gets corrected when we read Luke 14:12–14 and 1 Peter 2:21–25 through first-century honor/shame culture?",
       options: [
-        "We learn that Jesus abolished forgiving legal guilt in favor of social manners",
-        "We discover that Roman banquets ignored seating rank and invited beggars routinely",
-        "We hear how radically Jesus broke reciprocal patronage networking and how deeply the Cross answers BOTH courtroom guilt AND crushing public shame",
-        "We learn that hospitality counts only if guests sign repayment contracts",
+        "First-century salvation emphasized social standing over courtroom pardon, replacing legal justification with dignity",
+        "Ancient Mediterranean meals routinely crossed rank boundaries, so Jesus merely endorsed existing neighborhood generosity",
+        "Jesus shattered patronage reciprocity, and the cross answers both courtroom guilt and crushing public shame",
+        "Honor and shame concerns belonged solely to elite Roman politics while ordinary Galileans focused only on guilt",
       ],
       correctIndex: 2,
       explanation:
-        "Reading exclusively through modern guilt/innocence glasses misses half the Gospel's beauty. Jesus clears guilty consciences AND crowns humiliated image-bearers with dignity and honor.",
+        "Reading solely through modern guilt/innocence lenses misses half the Gospel's beauty. Jesus clears guilty consciences AND crowns humiliated image-bearers with dignity and honor (Heb 12:2).",
       kind: "hermeneutics",
       connectionRef: "Heb 12:2",
     },
@@ -2655,14 +2655,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone reads 'He renders judgment among the gods' (Ps 82:1) and concludes Israel believed multiple uncreated equals shared heaven with YHWH. How do Ps 82 and Col 1:16 refute that?",
       options: [
-        "Colossians 1:16 proves invisible authorities do not exist anywhere in creation",
-        "Psalm 82 actually praises the corrupt judges for honoring imperial wealth",
-        "The psalm teaches that Jesus inherited only Judea while rival powers kept the nations",
-        "YHWH alone holds uncreated supremacy—stripping corrupt spiritual/earthly authorities down to mortal accountability for neglecting the poor, while Col 1:16 confirms every power was created BY and FOR Christ",
+        "Colossians treats spiritual authorities as poetic metaphors illustrating human political institutions alone",
+        "Psalm 82 affirms rival heavenly rulers share lasting equality beside God whenever they govern nations wisely",
+        "The psalm pictures territorial powers retaining permanent control over Gentile lands outside Israel's covenant care",
+        "God alone holds uncreated supremacy, holding corrupt authorities accountable while all powers are made through Christ",
       ],
       correctIndex: 3,
       explanation:
-        "Whether reading 'gods' (ʾĕlōhîm) in Ps 82 as rebellious heavenly council members or unjust human judges, the theological point is unmistakable: zero dualism exists—every authority answers to God's justice and bows beneath Christ's supremacy.",
+        "Whether 'gods' (ʾĕlōhîm) in Ps 82 denotes rebellious heavenly council members or unjust human judges, there is zero dualism: every authority answers to God's justice for neglecting the poor and stands created by and for Christ (Col 1:16; 2:15).",
       kind: "hermeneutics",
       connectionRef: "Col 2:15",
     },
@@ -2732,14 +2732,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A skeptical article claims, 'Scripture cannot be trusted because early Christians had no eyewitness sources and Emperor Constantine picked the Bible in AD 325.' Which answer dismantles both claims?",
       options: [
-        "Constantine actually wrote Luke's Gospel before converting in Rome",
-        "Luke interviewed living eyewitnesses, Peter already grouped Paul's letters as Scripture, Nicaea never voted on the canon, and early churches organically recognized books via apostolicity, orthodoxy, and wide use—supported by 5,800+ Greek manuscripts",
-        "Because 2 Peter 1:21 teaches God dictated every word mechanically while authors slept",
-        "The church invented the four Gospels only after all Greek copies disappeared",
+        "Early churches preserved oral sayings informally until fourth-century councils drafted unified written Gospels",
+        "Eyewitness sources, early recognition of Paul's letters, and wide apostolicity guided canon—supported by vast manuscripts",
+        "Divine inspiration worked through mechanical dictation, guaranteeing every scroll received instant empire-wide endorsement",
+        "Nicaea selected the canon officially to settle lingering disputes between rival regional lists of apostolic writings",
       ],
       correctIndex: 1,
       explanation:
-        "Notice how `pheromenoi` ('carried along' like wind filling a sail in Acts 27:15) preserves both real human voices AND divine truth—zero dictation robots, zero fourth-century conspiracy.",
+        "Luke interviewed living eyewitnesses, Peter already grouped Paul's letters with 'the other Scriptures' (2 Pet 3:15–16), Nicaea (AD 325) never voted on the canon, and over 5,800 Greek manuscripts confirm transmission. Greek pheromenoi ('carried along,' 2 Pet 1:21) preserves real human voices and divine truth.",
       kind: "hermeneutics",
       connectionRef: "2 Pet 3:15–16",
     },
@@ -2812,14 +2812,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why is holding all three anointed offices together (Prophet, Priest, King) essential for balanced Christian theology?",
       options: [
-        "Dropping any office leaves a vital wound unhealed: we need Christ's final truth for ignorance (Prophet), eternal intercession for guilt (Priest), and sovereign reign over evil and rebellion (King)",
-        "Because Old Testament prophets, priests, and kings were always held simultaneously by every Israelite king",
-        "To prove Jesus performed His prophetic role only after His return in Rev 19",
-        "Because the title 'Christ' translates literally to 'priest only' in Hebrew",
+        "Each office heals a vital need: final truth as Prophet, eternal intercession as Priest, and sovereign reign as King",
+        "Holding all three reflects ancient Israelite custom where every anointed king also served routinely as high priest",
+        "The offices describe sequential eras in which Jesus acted as Prophet on earth before becoming Priest and King later",
+        "Messiah emphasizes kingship almost exclusively, leaving prophetic and priestly imagery as helpful secondary metaphors",
       ],
       correctIndex: 0,
       explanation:
-        "A prophet-only Jesus leaves us guilty; a priest-only Jesus leaves us unguided; a king-only Jesus can terrify sinners. Only the united Prophet-Priest-King satisfies every human need.",
+        "Dropping any office leaves a deep wound unhealed: a prophet-only Jesus leaves us guilty; a priest-only Jesus leaves us unguided; a king-only Jesus can terrify sinners. Only the united Prophet-Priest-King satisfies every human need (Ps 110:4).",
       kind: "hermeneutics",
       connectionRef: "Ps 110:4",
     },
@@ -2907,14 +2907,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches, 'The Holy Spirit was invented at Pentecost (Acts 2) as an impersonal energy boost with no role in the Old Testament.' Which synthesis corrects this completely?",
       options: [
-        "Acts 2 proves the Spirit came only for Greek-speaking apostles while excluding Israel",
-        "Romans 8:15 equates receiving the Spirit with returning under anxious slavery",
-        "The same personal rûaḥ/pneuma hovers in Gen 1:2, empowers OT prophets and artisans, fulfills Shavuot/Joel 2 at Pentecost (gaining 3,000 where Exod 32 lost 3,000), and adopts believers in Rom 8:15",
-        "Genesis 1:2 uses 'Spirit' solely as poetic weather slang for a storm",
+        "The Spirit worked mainly as impersonal creative wind earlier, becoming a personal presence only after Pentecost",
+        "Old Testament prophets experienced the Spirit briefly while lasting covenant adoption begins entirely in Romans 8",
+        "One personal Spirit hovers at creation, empowers prophets, fulfills Pentecost, and seals adoption in Romans 8",
+        "Acts 2 marks a distinct new Spirit distinct from Israel's ancient prophecies, tailored solely for Gentile mission",
       ],
       correctIndex: 2,
       explanation:
-        "Tracing pneumatology canonically reveals total Trinitarian unity: one personal Spirit moving from Creation to Tabernacle to Incarnation to Pentecost to Resurrection adoption.",
+        "Tracing rûaḥ/pneuma canonically reveals seamless Trinitarian unity: the same personal Spirit hovers in Gen 1:2, empowers OT prophets and artisans, fulfills Shavuot/Joel 2 at Pentecost (3,000 gained where Exod 32 lost 3,000), and adopts believers in Rom 8:15.",
       kind: "hermeneutics",
       connectionRef: "Joel 2:28–29",
     },
@@ -2993,14 +2993,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which linguistic AND architectural link across Exod 19, Eph 5, and Rev 21 refutes both 'solo Christianity' and splitting God's people into two permanently separate families?",
       options: [
-        "Ekklēsia meant a private solo reader studying scrolls away from the city",
-        "Ephesians 5:25 calls individual believers—not the church—to become separate brides",
-        "Revelation 21 builds an outer wall dividing Israel's gates away from the apostles' city",
-        "The LXX uses ekklēsia to translate Israel's qāhāl, and Rev 21:12–14 unites Israel's 12 gates with Jesus' 12 apostolic foundations inside ONE radiant Bride-City loved by Christ",
+        "Individual devotion defines true church life, allowing gathered assembly to remain a flexible optional expression",
+        "Israel and the church appear as two enduringly separate brides dwelling in distinct districts inside the New Jerusalem",
+        "Revelation places apostolic foundations above the tribal gates to show earlier covenant identity fading away permanently",
+        "Ekklēsia renders Israel's qāhāl, and Revelation unites twelve gates and twelve foundations inside one Bride-City",
       ],
       correctIndex: 3,
       explanation:
-        "Scripture knows no detached bricks or rival brides. God's covenant purpose from Sinai through Calvary into New Jerusalem gathers one unified, cleansed community.",
+        "Scripture knows no detached bricks or rival brides. The LXX translates Israel's assembly (qāhāl) as ekklēsia, and Rev 21:12–14 unites Israel's twelve gates with Jesus' twelve apostolic foundations inside one radiant Bride-City (Eph 2:19–22; 5:25).",
       kind: "hermeneutics",
       connectionRef: "Eph 2:19–22",
     },
@@ -3073,14 +3073,14 @@ export const ADVANCED_GUIDES_PART_8: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Graduation Check: Across all 303 lessons of the Advanced Track, what final guardrail in Romans 11:33–36 measures whether deep biblical theology is doing its true work in your life?",
       options: [
-        "Feeling superior to beginners who have not yet studied Hebrew or typology",
-        "True theology never terminates in smug intellect—it humbles the mind before God's wisdom and erupts into worship ('from Him, through Him, and to Him are all things'), anchoring hope in Rev 22's face-to-face grace",
-        "Treating Genesis 3:15 and Revelation 22:3 as disconnected fables from rival eras",
-        "Stopping Scripture reading altogether once the 66-book arc has been charted once",
+        "Acquiring technical command of Hebrew idioms and typology so mature believers can settle doctrinal disputes decisively",
+        "Deep theology humbles the mind and erupts into worship, anchoring hope in face-to-face grace from Him and to Him",
+        "Recognizing that Israel's ancient narrative serves largely as prologue while New Testament epistles hold the real core",
+        "Completing the canonical framework once so careful reading can shift from Scripture study toward outward activism alone",
       ],
       correctIndex: 1,
       explanation:
-        "Every preposition in Rom 11:36 bows the knee: Source (from Him), Sustainer (through Him), Goal (to Him). Rightly reading Genesis 3 through Revelation 22 turns deep study into lifelong wonder and joyful mission.",
+        "Every preposition in Rom 11:36 bows the knee: Source ('from Him'), Sustainer ('through Him'), Goal ('to Him'). Rightly tracing Genesis 3 through Revelation 22 never terminates in smug intellect—it turns deep study into lifelong worship and joyful mission.",
       kind: "hermeneutics",
       connectionRef: "Rom 16:20",
     },

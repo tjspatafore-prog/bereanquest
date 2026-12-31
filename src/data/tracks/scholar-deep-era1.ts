@@ -112,46 +112,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How should a disciplined reader distinguish the primary grammatical function of ʾēṯ (H853) in Genesis 1:1 from its later canonical resonance?",
         options: [
-          "Treat it purely as a secret numerical code and ignore its direct-object syntax",
-          "Anchor it first as the standard direct-object marker (nota accusativi), then recognize its Aleph-Tav pairing as a later canonical echo of Alpha and Omega",
-          "Claim it proves Genesis was originally composed in Koine Greek rather than Hebrew",
-          "Translate it literally as 'the cross' inside every single verse of the Old Testament",
+          "Read it purely as an esoteric gematria cipher divorced from clause syntax",
+          "Ground it as the direct-object marker, then weigh the canonical echo",
+          "Assume the particle reflects later Greek editorial influence on the scroll",
+          "Render the particle directly as a messianic title in every OT sentence",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Rev 1:8; 22:13",
         explanation:
-          "Rigorous exegesis honors grammar first—ʾēṯ marks definite direct objects nearly 11,000 times—so that the canonical echo linking first-and-last letters to Revelation speaks cleanly without over-claiming syntax.",
+          "Disciplined exegesis keeps syntax primary: ʾēṯ (H853) is the standard direct-object marker (nota accusativi) nearly 11,000 times, allowing the Aleph–Tav canonical echo of Revelation 1:8 and 22:13 to shine without over-claiming grammar.",
       },
       {
         prompt:
           "Why does Colossians 1:15–18 resonate so closely with the opening Hebrew word bǝrēʾšîṯ (H7225)?",
         options: [
-          "Because bǝrēʾšîṯ holds both 'beginning' and 'firstfruits' senses, echoed in Christ as 'the beginning' and 'firstborn from the dead'",
-          "Because Paul denies the material creation described in Genesis 1:1",
-          "Because Colossians borrows Babylonian names for the sun and moon",
-          "Because Paul restricts Christ's rule strictly to spiritual thoughts rather than heavens and earth",
+          "It pairs beginning and firstfruits, echoing Christ as beginning and firstborn",
+          "It treats creation primarily as a metaphor for spiritual illumination alone",
+          "It echoes Hellenistic Logos traditions rather than Genesis creation motifs",
+          "It restricts Christ's preeminence to the church rather than the cosmos",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Col 1:15–18",
         explanation:
-          "Just as bǝrēʾšîṯ bridges 'beginning' and 'firstfruits,' Paul presents Jesus as supreme over both original creation and the new creation rising from His resurrection.",
+          "Bǝrēʾšîṯ (H7225) bridges temporal 'beginning' and qualitative 'firstfruits.' Paul echoes that dual resonance in Colossians 1:15–18, presenting Jesus as supreme over both original creation and new creation.",
       },
       {
         prompt:
           "What does pairing plural-form ʾĔlōhîm (H430) with singular Qal verb bārāʾ (H1254) communicate at the start of Genesis?",
         options: [
-          "Multiple rival deities cooperated to divide up the universe",
-          "Israel forgot standard Hebrew verb agreement during the exile",
-          "Undivided monotheistic sovereignty expressed with majestic fullness in a creative act reserved for God alone",
-          "God relied on pre-existing angelic craftsmen to shape the heavens",
+          "A vestige of early council polytheism retained before priestly editing",
+          "A late exilic drift in Hebrew agreement under Aramaic influence",
+          "Monotheistic majesty in a creative act reserved for God alone",
+          "Divine delegation carried out through subordinate heavenly craftsmen",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Gen 1:1",
         explanation:
-          "The singular verb guards strict monotheism while the plural noun expresses royal majesty, and Qal bārāʾ takes only God as its subject throughout Scripture.",
+          "The singular Qal verb bārāʾ (H1254)—used exclusively with God as subject—safeguards strict monotheism, while plural-form ʾĔlōhîm (H430) expresses fullness and royal majesty.",
       },
     ],
     godCharacterRecap: {
@@ -269,46 +269,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Isaiah 45:18 clarify the proper theological meaning of tōhû (H8414) in Genesis 1:2?",
         options: [
-          "It proves the earth began as a shattered battlefield ruled by rival demons",
-          "It argues that darkness and evil are eternally equal to God",
-          "It suggests Days 1–6 only repaired a failed previous creation",
-          "It shows tōhû meant an intentional unformed stage—God did not create the earth to remain empty, but formed it to be inhabited",
+          "It presupposes a primordial ruin resulting from a pre-Adamic fall",
+          "It affirms dualistic tension between eternal darkness and divine order",
+          "It treats Days 1–6 as restorative repair after an earlier collapse",
+          "It identifies an unformed stage meant to be shaped for habitation",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Isa 45:18",
         explanation:
-          "Reading Genesis 1:2 alongside Isaiah 45:18 confirms tōhû is a blank canvas awaiting habitation—not an evil chaos wreck—systematically answered by Days 1–3 and 4–6.",
+          "Isaiah 45:18 explicitly clarifies that God did not create the earth to remain tōhû (H8414), but formed it to be inhabited—confirming Genesis 1:2 describes an intentional blank canvas answered by Days 1–6.",
       },
       {
         prompt:
           "Why does comparing Hebrew tǝhôm (H8415) with Akkadian Tiāmat reveal a deliberate theological contrast?",
         options: [
-          "Genesis teaches Israel to worship Tiāmat alongside YHWH",
-          "Genesis treats tǝhôm as impersonal, quiet water—and Job 38 even wraps the sea in clouds like a newborn—rejecting violent divine-warfare myths",
-          "Hebrew borrowed the full Enuma Elish battle sequence verbatim",
-          "Tiāmat was an Egyptian word for dry desert sand",
+          "Genesis absorbs Tiāmat as a subordinate deity assisting in creation",
+          "Genesis presents quiet, impersonal water rather than divine warfare",
+          "Hebrew preserves the Enuma Elish battle sequence in poetic shorthand",
+          "The cognate reflects Egyptian desert imagery rather than sea mythology",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Job 38:8–11",
         explanation:
-          "Rather than fighting a sea-dragon goddess, Israel's God calmly holds the deep inside boundaries and tenderly clothes it in clouds as morning stars sing.",
+          "Unlike Babylonian myths where Marduk slays the sea-dragon Tiāmat, Genesis calmly demythologizes tǝhôm (H8415) as silent water—and Job 38:8–11 wraps the sea in clouds like a newborn infant.",
       },
       {
         prompt:
           "Which Deuteronomy passage pairs both tōhû and the rare Piel participle mǝraḥepeṯ (H7363), illuminating the Spirit's posture in Genesis 1:2?",
         options: [
-          "Deuteronomy 6:4–5 (the Shema)",
-          "Deuteronomy 28:1–2 (covenant blessings)",
-          "Deuteronomy 32:10–11 (an eagle fluttering tenderly over her young)",
-          "Deuteronomy 18:15 (the prophet like Moses)",
+          "Deuteronomy 6:4–5, proclaiming the undivided loyalty of the Shema",
+          "Deuteronomy 28:1–2, enumerating covenant blessings for obedience",
+          "Deuteronomy 32:10–11, picturing an eagle hovering over her young",
+          "Deuteronomy 18:15, promising a future prophet raised like Moses",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Deut 32:10–11",
         explanation:
-          "Deuteronomy 32:11 turns 'hovering' into a picture of vibrant, protective parental care—the Spirit nurturing unformed creation into life.",
+          "Deuteronomy 32:10–11 pairs both tōhû and the rare Piel participle mǝraḥepeṯ (H7363), illuminating the Spirit's hovering in Genesis 1:2 as vibrant, protective parental care.",
       },
     ],
     godCharacterRecap: {
@@ -415,46 +415,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What theological message emerges from light appearing on Day 1 three full days before the sun on Day 4—and returning without a sun in Revelation 21:23?",
         options: [
-          "God Himself—not created solar deities worshipped by Egypt and Babylon—is the ultimate source and sustainer of light",
-          "The ancient world possessed no awareness that sunlight illuminated the daytime sky",
-          "Day 1 describes darkness defeating light until stars arrived to rescue it",
-          "Genesis teaches that physical stars possess no created purpose in the cosmos",
+          "God—not created solar deities—is the ultimate source of light",
+          "The text reflects a pre-scientific model separating daylight from stars",
+          "Day 1 anticipates darkness overcoming light until luminaries arrive",
+          "Genesis minimizes the created usefulness of heavenly bodies for time",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Rev 21:22–25",
         explanation:
-          "Framing Creation and New Creation with sunless divine light strips pagan sun-gods of ultimate status and centers every dawn inside God's own glory.",
+          "Opening with sunless light on Day 1 and closing with sunless glory in Revelation 21:23 strips Egyptian and Babylonian sun-gods of ultimate authority and anchors light in the Creator Himself.",
       },
       {
         prompt:
           "Where else in the Torah does Genesis 1's repeated separation verb bāḏal (H914) play a defining liturgical role?",
         options: [
-          "Counting warriors for Israel's wilderness census",
-          "Recording land deeds outside the camp",
-          "Weighing silver shekels at the sanctuary gate",
-          "Separating holy space from common space, including the Tabernacle veil in Exodus 26:33",
+          "Classifying tribal levies during the Sinai wilderness census",
+          "Demarcating territorial lots outside the Levitical cities",
+          "Apportioning sanctuary silver offerings at the courtyard gate",
+          "Separating holy space from common space, like the veil",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Exod 26:31–33",
         explanation:
-          "Exodus 26:33 and Leviticus 10:10 use bāḏal for sacred priestly separation, confirming Moses crafted Genesis 1 as a cosmic sanctuary blueprint.",
+          "Bāḏal (H914) plays a central liturgical role at the Tabernacle veil (Exod 26:33) and in priestly discernment (Lev 10:10), reinforcing Genesis 1 as a cosmic sanctuary blueprint.",
       },
       {
         prompt:
           "Why does Day 3 close with a double 'it was good' and introduce the noun zeraʿ ('seed', H2233)?",
         options: [
-          "Because a copyist accidentally duplicated the closing sentence",
-          "Because it crowns the forming triad with inhabitable dry ground and introduces 'seed' as a key motif pointing ahead to Gen 3:15 and Christ",
-          "Because vegetation required two separate suns to grow",
-          "Because Day 3 already concludes the entire week of Creation",
+          "It reflects a scribal dittography retained in the Masoretic tradition",
+          "It crowns the forming triad and plants the key seed motif",
+          "It marks an early boundary separating terrestrial from marine flora",
+          "It signals an older liturgical ending placed before Day 4 was added",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Gal 3:16",
         explanation:
-          "Dry land + seed-bearing life finishes the three habitats of Days 1–3 with flourishing fullness while planting the keyword zeraʿ across Genesis.",
+          "The double 'it was good' completes the three habitats of Days 1–3, while introducing zeraʿ ('seed', H2233) launches a lexical thread extending to Genesis 3:15 and Galatians 3:16.",
       },
     ],
     godCharacterRecap: {
@@ -571,46 +571,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Genesis 1:14–16 avoid naming the sun and moon directly while introducing the noun mōʿăḏîm (H4150)?",
         options: [
-          "Because ancient Hebrew possessed no words for sun or moon",
-          "To encourage Israel to read daily horoscopes from star alignments",
-          "To demote pagan sky-deities into simple hanging lamps serving God's appointed worship festivals (Lev 23)",
-          "Because the moon had not yet begun orbiting the earth on Day 4",
+          "Archaic Hebrew initially lacked standard nouns for solar bodies",
+          "It accommodated astral omens practiced across neighboring courts",
+          "It demotes sky-deities into lamps serving God's appointed festivals",
+          "It delayed the sun and moon's orbital cycle until human naming",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Lev 23:1–4",
         explanation:
-          "Refusing to name pagan gods while linking luminaries to Leviticus 23's mōʿăḏîm turns the cosmos into a liturgical timekeeper serving worship.",
+          "Avoiding the Hebrew names of pagan deities (Šamaš, Yārēaḥ) while linking the lights to mōʿăḏîm (H4150, Lev 23:1–4) turns the heavens into a quiet timekeeper serving covenant worship.",
       },
       {
         prompt:
           "How did Genesis 1:27 radically overturn the ancient Near Eastern concept of ṣalmu / ṣelem ('image of the god')?",
         options: [
-          "Where empires reserved 'image of the god' strictly for the king, Genesis crowns every ordinary man and woman with royal Image-of-God dignity",
-          "It commanded Israel to carve larger stone statues inside Jerusalem's temple",
-          "It stripped away human responsibility to care for animals and earth",
-          "It taught that angels alone are made in God's image and likeness",
+          "It democratized royal image-bearing dignity to every human person",
+          "It legitimized carved sanctuary reliefs representing God's presence",
+          "It shifted earthly dominion away from human stewardship altogether",
+          "It applied divine likeness primarily to heavenly council messengers",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Ps 8:4–6",
         explanation:
-          "Democratizing the royal image dismantles caste and tyranny: every human soul carries sacred worth and representative vocation.",
+          "In surrounding empires only the monarch bore the title 'image of the god'; Genesis 1:27 extends ṣelem universally across every man and woman, dismantling royal caste claims.",
       },
       {
         prompt:
           "How do Colossians 1:15 and Ephesians 4:24 trace Genesis 1's image theology into the gospel?",
         options: [
-          "They replace the concept of image-bearing with angelic hierarchy",
-          "They restrict the image of God solely to Old Testament kings",
-          "They argue humanity lost all worth permanently at the Fall",
-          "Christ stands as the true eikōn (image) of God, and believers are renewed into His righteous likeness by the Spirit",
+          "They subsume human image-bearing under higher angelic mediators",
+          "They narrow the divine image exclusively to Davidic officeholders",
+          "They affirm the Fall erased the image of God past all renewal",
+          "Christ is the true image, renewing believers into His likeness",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Col 1:15; Eph 4:24",
         explanation:
-          "Jesus fulfills Day 6 as the flawless eikōn of God and rescues our tarnished reflection so we mirror Him again in love and holiness.",
+          "Colossians 1:15 reveals Jesus as the flawless eikōn of God, while Ephesians 4:24 shows the Spirit restoring tarnished image-bearers into His righteous likeness.",
       },
     ],
     godCharacterRecap: {
@@ -727,46 +727,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What do the paired Hebrew verbs ʿāḇaḏ (H5647) and šāmar (H8104) describe everywhere else they appear together in the Torah?",
         options: [
-          "Levitical priests ministering in and guarding the Tabernacle sanctuary (Num 3:7–8; 18:5–6)",
-          "Harvesting grain and storing oil in royal granaries",
-          "Carving boundary stones between Israelite tribal allotments",
-          "Training soldiers to guard Jericho's perimeter walls",
+          "Levitical priests serving and guarding the Tabernacle sanctuary",
+          "Agrarian laborers tilling soil and protecting royal granaries",
+          "Tribal surveyors setting and watching clan boundary markers",
+          "Watchmen maintaining and defending fortified city perimeters",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Num 3:7–8",
         explanation:
-          "Reading Genesis 2:15 beside Numbers confirms Eden functioned as Earth's first garden-temple with humanity serving as its guardian priests.",
+          "Paired together elsewhere in the Torah (Num 3:7–8; 18:5–6), ʿāḇaḏ (H5647) and šāmar (H8104) designate Levitical sanctuary service—identifying Eden as Earth's first garden-temple.",
       },
       {
         prompt:
           "Why does Hebrew lexical evidence in Psalms such as 121:1–2 transform our reading of ʿēzer kǝneḡdô (H5828) in Genesis 2:18?",
         options: [
-          "It proves the word means a temporary domestic servant",
-          "It indicates Eve possessed strictly angelic rather than human nature",
-          "It shows ʿēzer is repeatedly used for YHWH Himself as a strong rescuing ally, honoring woman as a face-to-face equal counterpart",
-          "It argues that partnership was only introduced after sin entered Eden",
+          "It generally indicates a subordinate assistant in household labor",
+          "It hints at a semi-divine status transcending ordinary mortality",
+          "It names a strong rescuing ally, honoring equal partnership",
+          "It reflects a post-Fall accommodation rather than original design",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Ps 121:1–2",
         explanation:
-          "Far from implying inferiority, ʿēzer honors rescuing strength and kǝneḡdô designates eye-to-eye correspondence—partnership fit for reflecting God.",
+          "Hebrew repeatedly applies ʿēzer (H5828) to YHWH Himself (e.g., Ps 121:1–2). Joined with kǝneḡdô ('corresponding face-to-face'), it honors woman as a capable, equal counterpart.",
       },
       {
         prompt:
           "How does Hebrews 4:9–11 interpret the missing 'evening and morning' closing formula on Day 7?",
         options: [
-          "As proof that Genesis 2 lost its final sentence during transmission",
-          "As a poetic sign that God's Sabbath rest remains open for believers to enter by faith rather than anxious self-effort",
-          "As an argument that weekly rest stopped existing permanently after Eden",
-          "As a literal prediction that earth would pause its rotation on the seventh day",
+          "As a minor textual omission preserved inside the Genesis scroll",
+          "As a sign that God's Sabbath rest remains open to faith",
+          "As confirmation that weekly Sabbath observance ended after Eden",
+          "As a symbolic pause concluding all further divine governance",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Heb 4:9–11",
         explanation:
-          "Because Day 7 never closes, Scripture invites every generation to enter the finished rest God secured through Christ.",
+          "Hebrews 4:9–11 reads the unclosed seventh day as an enduring invitation to cease anxious self-effort and enter the finished rest God secures through Christ.",
       },
     ],
     godCharacterRecap: {
@@ -873,46 +873,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does reading nepeš ḥayyāh (H5315 + H2416) accurately correct Greek dualistic views of human nature?",
         options: [
-          "It teaches that the physical body is an evil cage waiting to be permanently discarded",
-          "It argues that human beings have no spiritual awareness or relationship with God",
-          "It suggests humans evolved from angelic spirits rather than earth",
-          "It presents dust plus God's breath as one unified, embodied living person—grounding Scripture's hope of bodily resurrection",
+          "It frames the physical body as a temporary shell awaiting release",
+          "It reduces human life to biology devoid of spiritual communion",
+          "It derives human consciousness from fallen angelic substance",
+          "It unites dust and breath into one embodied living person",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "1 Cor 15:45–49",
         explanation:
-          "Rather than housing a detached ghost inside meat, biblical Hebrew affirms body and breath united as one living nepeš—fulfilled when Christ rises bodily.",
+          "In Hebrew thought, nepeš ḥayyāh (H5315 + H2416) resists Greek body–soul dualism: body plus God's breath forms one integrated living person, grounding the hope of bodily resurrection.",
       },
       {
         prompt:
           "Which verb portrays God's intimate hands-on posture when shaping Adam from dust in Genesis 2:7?",
         options: [
-          "Yāṣar (H3335) — a master potter sculpting wet clay directly by hand",
-          "Bārāʾ — effortless command spoken from distant heaven",
-          "Bāḏal — separating sacred curtains with priestly authority",
-          "Šûp — striking an enemy down in sudden warfare",
+          "Yāṣar, picturing a master potter shaping clay by hand",
+          "Bārāʾ, denoting effortless creation spoken from afar",
+          "Bāḏal, marking priestly division of sacred spaces",
+          "Šûp, describing decisive conflict over an enemy",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Ps 103:13–14",
         explanation:
-          "Yāṣar echoes across the prophets and Psalms to show God's patient, artistic tenderness toward our fragile frame.",
+          "Yāṣar (H3335) portrays tactile, artisan care—echoed across the Psalms and prophets (e.g., Ps 103:13–14) to highlight God's intimate tenderness toward our mortal frame.",
       },
       {
         prompt:
           "How does Paul draw directly on Genesis 2:7 in 1 Corinthians 15:45–49?",
         options: [
-          "He says Genesis 2:7 applies strictly to animals rather than humans",
-          "He claims believers stop having bodies completely after the resurrection",
-          "He contrasts the first Adam (a living nepeš from dust) with Christ the Last Adam (a life-giving Spirit who transforms our resurrection body)",
-          "He argues the breath of God was withdrawn permanently at Babel",
+          "He confines Genesis 2:7 strictly to pre-rational animal life",
+          "He depicts risen saints as wholly disembodied spiritual minds",
+          "He contrasts dust-born Adam with the life-giving Last Adam",
+          "He claims God permanently revoked His breath at the exile",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "1 Cor 15:45–49",
         explanation:
-          "First-creation dust gives way to new-creation glory as the risen Christ shares His imperishable life with those who bear His image.",
+          "In 1 Corinthians 15:45–49, Paul moves from the first Adam (a living nepeš from dust) to Christ the Last Adam (a life-giving Spirit who transforms our resurrection body).",
       },
     ],
     godCharacterRecap: {
@@ -1029,31 +1029,31 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What subtle rhetorical tactic does the serpent deploy in Genesis 3:1 to erode trust in God?",
         options: [
-          "He quotes God's covenant name YHWH accurately while praising God's generosity",
-          "He drops the covenant name YHWH, shrinks God's lavish freedom into a stingy restriction, and twists 'every tree' into 'not any tree'",
-          "He openly tells Eve that disobedience will bring immediate death and exile",
-          "He directs his entire argument solely to Adam while ignoring Eve",
+          "He cites the covenant name YHWH faithfully to mimic blessing",
+          "He drops YHWH and twists lavish freedom into stingy restriction",
+          "He concedes divine judgment openly while denying God's mercy",
+          "He bypasses Eve entirely to challenge Adam's royal authority",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Gen 2:16; 3:1",
         explanation:
-          "Distorting generosity into suspicion and distancing God's warm covenant name remains the enduring blueprint of spiritual temptation.",
+          "Comparing Genesis 2:16 with 3:1 exposes the serpent's tactic: omitting the intimate covenant name YHWH and twisting 'from every tree you may freely eat' into 'did God really say not from any tree?'",
       },
       {
         prompt:
           "Why does the phrase 'her seed' paired with singular pronoun hûʾ ('he') and double verb šûp (H7779) carry such weight in Genesis 3:15?",
         options: [
-          "Because plants are always feminine in ancient Hebrew poetry",
-          "Because it describes a permanent stalemate where evil and good tie forever",
-          "Because Eve would personally slay a physical snake later in Genesis 4",
-          "Because zeraʿ normally traces through fathers—focusing anticipation uniquely on one suffering Champion born of a woman who defeats evil through a heel-wound",
+          "The noun zeraʿ typically carries feminine grammar in poetic prose",
+          "It forecasts an endless stalemate between rival cosmic forces",
+          "It envisions Eve personally driving serpents from the homeland",
+          "Paternal lineage shifts here to spotlight one suffering champion",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Gal 3:16; 4:4–5",
         explanation:
-          "The unusual maternal lineage, singular pronoun, and shared strike verb point straight to the Virgin-born Christ whose cross-wound delivers Satan's fatal defeat.",
+          "Because zeraʿ normally traces through the father, 'her seed' paired with singular pronoun hûʾ ('he') and shared verb šûp (H7779) foreshadows the Virgin-born Christ victorious through a heel-wound (Gal 3:16; 4:4–5).",
       },
       {
         prompt:
@@ -1068,7 +1068,7 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         kind: "connection",
         connectionRef: "Rom 16:20",
         explanation:
-          "Because Christ has already struck the decisive blow, Romans 16:20 extends Eden's promised victory directly to Christ's faithful people.",
+          "Romans 16:20 directly echoes Genesis 3:15 by assuring the church that the God of peace will soon crush Satan under their feet, extending Christ's decisive victory to His people.",
       },
     ],
     godCharacterRecap: {
@@ -1185,46 +1185,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What core gospel contrast distinguishes Adam and Eve's fig leaves (Gen 3:7) from YHWH's koṯnôṯ ʿôr (Gen 3:21)?",
         options: [
-          "Animal skins simply lasted longer in dry desert wind without carrying symbolic meaning",
-          "Fig leaves were forbidden because trees possessed sacred consciousness",
-          "Human self-covering withers quickly, whereas God Himself sheds innocent blood and personally clothes shamed sinners with priestly garments",
-          "Adam crafted the tunics himself as a repayment for disobeying God",
+          "Skins offer simple durability without broader redemptive typology",
+          "Fig leaves violated a specific taboo protecting orchard trees",
+          "Self-covering yields to God clothing sinners via innocent blood",
+          "Adam fashioned the tunics himself as a penitential offering",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "2 Cor 5:21; Isa 61:10",
         explanation:
-          "Koṯnôṯ uses the same garment term later reserved for Aaron's priestly tunics, and wayyalbišēm shows God tenderly dressing sinners via substitutionary grace.",
+          "Koṯnôṯ ʿôr (Gen 3:21) uses the same garment noun later applied to Aaron's priestly tunics; YHWH Himself sheds blood and personally clothes shamed sinners—pointing to Isaiah 61:10 and 2 Corinthians 5:21.",
       },
       {
         prompt:
           "Why does Adam naming his wife Ḥawwāh ('Life', H2332) immediately after the dust-verdict represent an extraordinary act of faith?",
         options: [
-          "He ignored God's warning and mocked the possibility of dying",
-          "He believed the serpent's promise that humans were already immortal",
-          "He intended to rename her again once they settled east of Eden",
-          "He clung directly to the promised Seed of the woman in Gen 3:15, trusting that God would bring life right through death's shadow",
+          "He defied the mortality verdict as an empty covenant threat",
+          "He adopted the serpent's claim of inherent human immortality",
+          "He offered a temporary name pending their return to Eden",
+          "He trusted Genesis 3:15's promise of life through her seed",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Gen 3:15, 20",
         explanation:
-          "Naming Eve 'Mother of all living' right after hearing 'to dust you shall return' confesses confidence in God's preserving promise.",
+          "Calling his wife Ḥawwāh ('Life', H2332) immediately after hearing 'to dust you shall return' reflects active faith in God's promise that life would endure through her lineage.",
       },
       {
         prompt:
           "How does Hebrews 10:19–22 directly resolve the eastward exile and cherubim-guarded curtain established in Genesis 3:24?",
         options: [
-          "It warns that believers remain permanently locked outside the east gate until death",
-          "It invites believers boldly inside the sanctuary through Jesus' blood—the new and living way opened through the torn cherubim veil",
-          "It replaces the veil with taller carved stone cherubim",
-          "It shifts Israel's worship facing south instead of west",
+          "It defers sanctuary reentry until the final resurrection day",
+          "It opens bold access through the torn cherubim veil",
+          "It substitutes heavenly incense for the older guardian figures",
+          "It redirects liturgical orientation southward away from Eden",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Exod 26:31; Heb 10:19–22",
         explanation:
-          "Christ absorbs the sword and tears the cherubim veil so banished sinners return safely to God's presence.",
+          "Echoing the cherubim woven into Exodus 26:31's veil, Hebrews 10:19–22 announces a new and living way straight inside God's presence through Jesus' blood and flesh.",
       },
     ],
     godCharacterRecap: {
@@ -1331,46 +1331,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which statement reflects intellectually honest Hebrew lexicography regarding the ten names of Genesis 5?",
         options: [
-          "Six names rest on secure roots (e.g., Adam, Seth, Enosh, Mahalalel, Jared, Noah), while four remain debated—so the popular gospel sentence belongs to devotional tradition rather than strict lexicon proof",
-          "Every single one of the ten names has an undisputed, identical dictionary meaning proving the homiletical sentence literally",
-          "None of the ten names carry any verifiable Hebrew roots at all",
-          "The names were originally written in Latin and translated backward into Hebrew",
+          "Six rest on firm roots while four remain lexically debated",
+          "All ten carry undisputed meanings forming one literal sentence",
+          "None preserve any recoverable etymological roots in Hebrew",
+          "The list reflects later translation from Greco-Roman registers",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Gen 5:29",
         explanation:
-          "Distinguishing secure roots from debated etymologies protects scholarly credibility while honoring Noah's explicit wordplay with nāḥam ('comfort').",
+          "Rigorous lexicography distinguishes secure roots (Adam, Seth, Enosh, Mahalalel, Jared, Noah) from debated ones, keeping the popular gospel sentence framed honestly as devotional reflection rather than strict lexical proof.",
       },
       {
         prompt:
           "What striking arithmetic appears inside the Masoretic numbers of Methuselah, Lamech, and Noah?",
         options: [
-          "Methuselah died forty years before Noah ever started building the Ark",
-          "Methuselah survived the Flood inside the Ark alongside Ham, Shem, and Japheth",
-          "187 (Methuselah at Lamech's birth) + 182 (Lamech at Noah's birth) + 600 (Noah's age at the Flood) = 969, Methuselah's exact lifespan",
-          "All ten patriarchs lived the exact same number of years",
+          "Methuselah died forty years prior to the ark's construction",
+          "Methuselah boarded the ark alongside Noah's immediate family",
+          "187 plus 182 plus 600 equals 969, his exact lifespan",
+          "All ten patriarchs share identical symbolic generational spans",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Gen 5:25–28; 7:6",
         explanation:
-          "The Bible's longest lifespan ended the very year judgment began—a powerful portrait of God's enduring mercy (1 Pet 3:20).",
+          "Adding Methuselah's age at Lamech's birth (187), Lamech's at Noah's (182), and Noah's at the Flood (600) yields 969—placing Methuselah's death in the very year judgment began (cf. 1 Pet 3:20).",
       },
       {
         prompt:
           "How does Enoch's Hithpael verb wayyiṯhallēḵ (Gen 5:24) break Genesis 5's funeral rhythm and point toward 1 Corinthians 15:21–22?",
         options: [
-          "It means Enoch built the tallest stone tower before Babel",
-          "It describes Enoch leading a rebellion across the pre-Flood earth",
-          "It indicates Enoch lived quietly in isolation without speaking of God",
-          "It recalls God walking continually in Eden (Gen 3:8) and interrupts 'and he died' with life taken straight into God's presence",
+          "It credits Enoch with building the earliest pre-Flood sanctuary",
+          "It hints at prophetic judgment preached across royal courts",
+          "It portrays an ascetic withdrawal disconnected from community",
+          "It echoes Eden's walk and interrupts the death refrain",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Heb 11:5–6; 1 Cor 15:21–22",
         explanation:
-          "Enoch's intimate walk shatters Adam's tombstone refrain, foreshadowing the resurrection victory secured in Christ.",
+          "The Hithpael verb wayyiṯhallēḵ (Gen 5:24) mirrors God walking in Eden (Gen 3:8), shattering Genesis 5's repetitive 'and he died' and anticipating resurrection victory in Christ (Heb 11:5–6; 1 Cor 15:21–22).",
       },
     ],
     godCharacterRecap: {
@@ -1477,46 +1477,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What is the only other story in the entire Old Testament that shares Noah's exact Hebrew word tēḇāh (H8392)?",
         options: [
-          "The golden Ark of the Covenant resting inside Solomon's Temple (which uses ʾărôn)",
-          "Jonah's wooden merchant vessel sailing toward Tarshish",
-          "Baby Moses' pitch-sealed reed basket floating safely on the Nile (Exod 2:3–5)",
-          "King Jehoshaphat's broken fleet wrecked at Ezion-geber",
+          "The golden Ark of the Covenant inside Solomon's temple",
+          "Jonah's merchant vessel sailing west toward Tarshish",
+          "Baby Moses' pitch-sealed basket floating on the Nile",
+          "Jehoshaphat's fleet constructed at Ezion-geber harbor",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Exod 2:3–6",
         explanation:
-          "Using tēḇāh exclusively for Noah and Moses links two great rescues where rudderless vessels carried God's future through waters of death.",
+          "The Ark of the Covenant uses ʾărôn, whereas tēḇāh (H8392) links solely Noah's ark and infant Moses' basket (Exod 2:3–6)—two rudderless vessels carrying God's covenant future through waters of death.",
       },
       {
         prompt:
           "What theological truth shines through the absence of any rudder, sail, or oars on Noah's Ark?",
         options: [
-          "Noah ran out of gopher wood before finishing the steering assembly",
-          "Salvation through judgment rests completely in God's sovereign hand—not human self-steering or cleverness",
-          "The Flood waters contained no wind or wave movement",
-          "Noah intended the vessel strictly as an anchored land fortress",
+          "The narrative condenses structural details to stay concise",
+          "Rescue depends wholly on God's hand, not human steering",
+          "Primeval flood currents were imagined as largely static",
+          "The vessel functioned primarily as a moored sanctuary",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "John 10:9; 1 Pet 3:20–21",
         explanation:
-          "Stepping through one door and letting YHWH seal the latch pictures resting wholly on grace rather than self-guided rescue.",
+          "With no rudder, sail, or oars, Noah's ark embodies total reliance on divine grace—stepping through the single door and letting YHWH seal the latch (John 10:9; 1 Pet 3:20–21).",
       },
       {
         prompt:
           "How does the 6:1 length-to-beam ratio of Genesis 6:15 contrast sharply with the Mesopotamian Epic of Gilgamesh?",
         options: [
-          "Genesis gives balanced ocean-barge proportions resistant to capsizing, whereas Gilgamesh depicts an unstable 120×120×120 cube",
-          "Genesis describes a fragile reed canoe while Gilgamesh describes a modern steel destroyer",
-          "Genesis omits all numerical measurements entirely",
-          "Both texts list identical triangular pyramid ratios",
+          "Genesis describes a stable barge; Gilgamesh describes an unstable cube",
+          "Genesis echoes Phoenician galleys; Gilgamesh favors river rafts",
+          "Genesis omits vessel dimensions to keep the prose poetic",
+          "Both accounts preserve identical pyramidal stability proportions",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Gen 6:15",
         explanation:
-          "Unlike Gilgamesh's spinning cube, Genesis's 300×50×30 barge matches realistic naval-hydrodynamic stability ratios.",
+          "Genesis 6:15 specifies a 300×50×30 (6:1 length-to-beam) barge suited for calm stability, contrasting sharply with Gilgamesh's 120×120×120 cube that would tumble in heavy swells.",
       },
     ],
     godCharacterRecap: {
@@ -1623,46 +1623,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Moses' choice of kāpar (H3722) and kōper (H3724) instead of ordinary bitumen (ḥēmār, H2564) in Genesis 6:14 carry such deep significance?",
         options: [
-          "Because ḥēmār was only discovered centuries later during Solomon's reign",
-          "Because kōper referred specifically to white limestone paint used on temple roofs",
-          "Because Genesis 6:14 was originally a recipe for sealing desert clay jars",
-          "Because Moses knowingly invoked the exact Hebrew root of Yom Kippur atonement, ransom, and the Mercy Seat—picturing the Ark sealed by covering grace",
+          "Ordinary bitumen was attested mainly in later exilic strata",
+          "Kōper functioned primarily as a mineral plaster for flat roofs",
+          "The wording preserves an archaic recipe for sealing amphorae",
+          "It evokes the atonement root shared with Yom Kippur",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Lev 17:11",
         explanation:
-          "Moses uses ḥēmār effortlessly in Gen 11:3 and Exod 2:3; switching strictly to kōper in 6:14 ties Flood deliverance directly to Yom Kippur atonement.",
+          "Moses comfortably uses ḥēmār ('bitumen', H2564) in Genesis 11:3 and Exodus 2:3; switching specifically to kāpar (H3722) and kōper (H3724) here connects the ark's sealing straight to atonement and the mercy seat.",
       },
       {
         prompt:
           "Once Exodus 12:2 reset Israel's calendar so Abib/Nisan became Month 1, what profound New Testament day matches Genesis 8:4's 17th day?",
         options: [
-          "The Day of Pentecost fifty days after Passover",
-          "Nisan 17—Resurrection Sunday, three days after the Passover lamb was slaughtered on Nisan 14",
-          "The Feast of Trumpets opening the autumn harvest",
-          "The eighth day of Tabernacles inside Jerusalem",
+          "Pentecost, fifty days following the firstfruits sheaf",
+          "Nisan 17, Resurrection Sunday after Passover",
+          "Feast of Trumpets, opening the seventh month",
+          "Eighth day of Tabernacles concluding autumn worship",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Exod 12:1–6; 1 Cor 15:20",
         explanation:
-          "Counting three days from Nisan 14 lands straight on Nisan 17—linking Noah's resting day on washed earth with Christ's resurrection onto new creation.",
+          "Once Exodus 12:2 reset Abib/Nisan as Month 1, Genesis 8:4's 17th day corresponds to Nisan 17—three days after Passover on Nisan 14, aligning Noah's new beginning with Christ's resurrection (1 Cor 15:20).",
       },
       {
         prompt:
           "What pastoral comfort shines through coating the Ark mibbayiṯ ûmiḥûṣ ('inside and outside')?",
         options: [
-          "It doubles the weight of the barge so it sinks faster",
-          "It proves Noah intended to live strictly on the outer roof",
-          "Christ's atonement covers not only our outward standing before God, but also heals our hidden conscience within",
-          "It kept animals from seeing the storm clouds",
+          "It ensured ballast weight balanced the upper animal decks",
+          "It signaled Noah would dwell primarily above the roof line",
+          "Atonement covers outward standing and heals inner conscience",
+          "It insulated livestock cabins from constant storm lightning",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "1 Pet 3:21; Heb 9:14",
         explanation:
-          "Just as double sealing prevented leaks in every plank, Christ's covering restores both legal peace and inward conscience.",
+          "Sealing the ark mibbayiṯ ûmiḥûṣ ('inside and outside') pictures complete deliverance—matching Hebrews 9:14 and 1 Peter 3:21, where Christ's blood cleanses both legal standing and hidden conscience.",
       },
     ],
     godCharacterRecap: {
@@ -1769,46 +1769,46 @@ export const SCHOLAR_DEEP_ERA_1: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which single verse serves as the structural pivot and ironic center of Genesis 11:1–9's concentric chiasm?",
         options: [
-          "Verse 5, declaring 'the LORD came down to see the city and the tower' that humanity hoped would reach the heavens",
-          "Verse 1, introducing the whole earth's single language",
-          "Verse 9, explaining why the city received the name Babel",
-          "Verse 3, urging builders to bake bricks with bitumen",
+          "Verse 5, as the LORD comes down to see the tower",
+          "Verse 1, describing one language across the earth",
+          "Verse 9, naming the city after confused speech",
+          "Verse 3, baking bricks and mortar for the climb",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Gen 11:5",
         explanation:
-          "Humanity's upward striving (vv. 1–4) pivots ironically on God having to stoop down just to see the tower (v. 5), unraveling their plan across vv. 6–9.",
+          "Genesis 11:1–9 pivots chiastically on verse 5: after humanity's grand ascent (vv. 1–4), YHWH stoops down just to inspect the tower, reversing their ambition across verses 6–9.",
       },
       {
         prompt:
           "How does Genesis 12:2 directly answer the anxious ambition exposed in Genesis 11:4?",
         options: [
-          "It commands Abram to build an even taller brick tower inside Canaan",
-          "It forbids Abram from ever leaving Ur or interacting with scattered nations",
-          "It permanently replaces global blessing with exclusive isolation",
-          "Where Babel tries to seize a great šēm ('name') by human control, God freely promises to give Abram a great šēm as a gift to bless the nations",
+          "It commissions Abram to erect a sanctioned sanctuary tower",
+          "It directs Abram to remain within Ur for cultural purity",
+          "It withdraws universal blessing in favor of narrow election",
+          "It swaps self-made name-seeking for God's gifted name",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Gen 12:1–3",
         explanation:
-          "Placing Babel right beside Abraham's call contrasts anxious self-made legacy against mission-hearted grace.",
+          "Right after Babel grasps for a great šēm ('name') through brick-and-mortar pride (Gen 11:4), God freely promises Abram a great name as a channel of global blessing (Gen 12:1–3).",
       },
       {
         prompt:
           "In what remarkable way does Acts 2:5–11 reverse Genesis 11 without imposing cultural uniformity?",
         options: [
-          "It erases all native languages and forces every pilgrim to speak Aramaic only",
-          "By the Spirit, people from scattered nations hear God's mighty works declared in their own native languages, uniting diverse tongues under Christ",
-          "It sends the apostles away from Jerusalem without preaching to foreigners",
-          "It rebuilds the city of Babel as the headquarters of the early church",
+          "It restores a single spoken tongue by replacing native dialects",
+          "Scattered nations hear God's works in their own languages",
+          "It directs apostles inward to preserve Jerusalem's identity",
+          "It designates rebuilt Babylon as a renewed mission center",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Zeph 3:9; Acts 2:5–11",
         explanation:
-          "Pentecost heals Babel's broken communion through understanding and praise—fulfilling Zephaniah 3:9 while honoring every nation's unique voice.",
+          "Pentecost (Acts 2:5–11) reverses Babel's fracture without erasing cultural diversity—every tongue understands and praises God's mighty works together under Christ (cf. Zeph 3:9).",
       },
     ],
     godCharacterRecap: {

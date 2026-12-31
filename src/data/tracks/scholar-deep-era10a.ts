@@ -119,46 +119,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Luke's distinction between exousia (v. 7) and dynamis (v. 8) clarify the disciples' mission?",
         options: [
-          "Exousia forbids preaching to Gentiles while dynamis applies only to Jerusalem",
+          "Exousia marks local synagogue oversight over feast calendars, while dynamis supplies miraculous authority to judge civic rulers",
           "Exousia marks the Father's lawful jurisdiction over appointed times, while dynamis supplies Spirit-given capacity for witness",
-          "Dynamis refers strictly to human political strategy while exousia describes angelic miracles",
-          "Both terms are used identically to guarantee the apostles would overthrow Rome within weeks",
+          "Exousia reserves eschatological disclosure strictly for angels, while dynamis grants disciples political leverage over imperial courts",
+          "Exousia and dynamis function as synonymous titles guaranteeing the apostles immediate restoration of David's earthly monarchy",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "ACT 1:7–8",
         explanation:
-          "Greek separates jurisdiction (exousia, kept by the Father over chronoi and kairoi) from enabling power (dynamis, poured out by the Spirit strictly to fuel truthful witness).",
+          "Greek separates jurisdiction (exousia, G1849, kept by the Father over chronoi and kairoi) from enabling power (dynamis, G1411, poured out by the Spirit strictly to fuel truthful witness).",
       },
       {
         prompt:
           "Why is it historically imprecise to read 'martyr' strictly as 'someone executed' when Jesus speaks Acts 1:8?",
         options: [
-          "Because Greek martys originally meant a Roman governor supervising temple taxes",
-          "Because none of the apostles ever experienced persecution after Pentecost",
-          "Because Acts 1:8 refers only to Old Testament prophets who had already died",
+          "Because in first-century Greek martys designated a temple scribe who archived sacred prophecies before later persecution altered it",
+          "Because Luke uses martys exclusively for heavenly beings testifying silently over Israel's restored covenant rather than human speech",
+          "Because Jesus employs martys strictly as a typological title for Old Testament prophets already executed prior to His ascension",
           "Because in first-century Greek martys meant a courtroom eyewitness giving truthful testimony, only later shifting through persecution",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "ACT 22:20",
         explanation:
-          "Reading later English semantic shifts back into Acts 1:8 obscures the primary courtroom sense of firsthand testimony—later persecution sealed that witness with blood, producing modern 'martyr.'",
+          "Reading later English semantic shifts back into Acts 1:8 obscures the primary courtroom sense of firsthand testimony (martys, G3144)—later persecution sealed that witness with blood, beginning with Stephen (Acts 22:20) and Antipas (Rev 2:13), producing modern 'martyr.'",
       },
       {
         prompt:
           "Which two passages from Isaiah converge in Jesus' commissioning line in Acts 1:8?",
         options: [
-          "Isaiah 43:10 ('My witnesses') and Isaiah 49:6 ('to the end of the earth')",
-          "Isaiah 6:1 (temple vision) and Isaiah 53:7 (silent lamb)",
-          "Isaiah 11:1 (shoot from Jesse) and Isaiah 61:1 (year of favor)",
-          "Isaiah 2:4 (swords into plowshares) and Isaiah 35:5 (healed eyes)",
+          "Isaiah 43:10 on Israel as witnesses and Isaiah 49:6 on reaching the end of the earth",
+          "Isaiah 6:1 on the temple vision and Isaiah 53:7 on the silent lamb",
+          "Isaiah 11:1 on the shoot from Jesse and Isaiah 61:1 on proclaiming the year of favor",
+          "Isaiah 2:4 on nations at Zion and Isaiah 35:5 on restored sight",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "ISA 43:10; 49:6",
         explanation:
-          "Jesus unites Israel's courtroom identity (Isa 43:10) with the Servant's global light-bearing reach (Isa 49:6), launching the church into Isaiah's promised mission.",
+          "Jesus unites Israel's courtroom identity (Isa 43:10, 'My witnesses') with the Servant's global light-bearing reach (Isa 49:6, 'to the end of the earth'), launching the church into Isaiah's promised mission.",
       },
     ],
     reflectionPrompt:
@@ -275,25 +275,25 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Luke's pairing of heterais glōssais (v. 4) with tē idia dialektō (vv. 6, 8) clarify the nature of the Acts 2 miracle?",
         options: [
-          "It indicates the crowd only imagined they heard words while the disciples stayed completely silent",
-          "It proves the apostles recited written Aramaic scrolls distributed by the temple priests",
-          "It defines the speech clearly as intelligible native human languages and dialects understood by pilgrims from across fifteen regions",
-          "It restricts the gift of tongues exclusively to visitors born in Rome and Crete",
+          "It frames the event as an inward hearing miracle while disciples spoke in ecstatic utterance",
+          "It indicates the apostles read translated Aramaic scrolls prepared for Shavuot pilgrims",
+          "It defines the speech clearly as intelligible native human languages and dialects understood across fifteen listed regions",
+          "It restricts the miracle specifically to multilingual Jews from Rome and Crete who already understood Galilean Aramaic",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "ACT 2:6–8",
         explanation:
-          "Across all six NT occurrences of dialektos (all in Acts), the word designates an actual spoken human language—confirming Pentecost communicated clear praise in pilgrims' native tongues.",
+          "Across all six NT occurrences of dialektos (G1258, all in Acts), the word designates an actual spoken human language—confirming Pentecost communicated clear praise in pilgrims' native tongues.",
       },
       {
         prompt:
           "How does Pentecost's solution to human division contrast with the ambition displayed at Babel (Genesis 11)?",
         options: [
           "Babel pursued prideful uniformity through one tongue, whereas Pentecost builds humble unity while honoring every language",
-          "Babel succeeded in unifying nations peacefully while Pentecost scattered them permanently",
-          "Pentecost abolished all non-Hebrew languages so the church could speak strictly Greek",
-          "Both events punished human pride by making communication impossible among believers",
+          "Babel achieved legitimate civic unity until corruption failed, whereas Pentecost restores that single uniform imperial tongue",
+          "Pentecost replaces regional vernaculars with sacred Hebrew and Greek so diaspora pilgrims can share one liturgical dialect",
+          "Both narratives portray divine judgment scattering proud crowds by rendering mutual comprehension permanently impossible",
         ],
         correctIndex: 0,
         kind: "typology",
@@ -305,16 +305,16 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What theological weight sits inside the NT hapax noun megaleia ('mighty wonders,' Acts 2:11)?",
         options: [
-          "It names the specific architectural measurements of Solomon's reconstructed porch",
-          "It describes the physical loudness of the wind echoing through Jerusalem's valleys",
-          "It warns travelers against celebrating Shavuot outside the city walls",
-          "It echoes Septuagint praise for God's great Exodus acts, showing the Spirit's speech centers on proclaiming God's saving deeds",
+          "It denotes exalted liturgical formulas reserved for priests entering Solomon's portico",
+          "It describes the physical majesty of the Sinai-like storm echoing across the temple courts",
+          "It introduces apocalyptic oracle imagery warning diaspora pilgrims that judgment would soon scatter Jerusalem's festivals",
+          "It echoes Septuagint praise for God's great Exodus acts, showing the Spirit's speech proclaims God's saving deeds",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "DEU 11:2; PSA 71:19",
         explanation:
-          "Borrowing classic Exodus praise vocabulary, Luke clarifies that the content of every Spirit-enabled tongue was pure proclamation of God's redemptive works.",
+          "Borrowing classic Exodus praise vocabulary (ta megaleia tou theou, G3167, NT hapax; cf. Deut 11:2; Ps 71:19), Luke clarifies that the content of every Spirit-enabled tongue was pure proclamation of God's redemptive works.",
       },
     ],
     reflectionPrompt:
@@ -431,46 +431,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why did James' phrase laon ex ethnōn ('a people from the Gentiles,' Acts 15:14) shock first-century Jewish listeners?",
         options: [
-          "Because in Septuagint Greek laos named Israel exclusively while ethnē named outsiders, making the pairing a deliberate covenant oxymoron",
-          "Because it urged Jewish believers to abandon reading Moses and the Prophets forever",
-          "Because Greek laos referred strictly to Roman military legions occupying Judea",
-          "Because it declared that Gentiles had to purchase Jerusalem citizenship before baptism",
+          "Because Septuagint laos named Israel exclusively while ethnē named outsiders, making the pairing a deliberate covenant oxymoron",
+          "Because the phrase appeared to replace Israel permanently with a Gentile covenant assembly detached from Moses and David",
+          "Because Greek laos typically denoted civic Roman assemblies, implying Jerusalem's elders were aligning with imperial law",
+          "Because James used ethnē strictly for returning diaspora Jews rather than uncircumcised converts from pagan households",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "EXO 19:5; 1PE 2:10",
         explanation:
-          "Fusing laos (Israel's covenant badge) with ex ethnōn (from the nations) boldly declared that Gentile believers share full covenant dignity without becoming second-class outsiders.",
+          "Fusing laos (G2992, Israel's covenant badge) with ex ethnōn (G1484, from the nations) boldly declared that Gentile believers share full covenant dignity without becoming second-class outsiders.",
       },
       {
         prompt:
           "What textual honesty helps explain the difference between MT Hebrew Amos 9:12 ('possess Edom') and LXX Acts 15:17 ('mankind may seek')?",
         options: [
-          "Luke secretly altered the scroll to win favor with Roman emperors",
-          "The two traditions diverged around completely unrelated chapters in Amos",
-          "Unpointed Hebrew consonants for 'Edom' and 'mankind' (ʾdm) look identical, and both versions climax with 'all nations called by My name'",
-          "James quoted exclusively from Babylonian myth rather than Hebrew Scripture",
+          "First-century Jerusalem scribes intentionally emended the Septuagint scroll to broaden the mission claim beyond Edom",
+          "The two traditions likely reflect independent poetic variants drawn from separate chapters within the Book of the Twelve",
+          "Unpointed Hebrew consonants for Edom and mankind match, and both versions climax with all nations called by God's name",
+          "James paraphrased an Aramaic targum of Joel rather than reading from either the Hebrew or Greek text of Amos 9",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "AMO 9:11–12",
         explanation:
-          "Recognizing the consonantal resemblance (ʾdm = Edom/Adam; yyršw/ydršw) keeps textual scholarship honest while honoring the universal mission shared by both witnesses.",
+          "Recognizing the consonantal resemblance (ʾdm = Edom/Adam; yyršw 'possess' vs. ydršw 'seek') keeps textual scholarship honest while honoring the universal mission ('all nations called by My name') shared by both witnesses.",
       },
       {
         prompt:
           "Why is Luke's repetition of the verb epeskepsato ('visited,' Acts 15:14) significant across Luke–Acts?",
         options: [
-          "It implies God visited the Gentiles only briefly before withdrawing His presence",
-          "It reuses the exact rescue verb from Zechariah's song (Luke 1:68), showing God brings the same covenant mercy to nations as to Israel",
-          "It refers specifically to Paul's administrative audit of church finances in Antioch",
-          "It introduces a brand-new verb never previously attested in Greek literature",
+          "It signals a temporary divine inspection that withdraws once the apostolic council issues its provisional pastoral decree",
+          "It reuses the rescue verb from Zechariah's song in Luke 1:68, tying Gentile mercy seamlessly to Israel's redemption",
+          "It carries the administrative sense of an apostolic audit confirming doctrinal compliance in Antioch and Syria",
+          "It introduces a technical Septuagint legal term reserved solely for appointing elders over new synagogue assemblies",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "LUK 1:68; 7:16",
         explanation:
-          "By echoing Luke 1:68 verbatim, Luke confirms that welcoming the nations flows seamlessly from the exact same divine visitation celebrated at Christ's birth.",
+          "By echoing Luke 1:68 verbatim (epeskepsato, from episkeptomai, G1980), Luke confirms that welcoming the nations flows seamlessly from the exact same divine visitation celebrated at Christ's birth.",
       },
     ],
     reflectionPrompt:
@@ -587,46 +587,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Acts 17:11 invert the ordinary first-century social meaning of eugenesteroi (G2104)?",
         options: [
-          "It proves every member of the Berean synagogue belonged to Caesar's royal senate",
-          "It teaches that wealthy landowners understand Scripture faster than laborers",
-          "It applies only to elders who memorized the Pentateuch before age twelve",
-          "It shifts 'nobility' from inherited aristocratic bloodline to open-hearted intellectual honesty grounded in Scripture",
+          "It highlights the elite civic pedigree of the Macedonian synagogue's Greek patrons",
+          "It implies that literate diaspora assemblies naturally grasp prophetic fulfillment more rapidly than rural Judean crowds",
+          "It restricts the praise to synagogue elders trained in rabbinic disputation",
+          "It shifts nobility from inherited aristocratic bloodline to open-hearted intellectual honesty grounded in Scripture",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "ACT 17:11; 1CO 1:26",
         explanation:
-          "Rather than celebrating pedigree, Luke elevates fair-minded learners who welcome new truth and verify it faithfully against the written Word.",
+          "Rather than celebrating pedigree, Luke elevates fair-minded learners (eugenesteroi, G2104) who welcome new truth and verify it faithfully against the written Word.",
       },
       {
         prompt:
           "What two elements work in tandem inside Acts 17:11 to prevent both gullibility and cynicism?",
         options: [
-          "Secret mystical interpretation paired with political protest",
-          "Wholehearted eagerness (prothymia) paired with ongoing courtroom-style Scripture examination (anakrinontes)",
-          "Strict silence during synagogue reading paired with rapid debates in the marketplace",
-          "Ignoring the Old Testament prophets paired with accepting every traveling speaker",
+          "Esoteric typological reading with cautious distance from public synagogue study",
+          "Wholehearted eagerness paired with ongoing courtroom-style examination of the written Scriptures day by day",
+          "Unquestioning deference toward apostolic rhetoric paired with vigorous apologetic debates in the civic marketplace",
+          "Independent rational skepticism paired with selective trust only in prophecies already confirmed by Greek philosophers",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "1TH 5:20–21",
         explanation:
-          "Prothymia keeps the heart warm and teachable, while daily anakrinō keeps discernment razor-sharp—producing balanced Christian maturity.",
+          "Prothymia (G4288, eager willingness) keeps the heart warm and teachable, while daily anakrinō (G350, courtroom cross-examination) keeps discernment razor-sharp—producing balanced Christian maturity.",
       },
       {
         prompt:
           "What logical outcome does Luke connect to the Bereans' rigorous daily scrutiny through men oun ('therefore') in v. 12?",
         options: [
-          "They grew exhausted and abandoned the synagogue permanently",
-          "They rejected Paul's message because Isaiah never mentions a suffering Messiah",
-          "Many of them—including prominent Greek women and men—came to genuine faith in Christ",
-          "They expelled Silas and Timothy immediately to avoid riots from Thessalonica",
+          "Their sustained cross-examination ended in polite neutrality, leaving the synagogue split over suffering-Messiah texts",
+          "They deferred judgment until elders from Thessalonica ruled on Paul's Psalms",
+          "Many among them, including prominent Greek women and men, responded with genuine faith in Christ",
+          "They admired Paul's moral teaching while rejecting his resurrection claim",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "ACT 17:2–3, 12",
         explanation:
-          "Checking Paul's gospel honestly against the Scriptures strengthened rather than undermined belief, yielding widespread conversion.",
+          "Through men oun ('therefore/consequently'), Luke links honest daily testing of Scripture straight to belief (episteusan, G4100)—strengthening rather than undermining faith.",
       },
     ],
     reflectionPrompt:
@@ -743,46 +743,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does comparing Genesis 15:6 and Genesis 22 resolve the apparent conflict between Romans 4 and James 2?",
         options: [
-          "Paul uses Genesis 22 to deny salvation by faith while James uses Genesis 15 to insist on circumcision",
-          "Paul points to Gen 15:6 (Abraham declared righteous before God), while James points to Gen 22 decades later (his faith vindicated as genuine)",
-          "Both passages refer to two completely different patriarchs who both happened to be named Abraham",
-          "James explicitly rejects Genesis 15:6 as an uninspired addition to the Torah",
+          "Paul uses Genesis 22 on persevering faith while James cites Genesis 15 on grace",
+          "Paul cites Genesis 15:6 for Abraham declared righteous before God, while James cites Genesis 22 for faith vindicated",
+          "Paul and James address the same courtroom issue from opposing early traditions",
+          "James corrects Paul's reading of Genesis 15:6 by insisting that righteousness is credited only after Isaac's near-sacrifice",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "GEN 15:6; 22:9–12",
         explanation:
-          "Timing clarifies semantics: Abraham's legal acquittal came decades before Moriah; the later obedience proved publicly that his earlier trust was real and breathing.",
+          "Timing clarifies semantics: Abraham's legal acquittal (Gen 15:6) came decades before Moriah (Gen 22); the later obedience proved publicly that his earlier trust was real and breathing.",
       },
       {
         prompt:
           "Which Gospel verse demonstrates dikaioō (G1344) carrying James' exact nuance of 'proven genuine / vindicated'?",
         options: [
-          "Matthew 11:19 ('wisdom is justified/proved right by her deeds')",
-          "John 11:35 ('Jesus wept')",
-          "Mark 1:1 ('the beginning of the gospel')",
-          "Luke 2:14 ('peace on earth')",
+          "Matthew 11:19, where wisdom is proved right by her deeds",
+          "Romans 3:24, where believers are acquitted freely by grace",
+          "Luke 18:14, where the humble tax collector goes home acquitted",
+          "Galatians 3:11, where no one stands righteous by the law",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "MAT 11:19",
         explanation:
-          "Wisdom obviously never commits sin requiring forgiveness; edikaiōthē in Matthew 11:19 proves the Greek verb naturally means 'demonstrated true by evidence.'",
+          "Wisdom obviously never commits sin requiring forgiveness; edikaiōthē (from dikaioō, G1344) in Matthew 11:19 proves the Greek verb naturally means 'demonstrated true/vindicated by evidence.'",
       },
       {
         prompt:
           "Why does James deliberately pair Abraham and Rahab together in vv. 21–25?",
         options: [
-          "Because both were wealthy Pharisees living inside Jerusalem during Herod's reign",
-          "Because neither one believed in the God of Israel until after the exile",
-          "Because Rahab refused to act on her faith whereas Abraham succeeded",
-          "Because pairing an insider patriarch with a marginalized foreign woman proves living faith transforms every social category",
+          "Both figures represent aristocratic lineages preserving Torah amid pagan rule",
+          "Pairing Abraham's faith with Rahab's contrasts Israel against Canaanite courage",
+          "James selects them strictly because both received angelic warnings before crossing geographical boundaries into Canaan",
+          "Pairing an insider patriarch with a marginalized foreign woman proves living faith transforms every social category",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "JOS 2:9–11",
         explanation:
-          "Opposite poles of society—respected male founder and pagan prostitute—demonstrate that genuine faith always bears courageous, visible fruit.",
+          "Opposite poles of society—respected male founder (Gen 22) and pagan prostitute (Josh 2:9–11)—demonstrate that genuine faith (pistis, G4102) always bears courageous, visible fruit.",
       },
     ],
     reflectionPrompt:
@@ -899,46 +899,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Paul shift to the Greek perfect passive verb synestaurōmai ('I have been crucified with,' Gal 2:20)?",
         options: [
-          "To command believers to invent stricter ascetic rituals every single morning",
-          "To describe a symbolic metaphor unrelated to Jesus' actual historical cross",
+          "To summon believers to repeat daily mortification disciplines until the sinful inclination is gradually eliminated",
+          "To frame union with Calvary strictly as an illustrative metaphor for enduring civic ostracism in Roman Galatia",
           "To declare a completed past co-crucifixion whose decisive legal and spiritual effect stands permanently today",
-          "To imply only apostles who suffered physical execution qualify for union with Christ",
+          "To signify an elite mystical stage attained chiefly by apostles who literally share in Christ's physical martyrdom",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "ROM 6:6",
         explanation:
-          "The perfect passive unites completed action with ongoing result—your old condemned status already crossed the finish line in Christ's cross.",
+          "The perfect passive synestaurōmai (G4957) unites completed action with ongoing result—your old condemned status already crossed the finish line in Christ's cross (cf. Rom 6:6).",
       },
       {
         prompt:
           "What historical crisis in Antioch prompted Paul's fierce justification chiasm in Galatians 2:16?",
         options: [
-          "A dispute over which Greek translation of Psalms should be sung on Sundays",
-          "Financial mismanagement involving the temple tax sent from Galatia",
-          "A disagreement between Barnabas and Luke over travel routes toward Rome",
-          "Peter withdrawing from shared meals with Gentile believers, subtly treating grace as insufficient without Torah boundary markers",
+          "A liturgical dispute over whether diaspora assemblies should recite the Psalms strictly in Hebrew or Septuagint Greek",
+          "An unresolved disagreement over how churches in Syria should collect and audit famine-relief funds destined for Jerusalem",
+          "A pastoral conflict regarding whether Paul or Barnabas held senior apostolic jurisdiction over newly planted Gentile towns",
+          "Peter withdrawing from shared meals with Gentile believers, subtly treating grace as insufficient without Torah badges",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "GAL 2:11–14",
         explanation:
-          "Justification by faith had immediate social teeth: if Gentiles needed law badges to share lunch, the gospel's single family collapsed.",
+          "Justification by faith had immediate social teeth: when Peter stepped away from Gentile tables (Gal 2:11–14), treating Torah boundary markers as necessary to share lunch, the gospel's single family collapsed.",
       },
       {
         prompt:
           "What force does the adverb dōrean (G1432) carry at the razor-sharp conclusion of Galatians 2:21?",
         options: [
-          "If righteousness could be earned via law-keeping, Christ died pointlessly—for nothing",
-          "Christ's death was offered only to wealthy patrons who could afford synagogue dues",
-          "Grace operates temporarily until believers master Mosaic commandments",
-          "Forgiveness requires matching Calvary with equal personal suffering",
+          "If righteousness comes via law-keeping, Christ died needlessly and for nothing",
+          "If righteousness rests on law, grace becomes merely a secondary aid for Gentiles",
+          "If justification excludes law, believers must offer greater suffering to honor Christ",
+          "If Christ died freely, the law remains permanently binding as a covenant prerequisite",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "GAL 2:21",
         explanation:
-          "Paul exposes the stark choice: either grace saves completely, or turning back to law-merit declares the cross a wasted tragedy.",
+          "Using dōrean (G1432, 'in vain/for nothing'), Paul exposes the stark choice: either grace saves completely, or turning back to law-merit declares the cross a wasted tragedy.",
       },
     ],
     reflectionPrompt:
@@ -1055,46 +1055,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Paul's citation of Deuteronomy 21:23 in Galatians 3:13 differ subtly from both the Hebrew MT and Greek LXX?",
         options: [
-          "Paul omits 'by God' (hypo theou), emphasizing Christ bore the law's covenant curse voluntarily without implying the Father hated the Son",
-          "Paul replaces 'tree' with 'stone altar' to connect the verse directly to Sinai's tablets",
-          "Paul attributes the quotation to Isaiah rather than Moses",
-          "Paul inserts a new clause restricting redemption exclusively to native citizens of Judea",
+          "Paul omits the phrase 'by God' to guard against implying the Father despised the Son, keeping focus on bearing the law's curse",
+          "Paul modifies 'hanged on a tree' to match an unpointed Aramaic rendering that focused specifically on Roman crucifixion",
+          "Paul merges Deuteronomy 21:23 with Isaiah 53:9, attributing the combined citation to the prophetic corpus rather than Torah",
+          "Paul narrows the scope of the curse formula so that only transgressions against Israel's ceremonial statutes fall beneath it",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "DEU 21:23",
         explanation:
-          "Comparing MT/LXX with Gal 3:13 highlights Paul's theological precision: Christ willingly absorbed the covenant curse of the law hyper hēmōn ('in our place').",
+          "Comparing MT/LXX ('curse of/by God') with Gal 3:13 highlights Paul's theological precision: Christ willingly absorbed the covenant curse of the law hyper hēmōn ('in our place').",
       },
       {
         prompt:
           "What vivid picture sits inside the compound verb exēgorasen (G1805) in Galatians 3:13?",
         options: [
-          "Leasing a house temporarily while waiting to pay back a lifelong mortgage",
+          "Transferring a servant's indenture from one master to another within the same marketplace",
           "Paying the full price to buy a captive completely out of the slave marketplace into permanent freedom",
-          "Carving a fresh set of legal rules to replace Moses' commandments",
-          "Burying a broken contract quietly outside the city gates",
+          "Postponing debt repayment temporarily until the next Sabbatical year cancels the balance",
+          "Purchasing guild standing so former debtors gain limited civic privileges in the city",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "GAL 4:5",
         explanation:
-          "Prefix ex- ('out of') intensifies agorazō ('buy in the market'), highlighting total liberation from the curse's domain.",
+          "Prefix ex- ('out of') intensifies agorazō ('buy in the market') in exēgorasen (G1805), highlighting total liberation from the curse's domain.",
       },
       {
         prompt:
           "What climactic gift does Galatians 3:14 identify as the blessing of Abraham reaching the nations?",
         options: [
-          "Physical real estate extending from Egypt to Babylon",
-          "Exemption from all earthly suffering and political opposition",
-          "The promised Holy Spirit received through faith in Christ Jesus",
-          "Permission to rebuild Solomon's temple beside the Mediterranean Sea",
+          "Full territorial restoration of Abraham's promised inheritance spanning from the Nile to the Euphrates",
+          "Legal exemption from Mosaic ceremonial markers paired with preserved civic honor among Roman colonies",
+          "The promised Holy Spirit received through faith in Christ Jesus as the heart of Abraham's global blessing",
+          "Immediate cessation of earthly exile and persecution prior to the final resurrection of the righteous",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "GEN 12:3; ACT 2:38–39",
         explanation:
-          "Paul ties Genesis 12:3 straight to Pentecost: through the cross, the promised Spirit becomes the global inheritance of Abraham's multi-ethnic family.",
+          "Paul ties Genesis 12:3 straight to Pentecost: through the cross, the promised Spirit (tēn epangelian tou pneumatos, G4151) becomes the global inheritance of Abraham's multi-ethnic family.",
       },
     ],
     reflectionPrompt:
@@ -1211,46 +1211,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What civic action occurs in both other New Testament occurrences of apantēsis (Matthew 25:6 and Acts 28:15)?",
         options: [
-          "Townspeople abandon their homes forever to relocate across the sea",
-          "Soldiers shut the city gates to keep a dangerous intruder outside",
-          "Messengers exchange letters quietly at the border without ever entering the city",
+          "Citizens evacuate their endangered city swiftly under armed escort to relocate permanently to a distant stronghold",
+          "Town magistrates bar the city gates outside the walls until visiting emissaries formally submit imperial credentials",
+          "Border couriers deliver sealed royal dispatches secretly at dusk without bringing the dignitary inside the city",
           "A welcoming group goes out to meet an arriving dignitary and escorts them back into the destination",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "MAT 25:6; ACT 28:15",
         explanation:
-          "Apantēsis consistently depicts a royal welcome committee accompanying the arriving figure home—reshaping popular escapist readings of 1 Thess 4:17.",
+          "Apantēsis (G529) consistently depicts a royal welcome committee accompanying the arriving figure home—reshaping popular escapist readings of 1 Thess 4:17.",
       },
       {
         prompt:
           "How did Paul's use of the word parousia (v. 15) interact with first-century Roman culture along the Via Egnatia?",
         options: [
-          "It copied private synagogue vocabulary unknown outside Jerusalem",
-          "It mocked Thessalonica's merchants for charging excessive taxes",
-          "It boldly reclaimed the official imperial term for a Caesar's royal visit and applied it solely to King Jesus",
-          "It described an invisible, purely metaphorical shift in human philosophy",
+          "It adopted an obscure priestly noun found mainly in Jerusalem synagogue prayers concerning annual Day of Atonement visits",
+          "It echoed philosophical treatises portraying the soul's gradual ascent toward divine presence through disciplined contemplation",
+          "It reclaimed the official imperial term for Caesar's royal visit and applied it exclusively to King Jesus",
+          "It functioned primarily as a commercial shipping term indicating the scheduled arrival of seasonal grain convoys from Egypt",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "1TH 4:15",
         explanation:
-          "Inscriptions show parousia announced an emperor's arrival in state—making Paul's letter a quietly subversive proclamation of Jesus as the true returning Sovereign.",
+          "Inscriptions show parousia (G3952) announced an emperor's arrival in state—making Paul's letter a quietly subversive proclamation of Jesus as the true returning Sovereign.",
       },
       {
         prompt:
           "What pastoral purpose does Paul explicitly attach to the entire resurrection-and-return passage in v. 18?",
         options: [
-          "Calculating the exact calendar month of the Lord's return",
-          "Encouraging and comforting one another—especially families grieving deceased believers",
-          "Separating elite living saints from believers who had already died",
-          "Urging Christians to sell all belongings and retreat into mountain caves",
+          "Constructing an exact prophetic chronology so believers could anticipate the precise season of the parousia",
+          "Encouraging and comforting one another, especially families grieving fellow believers who had already died",
+          "Clarifying strict hierarchy between living saints at the return and martyrs awaiting later vindication",
+          "Calling the congregation to withdraw from civic trade guilds until Christ's kingdom arrived visibly",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "1TH 4:13, 18",
         explanation:
-          "Paul opened with grief over those who died (v. 13) and closes with mutual comfort (v. 18)—making consolation, never panic, the true test of eschatology.",
+          "Paul opened with grief over those who died (v. 13) and closes with mutual comfort (parakaleite allēlous, G3870, v. 18)—making consolation, never panic, the true test of eschatology.",
       },
     ],
     reflectionPrompt:
@@ -1367,46 +1367,46 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What grammatical nuance sits inside the perfect passive participle estaurōmenon ('Christ crucified,' 1 Cor 1:23)?",
         options: [
-          "It presents the crucifixion purely as a temporary myth invented in Athens",
+          "It treats the cross as a past tragedy eclipsed by heavenly glory",
           "It shows Christ remains permanently defined by His once-accomplished crucifixion even after rising from the dead",
-          "It claims Paul stopped preaching the resurrection once he arrived in Corinth",
-          "It restricts salvation strictly to disciples who witnessed Calvary personally",
+          "It reflects Paul's temporary restraint in Corinth before later revealing deeper resurrection wisdom to mature believers",
+          "It denotes a passive state awaiting final reversal at the eschatological judgment when Jesus sheds His former humiliation",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "1CO 1:23; REV 5:6",
         explanation:
-          "Like the slaughtered yet standing Lamb in Revelation 5:6, the perfect passive participle honors Calvary as an enduring identity, not an embarrassing stage left behind.",
+          "Like the slaughtered yet standing Lamb in Revelation 5:6, the perfect passive participle estaurōmenon (G4717) honors Calvary as an enduring identity, not an embarrassing stage left behind.",
       },
       {
         prompt:
           "Which early textual observation explains why modern critical editions print 'Gentiles' (ethnesin) instead of 'Greeks' in 1 Corinthians 1:23?",
         options: [
-          "Earliest witnesses (P⁴⁶, א, A, B, C) preserve ethnesin, whereas later scribes naturally harmonized toward 'Greeks' from vv. 22 and 24",
-          "Paul never wrote the word 'Greeks' anywhere in 1 Corinthians",
-          "Byzantine scribes accidentally invented the word ethnesin during the Renaissance",
-          "Early Roman copies removed 'Greeks' to satisfy Emperor Claudius' decree",
+          "Earliest witnesses preserve ethnesin, whereas later scribes naturally harmonized toward Greeks from vv. 22 and 24",
+          "Byzantine copyists broadened the narrower term Greeks deliberately to emphasize the growing medieval mission across Europe",
+          "Internal parallelism demands Greeks throughout vv. 22–24, rendering ethnesin an isolated accidental slip in early papyri",
+          "Alexandrian editors substituted ethnesin to distinguish non-Jewish believers in Corinth from Attic-speaking philosophers",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "1CO 1:22–24",
         explanation:
-          "Recognizing scribal harmonization explains why the rarer, wider reading ethnesin ('all nations') holds overwhelming early manuscript support.",
+          "Recognizing scribal harmonization explains why the rarer, wider reading ethnesin (G1484, 'all nations,' attested by P⁴⁶, א, A, B, C) holds overwhelming early manuscript support over Hellēsin ('Greeks').",
       },
       {
         prompt:
           "How does the Alexamenos graffito (~AD 200) illuminate the ancient cultural weight of mōria ('foolishness') in 1 Corinthians 1:23?",
         options: [
-          "It shows Roman senators already honored crosses as symbols of philosophical elegance",
-          "It preserves an official tax receipt funding Corinthian church buildings",
-          "It crudely mocks worship of a crucified figure with a donkey's head, visually proving how absurd the cross looked to empire culture",
-          "It records Paul's exact speech before the Areopagus in Athens",
+          "It suggests Stoic philosophers in Rome began adopting cruciform symbols as emblems of austere self-discipline",
+          "It confirms that early house churches displayed stylized crosses publicly on imperial walls along the Palatine",
+          "It mocks worship of a crucified figure with a donkey's head, exposing how absurd the cross looked to empire culture",
+          "It preserves a cryptic Christian catechism teaching Gentile converts how to endure public ridicule quietly",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "1CO 1:18, 23",
         explanation:
-          "What polite Roman society sketched as a vicious joke became the humble center of redeeming wisdom and power.",
+          "Dated c. AD 200 on Rome's Palatine Hill, the Alexamenos graffito visually illustrates Paul's word mōria (G3472, 'foolishness'): what polite Roman society sketched as a vicious joke became the humble center of redeeming wisdom and power.",
       },
     ],
     reflectionPrompt:
@@ -1523,40 +1523,40 @@ export const SCHOLAR_DEEP_ERA_10A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Paul preserve strict Jewish monotheism while referencing both the Father and Jesus Christ in 1 Corinthians 8:6?",
         options: [
-          "He expands Israel's own Shema (Deut 6:4)—mapping 'one God' to the Father and 'one Lord' (YHWH's LXX title) to Jesus inside one shared divine identity",
-          "He claims the God of Israel retired after the resurrection and transferred power to a second lesser deity",
-          "He borrows the phrase 'gods many and lords many' directly from Corinth's temple inscriptions",
-          "He argues that Jesus was merely a righteous human teacher elevated symbolically by Greek converts",
+          "He expands Israel's Shema, mapping one God to the Father and one Lord to Jesus inside one shared divine identity",
+          "He adopts a two-tier hierarchy where the transcendent Father delegates cosmic administration to a supreme created intermediary",
+          "He parallels Stoic cosmology by naming one ultimate principle alongside its immanent rational reflection in Jesus",
+          "He treats Kyrios purely as a royal messianic honorific distinct from the Septuagint's translation of Israel's covenant Name",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "DEU 6:4; PHP 2:9–11",
         explanation:
-          "Rather than introducing polytheism, Paul incorporates Jesus directly inside Deuteronomy 6:4's classic confession—the hallmark of early Christological monotheism.",
+          "Rather than introducing polytheism, Paul incorporates Jesus directly inside Deuteronomy 6:4's classic confession ('one God' = theos, 'one Lord' = kyrios, LXX for YHWH)—the hallmark of early Christological monotheism.",
       },
       {
         prompt:
           "What historical significance attaches to 1 Corinthians being written around AD 55?",
         options: [
-          "It proves the church forgot Deuteronomy 6:4 within twenty years of Pentecost",
-          "It shows Roman emperors ordered early churches to worship Jesus alongside Apollo",
-          "It confirms that high Christology arose strictly after the fall of Jerusalem in AD 70",
-          "It demonstrates that high worship of Jesus as divine Lord and Creator existed within the very first Jewish generation, centuries before Nicaea",
+          "It indicates Hellenistic Gentile churches had already drifted away from Jerusalem's stricter Jewish monotheism within one generation",
+          "It places the letter right after the Council of Nicaea began codifying formal debates over Christ's relationship to creation",
+          "It shows that high Christology emerged primarily as a late defensive response following the destruction of Jerusalem in AD 70",
+          "It confirms that high worship of Jesus as divine Lord and Creator thrived within the first Jewish generation, centuries before Nicaea",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "1CO 8:6",
         explanation:
-          "Barely twenty-two years post-resurrection, Paul casually cites a confession placing Jesus squarely inside creation and Israel's sacred creed.",
+          "Barely twenty-two years post-resurrection (c. AD 55), Paul casually cites a confession placing Jesus squarely inside creation and Israel's sacred creed.",
       },
       {
         prompt:
           "What do the parallel prepositions ex hou ('from whom') and di' hou ('through whom') accomplish inside 1 Corinthians 8:6?",
         options: [
-          "They imply Jesus created only spiritual souls while the Father created physical matter",
-          "They unite Father and Son across creation and redemption ('all things' / 'we'), setting Jesus firmly on the Creator side of reality",
-          "They separate Gentiles under the Father from Jewish believers under the Son",
-          "They limit Paul's statement strictly to ceremonial rules for eating market meat",
+          "They reserve spiritual redemption for the Son and material creation for the Father",
+          "They unite Father and Son across creation and redemption, setting Jesus firmly on the Creator side of reality",
+          "They split governance by ethnicity, pairing Jewish believers with the Father",
+          "They narrow the confession strictly to liturgical blessings spoken over market meat inside Corinthian house churches",
         ],
         correctIndex: 1,
         kind: "connection",

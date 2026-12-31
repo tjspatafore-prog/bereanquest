@@ -109,46 +109,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Solomon's phrase šǝmê haš-šāmayim ('heavens of heavens', 1 Kings 8:27) shape the theology of the Temple?",
         options: [
-          "It argues that the Temple roof literally touched the upper dome of paradise",
-          "It restricts Yahweh's authority exclusively to the sky above Jerusalem",
-          "It uses Hebrew's superlative construct chain to prove even the highest conceivable cosmos cannot contain God",
-          "It borrows Babylonian star names to designate Solomon's throne room",
+          "It presents the sanctuary roof as an architectural counterpart linking earth to the upper heavenly dome",
+          "It restricts Yahweh's covenant presence to the atmospheric sky extending immediately above Jerusalem",
+          "It uses Hebrew's superlative construct to affirm that even the highest cosmos cannot contain God",
+          "It adapts Mesopotamian astronomical imagery to frame Solomon's inner court as a cosmic throne room",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "1 Kings 8:27",
         explanation:
-          "Chaining a singular noun in construct with its plural forms Hebrew's highest superlative, guaranteeing the Temple is a meeting window rather than a cage.",
+          "Chaining a singular noun in construct with its plural forms Hebrew's highest superlative (šǝmê haš-šāmayim, H8064, 'heavens of heavens'), guaranteeing the Temple is a meeting window rather than a cage.",
       },
       {
         prompt:
           "Why does the distribution of the Hebrew verb sālaḥ (H5545, 'forgive') in verse 30 sharpen New Testament Christology?",
         options: [
-          "Across all 46 OT occurrences it takes only God as its subject, illuminating why scribes were stunned when Jesus forgave sins",
-          "It was reserved strictly for Levitical priests offering annual bull sacrifices",
-          "It referred exclusively to canceling silver loans during the Jubilee year",
-          "It disappeared from Israelite prayers after the reign of Solomon",
+          "Across all forty-six OT uses its subject is solely God, clarifying why scribes gasped at Jesus' pardon",
+          "It functioned primarily as a technical priestly term for ritual exoneration during annual sin offerings",
+          "It commonly denoted royal amnesty granted by Davidic monarchs following military conquest or civil unrest",
+          "It shifted away from divine agency after the exile to describe mutual reconciliation between neighbors",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Mark 2:5–7",
         explanation:
-          "Only Yahweh can sālaḥ covenant guilt in the Old Testament, so Jesus speaking forgiveness directly acts out unmistakable divine authority.",
+          "Only Yahweh serves as the subject of sālaḥ (H5545) across all 46 Old Testament occurrences, whereas humans forgive using verbs like nāśāʾ; Jesus speaking forgiveness directly in Mark 2:5–7 therefore enacts unmistakable divine authority.",
       },
       {
         prompt:
           "How do John 1:14 and Acts 7:47–50 faithfully continue the 'Name Theology' of Deuteronomy 12 and 1 Kings 8?",
         options: [
-          "They claim Solomon's prayer was cancelled once Herod expanded the courtyard",
-          "They argue that physical prayer toward Jerusalem became sinful for believers",
-          "They teach that God permanently abandoned earth and stopped hearing prayer",
-          "They affirm God cannot be locked in stone masonry while revealing His living Name and glory dwelling personally in Christ",
+          "They treat Solomon's temple dedication as a temporary concession superseded by Herod's later stonework",
+          "They reinterpret oriented prayer toward Jerusalem as an outdated ritual practice no longer fitting grace",
+          "They emphasize divine transcendence so strongly that God ceases to localize His hearing presence anywhere",
+          "They affirm God outgrows stone masonry while locating His living Name and glory personally in Christ",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Acts 7:48–49",
         explanation:
-          "Rather than discarding Israel's sanctuary hope, the New Testament fulfills it: the Most High lives beyond stone walls yet pitches His tent in the incarnate Son.",
+          "Rather than discarding Israel's sanctuary hope, John 1:14 and Acts 7:47–50 fulfill Deuteronomy 12 and 1 Kings 8: the Most High lives beyond stone walls yet pitches His tent (eskēnōsen) in the incarnate Son.",
       },
     ],
     reflectionPrompt:
@@ -256,16 +256,16 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does pairing qôl ('sound/voice') with dǝmāmāh daqqāh ('thin/fragile stillness') create such a striking literary moment in 1 Kings 19:12?",
         options: [
-          "It signals that Elijah suffered temporary hearing loss after the rockslide",
-          "It crafts an intentional oxymoron—a hushed, delicate silence—that pulls Elijah outward after three loud phenomena failed to carry Yahweh's presence",
-          "It indicates an angelic trumpet softened by distant canyon echoes",
-          "It warns Israel that Yahweh permanently refused to speak through prophets again",
+          "It signals the auditory exhaustion Elijah experienced after standing beside the collapsing rockface",
+          "It forms a deliberate paradox of hushed stillness that draws Elijah outward after loud phenomena passed",
+          "It describes a faint angelic trumpet reverberating softly through the distant ravines of Mount Horeb",
+          "It suggests a coming prophetic silence in which Yahweh would withdraw direct speech from northern Israel",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "1 Kings 19:12",
         explanation:
-          "All three occurrences of dǝmāmāh (1 Ki 19:12; Job 4:16; Ps 107:29) highlight hushed stillness carrying arresting divine authority.",
+          "Pairing qôl ('sound/voice', H6963) with dǝmāmāh daqqāh ('thin/fragile stillness', H1827/H1851) creates a striking oxymoron; all three uses of dǝmāmāh (1 Kings 19:12; Job 4:16; Psalm 107:29) highlight hushed stillness carrying arresting divine authority.",
       },
       {
         prompt:
@@ -280,22 +280,22 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         kind: "connection",
         connectionRef: "Psalm 107:28–30",
         explanation:
-          "Psalm 107:29 uses dǝmāmāh for the hushed calm God speaks over terrified sailors' tempest—anticipating Jesus calming Galilee.",
+          "Psalm 107:29 uses the rare noun dǝmāmāh (H1827) for the hushed calm God speaks over terrified sailors' tempest—anticipating Jesus calming Galilee in Mark 4:39–41.",
       },
       {
         prompt:
           "How does God correct Elijah's despairing claim in 1 Kings 19:14 ('I am the only one left')?",
         options: [
-          "By unveiling 7,000 quiet faithful Israelites who never bowed to Baal alongside future covenant successors",
-          "By promising immediate destruction of every single citizen in Samaria",
-          "By commanding Elijah to remain inside the Horeb cave permanently",
-          "By erasing Jezebel's palace before Elijah returned south",
+          "By unveiling seven thousand quiet faithful Israelites alongside future covenant agents of renewal",
+          "By pledging immediate military judgment upon every household aligned with Ahab's royal court",
+          "By instructing Elijah to remain withdrawn at Horeb until a new generation replaced the monarchy",
+          "By commissioning angelic forces to dismantle Jezebel's shrine network before his journey south",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "1 Kings 19:18",
         explanation:
-          "Just as God's presence did not require decibels, His faithful remnant flourished unseen across ordinary households Elijah never counted.",
+          "Just as God's presence did not require decibels, His faithful remnant (1 Kings 19:18) flourished unseen across seven thousand knees that never bowed to Baal, paired with successors Hazael, Jehu, and Elisha.",
       },
     ],
     reflectionPrompt:
@@ -412,46 +412,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Joel 2:28–29 answer the specific frustration voiced centuries earlier in Numbers 11:29?",
         options: [
-          "It replaces Moses' seventy elders with a single royal dynasty from Judah",
-          "It confines prophetic speech strictly to levitical priests serving in Zion",
-          "It bans public prophecy until the locust plague clears completely",
-          "It turns Moses' wish—'if only all the LORD's people were prophets'—into a universal promise across age, gender, and social class",
+          "It replaces the seventy wilderness elders with a single anointed royal house ruling from Mount Zion",
+          "It channels ecstatic prophetic activity exclusively through consecrated Levitical choirs in the temple",
+          "It postpones renewed prophetic speech across Judah until agricultural abundance returns after the locusts",
+          "It turns Moses' longing for Spirit-filled people into an unrationed promise crossing age, gender, and class",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Numbers 11:29",
         explanation:
-          "God fulfills Moses' generous longing by pouring His Spirit without rationing across sons, daughters, elders, youths, and servants alike.",
+          "In Numbers 11:29 Moses sighed, 'If only all the LORD's people were prophets'; Joel 2:28–29 turns that wistful prayer into a universal promise covering sons and daughters, old and young, and even servants.",
       },
       {
         prompt:
           "What image does the Hebrew verb šāpaḵ (H8210, 'I will pour out') deliberately evoke in Joel 2:28?",
         options: [
-          "A careful priest measuring three drops of anointing oil onto a crown",
-          "Emptying a full jar or floodgate abundantly, underscoring unsparing generosity",
-          "Blowing fine incense dust across the inner sanctuary veil",
-          "Stamping clay tablets with a royal signet ring",
+          "Measured sprinkling of consecration oil applied sparingly during a monarch's formal coronation rite",
+          "Unrestrained emptying of a vessel or downpour, conveying lavish and abundant divine generosity",
+          "Gentle dispersal of finely ground incense drifting outward across the sanctuary curtain at dusk",
+          "Ritual pouring of a token drink offering alongside the daily morning grain sacrifice at the altar",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Joel 2:28",
         explanation:
-          "Šāpaḵ depicts lavish, unrestrained emptying—matching the torrential arrival of the Spirit in Acts 2.",
+          "The Hebrew verb šāpaḵ (H8210, rendered ekcheō in Acts 2) depicts lavish, unrestrained emptying—dumping jars or cloudbursts—matching the torrential arrival of the Spirit at Pentecost.",
       },
       {
         prompt:
           "Why is Paul's citation of Joel 2:32 in Romans 10:13 so Christologically bold?",
         options: [
-          "It restricts salvation to Jewish pilgrims visiting Jerusalem at Pentecost",
-          "It treats the Hebrew phrase 'Name of YHWH' strictly as a historic memory",
-          "It applies Yahweh's saving Name directly to the risen Lord Jesus, guaranteeing no distinction between Jew and Greek",
-          "It argues that calling on God replaces the need for the Spirit's indwelling",
+          "It reserves covenant rescue primarily for Diaspora Jewish pilgrims gathering in Jerusalem during festivals",
+          "It treats Yahweh's saving Name as an enduring historical memory honoring Israel's earliest deliverance",
+          "It applies Yahweh's saving Name directly to the risen Jesus, uniting Jew and Greek under one Lord",
+          "It narrows salvation to spoken liturgical confession while downplaying the Spirit's transforming presence",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Romans 10:12–13",
         explanation:
-          "By mapping Joel's 'Name of YHWH' straight onto Jesus as Lord, Paul simultaneously proclaims Christ's deity and the gospel's worldwide welcome.",
+          "By mapping Joel 2:32's 'Name of YHWH' straight onto Jesus as Lord (Kyrios), Paul simultaneously proclaims Christ's deity and dismantles ethnic barriers between Jew and Greek.",
       },
     ],
     reflectionPrompt:
@@ -568,46 +568,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which textual feature of ancient Hebrew scrolls explains why Masoretic Amos 9:12 reads 'Edom' while the LXX and Acts 15:17 read 'mankind'?",
         options: [
-          "Unpointed consonants אדם (ʾ-d-m) can be vocalized either as ʾĕḏôm ('Edom') or as ʾāḏām ('mankind/Adam')",
-          "The apostle James accidentally merged Amos 9 with a quotation from Genesis 11",
-          "The original Hebrew scroll was burned and reconstructed purely from Roman memory",
-          "Edomite scribes altered their own name inside Jerusalem temple scrolls",
+          "Unpointed consonants can be vocalized either as Edom or as mankind in ancient Hebrew reading",
+          "The Jerusalem Council consciously blended Amos 9 with a universalist phrasing drawn from Genesis 11",
+          "A Greek paraphraser deliberately replaced Edom with humanity to broaden appeal among Gentile readers",
+          "Second-Temple scribes standardized two competing regional editions of the Twelve inside Judean caves",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Acts 15:17",
         explanation:
-          "Before vowel points (~AD 900), 'Edom' and 'mankind' shared identical consonants—and a single yōḏ/dāleṯ shift mirrors 'possess' vs. 'seek.'",
+          "Before Masoretic vowel points (~AD 900), the bare consonants אדם (ʾ-d-m) could be read either as ʾĕḏôm ('Edom', H123) or as ʾāḏām ('mankind/Adam', H120); a parallel single-letter yōḏ/dāleṯ shift mirrors yîršû ('possess') vs. yidrǝšû ('seek').",
       },
       {
         prompt:
           "What closing promise in BOTH the Hebrew Masoretic Text and the Greek Septuagint proves James's Gentile-inclusion point holds under either reading?",
         options: [
-          "'Rebuild the outer fortress wall around Samaria first'",
-          "'Require circumcision from every foreign traveler at the border'",
-          "'And all the nations that are called by My Name'",
-          "'Restrict David's tent exclusively to priests from Bethlehem'",
+          "Every surviving neighbor must restore the outer ramparts surrounding Samaria before worship resumes",
+          "Foreign residents entering the restored sanctuary must first undergo full covenant circumcision rites",
+          "And all the nations over which My covenant Name has been called will be gathered in",
+          "David's fallen shelter will reopen exclusively to faithful priestly lineages tracing back to Bethlehem",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Amos 9:12",
         explanation:
-          "Even in the regional MT reading, verse 12b explicitly stretches God's covenant claim across all nations bearing His Name.",
+          "Even in the regional Masoretic reading ('remnant of Edom'), verse 12b explicitly stretches God's covenant claim across 'all the nations (kol-hag-gôyim, H1471) that are called by My Name.'",
       },
       {
         prompt:
           "What deliberate humility lies behind Amos 9:11 describing David's dynasty as a sukkāh (H5521)?",
         options: [
-          "It predicted Solomon would build a second gold palace in Damascus",
-          "It pictures a fragile fallen booth/hut—not a proud citadel—rebuilt by God Himself to shelter the nations",
-          "It commands Israel to stop living in houses permanently",
-          "It praises Babylon's hanging gardens as the new temple",
+          "It anticipates a grand cedar palace rising north of Damascus to rival Solomon's former imperial glory",
+          "It pictures a fragile fallen booth rebuilt by God Himself to shelter Israel and the wider nations",
+          "It invokes nomadic wilderness tents to urge restored citizens to abandon permanent urban stone homes",
+          "It adopts royal garden pavilion imagery honoring exiles who prospered in Babylon's imperial courts",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Acts 15:16",
         explanation:
-          "Sukkāh echoes Tabernacles booths—vulnerable ruins propped up by grace, wide open to the world.",
+          "Hebrew sukkāh (H5521) recalls fragile Tabernacles field booths rather than marble citadels (ʾarmôn)—vulnerable ruins propped up by grace and opened wide to the nations in Acts 15:16.",
       },
     ],
     reflectionPrompt:
@@ -724,46 +724,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does God replace the Hebrew title baʿălî (H1180) with ʾîšî (H376) in Hosea 2:16?",
         options: [
-          "To prove northern Israel had abandoned marriage customs altogether",
-          "To command Israelite women to adopt Aramaic terms in daily conversation",
-          "Because baʿălî collided with Canaanite Baal worship and master-slave dread, whereas ʾîšî restores warm, pure covenant intimacy",
-          "Because ʾîšî was the official royal title reserved for priests in Bethel",
+          "To signal that Israel's exile would temporarily suspend traditional patriarchal marriage institutions",
+          "To encourage northern families to adopt emerging Aramaic household kinship terms in public speech",
+          "To distance worship from Baal-tainted master language and restore tender covenant intimacy",
+          "To distinguish ordinary Israelite husbands from the elevated royal titles used by priests at Bethel",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Hosea 2:16",
         explanation:
-          "Although both nouns could refer to a husband, the name-swap purifies Israel's imagination away from Baal manipulation into tender marital devotion.",
+          "Although both Hebrew nouns could designate a husband, swapping baʿălî ('my master/baal', H1180) for ʾîšî ('my husband/man', H376) purifies Israel's imagination away from Canaanite Baal appeasement into warm covenant devotion.",
       },
       {
         prompt:
           "How does the repetition of ʾēraśtîḵ ('I will betroth you', H781) function with the preposition bǝ- in Hosea 2:19–20?",
         options: [
-          "It lists five ritual temple offerings Israel must bring before forgiveness begins",
-          "It cancels the earlier promises made to Abraham and Moses",
-          "It establishes a temporary seven-year trial period before permanent marriage",
-          "It seals a permanent, legally binding triple vow in which God supplies the five-fold bride-price from His own covenant character",
+          "It enumerates five required sanctuary gifts Israel must present before full reconciliation can proceed",
+          "It legally supersedes the earlier covenant oaths sworn to Abraham and Moses during the wilderness era",
+          "It institutes a provisional seven-year probation mirroring ancient Near Eastern treaty renewal clauses",
+          "It seals a permanent triple vow where God funds the bride-price out of His own covenant character",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Hosea 2:19–20",
         explanation:
-          "Beth pretii marks what God invests—righteousness, justice, ḥeseḏ, raḥămîm, and ʾĕmûnāh—guaranteeing the marriage rests on His fidelity, not ours.",
+          "Repeating ʾēraśtîḵ ('I will betroth you', H781) three times with beth pretii (bǝ-) marks what God Himself invests—righteousness, justice, ḥeseḏ, raḥămîm, and ʾĕmûnāh—guaranteeing the marriage rests on His fidelity, not ours.",
       },
       {
         prompt:
           "What painful Israelite memory does renaming the Valley of Achor ('Trouble') into a 'door of hope' deliberately reverse?",
         options: [
-          "Achan's sin, military defeat, and valley of judgment stones in Joshua 7",
-          "Israel's victorious crossing of the Jordan River in Joshua 3",
-          "David's defeat of Goliath in the Valley of Elah",
-          "Solomon's cedar shipments arriving through the Jezreel Valley",
+          "Achan's covenant breach, military setback, and heap of judgment stones recorded in Joshua 7",
+          "Israel's miraculous crossing through the parted waters of the Jordan River led by Joshua",
+          "David's decisive victory over Philistine forces along the ridgelines of the Valley of Elah",
+          "Solomon's overland timber convoys traveling southward across the fertile Jezreel Valley",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Joshua 7:24–26",
         explanation:
-          "Grace specializes in turning the exact landscape of past disgrace into an open doorway of future covenant hope.",
+          "Renaming Achor ('Trouble') into peṯaḥ tiqwāh ('door of hope', Joshua 7:24–26) shows grace specializing in turning the exact landscape of past disgrace into an open doorway forward.",
       },
     ],
     reflectionPrompt:
@@ -880,46 +880,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does God cite His holiness (qāḏôš, H6918) in Hosea 11:9 specifically as the reason He will NOT destroy Ephraim?",
         options: [
-          "Because Israel had recently offered enough bulls to satisfy the law",
-          "Because being truly holy means God is utterly unlike vengeful, grudge-holding humans—transcending petty retaliation",
-          "Because Assyria refused to march against Samaria that decade",
-          "Because God temporarily forgot the covenant warnings of Deuteronomy 29",
+          "Because Israel's sacrificial compliance had momentarily balanced the covenant lawsuit of earlier chapters",
+          "Because true holiness sets God apart from retaliatory human wrath, safeguarding steadfast compassion",
+          "Because Assyria's temporary western retreat delayed the historical necessity of northern covenant exile",
+          "Because prophetic mercy oracles routinely soften earlier Deuteronomic curses once repentance is expected",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Hosea 11:9",
         explanation:
-          "Hosea flips popular instincts upside down: God's 'otherness' sets Him apart from human fury so His covenant compassion holds firm.",
+          "Hosea flips popular instincts upside down: Yahweh's holiness (qāḏôš, H6918) sets Him apart from petty, grudge-holding human fury so His covenant compassion holds firm.",
       },
       {
         prompt:
           "What striking wordplay connects 'My heart is turned within Me' (Hosea 11:8) directly to Admah and Zeboiim?",
         options: [
-          "The verb hāp̄aḵ ('overturn') is the exact word used for overthrowing Sodom's twin cities—here God absorbs the overturning inside His own heart",
-          "It names the ancient highway running from Samaria down to the Dead Sea",
-          "It quotes Joshua's victory song after the walls of Jericho fell",
-          "It commands prophets to write warning scrolls on red clay bricks",
+          "The verb for overturning Sodom is turned inward, showing God absorbing the shock inside His own heart",
+          "The geographic name traces the ancient trade highway stretching from Samaria toward the Dead Sea shore",
+          "The paired cities recall Joshua's celebratory anthem sung after the conquest of the Jordan plain",
+          "The phrase mirrors standard treaty formulas warning vassal kings against siding with neighboring rivals",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Hosea 11:8",
         explanation:
-          "Genesis 19 uses hāp̄aḵ for Sodom's ruin; Hosea turns that thunderbolt inward inside Yahweh's own parental chest.",
+          "Genesis 19:25 and Amos 4:11 use hāp̄aḵ ('overturn', H2015) for Sodom's ruin; Hosea turns that thunderbolt inward inside Yahweh's own parental chest (nehpaḵ ʿālay libbî).",
       },
       {
         prompt:
           "How does Matthew 2:15 responsibly draw upon Hosea 11:1 ('Out of Egypt I called My son')?",
         options: [
-          "By claiming Hosea never knew Israel ever lived in Egypt",
-          "By denying that Hosea 11 had any historical meaning for northern Israel",
-          "By arguing that Jesus committed the same rebellions Ephraim committed",
-          "By reading Israel's exodus typologically—unveiling Jesus as the true, faithful Son who recapitulates Israel's story",
+          "By treating Hosea's original phrasing as a cryptic prediction detached from Israel's wilderness exodus",
+          "By viewing Israel's northern history solely as an empty vessel awaiting later New Testament meaning",
+          "By arguing that Jesus recapitulated Ephraim's specific covenant failures in order to reverse them",
+          "By reading the exodus typologically so Jesus embodies the true faithful Son summing up Israel's story",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Matthew 2:14–15",
         explanation:
-          "New Testament typology honors the original historical referent while spotlighting Jesus as the ultimate faithful Son summing up Israel.",
+          "New Testament typology in Matthew 2:14–15 honors the original historical referent in Hosea 11:1 while spotlighting Jesus as the ultimate faithful Son summing up Israel.",
       },
     ],
     reflectionPrompt:
@@ -1036,46 +1036,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Hebrew express 'Holy, holy, holy' (Isaiah 6:3) as a threefold repetition?",
         options: [
-          "Hebrew lacks an '-est' superlative ending, so triple repetition lifts holiness to the unmatched summit above every other attribute",
-          "Each of the three seraphim simply repeated a single word out of sequence",
-          "The temple walls echoed a single shout three times before fading away",
-          "It denoted the three annual pilgrim feasts observed in Jerusalem",
+          "Hebrew lacks an inflectional superlative, so threefold repetition lifts holiness to its unmatched summit",
+          "Each of the three angelic ranks contributes a distinct acclamation echoing across antiphonal choirs",
+          "Liturgical temple rubrics called for triple chants mirroring the three divisions of the sacred house",
+          "The threefold cadence reflects Israel's cycle of annual pilgrim festivals observed on Mount Zion",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Isaiah 6:3",
         explanation:
-          "Nowhere else in Scripture is a divine attribute repeated three times—signaling transcendent perfection echoed ceaselessly in Revelation 4:8.",
+          "Nowhere else in Scripture is a divine attribute repeated three times—signaling transcendent perfection (qāḏôš, H6918) echoed ceaselessly in Revelation 4:8.",
       },
       {
         prompt:
           "How does the detail of the seraph taking the live coal 'from the altar' (Isaiah 6:6–7) illuminate the theology of forgiveness?",
         options: [
-          "It implies prophecy required physical branding marks on a speaker's face",
-          "It illustrates that Isaiah earned cleansing solely through brave silence",
-          "It grounds cleansing in sacrificial atonement (kāp̄ar, H3722) rather than ignoring or minimizing unclean lips",
-          "It suggests ordinary household fire carried the same purifying power",
+          "It reflects an ancient prophetic ordination custom requiring physical cauterization prior to public speech",
+          "It underscores that Isaiah's courageous confession alone generated sufficient merit for temple access",
+          "It grounds cleansing in sacrificial atonement rather than minimizing or ignoring unclean human lips",
+          "It shows that any flame drawn from sanctuary lamps carried cleansing power apart from the altar",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Isaiah 6:6–7",
         explanation:
-          "Using tǝḵuppār ('be atoned for') alongside the altar ties forgiveness directly to sacrifice—pointing forward to Christ's cross.",
+          "Using tǝḵuppār (Pual passive of kāp̄ar, H3722, 'be atoned for') alongside the sacrificial altar ties forgiveness directly to sacrifice—pointing forward to Christ's cross.",
       },
       {
         prompt:
           "Whose blazing throne-room glory does the Apostle John astonishingly say Isaiah beheld in Isaiah 6?",
         options: [
-          "King Hezekiah's future reign over Judah",
-          "Jesus Christ's own pre-incarnate glory",
-          "The restored glory of Solomon's golden chariot",
-          "Archangel Michael's heavenly authority",
+          "King Hezekiah's coming reign over restored Judah",
+          "Jesus Christ's own pre-incarnate heavenly glory",
+          "The renewed splendor of Solomon's royal house",
+          "The guardian archangel representing Israel's throne",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "John 12:41",
         explanation:
-          "In John 12:41, the evangelist seamlessly identifies Yahweh's Isaiah 6 glory with Jesus Himself.",
+          "In John 12:39–41, the evangelist quotes Isaiah 6:10 and seamlessly identifies Yahweh's throne-room glory with Jesus Himself.",
       },
     ],
     reflectionPrompt:
@@ -1192,46 +1192,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does actual Old Testament usage weaken the claim that Isaiah would have used bǝṯûlāh (H1330) instead of ʿalmāh (H5959) to guarantee 'virgin'?",
         options: [
-          "Bǝṯûlāh never occurs anywhere in the prophetic books of the Old Testament",
-          "ʿAlmāh is a loanword borrowed from Koine Greek after Alexander the Great",
-          "Bǝṯûlāh could mean 'married/widowed' (e.g. Joel 1:8), while ʿalmāh is attested zero times for a married woman—always an unmarried maiden",
-          "ʿAlmāh exclusively describes queens living inside Solomon's palace",
+          "The alternative term appears only inside wisdom poetry rather than royal prophetic oracles about birth",
+          "The chosen noun entered Classical Hebrew through late Hellenistic trade contact along the coast",
+          "The alternative term can cover a widowed wife, while the chosen noun consistently marks an unmarried maiden",
+          "The chosen noun served as a specialized court title applied strictly to Davidic queens in Jerusalem",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Genesis 24:43; Joel 1:8",
         explanation:
-          "Weighing real lexical distribution shows ʿalmāh consistently designates an unmarried young woman of marriageable age.",
+          "Canonical distribution shows bǝṯûlāh (H1330) can refer to a mourning young wife (Joel 1:8), whereas ʿalmāh (H5959) never clearly designates a married woman—consistently naming an unmarried young woman of marriageable age.",
       },
       {
         prompt:
           "Which historical fact disproves the claim that Matthew invented the virgin-birth reading of Isaiah 7:14?",
         options: [
-          "Later 2nd-century AD Greek revisions switched to neanis after Christians appealed to the text",
-          "Pre-Christian Jewish translators of the Septuagint (~200 BC) had already rendered hā-ʿalmāh as parthenos ('virgin')",
-          "King Ahaz personally dictated the Greek translation to Isaiah",
-          "1QIsaᵃ omitted verse 14 entirely to simplify copying",
+          "Second-century Greek Jewish revisions retained the virgin reading even during debates with early believers",
+          "Pre-Christian Jewish translators of the Septuagint already chose the Greek term meaning virgin",
+          "Late royal archives in Judah preserve a bilingual Hebrew-Greek copy prepared during Ahaz's reign",
+          "The Great Isaiah Scroll replaces the disputed maiden noun directly with an Aramaic term for virgin",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Matthew 1:23",
         explanation:
-          "Matthew quoted the standard Greek Jewish Bible translated roughly two centuries before Jesus was born.",
+          "Two centuries before Bethlehem, Alexandrian Jewish scholars rendered hā-ʿalmāh as parthenos (G3933, 'virgin') in the Septuagint; only later 2nd-century AD revisions (Aquila, Symmachus, Theodotion) shifted to neanis ('young woman'). Matthew 1:23 quoted his era's standard Greek Bible.",
       },
       {
         prompt:
           "How do Isaiah 7:15–16 and Isaiah 7:13–14's plural pronoun lāḵem work together responsibly?",
         options: [
-          "They force readers to choose either an Ahaz-era timeline or Jesus while discarding the other",
-          "They restrict Immanuel exclusively to northern Israelite kings in Samaria",
-          "They treat Ahaz's diplomatic crisis as pure fictional allegory",
-          "They honor a dual horizon: a near-term sign assuring Judah's survival, widening to David's whole dynasty and consummated in Christ",
+          "They compel interpreters to choose either an Ahaz-era event or Christ while setting aside the alternative",
+          "They restrict the dynastic Immanuel promise strictly to surviving monarchs ruling northern Ephraim",
+          "They frame the Syro-Ephraimite diplomatic crisis as symbolic background rather than historical narrative",
+          "They preserve a near-term sign for Ahaz while widening the plural dynastic promise forward to Christ",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Isaiah 7:13–16",
         explanation:
-          "Healthy exegesis preserves immediate eighth-century history while following the plural dynastic horizon forward to Bethlehem.",
+          "Healthy exegesis preserves immediate eighth-century history (vv. 15–16) while following the plural dynastic pronoun lāḵem ('to you all') forward to Bethlehem and Matthew's Immanuel bookends.",
       },
     ],
     reflectionPrompt:
@@ -1347,46 +1347,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which intrabook cross-reference inside Isaiah's own scroll settles whether ʾĒl Gibbôr (Isaiah 9:6) means a heroic mortal or Almighty Yahweh?",
         options: [
-          "Isaiah 1:2 (calling heaven and earth to testify)",
-          "Isaiah 10:21 (applying the exact identical Hebrew phrase ʾĒl Gibbôr unmistakably to Yahweh)",
-          "Isaiah 6:8 (Isaiah volunteering 'Here I am, send me')",
-          "Isaiah 38:5 (adding fifteen years to Hezekiah's life)",
+          "Isaiah 1:2, summoning heaven and earth as covenant courtroom witnesses",
+          "Isaiah 10:21, applying the identical two-word divine title clearly to Yahweh",
+          "Isaiah 6:8, where the prophet volunteers promptly to carry God's warning",
+          "Isaiah 38:5, extending King Hezekiah's earthly reign by fifteen more years",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Isaiah 10:21",
         explanation:
-          "Authorial context governs lexical meaning cleanly: Isaiah reserves ʾĒl Gibbôr exclusively for the one true Mighty God.",
+          "Authorial context governs lexical meaning cleanly: just one chapter later (Isaiah 10:21), Isaiah applies the exact phrase ʾĒl Gibbôr ('Mighty God', H410/H1368) unambiguously to Yahweh alone.",
       },
       {
         prompt:
           "Why does calling the Child 'Everlasting Father' (ʾĂḇî-ʿAḏ, H5703) in Isaiah 9:6 NOT confuse the Son with God the Father?",
         options: [
-          "Because the phrase was added by a medieval copyist in Europe",
-          "Because the Hebrew word ʾāḇ means 'messenger' in royal poetry",
-          "Because Isaiah denied that God ever exists as more than one Person",
-          "Because in Semitic idiom 'father of eternity' identifies the source, author, and eternal guardian of enduring life and protection",
+          "Because textual critics trace the pairing to a post-exilic marginal gloss copied into the royal scroll",
+          "Because the Hebrew construct noun commonly denotes a diplomatic envoy representing an older sovereign",
+          "Because prophetic monotheism intentionally blurred personal distinctions within the single divine essence",
+          "Because Semitic idiom uses father-of phrasing to name the enduring source and guardian of eternity",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Genesis 4:20–21",
         explanation:
-          "Just as Jabal is 'father of tent-dwellers,' ʾĂḇî-ʿAḏ describes the Messiah's timeless, fatherly guardianship—not modalism.",
+          "Just as Jabal is called 'father of those who dwell in tents' (Genesis 4:20), ʾĂḇî-ʿAḏ (H5703) denotes the Messiah's timeless, fatherly guardianship—not modalist confusion of Son and Father.",
       },
       {
         prompt:
           "What subtle Christological pairing sits inside the verbs yullaḏ-lānû ('is born to us') and nittan-lānû ('is given to us')?",
         options: [
-          "Real human birth joined with the pre-existent gift of a Son bestowed for our sake",
-          "Two separate historical kings reigning simultaneously in Judah and Israel",
-          "A warning that the promised child would eventually surrender his crown",
-          "A poetic lament over the death of an infant prince",
+          "Genuine human birth paired with a pre-existent Son given freely for us",
+          "Twin Davidic heirs slated to share royal rule across Judah and Israel",
+          "A royal warning that the newborn prince would forfeit his earthly crown",
+          "An elegiac lament mourning the premature passing of an infant heir",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Luke 1:31–33",
         explanation:
-          "A child enters humanity by birth; a Son is gifted by God—both carrying the personal promise lānû ('to us').",
+          "Hebrew yullaḏ-lānû ('born to us') and nittan-lānû ('given to us') join genuine human entry with divine bestowal—both anchored by lānû ('for us') and echoed in Luke 1:31–33.",
       },
     ],
     reflectionPrompt:
@@ -1503,46 +1503,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What subtle relational tone does the Hebrew idiom dabbǝrû ʿal-lēḇ ('speak tenderly', Isaiah 40:2) carry elsewhere in Scripture?",
         options: [
-          "Reading formal battle casualties from a watchtower wall",
-          "Recording tax assessments inside a royal palace ledger",
-          "Speaking straight to the heart—the warm idiom of courtship and reconciliation (cf. Hosea 2:14)",
-          "Issuing a temporary pause during an army siege",
+          "Reading formal battlefield casualty lists from atop Jerusalem's watchtower walls",
+          "Recording provincial tribute figures inside a royal administrative ledger",
+          "Speaking straight to the heart with warm courtship and reconciliation idiom",
+          "Proclaiming a temporary cessation of hostilities during a protracted siege",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Hosea 2:14",
         explanation:
-          "God woos exhausted exiles with covenant affection rather than chilly legal distance.",
+          "Literal 'speak upon the heart' (dabbǝrû ʿal-lēḇ, H3820) repeats the romantic reconciliation idiom of Hosea 2:14—wooing exhausted exiles with covenant affection rather than chilly legal distance.",
       },
       {
         prompt:
           "How does 1 Peter 1:24–25 apply Isaiah 40:8's enduring word (dǝḇar-ʾĕlōhênû) directly to New Testament believers?",
         options: [
-          "It explicitly identifies that everlasting word as the living gospel preached to believers",
-          "It restricts the verse exclusively to stones surviving in Jerusalem's wall",
-          "It argues that oral preaching expires once papyrus scrolls wear thin",
-          "It treats wilting grass as an allegory for the temporary nature of grace",
+          "It directly identifies that word as the living gospel preached to believers",
+          "It applies the promise primarily to surviving masonry inside Jerusalem's rebuilt temple",
+          "It contrasts perishable written scrolls with the permanent oral witness of the apostles",
+          "It reads fading grass as an emblem for the short-lived season of apostolic miracles",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "1 Peter 1:23–25",
         explanation:
-          "Peter bridges Isaiah's comfort directly to regeneration through Christ's imperishable gospel.",
+          "Peter bridges Isaiah 40:8's enduring dǝḇar-ʾĕlōhênû directly to new birth through Christ's imperishable, preached gospel.",
       },
       {
         prompt:
           "How do all four Gospels interpret the desert highway of Isaiah 40:3?",
         options: [
-          "As a literal Roman stone aqueduct linking Damascus to Egypt",
-          "As the herald ministry of John the Baptist preparing the way for Yahweh's own arrival in Jesus",
-          "As a warning requiring believers to relocate permanently into the Sinai wilderness",
-          "As an engineering blueprint for rebuilding Herod's outer courtyard",
+          "As an allusion to paved Roman aqueducts linking distant Damascus toward Egypt",
+          "As John the Baptist preparing the way for Yahweh's own arrival in Jesus",
+          "As a literal call for faithful remnants to resettle permanently inside Sinai",
+          "As a prophetic blueprint for widening Herod's outer temple processional court",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Mark 1:2–4; Luke 3:4–6",
         explanation:
-          "Preparing the way of Yahweh becomes preparing the way for Jesus—confirming Christ carries the very glory of God.",
+          "Across Mark 1:2–4, Luke 3:4–6, and parallel Gospels, preparing the wilderness way of Yahweh becomes preparing the way for Jesus—confirming Christ carries the very glory of God.",
       },
     ],
     reflectionPrompt:
@@ -1659,46 +1659,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What subtle Hebrew verb link binds Isaiah 42:3 tightly to Isaiah 42:4?",
         options: [
-          "The exact same two roots—crushed/bruised (rāṣaṣ) and dim/smolder (kāhāh)—describe both fragile people (v. 3) and what the Servant will never do (v. 4)",
-          "Both verses repeat military marching verbs borrowed from Assyrian war annals",
-          "Verse 4 reverses verse 3 by warning that the Servant will eventually destroy weak nations",
-          "Both verses borrow rare Aramaic banking terminology from Babylon",
+          "The same two roots describe fragile sufferers and the Servant's unbreaking endurance",
+          "Both verses adapt royal siege terminology drawn from contemporary Assyrian war annals",
+          "Verse 4 shifts tone by warning that the Servant will eventually judge feeble nations",
+          "Both lines incorporate specialized Aramaic loanwords borrowed from Babylonian commerce",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Isaiah 42:3–4",
         explanation:
-          "Reusing both roots ties the Servant's unquenchable endurance directly to His gentle care for bruised and flickering souls.",
+          "Reusing both Hebrew roots—rāṣaṣ ('bruised/crushed', H7533) and kāhāh ('dim/smolder', H3544/H3543)—ties the Servant's unquenchable endurance directly to His gentle care for fragile souls.",
       },
       {
         prompt:
           "Why is the title bǝrîṯ ʿām ('a covenant for the people', Isaiah 42:6) so radically different from earlier Old Testament prophets?",
         options: [
-          "It commands the Servant to carve ten fresh stone tablets on Mount Zion",
-          "It limits Israel's peace strictly to priests descended from Aaron",
-          "It appoints the Servant Himself—not merely a written document He carries—to embody God's living covenant and light to the nations",
-          "It cancels the Abrahamic promise that all families of earth would be blessed",
+          "It commissions the Servant to inscribe renewed stone tablets for display on Mount Zion",
+          "It restricts enduring covenant peace strictly to consecrated descendants of Aaron's line",
+          "It makes the Servant Himself God's living covenant and illuminating light to nations",
+          "It redirects the Abrahamic blessing away from foreign families toward Judah's exiles alone",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Luke 2:29–32",
         explanation:
-          "In Jesus, covenant treaty stops being paper and ink—He personally mediates and incarnates God's promise.",
+          "Calling the Servant bǝrîṯ ʿām ('a covenant for the people', H1285) means covenant treaty stops being mere paper and ink—in Jesus, a living Person mediates and embodies God's promise.",
       },
       {
         prompt:
           "What tension sharpens when Matthew 12:18–21 applies Isaiah 42 to Jesus while Isaiah 42:8 insists God shares His glory with no other?",
         options: [
-          "Matthew accidentally overlooked verse 8 while copying from Greek scrolls",
-          "It proves the Servant was originally intended to be a Persian governor",
-          "It teaches that monotheism ended once the church entered Galilee",
-          "It quietly reinforces that Jesus shares Yahweh's own undivided glory rather than competing as an external idol",
+          "Matthew likely read the oracle in isolation from its surrounding monotheistic framework",
+          "The pairing suggests the Servant originally denoted a righteous Persian imperial governor",
+          "It implies strict Old Testament monotheism relaxed after the gospel entered Galilee",
+          "It reinforces that Jesus shares Yahweh's undivided glory rather than competing outside it",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Isaiah 42:8; Matthew 12:17–21",
         explanation:
-          "Applying Yahweh-glory texts straight to Jesus reflects the New Testament's high, monotheistic Christology.",
+          "Because Isaiah 42:8 insists Yahweh gives His glory (kāḇôḏ, H3519) to no other, Matthew 12:17–21 applying the entire Servant Song straight to Jesus reflects high, monotheistic Christology.",
       },
     ],
     reflectionPrompt:
@@ -1815,46 +1815,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What unanimous manuscript witness across three Qumran scrolls (1QIsaᵃ, 1QIsaᵇ, 4QIsaᵈ) and the Septuagint clarifies Isaiah 53:11?",
         options: [
-          "They replace the word 'righteous' with 'warrior king of Persia'",
-          "They move Isaiah 53 into the closing chapter of the book of Jeremiah",
-          "They omit verses 10–12 completely to shorten the liturgical scroll",
-          "They preserve the direct object ʾôr ('light') after 'He will see,' highlighting post-suffering vindication and resurrection life",
+          "They substitute an active royal warrior descriptor in place of the suffering righteous Servant",
+          "They reposition the entire fourth Servant Song into the closing scroll section of Jeremiah",
+          "They condense the closing triad of verses in order to streamline annual liturgical recitation",
+          "They retain the direct object light after seeing, highlighting post-suffering vindication",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Isaiah 53:11",
         explanation:
-          "Independent convergence across Cave 1, Cave 4, and the Old Greek strongly supports 'He will see light and be satisfied.'",
+          "Independent convergence across 1QIsaᵃ, 1QIsaᵇ, 4QIsaᵈ, and the Old Greek strongly supports preserving ʾôr ('light', H216) in 'He will see light and be satisfied.'",
       },
       {
         prompt:
           "Why does Isaiah 53:10's Levitical term ʾāšām (H817) communicate something deeper than a simple apology?",
         options: [
-          "It denoted a seasonal grain offering brought during spring harvest only",
-          "In Leviticus 5–6, ʾāšām is the reparation offering paying both legal penalty and full restorative restitution for debt",
-          "It referred exclusively to washing priests' linen garments outside the camp",
-          "It described an oath sworn by two rival kings after a ceasefire",
+          "It named a voluntary seasonal grain tribute offered during Israel's spring barley harvest",
+          "It designates the reparation offering covering legal penalty alongside full debt restitution",
+          "It served as the technical verb for purifying priestly linen garments outside the sanctuary",
+          "It described an international peace pledge exchanged between monarchs after border warfare",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Leviticus 5:14–16",
         explanation:
-          "Offering His life as an ʾāšām means the Servant genuinely restores what sin broke and pays the debt in full.",
+          "In Leviticus 5–6, ʾāšām (H817) is the guilt or reparation offering demanding full restitution plus penalty; offering His life as an ʾāšām means the Servant settles sin's debt completely.",
       },
       {
         prompt:
           "How does the Hiphil verb yaṣdîq (from ṣāḏaq, H6663) in Isaiah 53:11 anticipate Paul's gospel in Romans 5:18–19?",
         options: [
-          "The Righteous Servant declares and renders the many righteous before God because He personally bore their iniquities",
-          "It promises that sinners can erase their own record through future pilgrimages",
-          "It restricts acquittal strictly to citizens born inside Jerusalem",
-          "It argues that suffering automatically makes every nation morally sinless",
+          "The righteous Servant renders many righteous because He personally bore their iniquities",
+          "It assures penitent sinners that future pilgrimages can offset past covenant trespasses",
+          "It confines forensic acquittal primarily to faithful residents dwelling inside Jerusalem",
+          "It teaches that collective historical suffering gradually removes guilt from all nations",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Romans 5:18–19",
         explanation:
-          "Substitutionary exchange lies right inside Isaiah's Hebrew verb: the One righteous Servant justifies the many by carrying their guilt.",
+          "Substitutionary exchange lies right inside Isaiah's Hiphil verb yaṣdîq (from ṣāḏaq, H6663): the One righteous Servant justifies the many by carrying their guilt, anticipating Romans 5:18–19.",
       },
     ],
     reflectionPrompt:
@@ -1971,46 +1971,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which Hebrew verb in Isaiah 61:1 lies directly behind the Septuagint and New Testament Greek verb euangelizomai ('preach the gospel', G2097)?",
         options: [
-          "Šālaḥ ('send out')",
-          "Bāśar (H1319, Piel lǝḇaśśēr — 'proclaim good news / glad tidings')",
-          "Qārāʾ ('read aloud')",
-          "Sāgāḏ ('bow down')",
+          "Šālaḥ meaning to dispatch an authorized royal envoy",
+          "Bāśar meaning to herald glad tidings and good news",
+          "Qārāʾ meaning to summon an assembly and read aloud",
+          "Sāḡaḏ meaning to bow low in solemn royal reverence",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Luke 4:18",
         explanation:
-          "Lǝḇaśśēr directly bridges prophetic comfort into the New Testament's foundational vocabulary for the gospel.",
+          "Piel lǝḇaśśēr (from bāśar, H1319) directly bridges prophetic comfort into the New Testament's foundational vocabulary for the gospel (euangelizomai, G2097).",
       },
       {
         prompt:
           "What brilliant consonantal anagram transforms mourning into honor inside Isaiah 61:3?",
         options: [
-          "Rearranging ʾēp̄er (א־פ־ר, 'ashes', H665) into peʾēr (פ־א־ר, 'ornate crown/beauty', H6287)",
-          "Swapping the singular word 'tree' into the plural word 'forest'",
-          "Replacing the Hebrew name of Zion with the Greek word polis",
-          "Reversing the consonants of 'morning' to spell 'evening'",
+          "Rearranging the three consonants of ashes to spell an ornate royal crown of beauty",
+          "Shifting the singular noun for an oak tree into a collective term for planted groves",
+          "Swapping the prophetic title of Zion for a Greek loanword evoking fortified cities",
+          "Inverting the root consonants of mourning to echo the dawn chorus of morning light",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Isaiah 61:3",
         explanation:
-          "Using the identical three letters visually dramatizes how redemption reshapes real grief rather than merely pretending it never occurred.",
+          "Rearranging ʾēp̄er (א־פ־ר, 'ashes', H665) into peʾēr (פ־א־ר, 'ornate crown/beauty', H6287) visually dramatizes how redemption reshapes real grief rather than pretending it never occurred.",
       },
       {
         prompt:
           "What crucial Torah institution echoes inside the rare Hebrew noun dǝrôr ('liberty', H1865) when Jesus reads Isaiah 61:1 in Luke 4?",
         options: [
-          "The annual fast on the ninth of Av",
-          "The construction tax collected for the bronze sea",
-          "The fifty-year Year of Jubilee (Leviticus 25:10) canceling debts and releasing captives",
-          "The boundary lines dividing the twelve tribal inheritances",
+          "The commemorative annual fast kept on the ninth of Av in memory of the temple",
+          "The half-shekel construction tax assessed for maintaining the sanctuary bronze sea",
+          "The fifty-year Year of Jubilee canceling debts and releasing enslaved captives",
+          "The sabbatical redistribution statute resetting ancestral tribal boundary markers",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Leviticus 25:8–10",
         explanation:
-          "Jesus inaugurates the ultimate Jubilee—breaking spiritual captivity and announcing the year of the LORD's favor.",
+          "Hebrew dǝrôr ('liberty', H1865) comes straight from Leviticus 25:10; Jesus inaugurates the ultimate Jubilee—breaking spiritual captivity and announcing the year of the LORD's favor.",
       },
     ],
     reflectionPrompt:
@@ -2127,46 +2127,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What corrupt religious mindset is Micah 6:6–7 satirizing with 'ten thousand rivers of oil' and 'my firstborn for my transgression'?",
         options: [
-          "The agricultural difficulty of irrigating Judean olive groves during drought",
-          "The routine annual tithe prescribed for Jerusalem's Levitical gatekeepers",
-          "The pagan transactional attempt to bribe God with escalating sacrifices while neglecting covenant character",
-          "Solomon's historic cedar purchases from King Hiram of Tyre",
+          "The seasonal challenge of irrigating rocky Judean olive terraces through prolonged summer drought",
+          "The prescribed annual tithe brought forward by pilgrims for Jerusalem's Levitical gatekeepers",
+          "The transactional attempt to appease God through escalating offerings apart from character",
+          "The historic diplomatic timber exchange negotiated between Solomon and King Hiram of Tyre",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "2 Kings 16:3",
         explanation:
-          "Escalating from calves to rams to oil rivers to child sacrifice unmasks appeasement logic completely.",
+          "Escalating from year-old calves to thousands of rams, oil rivers, and even child sacrifice (echoing 2 Kings 16:3) unmasks pagan appeasement logic completely.",
       },
       {
         prompt:
           "Why does the verb choice in 'love mercy' (ʾăhaḇaṯ ḥeseḏ, Micah 6:8) carry sharper weight than simply saying 'do mercy'?",
         options: [
-          "Because outward justice makes inner affection completely unnecessary",
-          "Because Hebrew lacked any active verb meaning 'perform kindness'",
-          "Because ḥeseḏ only describes private prayers whispered inside the temple",
-          "Because God seeks delighted, eager affection for loyal covenant love—not reluctant, box-checking compliance",
+          "Because visible civic justice renders inner covenant affection secondary in prophetic ethics",
+          "Because Classical Hebrew relied exclusively on stative adjectives to portray generous kindness",
+          "Because covenant love described liturgical praise whispered quietly inside the sanctuary court",
+          "Because God desires eager affection for loyal covenant love rather than reluctant box-checking",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Micah 6:8",
         explanation:
-          "Pairing distinct verbs—do justice, love mercy, walk humbly—reaches actions, heart affections, and unpretentious daily posture together.",
+          "Pairing distinct verbs—do justice (mišpāṭ), love mercy (ʾăhaḇaṯ ḥeseḏ), and walk humbly—reaches outward actions, inner affections, and unpretentious daily posture together.",
       },
       {
         prompt:
           "What distinctive nuance does the rare Hebrew root ṣānaʿ (H6800, only twice in the OT) add to 'walk humbly' in Micah 6:8?",
         options: [
-          "Extreme solitary fasting inside distant desert caves",
-          "Careful, modest, un-showy attentiveness kept in quiet stride alongside God (echoed in Proverbs 11:2)",
-          "Loud public confession ceremonies staged inside city marketplaces",
-          "Refusing ever to speak inside royal courtroom proceedings",
+          "Rigorous ascetic withdrawal practiced inside isolated Judean wilderness caves",
+          "Careful, modest, un-showy attentiveness kept in quiet stride alongside God",
+          "Formal public confession litanies staged inside crowded city gate plazas",
+          "Intentional courtroom silence maintained before unjust royal magistrates",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Proverbs 11:2",
         explanation:
-          "Haṣnēaʿ leḵeṯ spotlights quiet, unpretentious companionship with God rather than flashy religious theater.",
+          "The lone OT verb form haṣnēaʿ (from ṣānaʿ, H6800, paired with Proverbs 11:2's 'humble/modest') spotlights quiet, unpretentious companionship with God rather than flashy religious theater.",
       },
     ],
     reflectionPrompt:
@@ -2283,46 +2283,46 @@ export const SCHOLAR_DEEP_ERA_6: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Habakkuk 2:4's Hebrew noun ʾĕmûnāh (H530) sustain three slightly different New Testament emphases across Romans, Galatians, and Hebrews?",
         options: [
-          "Because ʾĕmûnāh holds both steady trustworthiness ('faithfulness') and relying trust ('faith'), illuminating justification (Rom/Gal) and endurance (Heb) from one root",
-          "Because Habakkuk originally wrote three separate Greek editions for Gentile cities",
-          "Because New Testament writers replaced Habakkuk's meaning with Roman military idioms",
-          "Because ʾĕmûnāh refers solely to observing dietary laws during exile",
+          "It holds steady trustworthiness and relying trust together, fueling both justification and endurance",
+          "It circulated through three distinct Greek manuscript editions targeting different Gentile regions",
+          "It allowed apostolic writers to exchange prophetic syntax freely for Roman legal terminology",
+          "It centered originally on observing ancestral dietary boundaries during the Babylonian exile",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Rom 1:17; Gal 3:11; Heb 10:38",
         explanation:
-          "Each epistle tilts the same Hebrew diamond to highlight a distinct facet of saving, persevering trust in God's promise.",
+          "Hebrew ʾĕmûnāh (H530) spans both 'faithfulness' and 'faith'; Romans 1:17, Galatians 3:11, and Hebrews 10:38 each tilt the same diamond to highlight a distinct facet of saving, persevering trust.",
       },
       {
         prompt:
           "What tiny Hebrew letter shift accounts for the Masoretic/Qumran reading 'his faith' (-ô) versus the Septuagint's 'My faithfulness' (mou)?",
         options: [
-          "Substituting an ʾālep for a tāw at the start of the sentence",
-          "Dropping an entire poetic line inside Alexandria's temple archive",
-          "Reading a 3ms suffix wāw (ו) as a 1cs suffix yōḏ (י) in early square Hebrew script",
-          "Translating Babylonian cuneiform marks directly into Latin",
+          "Interchanging an initial aleph with a taw during oral dictation of the scroll",
+          "Omitting a parallel poetic clause inside Alexandria's earlier temple archive",
+          "Reading a third-person wāw suffix as a first-person yōḏ in square script",
+          "Harmonizing Babylonian treaty phrasing directly into standard Classical Greek",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Habakkuk 2:4",
         explanation:
-          "Hebrew manuscripts strongly favor -ô ('his'), while the LXX's yōḏ/wāw shift reminds us human trust always rests on God's own reliability.",
+          "Masoretic and Qumran (1QpHab) manuscripts preserve -ô ('his'), while the LXX's mou ('My') reflects a tiny wāw (ו) / yōḏ (י) graphic difference—reminding us human trust always rests on God's reliability.",
       },
       {
         prompt:
           "What vivid contrast does Habakkuk 2:4a–b draw between Babylon and the righteous covenant believer?",
         options: [
-          "Wealthy merchants against traveling herdsmen living outside city walls",
-          "Silent scholars against shouting heralds running between forts",
-          "Egyptian chariot armies against Assyrian siege engineers",
-          "The 'puffed-up' self-reliant soul (ʿuppǝlāh, H6075) against the humble righteous one sustained in life by steady ʾĕmûnāh",
+          "Affluent urban merchants standing against traveling pastoralists beyond the city wall",
+          "Contemplative temple scholars contrasted with sprinting couriers between watchtowers",
+          "Egyptian chariot divisions deployed against advancing Babylonian siege engineers",
+          "The puffed-up self-reliant soul contrasted with the righteous sustained by steady trust",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Habakkuk 2:4",
         explanation:
-          "Swollen imperial ego collapses from within; covenant trust endures straight through delay into genuine life (yiḥyeh).",
+          "Swollen imperial ego (ʿuppǝlāh, H6075) collapses from within, while covenant ʾĕmûnāh endures straight through delay into genuine life (yiḥyeh).",
       },
     ],
     reflectionPrompt:

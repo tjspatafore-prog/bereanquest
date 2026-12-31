@@ -118,46 +118,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the Piel stem of kippēr (H3722) in Leviticus 16 reshape the common English impression that atonement merely 'covers over' sin?",
         options: [
-          "It proves the Tabernacle required yearly structural repairs with timber",
-          "It shows atonement actively purges and wipes clean sacred space from accumulated defilement, matching cognate Akkadian kuppuru",
-          "It restricts forgiveness strictly to priestly ancestors rather than the nation",
-          "It signals that Israel had to negotiate its own price with rival desert spirits",
+          "It signals structural upkeep performed annually on sanctuary cedar",
+          "It conveys purging and wiping clean sacred space from defilement",
+          "It limits expiation chiefly to priestly lineages inside the court",
+          "It reflects negotiation with external powers outside Israel's camp",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Lev 16:16",
         explanation:
-          "Because Leviticus 16 applies Piel kippēr directly to the Holy of Holies and altar, it emphasizes thorough decontamination and purging—not hiding dirt out of sight.",
+          "Because Piel kippēr (H3722) takes the Holy of Holies and altar as direct objects (Lev 16:16), it highlights thorough decontamination—parallel to Akkadian kuppuru—rather than merely concealing sin.",
       },
       {
         prompt:
           "Which statement most honestly represents the scholarly evidence regarding the rare Hebrew word ʿăzāʾzēl (H5799)?",
         options: [
-          "All ancient translations agree unanimously that it refers to a Babylonian river god",
-          "It appears more than fifty times in Genesis through Kings describing standard lamb sacrifices",
-          "Three serious readings exist—emissary goat, barren precipice, or symbolic wilderness figure—and every reading centers on banishing confessed sin completely away from the camp",
-          "It was accidentally inserted by medieval scribes after the Dead Sea Scrolls were copied",
+          "Ancient versions uniformly identify a regional river deity title",
+          "The noun recurs widely across Joshua through Kings for sin rites",
+          "Three ancient readings differ, yet all banish guilt from camp",
+          "Its earliest attestation stems solely from medieval marginal notes",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Lev 16:8, 10, 22",
         explanation:
-          "Occurring only four times in Leviticus 16, ʿăzāʾzēl sparked varied ancient renderings (LXX, Vulgate, Qumran), yet the ritual's clear covenant message remains unchanged: sin is exiled permanently.",
+          "Occurring only four times (all in Leviticus 16), ʿăzāʾzēl (H5799) sustains three serious readings—emissary goat, barren precipice, or wilderness adversary—each centering on permanent eviction of confessed sin.",
       },
       {
         prompt:
           "Why did Yom Kippur require two goats instead of one to portray the full reality accomplished by Christ in Hebrews 9 and 13?",
         options: [
-          "No single sacrificial animal could both shed its blood behind the veil and carry sin alive outside the camp into a severed land",
-          "One goat belonged exclusively to Judah while the second belonged to the Gentiles",
-          "Israel lacked enough wood to burn more than one animal on the bronze altar",
-          "Moses intended the second goat as a spare in case the first escaped the courtyard",
+          "One animal could not both die inside and carry sin away alive",
+          "One represented Judah's altar while the other represented Gentiles",
+          "Dual offerings provided procedural redundancy during temple fasts",
+          "The second served mainly as a reserve if the first fled courtyard",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Heb 13:11–13",
         explanation:
-          "Two goats divide one complete atonement: sanctuary cleansing by blood inside and permanent removal of confessed guilt outside—both fulfilled together in Jesus' cross and resurrection.",
+          "Yom Kippur split one indivisible reality across two goats—sanctuary cleansing by blood inside and living exile of guilt outside—both united finally in Christ (Heb 13:11–13).",
       },
     ],
     reflectionPrompt:
@@ -274,31 +274,31 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the explicit Hebrew pronoun wa-ʾănî ('and I Myself!') in Leviticus 17:11 overturn pagan misunderstandings of sacrifice?",
         options: [
-          "It teaches that Israelite priests had to invent fresh rituals every generation",
-          "It proves animal blood held independent magical force apart from God's word",
-          "It declares that atonement originates in God's gracious gift—He supplies the ransom rather than humans bribing a reluctant deity",
-          "It restricts altar forgiveness exclusively to wealthy landowners bringing bulls",
+          "It empowers priesthoods to adapt altar procedures per generation",
+          "It implies blood possessed intrinsic potency apart from covenant",
+          "It affirms God Himself supplies the ransom rather than bribery",
+          "It restricts full atonement primarily to costly bull offerings",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Lev 17:11",
         explanation:
-          "Fronting the pronoun emphasises divine initiative: God Himself gives the life-blood on the altar, harmonising Leviticus directly with John 3:16.",
+          "Fronting wa-ʾănî ('and I Myself') in Leviticus 17:11 centers atonement in divine gift and initiative—harmonizing Torah's altar directly with John 3:16.",
       },
       {
         prompt:
           "Why does Hebrew grammar identify the phrase bannāpeš ('by the life') in Leviticus 17:11c as a classic beth pretii?",
         options: [
-          "Because the preposition marks price or exchange—atonement takes place by means of a life given in place of another life",
-          "Because the blood had to be sprinkled strictly at noon beside the eastern gate",
-          "Because nepeš always means a ghostly shadow leaving the body after burial",
-          "Because only bronze basins could legally hold sacrificial water",
+          "It marks price or exchange—atonement by a life for a life",
+          "It marks location—sprinkling strictly beside the eastern gate",
+          "It marks timing—blood applied before twilight closes the rite",
+          "It marks agency—ritual valid solely in bronze temple basins",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Mark 10:45",
         explanation:
-          "A beth of price marks the costly medium of exchange, illuminating why Jesus describes His death as giving His life (psychē) as a ransom for many.",
+          "Reading bannāpeš as a beth pretii ('by means of the life') illuminates the costly exchange behind Jesus giving His life (psychē) as a ransom for many (Mark 10:45).",
       },
       {
         prompt:
@@ -313,7 +313,7 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         kind: "connection",
         connectionRef: "Gen 9:4–6",
         explanation:
-          "Right after the Flood, God forbade eating flesh with its lifeblood still in it—anchoring blood sanctity in creation long before Sinai's altar existed.",
+          "Genesis 9:4–6 already forbids consuming flesh with its lifeblood right after the Flood, grounding the sanctity of life-blood in creation long before Sinai.",
       },
     ],
     reflectionPrompt:
@@ -430,46 +430,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which earlier Genesis passage shares the exact Hebrew term mōʿăḏîm (H4150, 'appointed times') that frames Israel's festival calendar in Leviticus 23?",
         options: [
-          "Genesis 11:4 (Tower of Babel)",
-          "Genesis 6:14 (Noah's pitch)",
-          "Genesis 19:24 (Sodom's judgment)",
-          "Genesis 1:14 (sun and moon created to mark sacred seasons)",
+          "Genesis 11:4, naming the brick tower at Shinar",
+          "Genesis 6:14, sealing the timber planks of the ark",
+          "Genesis 19:24, raining judgment across the plain",
+          "Genesis 1:14, creating lights for sacred seasons",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Gen 1:14",
         explanation:
-          "From Day 4 of creation onward, the heavenly lights exist to keep God's redemptive appointments—linking cosmos and covenant directly.",
+          "Genesis 1:14 introduces mōʿăḏîm (H4150, 'appointed times') on Day 4, tying cosmic timekeeping directly to Israel's redemptive calendar in Leviticus 23.",
       },
       {
         prompt:
           "What makes the bread offering of Shavuot/Pentecost (Lev 23:17) stand out sharply beside Passover's Unleavened Bread?",
         options: [
-          "It required barley flour mixed with olive branches and salt alone",
-          "It explicitly instructed two loaves baked WITH leaven (ḥāmēṣ) to be waved before the LORD—evoking ordinary harvest and echoing imperfect people welcomed in Acts 2",
-          "It forbade any priest from touching wheat inside the sanctuary",
-          "It had to be buried outside the camp rather than presented in worship",
+          "It prescribed unleavened barley mixed strictly with coarse salt",
+          "It waved two loaves baked with leaven, honoring ordinary people",
+          "It prohibited priests from handling wheat inside the courtyard",
+          "It ordered baked loaves buried beyond camp rather than waved",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Acts 2:1–4",
         explanation:
-          "After strictly removing leaven at Passover, offering two leavened loaves at Pentecost highlights God's generous harvest of imperfect people gathered by the Spirit.",
+          "In contrast to Passover's unleavened purge, Shavuot/Pentecost waves two loaves baked WITH leaven (ḥāmēṣ, Lev 23:17)—anticipating imperfect people gathered into God's harvest in Acts 2:1–4.",
       },
       {
         prompt:
           "Why does Leviticus 23:22 place gleaning instructions for the poor and foreigner directly inside the Pentecost festival section?",
         options: [
-          "Because scribes accidentally merged two unrelated scrolls from Babylon",
-          "To prevent priests from eating too much bread during the summer heat",
-          "To insist that genuine celebration of God's harvest abundance always overflows in practical generosity toward the vulnerable",
-          "Because foreigners were forbidden to buy grain anywhere in Canaan",
+          "Two separate legal scrolls merged awkwardly during exilic copying",
+          "A practical curb moderating surplus grain kept by shrine staff",
+          "Harvest joy naturally overflows into generosity for the vulnerable",
+          "A restriction limiting commercial grain trade among non-Israelites",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Lev 23:22",
         explanation:
-          "Torah refuses to divorce liturgy from justice: celebrating God's provision means deliberately leaving field edges for those without land.",
+          "Leviticus 23:22 embeds field-edge gleaning inside the Pentecost text, insisting worship cannot be separated from active care for the poor and foreigner.",
       },
     ],
     reflectionPrompt:
@@ -586,46 +586,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the emotional sequence of Israel's three autumn festivals in Leviticus 23:23–44 unfold from Tishri 1 through Tishri 22?",
         options: [
-          "Trumpet awakening leads to humble cleansing on the Day of Atonement, culminating in seven days of commanded joy in booths",
-          "Seven days of fasting conclude with silent departure back into winter tents",
-          "Celebration in stone palaces precedes a final warning of exile",
-          "Barley harvesting opens the month followed by unloading unleavened bread",
+          "Awakening trumpets, cleansing atonement, then joyful harvest booths",
+          "Seven somber fast days concluding in quiet winter withdrawal",
+          "Palace feasting followed by solemn warnings of coming exile",
+          "Early barley reaping leading straight into unleavened bread",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Lev 23:24–40",
         explanation:
-          "The seventh month moves purposefully from awakening (tǝrûʿāh) through repentance/cleansing (kippûrîm) straight into exuberant seven-day rejoicing (śāmaḥ).",
+          "From Tishri 1 through 22, the autumn triad moves intentionally from tǝrûʿāh (trumpet awakening) through kippûrîm (cleansing) into seven days of commanded rejoicing (śāmaḥ) in booths.",
       },
       {
         prompt:
           "What spiritual danger did commanding Israelites to live in temporary leafy sukkōṯ right after peak harvest deliberately cure?",
         options: [
-          "Fear that the Levites would run out of olive oil before Passover",
-          "Confusion about which lunar cycle governed winter plowing",
-          "Lack of shade for travelling Egyptian merchants passing through Shiloh",
-          "Smug prosperity amnesia—forgetting their rescue and total dependence on God's shelter after barns filled up",
+          "Concerns that Levitical oil stores would diminish before spring",
+          "Uncertainty regarding lunar adjustments for autumn plowing",
+          "Shortages of temporary shelter for travelling coastal merchants",
+          "Prosperity amnesia after barns filled, forgetting God's shelter",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Lev 23:42–43",
         explanation:
-          "Stepping from thick stone walls beneath fragile branches right at harvest peak reminded Israel every year that lasting security lives in God, not stored grain.",
+          "Dwelling briefly in fragile leafy sukkōṯ right after harvest peak cured self-sufficiency, reminding Israel that real security rests in God rather than full granaries (Lev 23:42–43).",
       },
       {
         prompt:
           "Which New Testament scene directly echoes the palm-branch joy and 'dwelling' theme of Sukkot?",
         options: [
-          "Paul repairing tents in Corinth during his second journey",
-          "Revelation 7:9's palm-waving multitude and 21:3's promise that God's dwelling place is with humanity",
-          "Peter finding a coin inside a fish's mouth at Capernaum",
-          "Ananias laying down a cloak beside the apostles' feet",
+          "Paul practicing tentmaking craft while ministering in Corinth",
+          "Revelation 7:9's palm multitude and God dwelling in 21:3",
+          "Peter retrieving tribute silver from the lake at Capernaum",
+          "Barnabas placing proceeds from land before the apostles' feet",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Rev 7:9; 21:3",
         explanation:
-          "From John 7:37's living-water cry to Revelation's palm-waving nations and God's forever tent, Sukkot supplies Scripture's signature imagery for the New Creation.",
+          "Revelation 7:9 and 21:3 crown Sukkot's palm-branch joy and 'tent-dwelling' motif, portraying redeemed nations gathered under God's enduring shelter.",
       },
     ],
     reflectionPrompt:
@@ -742,46 +742,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the Hebrew poetic pyramid of Numbers 6:24–26 escalate across its three consecutive lines in the Masoretic Text?",
         options: [
-          "Equal four-word lines repeating identical verbs for chanting speed",
-          "Progressive expansion of 3 → 5 → 7 words (and 15 → 20 → 25 consonants), culminating in šālôm",
-          "Decreasing lines of 7 → 5 → 3 words tapering into silence",
-          "Two prose sentences followed by a single Aramaic proverb",
+          "Three balanced four-word lines suited for antiphonal chant",
+          "Three expanding lines of 3, 5, and 7 words ending in šālôm",
+          "Three narrowing lines tapering from seven words down to three",
+          "Two parallel prose decrees capped by a brief Aramaic wish",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Num 6:24–26",
         explanation:
-          "Each line grows by exactly two words and five consonants, building like rising dawn light to crown Israel with fullness and šālôm.",
+          "Numbers 6:24–26 builds in an ascending pyramid—3 → 5 → 7 words (and 15 → 20 → 25 consonants)—expanding like rising dawn straight into šālôm.",
       },
       {
         prompt:
           "Why were the Ketef Hinnom silver amulets unearthed in 1979 so historically significant for Numbers 6?",
         options: [
-          "They preserve the Aaronic Blessing in Paleo-Hebrew from around 600 BC—roughly four centuries older than the Dead Sea Scrolls",
-          "They prove the blessing was borrowed verbatim from Babylonian royal tax decrees",
-          "They show Jerusalem never heard of Moses until the Roman period",
-          "They replace YHWH's covenant Name with Greek philosophical terms",
+          "They attest the blessing circa 600 BC, predating Qumran scrolls",
+          "They link its wording directly to Babylonian royal tribute edicts",
+          "They indicate Mosaic traditions emerged mainly in Roman Judea",
+          "They substitute Hellenistic wisdom titles for YHWH's name",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Num 6:24–26",
         explanation:
-          "Dated c. 600 BC prior to Jerusalem's fall, KH1 and KH2 are the oldest surviving biblical text fragments ever recovered.",
+          "Unearthed in 1979, the Ketef Hinnom silver amulets (KH1 and KH2, c. 600 BC) preserve the oldest surviving biblical text fragments—roughly four centuries older than the Dead Sea Scrolls.",
       },
       {
         prompt:
           "What vital distinction does Numbers 6:27 draw between the human priests and God Himself?",
         options: [
-          "Priests could withhold grace indefinitely whenever harvests disappointed them",
-          "Blessing worked automatically like a sound spell regardless of God's will",
-          "Only angels were authorised to recite the blessing outside Sinai",
-          "Priests simply place God's Name over Israel while God Himself emphatically promises to enact the blessing",
+          "Priests retained discretion to delay grace in lean harvest years",
+          "Spoken liturgy operated mechanically independent of divine intent",
+          "Direct invocation fell mainly to messengers outside Sinai's camp",
+          "Priests place the Name while God alone enacts the blessing",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Num 6:27",
         explanation:
-          "Humans are vessels speaking the Name; YHWH alone supplies the keeping, smiling grace, and šālôm.",
+          "Numbers 6:27 draws a firm theological line: priests speak YHWH's Name over the congregation, while God Himself emphatically promises ('and I will bless them') to supply the grace and peace.",
       },
     ],
     reflectionPrompt:
@@ -898,46 +898,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What deliberate Hebrew sound-play binds Numbers 21:9 into an unforgettable portrait of judgment borne publicly?",
         options: [
-          "Šālôm ʿôlām—peace everlasting echoed from the blessing",
-          "Bārāʾ ʾereṣ—creating land out of desert copper",
-          "Nǝḥaš nǝḥōšeṯ—'serpent of bronze,' pairing identical n–ḥ–š consonants to unite the deadly emblem and the lifted metal sign",
-          "Qōḏeš la-YHWH—inscribed exclusively on the golden turban plate",
+          "Šālôm ʿôlām, recalling the enduring peace of the blessing",
+          "Bārāʾ ʾereṣ, echoing cosmic formation out of raw desert ore",
+          "Nǝḥaš nǝḥōšeṯ, linking deadly serpent and bronze emblem",
+          "Qōḏeš la-YHWH, echoing gold engraved on Aaron's turban",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Num 21:9",
         explanation:
-          "Hebrew paronomasia snaps nāḥāš ('serpent') and nǝḥōšeṯ ('bronze') together, foreshadowing Christ publicly bearing the likeness of sin's curse.",
+          "Numbers 21:9 pairs nāḥāš ('serpent') and nǝḥōšeṯ ('bronze')—identical n–ḥ–š consonants—visually and audibly uniting the curse with the lifted sign.",
       },
       {
         prompt:
           "What does King Hezekiah's destruction of the bronze serpent seven centuries later (2 Kings 18:4) prove about its power in Numbers 21?",
         options: [
-          "Egypt had secretly substituted an inferior piece of tin during the Exodus",
-          "Hezekiah despised Moses' wilderness miracles and rejected Torah laws",
-          "Bronze could only heal desert bites south of the Dead Sea",
-          "The metal itself possessed zero magical virtue; Israelites healed strictly by obeying God's word, so turning the relic into an idol required smashing it",
+          "Later repairs swapped lower-grade tin into the original pole",
+          "Hezekiah viewed wilderness memorials as outdated legal customs",
+          "Metallic relief functioned only inside southern Aravah borders",
+          "The bronze held zero magic; healing came by trusting God's word",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "2 Ki 18:4",
         explanation:
-          "Calling it merely 'Nehushtan' (a piece of bronze), Hezekiah protected pure worship—pointers to grace must never replace the living God.",
+          "By smashing 'Nehushtan' ('merely a piece of bronze') in 2 Kings 18:4, Hezekiah proved the emblem possessed no autonomous virtue—pointers to grace must never become idols.",
       },
       {
         prompt:
           "How does 2 Corinthians 5:21 clarify Jesus' surprising comparison between Himself and the lifted serpent in John 3:14?",
         options: [
-          "The sinless Christ bore the likeness and penalty of our sin publicly on the cross so that trusting sinners might receive God's righteousness and live",
-          "Jesus taught that ancient Israel should continue crafting bronze animal images in churches",
-          "The serpent represents Satan defeating Roman soldiers in Jerusalem",
-          "Only literal snake bites were targeted by Jesus' ministry in Galilee",
+          "Christ bore sin's curse publicly so trusting sinners live",
+          "It affirms liturgical animal imagery continued within early churches",
+          "The lifted sign anticipates Rome's eventual defeat in Judea",
+          "John restricts the analogy strictly to physical desert healing",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "John 3:14; 2 Cor 5:21",
         explanation:
-          "Just as the emblem of the venomous curse hung on a rally pole, the sinless Son stepped into sin's curse so one look of faith transfers us from death to life.",
+          "Read beside 2 Corinthians 5:21, John 3:14 shows the sinless Son stepping into the likeness of sin's curse on the cross so a single look of faith brings eternal life.",
       },
     ],
     reflectionPrompt:
@@ -1054,46 +1054,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How should a disciplined scholar handle the Hebrew adjective ʾeḥāḏ (H259) in Deuteronomy 6:4?",
         options: [
-          "Anchor its primary meaning in undivided monotheistic uniqueness against rival gods, while noting its compound-unity usage (e.g., Gen 2:24) leaves hospitable room for later NT Trinitarian revelation",
-          "Insist Moses had zero concern about Canaanite polytheism in Moab",
-          "Claim Hebrew never uses any separate word like yāḥîḏ for solitary oneness",
-          "Argue ʾeḥāḏ originally referred to twelve separate tribal spirits merging into one",
+          "Stress monotheism first; note compound use welcomes later Trinity",
+          "Read it mainly as civic unity with minimal concern for idolatry",
+          "Assume biblical Hebrew lacks separate terms for solitary oneness",
+          "Interpret it as twelve tribal guardians merging into one spirit",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Deu 6:4; 1 Cor 8:6",
         explanation:
-          "Good exegesis guards against over-claiming Moses' immediate grammar while appreciating how ʾeḥāḏ harmonises naturally with later Trinitarian unveiling.",
+          "Good exegesis anchors ʾeḥāḏ (H259) first in undivided loyalty against rival gods while noting its compound-unity range (e.g., Gen 2:24) harmonizes naturally with later Trinitarian revelation (1 Cor 8:6).",
       },
       {
         prompt:
           "What grammatical surprise makes Hebrew mǝʾōḏ (H3966, usually 'strength/might') so unforgettable in Deuteronomy 6:5?",
         options: [
-          "It is a loanword borrowed directly from Latin military oaths",
-          "It exclusively names physical lifting power required of Levites carrying the Ark",
-          "It functions almost always as an adverb ('very/exceedingly'), promoted here to a noun meaning all your 'very-muchness'—resources, margin, and capacity",
-          "It forbids Israelites from expressing joy loudly inside city gates",
+          "It entered Hebrew vocabulary via later imperial military oaths",
+          "It denoted physical endurance reserved for Levitical bearers",
+          "Usually an adverb meaning very, here a noun for capacity",
+          "It discouraged exuberant vocal praise outside courtyard walls",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Deu 6:5",
         explanation:
-          "Appearing over 300 times as an adverb, mǝʾōḏ becomes a sweeping noun calling for every ounce of life's capacity and vigor.",
+          "Occurring over 300 times as an adverb ('very/exceedingly'), mǝʾōḏ (H3966) becomes a bold noun in Deuteronomy 6:5—calling for all of a person's 'very-muchness' and margin.",
       },
       {
         prompt:
           "What bold theological move does Paul make with Deuteronomy 6:4 in 1 Corinthians 8:5–6?",
         options: [
-          "He deletes the Shema from Gentile churches because it sounded too ancient",
-          "He folds 'one Lord, Jesus Christ' directly inside Israel's one-God confession",
-          "He insists pagan deities actually control half the universe alongside God",
-          "He restricts Christian worship strictly to written scrolls without vocal prayer",
+          "He omits the Shema to ease transition for Greek converts",
+          "He folds 'one Lord, Jesus Christ' inside the Shema itself",
+          "He concedes rival powers share limited cosmic authority",
+          "He shifts devotion solely toward silent textual reflection",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "1 Cor 8:5–6",
         explanation:
-          "Splitting the Shema's key words—theos (God the Father) and kyrios (Lord Jesus Christ)—Paul weaves Christ squarely inside Israel's monotheistic core.",
+          "In 1 Corinthians 8:5–6, Paul splits the Shema's titles—theos (God the Father) and kyrios (Lord Jesus Christ)—placing Jesus unmistakably inside Israel's one-God confession.",
       },
     ],
     reflectionPrompt:
@@ -1210,46 +1210,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the singular Hebrew noun nāḇîʾ (H5030) successfully operate on two complementary tiers inside Deuteronomy 18 and the wider canon?",
         options: [
-          "It forbids any human prophet from speaking after Joshua dies at Shechem",
-          "It names solely pagan Mesopotamian astrologers barred from entering Canaan",
-          "It refers only to written ink scrolls rather than living human voices",
-          "It authorizes a faithful prophetic lineage replacing occult divination while inviting expectation for one climactic Prophet like Moses fulfilled in Jesus",
+          "It closes prophecy permanently once Joshua finishes conquest",
+          "It designates foreign seers screened out along border gates",
+          "It limits divine guidance solely to written priestly codices",
+          "It covers both faithful lineage and the climactic Messiah",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Deu 34:10; Acts 3:22",
         explanation:
-          "A distributive singular seamlessly covers both Israel's successive prophets and the singular messianic climax proclaimed by Peter and Stephen.",
+          "The distributive singular nāḇîʾ (H5030) operates seamlessly across two tiers: ongoing authentic prophets opposing divination, and the climactic Prophet like Moses fulfilled in Jesus (Acts 3:22).",
       },
       {
         prompt:
           "Which Gospel event visually and audibly echoes Deuteronomy 18:15's fronted emphatic command ʾēlāw tišmāʿûn ('To Him you must listen!')?",
         options: [
-          "The Transfiguration on the mountain, where Moses himself stands beside Jesus as the Father commands: 'Listen to Him!'",
-          "The miraculous catch of one hundred and fifty-three fish in Galilee",
-          "Paul arguing with philosophers at the Areopagus in Athens",
-          "Tax collectors gathering tribute money beside the Sea of Galilee",
+          "The Transfiguration, with the Father saying listen to Him",
+          "The miraculous catch of fish along the shore of Galilee",
+          "Paul's speech among philosophers upon Athens' Areopagus",
+          "The coin retrieved for temple tax beside Capernaum",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Matt 17:5",
         explanation:
-          "Flanked by Moses and Elijah, Jesus receives the cloud-voice confirmation directly echoing Deuteronomy 18:15's solemn charge.",
+          "Flanked by Moses and Elijah in Matthew 17:5, Jesus receives the cloud-voice echo of Deuteronomy 18:15's emphatic command ʾēlāw tišmāʿûn ('To Him you must listen').",
       },
       {
         prompt:
           "What core theological contrast separates Israel's prophetic office from the banned divination practices of Deuteronomy 18:9–14?",
         options: [
-          "Prophets received higher silver wages from Israel's palace treasury",
-          "Diviners predicted only weather while prophets managed agricultural tax audits",
-          "Occult techniques try to manipulate impersonal secrets, whereas God speaks personally, truthfully, and morally through His appointed messenger",
-          "Only prophets born outside Israel were permitted to consult dream symbols",
+          "Prophets received formal palace stipends unlike nomadic seers",
+          "Diviners focused on climate omens rather than temple audits",
+          "Divination manipulates fate; God speaks moral truth personally",
+          "Only non-Israelite interpreters could test nocturnal dreams",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Deu 18:9–18",
         explanation:
-          "Instead of chasing levers to force the future, Israel hears relational moral truth from the living God.",
+          "Deuteronomy 18:9–18 contrasts occult techniques seeking impersonal leverage against relational, ethical revelation spoken freely by the living God.",
       },
     ],
     reflectionPrompt:
@@ -1366,46 +1366,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Qumran's Temple Scroll (11Q19 64:12) clarify the historical shock of Galatians 3:13 for first-century Jewish listeners?",
         options: [
-          "It argues that Deuteronomy 21 applied solely to Egyptian pharaohs",
-          "It applies Deuteronomy 21:22–23 directly to live execution by hanging on a tree until dead—showing Jews explicitly linked the curse verse to crucifixion",
-          "It completely removes the word 'curse' from the scroll to soften the text",
-          "It instructs believers to leave executed bodies exposed for forty days",
+          "It confines the statute to foreign rulers captured in siege",
+          "It links the verse directly to hanging alive on a tree",
+          "It omits the curse terminology to soften judicial rhetoric",
+          "It extends public display forty days beyond sunset burial",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Deu 21:23; Gal 3:13",
         explanation:
-          "11Q19 bridges Iron Age post-mortem exposure and Roman crucifixion, illuminating why proclaiming a crucified Messiah stunned synagogue ears.",
+          "Qumran's Temple Scroll (11Q19 64:12) explicitly applies Deuteronomy 21:22–23 to live execution by hanging on a tree, clarifying why Galatians 3:13 hit first-century Jewish ears with such force.",
       },
       {
         prompt:
           "Why does Deuteronomy 21:23 emphasize the urgent infinitive absolute qāḇôr tiqberennû ('you must surely bury him that same day')?",
         options: [
-          "Because digging graves at night violated Sabbath candle rules",
-          "To prevent wild animals from entering Israel's barley barns",
-          "Because leaving a corpse hanging overnight defiled the covenant inheritance land (ṭāmēʾ)—explaining John 19:31's Friday sunset rush",
-          "Because wood could not legally stay upright past twilight in Judea",
+          "Digging after dusk conflicted with Sabbath lantern custom",
+          "Exposure drew scavengers toward outer village storehouses",
+          "Overnight exposure defiled the land, spurring Friday rush",
+          "Timber stakes could not legally remain raised past dusk",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "John 19:31",
         explanation:
-          "Both Joshua 8:29 and John 19:31 faithfully honor same-day sunset burial to guard the purity of God's promised land.",
+          "Deuteronomy 21:23 warns that an unburied corpse defiles (ṭāmēʾ) the inheritance land—explaining both Joshua 8:29 and the urgent sunset burial in John 19:31.",
       },
       {
         prompt:
           "Why did early apostles like Peter and Paul deliberately refer to the cross as xylon ('tree/wood', G3586) instead of always using stauros?",
         options: [
-          "Greek had not yet invented a distinct word for Roman crucifixion stakes",
-          "They feared Roman censors would ban letters mentioning crosses",
-          "Because olive trees grew thicker outside Jerusalem than cypress beams",
-          "To echo Deuteronomy 21:23 intentionally—proclaiming Christ openly bore the tree-curse to redeem us",
+          "Early Koine lacked a technical noun for Roman crucifixion",
+          "Imperial censors penalized letters naming execution beams",
+          "Regional idiom favored olivewood terms over cypress poles",
+          "To echo Deuteronomy 21:23's curse borne openly on a tree",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Acts 5:30; 1 Pet 2:24",
         explanation:
-          "Choosing xylon deliberately recalls the curse-on-a-tree passage so readers grasp the breathtaking depth of substitutionary redemption.",
+          "Using xylon ('tree/wood', G3586) in Acts 5:30 and 1 Peter 2:24 intentionally recalls Deuteronomy 21:23, underscoring Christ's substitutionary bearing of the covenant curse.",
       },
     ],
     reflectionPrompt:
@@ -1522,46 +1522,46 @@ export const SCHOLAR_DEEP_ERA_3B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which earlier promise in Deuteronomy 30 directly supplies the grace explaining why verse 11–14 can call obedience 'not too hard' and 'very near'?",
         options: [
-          "Verse 1's guarantee of richer copper mines across Edom's ridge",
-          "Verse 20's command to avoid ever sailing across the Mediterranean",
-          "Verse 6—God Himself promises to circumcise Israel's heart so they can love Him wholeheartedly",
-          "Verse 10's promise that future kings would abolish every festival Sabbath",
+          "Verse 1, promising material prosperity across new borders",
+          "Verse 20, centering life wholly in settled land inheritance",
+          "Verse 6, promising God Himself will circumcise their heart",
+          "Verse 10, suggesting later monarchs simplify feast duties",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Deu 30:6",
         explanation:
-          "Deuteronomy 30:11–14 never boasts in unaided willpower; verse 6 anchors nearness squarely in God's own heart-renewing grace.",
+          "Deuteronomy 30:11–14 never relies on unaided willpower; verse 6 supplies the enabling grace—God Himself circumcises Israel's heart so wholehearted love becomes possible.",
       },
       {
         prompt:
           "How does Paul's substitution of 'abyss' (abyssos, G12) for 'beyond the sea' in Romans 10:7 honour the core logic of Deuteronomy 30?",
         options: [
-          "He deletes Moses' authority because Greek readers disliked ocean metaphors",
-          "Drawing on Second Temple sea/deep associations, he declares Christ has already descended and risen from the dead—so faith never launches an impossible quest to fetch salvation",
-          "He teaches that salvation requires travelling physically down into subterranean caves",
-          "He argues Moses originally composed Deuteronomy in Koine Greek rather than Hebrew",
+          "He discards Moses' framing because Greek minds rejected sea lore",
+          "Christ already descended and rose, ending impossible rescue quests",
+          "He redirects believers toward contemplative withdrawal underground",
+          "He treats Deuteronomy's phrasing as originally Koine Greek prose",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Rom 10:6–8",
         explanation:
-          "Paul performs classic Jewish interpretive application, extending Moses' anti-quest argument directly onto Christ's Incarnation and Resurrection.",
+          "Drawing on Second Temple sea/deep associations, Paul applies Moses' anti-quest logic in Romans 10:6–8 directly to Christ's Incarnation and Resurrection—salvation is already near.",
       },
       {
         prompt:
           "Which twin human locations from Deuteronomy 30:14 does Paul lift directly into his gospel summary in Romans 10:9–10?",
         options: [
-          "Mouth (confession) and heart (belief)",
-          "Right hand and stone lintel",
-          "Feet and golden altar horns",
-          "Ears and silver trumpet mouthpiece",
+          "Mouth and heart",
+          "Hand and doorpost",
+          "Feet and altar horns",
+          "Ears and silver trumpet",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Deu 30:14; Rom 10:9–10",
         explanation:
-          "Moses places the word 'in your mouth and in your heart,' preparing the exact twin rhythm of confessing Jesus as Lord and believing in your heart.",
+          "Deuteronomy 30:14 sets the word 'in your mouth and in your heart,' supplying the exact pairing Paul lifts into Romans 10:9–10—confessing Jesus as Lord and believing in the heart.",
       },
     ],
     reflectionPrompt:

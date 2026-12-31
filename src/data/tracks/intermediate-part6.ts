@@ -44,15 +44,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What real-life detail emphasized the breathtaking beauty of 'wildflowers/lilies' in Matthew 6:28–30?",
-        options: ["They lasted 100 years", "They were brief grass flowers soon burned in ovens—yet outshone Solomon's royal robes!", "They cost gold", "They grew indoors"],
+        options: [
+          "They grew exclusively inside Solomon's walled gardens",
+          "Brief grass flowers outshone Solomon's royal robes",
+          "Pilgrims carried them from Judea to the temple",
+          "Their dried petals were traded for fine linen",
+        ],
         correctIndex: 1,
-        explanation: "If God lavishes royal splendor on short-lived grass, His children are utterly safe!",
+        explanation: "Though quickly dried and tossed into clay ovens, Galilean wildflowers surpassed Solomon's splendor—proving God's children are safe.",
       },
       {
         prompt: "What freeing rhythm closes Matthew 6:34?",
-        options: ["Plan 50 years anxiously", "Handle today's trouble today—don't double it by borrowing tomorrow's!", "Never work", "Avoid birds"],
+        options: [
+          "Store enough grain to guard against coming famine",
+          "Meet today's trouble without borrowing tomorrow's",
+          "Avoid planning future journeys until spring arrives",
+          "Fast every morning before asking God for bread",
+        ],
         correctIndex: 1,
-        explanation: "Daily manna grace arrives fresh every single morning.",
+        explanation: "Daily grace arrives fresh every morning, so Jesus frees us from doubling today's burden with anxious forecasts.",
       },
     ],
     reflectionPrompt: "Pause and name one 'bird or flower' reminder outside your window proving your Father pays attention to small things.",
@@ -95,15 +105,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What emotional fuel drove the man in Matthew 13:44 to sell everything he owned?",
-        options: ["Fear of punishment", "Sheer joy upon discovering something infinitely more valuable!", "Peer pressure", "Royal law"],
+        options: [
+          "Urgent fear of losing the field to another buyer",
+          "Joy over discovering something far more valuable",
+          "Duty to keep a secret vow made to his father",
+          "Ambition to outrank wealthy merchants in town",
+        ],
         correctIndex: 1,
-        explanation: "Delight—never grim guilt—fuels genuine Kingdom surrender.",
+        explanation: "Delight (ἀπὸ τῆς χαρᾶς, 'in his joy')—never grim guilt—fuels genuine Kingdom surrender.",
       },
       {
         prompt: "How do the two twin parables represent two kinds of seekers coming to Jesus?",
-        options: ["Rich vs. richer", "One surprised unexpectedly (plowman) and one searching carefully (merchant)!", "Old vs. older", "None"],
+        options: [
+          "Wealthy landowners versus poor tenant farmers",
+          "One surprised finder and one deliberate seeker",
+          "Young disciples versus experienced Jewish scribes",
+          "Galilean villagers versus travelers from Judea",
+        ],
         correctIndex: 1,
-        explanation: "Jesus welcomes both sudden discoveries and lifelong questions!",
+        explanation: "Both the plowman who stumbled onto treasure and the pearl merchant searching carefully find Jesus dwarfs everything else.",
       },
     ],
     reflectionPrompt: "Do you feel following Jesus looks more like *paying a steep fee* or *discovering buried treasure* right now?",
@@ -146,15 +166,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What clock time was the 'fourth watch of the night' in Roman reckoning?",
-        options: ["9:00 PM", "3:00–6:00 AM (just before dawn!)", "Noon", "6:00 PM"],
+        options: [
+          "Around 9:00 PM to midnight",
+          "Around 3:00 to 6:00 AM",
+          "Around midnight to 3:00 AM",
+          "Just before sunset at 6:00 PM",
+        ],
         correctIndex: 1,
-        explanation: "Jesus arrived right when weary disciples were nearly spent.",
+        explanation: "The fourth Roman watch fell just before dawn (3:00–6:00 AM), when weary disciples had rowed for hours.",
       },
       {
         prompt: "What happened **immediately** when Peter panicked and cried 'Lord, save me!'?",
-        options: ["Jesus walked away", "Jesus immediately reached out His hand and caught him!", "Storm doubled", "Waves froze"],
+        options: [
+          "Jesus waited on the waves until the wind dropped",
+          "Jesus immediately reached out and caught him",
+          "The other disciples threw a rope from the bow",
+          "The storm ceased before Peter cried for help",
+        ],
         correctIndex: 1,
-        explanation: "Rescue always comes faster than rebuke with Jesus!",
+        explanation: "Matthew emphasizes εὐθέως ('immediately')—with Jesus, rescue always arrives faster than rebuke.",
       },
     ],
     reflectionPrompt: "What loud 'wind' steals your eyes sideways off Jesus—and remember He catches fast even in small faith!",
@@ -197,15 +227,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What material made Capernaum house roofs possible to 'dig through' (Mark 2:4)?",
-        options: ["Solid steel", "Wooden beams covered with reeds, brush, and packed dried mud plaster", "Marble domes", "Glass tiles"],
+        options: [
+          "Limestone slabs loosely stacked without mortar",
+          "Timber beams covered with thatch and mud plaster",
+          "Canvas awnings stretched across stone courtyards",
+          "Terracotta tiles set into shallow wooden grooves",
+        ],
         correctIndex: 1,
-        explanation: "Exterior stone stairs let the four friends carry the mat right overhead!",
+        explanation: "Capernaum basalt homes had exterior stone stairs leading up to flat roofs of wood beams, reeds, and packed mud plaster.",
       },
       {
         prompt: "Why did Jesus' first words ('Your sins are forgiven') outrage the scribes sitting there?",
-        options: ["Loud noise", "Because only God alone has authority to forgive sins against Himself!", "Wrong language", "It was night"],
+        options: [
+          "He interrupted their formal reading of the Torah",
+          "Only God has authority to forgive sins",
+          "He healed a Gentile traveler before a Jew",
+          "He refused to collect a customary temple offering",
+        ],
         correctIndex: 1,
-        explanation: "Then Jesus healed the legs visibly to prove His invisible forgiving authority!",
+        explanation: "Jesus healed the man's legs visibly to prove His invisible divine authority to forgive sins.",
       },
     ],
     reflectionPrompt: "Who in your life is currently too paralyzed by pain or discouragement to climb alone—needing four loyal friends?",
@@ -248,15 +288,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing reversal happened when the ritually 'unclean' woman touched Jesus' robe?",
-        options: ["Jesus became impure", "Instead of impurity spreading to Jesus, His healing purity flowed straight into her!", "Nothing happened", "He scolded her"],
+        options: [
+          "Ceremonial impurity forced Jesus outside the crowd",
+          "His healing purity flowed out and restored her",
+          "The elders barred her from following Jesus home",
+          "She had to wait seven days before being healed",
+        ],
         correctIndex: 1,
-        explanation: "Jesus' holiness is stronger than human brokenness and death itself!",
+        explanation: "Reversing Levitical contagion, Jesus' holiness proved stronger than human brokenness and death itself.",
       },
       {
         prompt: "What does Jesus' tender Aramaic phrase 'Talitha koum!' mean (v. 41)?",
-        options: ["'Run away!'", "'Little girl, get up!'", "'Bring food!'", "'Go home!'"],
+        options: [
+          "'Peace be with you, daughter'",
+          "'Little girl, get up'",
+          "'Wake quickly, dawn is here'",
+          "'Your faith has healed you'",
+        ],
         correctIndex: 1,
-        explanation: "He treats even a corpse like a sleepy child gently woken at dawn!",
+        explanation: "In Mark 5:41, Jesus speaks Aramaic like a gentle parent waking a sleepy child at dawn.",
       },
     ],
     reflectionPrompt: "Where do you fear you're too messy or late—hearing Jesus gently reply, *'Don't be afraid; just believe'*?",
@@ -299,15 +349,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What vital truth sits inside Jesus' story of the 500-denarii and 50-denarii debtors?",
-        options: ["50 is innocent", "Neither could pay—so grace canceled both, yet deeper awareness of grace fuels deeper love!", "Only big debts matter", "Work harder"],
+        options: [
+          "Smaller debts require no formal forgiveness",
+          "Neither could pay; deeper gratitude fuels deeper love",
+          "Lenders forgive only debtors who bring offerings",
+          "Larger debts must be repaid slowly over time",
+        ],
         correctIndex: 1,
-        explanation: "Gratitude grows straight in proportion to recognizing how much we've been forgiven.",
+        explanation: "Both debtors were canceled freely by grace, yet recognizing how much we are forgiven ignites greater love.",
       },
       {
         prompt: "Which three normal host gestures had Simon the Pharisee failed to offer Jesus?",
-        options: ["Bread, wine, chair", "Foot-washing water, welcoming kiss, and anointing oil", "Sandals, cloak, hat", "Scroll, pen, lamp"],
+        options: [
+          "Bread, salt, and a seat beside the host",
+          "Water for feet, a kiss, and olive oil",
+          "Clean robes, perfume, and a cup of wine",
+          "A towel, cool shade, and a blessing prayer",
+        ],
         correctIndex: 1,
-        explanation: "The weeping woman lavished every missed honor with tears and perfume!",
+        explanation: "The weeping woman lavished every missed hospitality gesture upon Jesus with her tears, kisses, and perfume.",
       },
     ],
     reflectionPrompt: "Why does Jesus still say *'Go in peace'* to hearts everyone else only whispers judgments about?",
@@ -350,15 +410,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising cultural boundary did Mary cross by 'sitting at Jesus' feet'?",
-        options: ["Bad manners", "It was the formal posture of an enrolled disciple learning directly from a Rabbi—rarely offered to women!", "She skipped lunch", "It was forbidden in Bethany"],
+        options: [
+          "Speaking directly before a guest said grace",
+          "Sitting at a rabbi's feet as a disciple",
+          "Entering the courtyard during a Passover meal",
+          "Leaving the kitchen before the elders finished",
+        ],
         correctIndex: 1,
-        explanation: "Jesus warmly championed women as full students of His Word!",
+        explanation: "Sitting at a rabbi's feet was the formal posture of an enrolled disciple—rarely offered to women, yet warmly affirmed by Jesus.",
       },
       {
         prompt: "What warning symptom shows Martha's good hospitality had drifted unhealthy?",
-        options: ["Joyful laughter", "Anxiety, distraction, and snapping resentfully at Mary (and Jesus!)", "Serving bread", "Cleaning cups"],
+        options: [
+          "Asking Jesus to teach a larger crowd",
+          "Anxious distraction and resentment toward her sister",
+          "Refusing to serve bread to the disciples",
+          "Leaving the house without greeting the teacher",
+        ],
         correctIndex: 1,
-        explanation: "Presence before productivity keeps service joyful!",
+        explanation: "Presence before productivity keeps active service joyful rather than irritable.",
       },
     ],
     reflectionPrompt: "Where has 'Martha hurry' made you irritable lately—calling you back to ten unhurried minutes at Jesus' feet?",
@@ -401,15 +471,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What deeper gift did the returning Samaritan receive beyond the physical cleansing all ten shared (v. 19)?",
-        options: ["Gold coins", "'Your faith has saved you / made you whole' (*sōzō*)", "A new house", "Two goats"],
+        options: [
+          "A seat among the priests at the next feast",
+          "Wholeness and salvation through grateful faith",
+          "Exemption from offering the usual temple sacrifice",
+          "Public honor before the elders of Samaria",
+        ],
         correctIndex: 1,
-        explanation: "Praise and gratitude pull us straight into lasting fellowship with Jesus!",
+        explanation: "While all ten were cleansed, the returning Samaritan received sōzō ('saved / made whole')—pulling him into lasting fellowship with Jesus.",
       },
       {
         prompt: "When did the ten men actually notice their skin was healed?",
-        options: ["Before praying", "'As they went'—obeying Jesus' word to show themselves to the priests!", "Three years later", "Inside a river"],
+        options: [
+          "The instant Jesus touched their cloaks at the gate",
+          "Along the road as they went to the priests",
+          "After presenting their final sacrifice at Jerusalem",
+          "The following morning beside the Jordan ford",
+        ],
         correctIndex: 1,
-        explanation: "Faith steps out trusting Jesus' word even before the visible change.",
+        explanation: "Faith stepped out obeying Jesus' word before seeing any visible change on their skin.",
       },
     ],
     reflectionPrompt: "Pause and thank God right now for *one* 'normal' blessing you sprinted past without turning back this week.",
@@ -452,15 +532,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing reality makes the penitent thief the clearest example of salvation by pure grace?",
-        options: ["He paid taxes first", "Nailed powerless to a cross with zero works left to offer, he received Paradise purely by trusting Jesus!", "He escaped at night", "He was a priest"],
+        options: [
+          "He performed a final vow before the guards arrived",
+          "With no works left to offer, he simply trusted Jesus",
+          "He confessed openly to Pilate prior to sentencing",
+          "He had once donated silver to the Jerusalem poor",
+        ],
         correctIndex: 1,
-        explanation: "Nobody can earn Eden—and nobody runs out of time while breath remains!",
+        explanation: "Nailed powerless to a cross, he received Paradise purely by grace—proving nobody can earn Eden and nobody is too late while breath remains.",
       },
       {
         prompt: "What Old Testament setting does the Greek/Persian word 'Paradise' (*paradeisos*) directly recall?",
-        options: ["Garden of Eden (LXX Genesis 2–3)", "Tower of Babel", "Red Sea", "Babylonian wall"],
+        options: [
+          "The Garden of Eden",
+          "The courts of Solomon",
+          "The Mount of Olives",
+          "The plains of Shinar",
+        ],
         correctIndex: 0,
-        explanation: "On the cross, Jesus reopens the walled garden Humanity lost in Genesis 3!",
+        explanation: "The Greek Septuagint used paradeisos ('walled royal garden') for Eden in Genesis 2–3—on the cross, Jesus reopened humanity's lost home.",
       },
     ],
     reflectionPrompt: "Who are you tempted to write off as 'too far gone'—remembering Jesus saved a rebel in the final hours?",
@@ -503,15 +593,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What 2004 Jerusalem discovery physically confirmed the exact setting of John 9:7?",
-        options: ["A Roman harbor", "The monumental stepped stone Pool of Siloam uncovered during sewer repairs!", "Solomon's chariot", "A gold altar"],
+        options: [
+          "A stamped seal belonging to Caiaphas the priest",
+          "The wide stepped stone Pool of Siloam",
+          "A carved lintel naming the Bethesda sheep gate",
+          "A paved courtyard from Pilate's northern palace",
+        ],
         correctIndex: 1,
-        explanation: "Every geographic marker in John's Gospel holds razor-sharp historical reality!",
+        explanation: "Unearthed during sewer repairs in 2004, the stepped first-century Pool of Siloam confirms John's geographic precision.",
       },
       {
         prompt: "Why did Jesus deliberately knead clay onto the blind man's eyes (echoing Genesis 2:7)?",
-        options: ["Only clay healed in Judea", "Dramatically echoing God shaping Adam from earth—new creation right in front of them!", "To blind him longer", "No reason"],
+        options: [
+          "First-century physicians relied on damp Judean mud",
+          "It echoes God shaping Adam from earth, signaling new creation",
+          "It honored the Sabbath custom of anointing eyes",
+          "It concealed the healing from watching temple guards",
+        ],
         correctIndex: 1,
-        explanation: "Jesus brings Genesis' creation work straight into human brokenness!",
+        explanation: "Kneading clay echoes Genesis 2:7, showing the Creator Himself bringing new-creation wholeness straight into human brokenness.",
       },
     ],
     reflectionPrompt: "How does 'One thing I know: I was blind, now I see' encourage you when you feel unqualified to share your faith?",
@@ -554,15 +654,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What extraordinary confession burst from Thomas in John 20:28 once he encountered the risen Jesus?",
-        options: ["'Nice to see You'", "'My Lord and my God!'", "'Are You a spirit?'", "'Where is Peter?'"],
+        options: [
+          "'Rabbi, truly You are alive'",
+          "'My Lord and my God'",
+          "'Son of David, forgive me'",
+          "'Teacher, You conquered the grave'",
+        ],
         correctIndex: 1,
-        explanation: "The climatic Trinitarian affirmation of Jesus' full deity in John's Gospel!",
+        explanation: "John 20:28 records the climactic affirmation of Jesus' full deity in John's Gospel.",
       },
       {
         prompt: "Whom does Jesus pronounce uniquely 'blessed' in John 20:29?",
-        options: ["Only the twelve", "'Those who have not seen and yet have believed!' (every generation since!)", "Priests in Jerusalem", "Kings"],
+        options: [
+          "Those who waited inside Jerusalem for Pentecost",
+          "Those who have not seen and yet believed",
+          "Those who touched the risen Lord's scarred hands",
+          "Those who proclaimed the empty tomb to Pilate",
+        ],
         correctIndex: 1,
-        explanation: "Jesus looked down through twenty centuries and blessed *us!*",
+        explanation: "In John 20:29, Jesus pronounces His final Gospel blessing over every later generation of believers.",
       },
     ],
     reflectionPrompt: "What honest question would you bring directly to Jesus today trusting His nail-scarred gentleness?",
@@ -607,15 +717,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What famous declaration did Peter give the lame man instead of tossing coins (Acts 3:6)?",
-        options: ["'Wait until tomorrow'", "'Silver and gold I do not have, but what I do have I give you: in Jesus' Name, walk!'", "'Ask the priests'", "'Sorry, busy'"],
+        options: [
+          "'Wait outside until our afternoon prayers conclude'",
+          "'Silver and gold I do not have, but walk in Jesus' name'",
+          "'Ask the temple treasurer for a daily food grant'",
+          "'Follow us to Solomon's porch after the sacrifice'",
+        ],
         correctIndex: 1,
-        explanation: "The living Name of Jesus outvalues every treasury on earth.",
+        explanation: "In Acts 3:6, Peter offered something far richer than copper coins—the living Name of Jesus outvalues every treasury on earth.",
       },
       {
         prompt: "Who immediately received ALL credit from Peter when the crowd stared amazed (v. 12–16)?",
-        options: ["Peter and John", "Jesus Christ—the Author of Life whom God raised from the dead!", "Herod's builders", "The Sanhedrin"],
+        options: [
+          "Peter and John as appointed elders",
+          "Jesus Christ, the Author of Life",
+          "The prayers offered by the temple priests",
+          "The generosity of the waiting crowd",
+        ],
         correctIndex: 1,
-        explanation: "Faithful witnesses always point eyes straight off themselves onto Jesus.",
+        explanation: "Deflecting all attention from themselves, Peter and John credited the risen Jesus Christ (vv. 12–16).",
       },
     ],
     reflectionPrompt: "Where do you feel 'I have no silver or gold to fix this'—forgetting you still carry *Jesus' Name*?",
@@ -658,15 +778,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What unmistakable explanation did the Sanhedrin recognize behind Peter and John's astonishing courage (v. 13)?",
-        options: ["Expensive tutors", "They took note that these men had been *with Jesus*!", "Roman citizenship", "Secret wealth"],
+        options: [
+          "They had studied privately under Gamaliel",
+          "They had been with Jesus",
+          "They had memorized the temple court rules",
+          "They possessed letters from Roman officials",
+        ],
         correctIndex: 1,
-        explanation: "Real intimacy with Jesus transforms ordinary lives beyond credentials!",
+        explanation: "Real intimacy with Jesus leaves an unmistakable transformation that formal credentials alone cannot explain (Acts 4:13).",
       },
       {
         prompt: "How did Peter and John reply when ordered never to speak Jesus' Name again (v. 19–20)?",
-        options: ["'We'll stop next month'", "'We cannot help speaking about what we have seen and heard!'", "'We apologize'", "Total silence"],
+        options: [
+          "'We will speak only inside private homes'",
+          "'We cannot help speaking what we saw and heard'",
+          "'We will pause until the next feast day'",
+          "'We appeal our case to the Roman governor'",
+        ],
         correctIndex: 1,
-        explanation: "Overflowing firsthand gratitude cannot stay quiet.",
+        explanation: "Overflowing firsthand gratitude cannot stay silent when commanded to forget Jesus (vv. 19–20).",
       },
     ],
     reflectionPrompt: "Would people crossing your path today quietly sense: *'they have been with Jesus'*?",
@@ -709,15 +839,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What linguistic meaning sat behind the brand-new nickname 'Christians' coined in Antioch?",
-        options: ["Tax payers", "'Partisans / people belonging to Christ' ('little Christs')", "Tent makers", "Greek poets"],
+        options: [
+          "Students of the Greek scriptures",
+          "People belonging to Christ",
+          "Travelers from distant Judea",
+          "Citizens of the eastern province",
+        ],
         correctIndex: 1,
-        explanation: "Believers loved Jesus so visibly outsiders nicknamed them straight after Him!",
+        explanation: "The Latin-Greek suffix in Christianoi meant 'partisans of Christ' or 'little Christs'—believers reflected Him so visibly outsiders named them after Him.",
       },
       {
         prompt: "Whom did Barnabas travel all the way to Tarsus to invite into Antioch's booming ministry?",
-        options: ["Pilate", "Saul (the future Apostle Paul!)", "Herod", "Gamaliel"],
+        options: [
+          "Apollos of Alexandria",
+          "Saul of Tarsus",
+          "Timothy of Lystra",
+          "Silas of Jerusalem",
+        ],
         correctIndex: 1,
-        explanation: "Great encouragers pull gifted hidden people right onto the team!",
+        explanation: "Barnabas walked to Tarsus to recruit Saul—the future Apostle Paul—showing how great encouragers pull gifted people onto the team.",
       },
     ],
     reflectionPrompt: "Like Barnabas, can you spot and *celebrate* one quiet sign of God's grace in someone else's story today?",
@@ -760,15 +900,20 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "Which Roman historian independently confirms Emperor Claudius's AD 49 edict expelling Jews from Rome?",
-        options: ["Homer", "Suetonius", "Plato", "Aristotle"],
+        options: ["Josephus", "Suetonius", "Herodotus", "Thucydides"],
         correctIndex: 1,
-        explanation: "A gold-standard archaeological/historical anchor inside Acts 18!",
+        explanation: "Suetonius independently records Claudius expelling Jews from Rome in AD 49—a key historical anchor for Acts 18.",
       },
       {
         prompt: "How did Priscilla and Aquila handle brilliant Apollos's incomplete preaching (v. 26)?",
-        options: ["Heckled him loudly", "Quietly invited him to their home and explained God's way more accurately!", "Banned him from church", "Ignored it"],
+        options: [
+          "They publicly corrected him during the synagogue reading",
+          "They took him aside and explained God's way more accurately",
+          "They wrote to Paul asking him to silence Apollos",
+          "They restricted him from speaking until baptism arrived",
+        ],
         correctIndex: 1,
-        explanation: "Private grace beats public humiliation every single time.",
+        explanation: "Inviting Apollos home for gentle mentoring (v. 26) showed how private grace beats public humiliation.",
       },
     ],
     reflectionPrompt: "How might God use your *ordinary job or dinner table* to strengthen a weary teammate like Aquila & Priscilla?",
@@ -811,15 +956,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What standard governs how Christians should welcome fellow believers with differing secondary opinions (v. 7)?",
-        options: ["Only agree first", "'Accept/welcome one another, just as Christ accepted you!'", "Split churches", "Keep silent"],
+        options: [
+          "Agree on every disputed food custom first",
+          "Welcome one another as Christ welcomed you",
+          "Meet separately according to tribal background",
+          "Defer all choices to the oldest house church",
+        ],
         correctIndex: 1,
-        explanation: "Christ's generous embrace sets the family's welcome bar.",
+        explanation: "In Romans 15:7, Christ's generous embrace sets the standard for how believers welcome one another.",
       },
       {
         prompt: "According to Romans 15:4, what practical gift do Old Testament Scriptures produce in us?",
-        options: ["Boredom", "Endurance, encouragement, and enduring hope!", "Confusion", "Pride"],
+        options: [
+          "Strict checklists for daily festival observance",
+          "Endurance, encouragement, and lasting hope",
+          "Detailed predictions of Roman political leaders",
+          "Exact dates for the rebuilt temple courts",
+        ],
         correctIndex: 1,
-        explanation: "Every chapter of God's story feeds resilient hope today.",
+        explanation: "Everything written beforehand feeds resilient Christian hope today (Romans 15:4).",
       },
     ],
     reflectionPrompt: "Who holds a different secondary opinion from yours that you can actively *welcome* warmly this week?",
@@ -862,15 +1017,20 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "Which lively English adjective derives straight from Greek *hilaros* (G2432, 'cheerful' in v. 7)?",
-        options: ["'Solemn'", "'Hilarious' (gleeful, radiant joy!)", "'Cautious'", "'Strict'"],
+        options: ["Humorous", "Hilarious", "Humble", "Harmonious"],
         correctIndex: 1,
-        explanation: "Generosity radiates straight out of grateful delight, never reluctant duty!",
+        explanation: "Greek hilaros (G2432) gives us 'hilarious'—radiant generosity flowing from delight rather than reluctant duty.",
       },
       {
         prompt: "What ultimate motive caps Paul's entire two-chapter offering appeal in 2 Cor 9:15?",
-        options: ["Tax deductions", "'Thanks be to God for His indescribable gift' (Christ Himself!)", "Public plaques", "Social rank"],
+        options: [
+          "Building lasting alliances with Macedonian churches",
+          "Thanks to God for His indescribable gift",
+          "Proving Corinth surpassed neighboring congregations",
+          "Fulfilling the annual temple tax requirement",
+        ],
         correctIndex: 1,
-        explanation: "God's supreme generosity empowers ours!",
+        explanation: "God's supreme generosity in Christ Himself empowers joyful human giving (2 Corinthians 9:15).",
       },
     ],
     reflectionPrompt: "Where can you practice one small act of *hilaros* generosity with zero strings attached this week?",
@@ -913,15 +1073,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What unusual prayer posture does Paul mention kneeling into in Ephesians 3:14?",
-        options: ["Running", "Kneeling before the Father (reflecting deep awe and earnest pleading!)", "Floating", "Whispering outside"],
+        options: [
+          "Standing with lifted hands toward Jerusalem",
+          "Kneeling before the Father in prayer",
+          "Prostrate outside the Roman courtyard gate",
+          "Seated quietly while scribes read aloud",
+        ],
         correctIndex: 1,
-        explanation: "Humble posture opening straight onto cosmic confidence!",
+        explanation: "Though standing was customary, Paul knelt in deep awe and earnest pleading before launching into cosmic confidence.",
       },
       {
         prompt: "Who must join together to fully grasp the four dimensions of Christ's love (v. 18)?",
-        options: ["Only pastors", "'All the Lord's holy people' (diverse believers together!)", "Only scholars", "Only monks"],
+        options: [
+          "The apostles trained in early Jerusalem",
+          "All the Lord's holy people together",
+          "Faithful elders serving the Asian churches",
+          "Teachers fluent in both Greek and Hebrew",
+        ],
         correctIndex: 1,
-        explanation: "Every tribe and story reflects a fresh angle of Jesus' ocean-wide love!",
+        explanation: "Every tribe and story reflects another angle of Jesus' ocean-wide love (Ephesians 3:18).",
       },
     ],
     reflectionPrompt: "What cautious prayer have you shrunk down that deserves a bold *'immeasurably more'* upgrade today?",
@@ -964,15 +1134,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What does Greek *paideuō* ('teaches/trains' in Titus 2:12) reveal about how grace changes us?",
-        options: ["Grace cancels all growth", "Grace actively coaches and trains believers patiently toward godly maturity!", "Grace ignores sin", "Grace works only once"],
+        options: [
+          "Grace excuses believers from moral growth",
+          "Grace trains us toward godly, self-controlled living",
+          "Grace rewards effort before forgiveness arrives",
+          "Grace applies strictly to new church leaders",
+        ],
         correctIndex: 1,
-        explanation: "True freedom empowers us to say *yes* to good!",
+        explanation: "Related to pedagogy, paideuō depicts grace patiently coaching believers to say yes to what is good.",
       },
       {
         prompt: "What Old Testament identity echoes behind 'a people of His very own' in Titus 2:14?",
-        options: ["Babel builders", "Exodus 19:5 (*sǝgullāh* — God's personal treasured possession!)", "Egyptians", "Amorites"],
+        options: [
+          "The exiled remnant described in Ezra",
+          "God's treasured possession in Exodus 19",
+          "The Levitical choir serving under David",
+          "The pilgrims singing psalms of ascent",
+        ],
         correctIndex: 1,
-        explanation: "Christ's redeemed people inherit Israel's cherished mission!",
+        explanation: "Titus 2:14 echoes Exodus 19:5 (sǝgullāh)—Christ's redeemed people inherit Israel's cherished mission.",
       },
     ],
     reflectionPrompt: "Where do you sense grace gently *coaching* you right now toward a healthier 'no' and a joyful 'yes'?",
@@ -1015,15 +1195,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What deeply human items did Paul ask Timothy to bring before winter (v. 13)?",
-        options: ["A horse and sword", "His heavy cloak, his scrolls, and especially his parchments!", "A bag of gold", "New sandals only"],
+        options: [
+          "Extra coins and a letter of safe passage",
+          "His cloak, his scrolls, and his parchments",
+          "A fresh tunic and oil for the lamps",
+          "His tentmaking tools and spare sandals",
+        ],
         correctIndex: 1,
-        explanation: "Never too late to stay warm, connected to friends, and hungry for Scripture!",
+        explanation: "Even facing death in winter, Paul stayed practical, connected to friends, and hungry for Scripture (2 Timothy 4:13).",
       },
       {
         prompt: "Who else receives the 'crown of righteousness' besides Paul (v. 8)?",
-        options: ["Only martyrs", "All who have longed for Christ's appearing!", "Only apostles", "Only kings"],
+        options: [
+          "Only apostles imprisoned for the gospel",
+          "All who have longed for Christ's appearing",
+          "Only elders who plant multiple churches",
+          "Only believers who memorize the prophets",
+        ],
         correctIndex: 1,
-        explanation: "Every faithful finisher shares Christ's victorious joy!",
+        explanation: "Every faithful finisher shares Christ's victorious joy and crown of righteousness (v. 8).",
       },
     ],
     reflectionPrompt: "Reading Paul's closing words, what single habit would help you 'finish well' with zero bitterness?",
@@ -1069,15 +1259,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What vital twin balance emerges when reading 2 John and 3 John side by side?",
-        options: ["Silence vs. shouting", "Discernment guarding truth (2 Jn) paired with generous hospitality supporting faithful workers (3 Jn)!", "Law vs. grace", "Rich vs. poor"],
+        options: [
+          "Strict silence paired with bold public debate",
+          "Guarding truth paired with generous hospitality",
+          "Individual study paired with temple fasting",
+          "Careful finances paired with quiet retirement",
+        ],
         correctIndex: 1,
-        explanation: "Healthy churches stay both doctrinally rooted AND warmly welcoming!",
+        explanation: "Read side by side, 2 John protects doctrinal truth while 3 John opens doors warmly to faithful workers.",
       },
       {
         prompt: "How does 3 John 1:8 honor ordinary believers who host and support traveling Gospel workers?",
-        options: ["Calling them 'helpers only'", "Calling them full 'co-workers for the truth!'", "Ignoring them", "Telling them to stay home"],
+        options: [
+          "Calling them generous patrons outside the mission",
+          "Calling them fellow workers for the truth",
+          "Calling them quiet observers of the gospel",
+          "Calling them stewards waiting for later reward",
+        ],
         correctIndex: 1,
-        explanation: "Hospitality actively advances the mission of God!",
+        explanation: "Hospitality actively advances the mission of God and shares fully in the Gospel's work (3 John 1:8).",
       },
     ],
     reflectionPrompt: "Do you tilt easier toward *2 John boundaries* or *3 John wide-open doors*—and how can both walk together?",
@@ -1120,15 +1320,25 @@ export const INTERMEDIATE_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What confident promise anchors Jude's famous closing doxology (v. 24)?",
-        options: ["'Try harder not to fall'", "'To Him who is able to keep you from stumbling and present you blameless with great joy!'", "'Avoid every city'", "'Memorize everything first'"],
+        options: [
+          "'Endure tightly so your faith never falters'",
+          "'He is able to keep you from stumbling'",
+          "'Leave crowded cities to guard your purity'",
+          "'Study older letters before serving the church'",
+        ],
         correctIndex: 1,
-        explanation: "Final perseverance rests squarely on God's mighty keeping power!",
+        explanation: "Jude 1:24 anchors final perseverance squarely on God's mighty keeping power, presenting believers blameless with great joy.",
       },
       {
         prompt: "How did Jude identify his relationship to Jesus at the start of his letter (v. 1)?",
-        options: ["'His royal brother'", "'A servant of Jesus Christ'", "'Chief apostle'", "'High priest'"],
+        options: [
+          "'Brother of Jesus the Messiah'",
+          "'Servant of Jesus Christ'",
+          "'Elder of the Jerusalem church'",
+          "'Witness to the empty tomb'",
+        ],
         correctIndex: 1,
-        explanation: "Humble devotion dwarfs even earthly family prestige!",
+        explanation: "Jude's humble self-description as a servant (v. 1) dwarfs any claim to earthly family prestige.",
       },
     ],
     reflectionPrompt: "Look back over the entire Intermediate Track: which single story or covenant insight changed how you read Scripture forever?",

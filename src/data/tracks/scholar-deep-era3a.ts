@@ -121,46 +121,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does reading Exodus 3:14 right after Exodus 3:12 refine our understanding of ʾehyeh ʾăšer ʾehyeh (H1961)?",
         options: [
-          "It proves the burning bush never spoke about Moses' actual mission",
-          "It anchors the imperfect verb in active, ongoing covenant presence ('I will faithfully be with you'), alongside God's absolute self-existence",
-          "It limits God's promise strictly to Mount Horeb so He could not enter Egypt",
-          "It turns the Hebrew Name into a secret Egyptian incantation used to control nature",
+          "It frames the name as a metaphysical formula divorced from history",
+          "It anchors the imperfect verb in active, ongoing covenant presence",
+          "It restricts God's presence geographically to the slopes of Horeb",
+          "It adapts an Egyptian secret-name motif meant to compel obedience",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Exod 3:12–14",
         explanation:
-          "Verse 12 uses the exact same verb form (ʾehyeh, 'I will be with you'), keeping God's self-disclosure anchored in active covenant fidelity rather than detached abstraction.",
+          "Exodus 3:12 uses the exact same first-person imperfect ʾehyeh ('I will be with you'), anchoring Exodus 3:14 in active covenant fidelity alongside God's absolute self-existence.",
       },
       {
         prompt:
           "Why does Exodus 3:15 transition from first-person ʾehyeh to the third-person Tetragrammaton YHWH (H3068) and immediately name the patriarchs?",
         options: [
-          "Because scribes combined two unrelated gods during the monarchy",
-          "Because Abraham, Isaac, and Jacob refused to accept any covenant name",
-          "Because Moses forgot how to pronounce first-person Hebrew verbs",
-          "Because Israel confesses God in third person ('He is / acts') as the transcendent Sovereign who binds Himself personally to their family story",
+          "Later editors fused two independent regional deity titles together",
+          "Patriarchal traditions preserved an older name rejecting verb forms",
+          "First-person self-speech was stylistically avoided in public vows",
+          "Israel confesses God in third person as bound to their family line",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Exod 3:15",
         explanation:
-          "YHWH corresponds morphologically to third-person hāyāh/hwy, linking cosmic self-existence inseparably with the historical God of Abraham, Isaac, and Jacob.",
+          "YHWH (H3068) echoes third-person hāyāh/hwy, linking cosmic self-existence inseparably with the historical God of Abraham, Isaac, and Jacob.",
       },
       {
         prompt:
           "Why did Jesus' listeners pick up stones immediately after His statement in John 8:58 ('Before Abraham was born, I am')?",
         options: [
-          "They recognized His absolute egō eimi as echoing God's covenant self-identification from Exodus 3:14 and Isaiah 43",
-          "They objected to Him quoting Aramaic proverbs during a Sabbath meal",
-          "They thought He claimed to be an angel sent only to Egypt",
-          "They misunderstood Him as denying that Abraham had ever lived",
+          "They heard egō eimi as echoing YHWH's covenant name",
+          "They objected to citing Aramaic paraphrases during festival teaching",
+          "They inferred He claimed senior angelic status over Moses",
+          "They took His words as questioning Abraham's historical role",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "John 8:56–59",
         explanation:
-          "Contrasting Abraham's coming into existence with His own timeless 'I am' aligned Jesus directly with YHWH's self-disclosure in Exodus 3:14 and Isaiah 43:10–13.",
+          "Contrasting Abraham's coming into being with His own timeless 'I am' (egō eimi) aligned Jesus unmistakably with Exodus 3:14 and Isaiah 43:10–13.",
       },
     ],
     reflectionPrompt:
@@ -280,46 +280,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do the four escalating rescue verbs of Exodus 6:6–7 clarify the ultimate purpose of God's deliverance?",
         options: [
-          "They show God only wanted Israel freed from Egypt so they could become independent wanderers",
-          "They prove liberation depended primarily on Israel's own military rebellion inside Goshen",
-          "They progress from breaking Egypt's yoke (yāṣāʾ, nāṣal) through kinsman redemption (gāʾal) to intimate covenant belonging (lāqaḥ: 'My own people')",
-          "They repeat the exact same synonym four times without adding any relational progression",
+          "They highlight freedom solely for autonomous life outside Egyptian rule",
+          "They foreground Israel's internal resistance preceding divine support",
+          "They escalate from liberation through redemption to covenant belonging",
+          "They layer four near-identical synonyms purely for rhythmic emphasis",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Exod 6:6–7",
         explanation:
-          "Exodus 6 moves from extraction to deliverance to kinsman ransom and climaxes in belonging—God frees slaves so He can be their God and they can be His people.",
+          "Exodus 6:6–7 progresses deliberately from extraction (yāṣāʾ) and deliverance (nāṣal) through kinsman redemption (gāʾal) to intimate belonging (lāqaḥ: 'My own people').",
       },
       {
         prompt:
           "Which verb in Exodus 6:6 carries the family-law nuance of a close relative buying back enslaved kin—and echoes into the after-supper cup of Luke 22:20?",
         options: [
-          "gāʾal (H1350, 'I will redeem you')",
-          "yāṣāʾ (H3318, 'I will bring you out')",
-          "nāṣal (H5337, 'I will deliver you')",
-          "qāṣar (H7114, 'to be short')",
+          "gāʾal, signifying kinsman redemption",
+          "yāṣāʾ, signifying bringing out safely",
+          "nāṣal, signifying snatching from harm",
+          "lāqaḥ, signifying taking as one's own",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Lev 25:47–49; Luke 22:20",
         explanation:
-          "Passover liturgy identifies Cup Three with gāʾal ('redeem'), making Jesus' 'cup after supper' a dramatic declaration of kinsman redemption in His own blood.",
+          "Gāʾal (H1350) carries the family-law sense of a close relative buying back enslaved kin (Lev 25:47–49). Passover liturgy ties the third cup to gāʾal—echoed in Jesus' cup after supper (Luke 22:20).",
       },
       {
         prompt:
           "What does the literal meaning of qōṣer rûaḥ (H7115 + H7307) in Exodus 6:9 reveal about God's grace toward exhausted believers?",
         options: [
-          "Israel willfully mocked Moses out of comfortable Egyptian luxury",
-          "Israel forgot their covenant because Moses refused to share God's name",
-          "God suspended His promise permanently until Israel proved joyful faith",
-          "Israel's 'shortness of spirit/breath' reflects genuine crushed exhaustion—yet God's seven 'I will' promises remain anchored solely in 'I am the LORD'",
+          "It depicts willful indifference born of Goshen's relative comfort",
+          "It hints Moses withheld the covenant name until Pharaoh relented",
+          "It signals temporary suspension of the oath until joy returned",
+          "It names crushed exhaustion met by promises resting on YHWH alone",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Exod 6:8–9",
         explanation:
-          "Far from revoking the oracle when weary slaves cannot yet take it in, Scripture records their breathless fatigue honestly while resting redemption entirely on YHWH's faithfulness.",
+          "Qōṣer rûaḥ ('shortness of spirit/breath', H7115 + H7307) honors Israel's genuine fatigue while Exodus 6:8–9 keeps every 'I will' promise anchored solely in 'I am the LORD.'",
       },
     ],
     reflectionPrompt:
@@ -436,46 +436,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What grammatical progression unfolds across Hebrew šeh (H7716) in Exodus 12:3–5?",
         options: [
-          "Indefinite 'a lamb' (v. 3) → definite 'the lamb' (v. 4) → personal 'your unblemished lamb' (v. 5), moving salvation from general to personal",
-          "Plural 'herds' → singular 'bull' → abstract 'prayer', showing animal sacrifice disappearing immediately",
-          "Past tense → future tense → imperative, signaling a ritual postponed until Solomon's temple",
-          "Egyptian loanword → Aramaic idiom → Greek title, proving foreign origin of the feast",
+          "A lamb, then the lamb, then your own unblemished lamb",
+          "Mixed herds, then a bull, then prayer replacing ritual blood",
+          "Past narrative, then future hope, then exilic feast mandate",
+          "Egyptian loanword, then Aramaic gloss, then Greek royal title",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Exod 12:3–5",
         explanation:
-          "The three-step zoom underscores personal appropriation: each household had to shelter directly beneath its own unblemished substitute.",
+          "Hebrew šeh (H7716) narrows from indefinite (v. 3) to definite (v. 4) to personal (v. 5), stressing that each household had to shelter personally beneath its own unblemished substitute.",
       },
       {
         prompt:
           "How does Exodus 12:13 define the exact ground on which an Israelite household escaped judgment that night?",
         options: [
-          "The spotless moral consistency of every family member inside",
-          "The Egyptian army's voluntary treaty with Goshen's elders",
-          "God's own sight of the covenant blood sign ('When I see the blood, I will pass over you')",
-          "Locking wooden doors tightly enough to keep out every messenger",
+          "The moral consistency kept by every member inside the dwelling",
+          "A temporary truce negotiated between Goshen elders and Pharaoh",
+          "God's sight of the covenant blood sign marked on the doorframe",
+          "Careful observance of evening fasting and unleavened meal rules",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Exod 12:13",
         explanation:
-          "Safety rested solely on God seeing the accepted blood sign (ʾōṯ, H226) on the doorframe—never on human merit inside.",
+          "Exodus 12:13 grounds rescue solely in divine recognition of the accepted sign (ʾōṯ, H226): 'When I see the blood, I will pass over you.'",
       },
       {
         prompt:
           "Which earlier Genesis scene uses the exact Hebrew noun šeh (H7716) to plant the seed that blossoms in Exodus 12 and John 1:29?",
         options: [
-          "Genesis 11:3 (bricks at Babel)",
-          "Genesis 22:7–8 ('Where is the lamb?' — 'God Himself will provide the lamb')",
-          "Genesis 4:3 (Cain's grain offering)",
-          "Genesis 41:18 (Pharaoh's seven cows)",
+          "Genesis 11:3, baking bricks and mortar across Shinar",
+          "Genesis 22:7–8, promising God will provide the lamb",
+          "Genesis 4:3, bringing firstfruits from tilled ground",
+          "Genesis 41:18, interpreting Pharaoh's river dream",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Gen 22:7–8; John 1:29",
         explanation:
-          "Scripture threads šeh seamlessly from Moriah's single substitute (Gen 22) to Goshen's household lamb (Exod 12) to the cosmic Lamb of God (John 1:29).",
+          "Šeh (H7716) traces one unbroken biblical line from Moriah's promised substitute (Gen 22:7–8) to Goshen's Passover lamb (Exod 12) and John 1:29's Lamb of God.",
       },
     ],
     reflectionPrompt:
@@ -596,46 +596,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Isaiah 31:5 decisively illuminate the Hebrew verb pāsaḥ (H6452) in Exodus 12:23?",
         options: [
-          "It narrows the verb strictly to marching in a military parade outside city walls",
-          "It suggests Israel built high stone towers to escape the plague on their own",
-          "It turns Passover into a harvest festival unrelated to divine protection",
-          "It pairs pāsaḥ with hovering mother birds shielding their young, revealing active protective guarding—not merely casually skipping past",
+          "It restricts the verb strictly to ceremonial procession pacing",
+          "It frames Passover as civic fortification against external siege",
+          "It connects the term solely to early spring harvest rejoicing",
+          "It pairs pāsaḥ with hovering birds shielding their vulnerable young",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Isa 31:5",
         explanation:
-          "Isaiah 31:5's hovering-bird parallel matches Exodus 12:23's promise that YHWH stands at the doorway and will not permit the destroyer to enter.",
+          "Isaiah 31:5 illuminates pāsaḥ (H6452) as active protective hovering—not casually skipping past—matching Exodus 12:23's pledge that YHWH Himself guards the doorway.",
       },
       {
         prompt:
           "Why does Exodus 12:12–13 and 12:23 deliberately separate the verbs ʿāḇar (H5674) and pāsaḥ (H6452)?",
         options: [
-          "To satisfy poetic rhyme with the Egyptian word for river reeds",
-          "To distinguish God passing through Egypt in judicial judgment (ʿāḇar) from His protective hovering over blood-marked homes (pāsaḥ)",
-          "To show two rival deities divided Egypt between them during the night",
-          "To indicate that Israel had already crossed the Red Sea before midnight",
+          "To balance poetic assonance with archaic Egyptian river terminology",
+          "To separate judgment passing through from protective hovering over",
+          "To reflect two distinct regional traditions merged at Sinai",
+          "To signal that Israel had departed Goshen prior to midnight",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Exod 12:12–13, 23",
         explanation:
-          "Separating the two verbs draws a crystal-clear line between judgment sweeping through Egypt and active covenant shelter granted to marked homes.",
+          "Exodus 12:12–13 and 12:23 distinguish ʿāḇar (judicial passing through Egypt, H5674) from pāsaḥ (protective hovering over blood-marked homes, H6452).",
       },
       {
         prompt:
           "Who or what actively stops hammašḥîṯ ('the destroyer', H7843) from entering Israelite houses in Exodus 12:23?",
         options: [
-          "The elders standing watch all night holding bronze swords",
-          "A thick layer of Egyptian magical charms hung beside the lintel",
-          "YHWH Himself, who stands at the blood-marked doorway and refuses permission to enter",
-          "The smoke billowing up from roasting bitter herbs inside",
+          "Tribal elders keeping vigil along each street with drawn bronze",
+          "Incense and apotropaic seals fixed beside every wooden lintel",
+          "YHWH Himself guarding the doorway and denying entry to harm",
+          "The smoke of roasting bitter herbs rising across the doorway",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Exod 12:23; John 10:9",
         explanation:
-          "Israel supplies zero armed defense; YHWH personally guards the threshold, anticipating Jesus declaring 'I am the gate' who blocks the destroyer.",
+          "Israel contributes no armed defense; YHWH personally stands at the threshold refusing permission to hammašḥîṯ ('the destroyer', H7843)—anticipating Jesus as the gate (John 10:9).",
       },
     ],
     reflectionPrompt:
@@ -752,16 +752,16 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which textual clue helps explain why the Septuagint renders Hebrew zimrāṯ (H2176) in Exodus 15:2 as 'protector' rather than strictly 'song'?",
         options: [
-          "The Greek translators accidentally misread Hebrew water imagery",
-          "Comparative Semitic evidence (such as Ugaritic ḏmr) preserves a rich cognate meaning 'strength/protection' alongside Hebrew 'song/melody'",
-          "The Masoretic Text omits Exodus 15:2 from all ancient codices",
-          "Later prophets banned musical singing inside Israel's Temple",
+          "Translators mistook Red Sea triumph nouns for siege terms",
+          "Semitic cognates like Ugaritic ḏmr carry strength or protection",
+          "Pre-Masoretic scrolls lacked the opening colon of verse 2",
+          "Hellenistic synagogues favored abstract titles over music",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Exod 15:2",
         explanation:
-          "Recognizing the archaic Semitic double nuance reveals both musical joy and warrior protection living together inside zimrāṯ.",
+          "Comparative Semitic evidence illuminates zimrāṯ (H2176): alongside Hebrew 'song/melody,' cognate Ugaritic ḏmr preserves 'strength/protection,' explaining the Septuagint's rendering.",
       },
       {
         prompt:
@@ -776,22 +776,22 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         kind: "connection",
         connectionRef: "Isa 12:2; Ps 118:14",
         explanation:
-          "Both Isaiah's New Exodus vision and the Passover Hallel psalm revive the Red Sea hymn verbatim, keeping yǝšûʿāh ringing toward Christ.",
+          "Both Isaiah's New Exodus song (Isa 12:2) and the Passover Hallel (Ps 118:14) revive Exodus 15:2 nearly verbatim, keeping yǝšûʿāh ringing forward toward Christ.",
       },
       {
         prompt:
           "What theological significance shines through the pairing 'my God... my father's God' at the close of Exodus 15:2?",
         options: [
-          "It implies Abraham's generation worshipped a completely different deity",
-          "It argues that private faith requires rejecting ancestral Scripture",
-          "It restricts YHWH's salvation solely to Moses' immediate family line",
-          "It fuses personal experience of rescue directly with covenant continuity across generations",
+          "It contrasts the patriarchs' deity with Sinai's newly revealed God",
+          "It places private deliverance above inherited covenant tradition",
+          "It restricts Exodus salvation primarily to Moses' immediate clan",
+          "It fuses personal rescue directly with generational faithfulness",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Exod 15:2",
         explanation:
-          "First-person rescue ('my God') anchors itself immediately inside the faithful legacy of the patriarchs ('my father's God').",
+          "Saying 'my God... my father's God' welds firsthand experience of deliverance tightly inside the enduring covenant promise sworn to earlier generations.",
       },
     ],
     reflectionPrompt:
@@ -908,46 +908,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does comparative Akkadian and Ugaritic evidence (sikiltu / sglt) sharpen the meaning of Hebrew sǝgullāh (H5459) in Exodus 19:5?",
         options: [
-          "It denoted forced tax grain stored inside public imperial barns",
-          "It described sacred idols kept hidden under palace floors",
-          "It referred to a monarch's private, personally prized heirloom treasure distinct from common state revenue",
-          "It meant enslaved laborers assigned to quarry royal monuments",
+          "Common tribute grain deposited inside imperial storehouses",
+          "Protective figurines housed beneath Mesopotamian thresholds",
+          "A king's private, prized heirloom distinct from public tax",
+          "Corvée labor teams assigned to monumental royal quarries",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Exod 19:5; Deut 7:6",
         explanation:
-          "Calling freed slaves His private royal treasure underscores God's personal affection—never utilitarian usefulness or tax value.",
+          "Akkadian sikiltu and Ugaritic sglt clarify sǝgullāh (H5459): a ruler's personally cherished treasure set apart from general revenue, magnifying God's personal affection for Israel.",
       },
       {
         prompt:
           "Why does Exodus 19:5 insert 'for the whole earth is Mine' right next to naming Israel His treasured possession and a kingdom of priests?",
         options: [
-          "To prove Israel owned no legal right to live inside Canaan",
-          "To show that God only cares about geographic mountains rather than nations",
-          "To encourage Israel to cut off all compassion toward neighboring peoples",
-          "To clarify that Israel's distinct calling serves a global missionary purpose—mediating God's light to every nation He already owns",
+          "To remind Israel that territorial tenure remained provisional",
+          "To affirm divine sovereignty over geography beyond people",
+          "To sharpen ritual boundaries separating Israel from neighbors",
+          "To anchor Israel's priestly calling inside a global mission",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Exod 19:5–6; 1 Pet 2:9",
         explanation:
-          "God singles out a priestly nation precisely because the entire world belongs to Him and awaits blessing through His mediators.",
+          "Because the whole earth belongs to YHWH (Exod 19:5–6), Israel's election as a kingdom of priests serves His missionary design for every nation (cf. 1 Pet 2:9).",
       },
       {
         prompt:
           "What theological principle shines through the order of Exodus 19:4 ('eagles' wings') coming before Exodus 19:5 ('keep My covenant') and Exodus 20's commands?",
         options: [
-          "Indicative grace-identity always precedes imperative obedience—Israel obeys from rescue, never to earn rescue",
-          "Commands carry zero relevance once a person leaves Egypt",
-          "God forgot to list His laws until after Israel demanded a treaty",
-          "Obedience was required only from Moses while the people watched",
+          "Grace precedes obedience; Israel obeys from rescue",
+          "Commands serve purely as illustrative history after Exodus",
+          "Moral terms emerged reactively only after camp murmuring",
+          "Covenant loyalty fell initially to Moses before the tribes",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Exod 19:4–5; Rev 1:5–6",
         explanation:
-          "Just like Rev 1:5–6 ('loves us and freed us... made us priests'), Sinai rests duty firmly on finished mercy.",
+          "Opening with 'carried you on eagles' wings' (v. 4) before issuing commands ensures Sinai ethics flow from finished redemption—mirrored in Revelation 1:5–6.",
       },
     ],
     reflectionPrompt:
@@ -1064,46 +1064,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which phrase from Exodus 24:8 does Jesus echo directly when offering the cup in Matthew 26:28?",
         options: [
-          "'This is the blood of the covenant' (dam hab-bǝrîṯ, H1818 + H1285)",
-          "'You will worship at a distance' (v. 1)",
-          "'Chisel out twelve stone pillars' (v. 4)",
-          "'A pavement made of sapphire' (v. 10)",
+          "This is the blood of the covenant",
+          "You will worship from afar today",
+          "Raise twelve pillars for the tribes",
+          "Clear as a pavement of sapphire",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Matt 26:27–28; Heb 9:18–22",
         explanation:
-          "Quoting Sinai's exact ratification formula declares the Cross inaugurates the New Covenant promised by Jeremiah and Zechariah.",
+          "Matthew 26:28 directly quotes Sinai's ratification phrase dam hab-bǝrîṯ (H1818 + H1285), presenting Jesus' cross as the inauguration of the New Covenant (cf. Heb 9:18–22).",
       },
       {
         prompt:
           "What theological significance rests in splitting the sacrificial blood between the stone altar and the people in Exodus 24:6–8?",
         options: [
-          "It proved Israel possessed insufficient blood for a single vessel",
-          "It visibly united both covenant parties—God and Israel—inside one binding blood oath",
-          "It signaled that only Moses was permitted to eat the peace offering",
-          "It functioned as a magical charm against Egyptian chariots returning",
+          "It balanced practical supply limits across Sinai's dry camp",
+          "It united God and Israel inside one binding blood oath",
+          "It restricted covenant dining privileges solely to Moses",
+          "It echoed Egyptian protective rites guarding desert camps",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Exod 24:6–8",
         explanation:
-          "Placing half on the altar (representing YHWH) and half on the people dramatized shared covenant union and accountability.",
+          "Splitting sacrificial blood between altar (representing YHWH) and people (Exod 24:6–8) visually bound both covenant parties into shared fidelity and accountability.",
       },
       {
         prompt:
           "How does verse 11's verb shift to ḥāzāh (H2372) combined with 'they ate and drank' capture the climax of Sinai's blood ratification?",
         options: [
-          "It indicates the elders ran away terrified before touching the meal",
-          "It proves the stone tablets were swallowed whole during the feast",
-          "It highlights an awe-filled prophetic vision ending in safe, joyful table fellowship under God's lapis-blue throne",
-          "It limits God's presence strictly to the twelve pillars down in the valley",
+          "It signals the elders withdrew hastily after glimpsing fire",
+          "It conveys a symbolic eating of written decree formulations",
+          "It frames prophetic vision concluding in safe table fellowship",
+          "It confines divine nearness solely to the valley pillars",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Exod 24:10–11; Ezek 1:26",
         explanation:
-          "Rather than executing intruders, God hosts a covenant banquet beneath His sapphire-clear footstool—revealing fellowship as atonement's goal.",
+          "Pairing ḥāzāh ('beheld in vision', H2372) with 'they ate and drank' under God's sapphire pavement reveals safe communion—not terror—as the goal of atonement.",
       },
     ],
     reflectionPrompt:
@@ -1220,46 +1220,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What theological nuance shines through the shared Hebrew root Š-K-N joining miškān (H4908) and šākan (H7931) in Exodus 25:8?",
         options: [
-          "God remained locked far outside Israel's camp behind permanent stone cliffs",
-          "Israel copied a Babylonian permanent ziggurat without any portability",
-          "God refused to travel with Israel whenever they left Mount Sinai",
-          "God voluntarily 'camped / pitched His tent' dynamically right inside the wandering community's daily life",
+          "God remained transcendent far outside Israel's camp borders",
+          "Israel adapted fixed ziggurat models suited for city centers",
+          "God paused mobile accompaniment during desert migrations",
+          "God voluntarily pitched His tent right inside moving life",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Exod 25:8; 40:34–35",
         explanation:
-          "Unlike permanent fixed pagan temples, miškān/šākan portrays the Holy One pitching camp on the move directly among His people.",
+          "The shared root Š-K-N linking miškān (H4908) and šākan (H7931) portrays Israel's Holy One camping dynamically right in the midst of His wandering people.",
       },
       {
         prompt:
           "How should a disciplined scholar accurately describe the link between Hebrew šākan (H7931) and Greek eskēnōsen (G4637) in John 1:14?",
         options: [
-          "Hebrew and Greek are actually dialects of the exact same parent language",
-          "They share identical etymology only after the Middle Ages",
-          "Although unrelated etymologically, their striking consonant resonance (Š-K-N / S-K-N) and shared 'tent-dwelling' meaning make John 1:14 an unmistakable echo of Exodus 25:8",
-          "John used eskēnōsen solely to describe Jesus camping briefly outside Jerusalem during Passover",
+          "They derive directly from one shared Proto-Eurasian parent root",
+          "Their parallel arose chiefly through medieval translation glosses",
+          "Unrelated roots yet vivid sound and tabernacle echo in John",
+          "John uses the Greek solely for brief rural lodging in Galilee",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "John 1:14; Rev 21:3",
         explanation:
-          "Scholarly honesty distinguishes etymology from deliberate canonical echo: John's verb powerfully mirrors both the sound and Tabernacle theology of Exodus 25:8.",
+          "Disciplined linguistics separates etymology from echo: Hebrew šākan (H7931) and Greek eskēnōsen (G4637) are etymologically distinct, yet their striking Š-K-N / S-K-N resonance and tent-dwelling sense make John 1:14 an unmistakable echo of Exodus 25:8.",
       },
       {
         prompt:
           "Which three-point canonical arc traces the Tabernacle's 'pattern' (taḇnîṯ, H8403) across the whole Bible?",
         options: [
-          "Babel → Egypt → Nineveh",
-          "Exodus 25:8 (tent among Israel) → John 1:14 (Word in flesh) → Revelation 21:3 (God dwelling with humanity forever)",
-          "Genesis 11 → Judges 6 → Malachi 1",
-          "Exodus 2 → Acts 12 → Philemon 1",
+          "Babel to Egypt to Nineveh",
+          "Exodus 25:8 to John 1:14 to Revelation 21:3",
+          "Genesis 11 to Judges 6 to Malachi 1",
+          "Exodus 2 to Acts 12 to Philemon 1",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Exod 25:8–9; Heb 8:5; Rev 21:3",
         explanation:
-          "From Sinai's shadow copy to Jesus' incarnation to heaven's final city, Scripture drives steadily toward God dwelling visibly in our midst.",
+          "Following taḇnîṯ ('pattern', H8403), Scripture moves cleanly from Sinai's shadow tent to the incarnate Word to heaven's final dwelling with humanity (cf. Heb 8:5).",
       },
     ],
     reflectionPrompt:
@@ -1376,46 +1376,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which rare Greek noun occurs only twice in the New Testament—naming the Ark's lid in Hebrews 9:5 and Jesus Himself in Romans 3:25—directly translating Hebrew kappōreṯ (H3727)?",
         options: [
-          "skēnē (tent / tabernacle)",
-          "hilastērion (G2435, mercy seat / atoning sacrifice)",
-          "diathēkē (covenant / testament)",
-          "amnos (lamb)",
+          "skēnē, meaning tent or dwelling",
+          "hilastērion, meaning mercy seat",
+          "diathēkē, meaning covenant or will",
+          "amnos, meaning spotless lamb",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Rom 3:25; Heb 9:5",
         explanation:
-          "The Septuagint translated kappōreṯ with hilastērion, enabling Paul to present Jesus Himself as the true meeting place of divine justice and mercy.",
+          "Translating Hebrew kappōreṯ (H3727), Greek hilastērion (G2435) occurs only twice in the NT—naming the Ark's lid in Hebrews 9:5 and Jesus Himself in Romans 3:25.",
       },
       {
         prompt:
           "What visual theology emerges from placing the Testimony tablets (hāʿēḏuṯ, H5715) directly underneath the blood-sprinkled kappōreṯ?",
         options: [
-          "God discarded the Ten Commandments permanently inside a sealed chest",
-          "Moses misplaced the tablets during the descent from Sinai",
-          "Atonement stood strictly for political kings rather than moral sins",
-          "Costly atoning mercy stands precisely between God's radiant holiness above and humanity's law-breaking beneath",
+          "The chest sealed the tablets permanently outside daily review",
+          "Older law codes receded once gold sanctuary art took center",
+          "Atoning coverage applied chiefly to royal officeholders alone",
+          "Atoning mercy stands between holy God and human failure",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Exod 25:21–22; Lev 16:14–16",
         explanation:
-          "God neither softens His righteous standard nor leaves sinners exposed to naked accusation—He covers covenant failure with blood-bought atonement.",
+          "Placing the Testimony tablets (hāʿēḏuṯ, H5715) beneath the blood-sprinkled kappōreṯ visually unites righteousness and grace: God neither lowers His law nor leaves sinners exposed.",
       },
       {
         prompt:
           "How does Exodus 25:22's verb yāʿaḏ (H3259, 'I will meet with you there') define the ultimate goal of atonement?",
         options: [
-          "Restoration of safe, personal voice-to-voice communion between holy God and His people",
-          "Keeping Moses permanently silenced behind heavy curtains",
-          "Replacing spoken Torah words with silent pagan rituals",
-          "Restricting forgiveness exclusively to golden images of angels",
+          "Safe personal communion restored between God and His people",
+          "Strict prophetic silence maintained behind the inner veil",
+          "Formal rite replacing spoken covenant revelation with smoke",
+          "Mediation channeled exclusively through sculpted cherubim",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Exod 25:22; Heb 4:15–16",
         explanation:
-          "Atonement is never a cold legal receipt; it clears the path for appointed meeting and gracious conversation with the living God.",
+          "Yāʿaḏ ('I will meet with you there', H3259) reveals that atonement's end goal is never merely a legal receipt, but living voice-to-voice communion (cf. Heb 4:15–16).",
       },
     ],
     reflectionPrompt:
@@ -1532,46 +1532,46 @@ export const SCHOLAR_DEEP_ERA_3A: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does John 1:14 deliberately bring Exodus 34:6's Hebrew pair ḥeseḏ weʾĕmeṯ (H2617 + H571) into the New Testament?",
         options: [
-          "By arguing that Old Testament mercy expired permanently at Sinai",
-          "By quoting only the judgment clause of verse 7 without mercy",
-          "By proclaiming the Word pitched His tent 'full of grace and truth'—identifying Jesus as the living embodiment of God's Sinai character credo",
-          "By translating Hebrew raḥûm strictly as 'secret wisdom'",
+          "By treating Sinai's mercy clause as provisional and superseded",
+          "By drawing mainly on verse 7's warning of moral accountability",
+          "By naming the Word full of grace and truth echoing Sinai's credo",
+          "By recasting Hebrew raḥûm as detached philosophical serenity",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "John 1:14–17",
         explanation:
-          "Joining eskēnōsen ('tabernacled') with 'full of grace and truth' explicitly declares Jesus fulfills both the Tabernacle and God's Exodus 34 self-revelation.",
+          "John 1:14–17 echoes both the tent (eskēnōsen) and Sinai's pair ḥeseḏ weʾĕmeṯ (H2617 + H571), unveiling Jesus as the living embodiment of God's Exodus 34:6 character.",
       },
       {
         prompt:
           "What striking contrast emerges when Exodus 34:6 is echoed inside Jonah 4:2?",
         options: [
-          "The very credo that rescued guilty Israel and delighted Moses infuriated Jonah when God extended the same compassion to repentant Nineveh",
-          "Jonah invented a brand-new list of divine traits unknown to Moses",
-          "Jonah quoted the verse specifically to celebrate Israel's harvest",
-          "God retracted Exodus 34:6 permanently during Nineveh's repentance",
+          "Mercy that thrilled Moses angered Jonah at Nineveh",
+          "Jonah drafted a distinct credo tailored solely for Gentile kings",
+          "Jonah cited the line simply to bless Israel's agricultural peace",
+          "Nineveh's repentance prompted God to revise Sinai's declaration",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Jonah 4:1–2",
         explanation:
-          "Jonah 4:2 exposes how easily insiders celebrate God's slow anger for themselves while resenting that same mercy toward enemies.",
+          "Jonah 4:1–2 turns Exodus 34:6 into a sharp mirror: insiders readily praise God's slow anger for themselves yet bristle when that same compassion welcomes enemies.",
       },
       {
         prompt:
           "What balanced truth is preserved by verse 7 pairing mercy 'to a thousand generations' with 'by no means leave the guilty unpunished' (H5352)?",
         options: [
-          "It proves God changes moods unpredictably between gentle mornings and furious nights",
-          "It limits forgiveness solely to Israel's high priests after golden-calf worship",
-          "It guarantees automatic pardon for unrepentant cruelty without accountability",
-          "It reveals mercy massively outweighs judgment in God's heart while refusing to trivialize real evil—a tension resolved decisively at the Cross",
+          "It depicts shifting divine dispositions between mercy and wrath",
+          "It confines pardon strictly to priests serving after the calf",
+          "It implies broad leniency minimizing willful cruelty over time",
+          "It pairs vast mercy with moral seriousness fulfilled at the cross",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Exod 34:6–7; Rom 3:25–26",
         explanation:
-          "Sinai holds overflowing grace and uncompromising moral seriousness together—preparing the exact theological frame fulfilled in Christ's atonement.",
+          "Holding mercy to a thousand generations alongside real accountability (H5352) keeps grace weighty rather than cheap—a tension decisively resolved in Romans 3:25–26.",
       },
     ],
     reflectionPrompt:

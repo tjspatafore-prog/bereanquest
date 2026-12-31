@@ -45,15 +45,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What divine mandate in Genesis 1:28 and 9:1 did the builders of Babel directly resist?",
-        options: ["Building ships", "Spreading out to fill the earth instead of clustering in one city to avoid dispersion", "Keeping the Sabbath", "Planting vineyards"],
+        options: [
+          "Constructing ocean timber vessels to explore unknown distant western islands",
+          "Spreading outward to fill the earth instead of clustering in one city",
+          "Keeping weekly Sabbath rest from dawn till dusk",
+          "Planting hillside vineyards across Canaan's valleys",
+        ],
         correctIndex: 1,
-        explanation: "They explicitly built the tower 'lest we be scattered over the face of the whole earth' (v. 4).",
+        explanation: "Babel's builders acted out of fear of scattering (Gen 11:4)—resisting God's outward-filling blessing mandate (Gen 1:28; 9:1).",
       },
       {
         prompt: "How does Genesis 12:2 directly answer Babel's motto 'let us make a name for ourselves'?",
-        options: ["God forbids all names", "God freely promises to make *Abraham's* name great as a gift of grace to bless all nations", "Abraham builds a bigger tower", "Babylon becomes Eden"],
+        options: [
+          "God abolishes family names to end pride",
+          "God freely promises to make Abraham's name great by grace",
+          "Abraham constructs an even taller stone sanctuary atop Canaan's ridge",
+          "Babylon itself becomes restored immediately as the new Garden of Eden",
+        ],
         correctIndex: 1,
-        explanation: "Scripture contrasts self-manufactured greatness (Gen 11) with covenant-bestowed blessing (Gen 12).",
+        explanation: "Scripture contrasts Babel's self-manufactured fame (Gen 11:4) with covenant-bestowed blessing meant to reach all nations (Gen 12:2–3).",
       },
     ],
     reflectionPrompt: "Where do you feel tempted to manufacture security or reputation instead of receiving God's promised mission?",
@@ -97,15 +107,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "How does Genesis 28 contrast with Babel's tower in Genesis 11?",
-        options: ["Both fail completely", "Babel tried climbing up by human ambition; Bethel shows God initiating a heavenly bridge down to a fugitive", "Bethel is taller", "Jacob builds a city"],
+        options: [
+          "Both end abruptly in scattering after proud human schemes fail quickly",
+          "Babel climbed up by pride; Bethel shows God bridging down in grace",
+          "Bethel succeeded because Jacob built taller walls",
+          "Jacob built a fortified city rivaling Shinar",
+        ],
         correctIndex: 1,
-        explanation: "God Himself stands above the stairway declaring unconditional grace.",
+        explanation: "Hebrew sullām evokes a terraced stairway—God Himself stands above it, initiating unconditional promise to a runaway fugitive.",
       },
       {
         prompt: "Which New Testament passage directly applies Jacob's stairway to Jesus Himself?",
-        options: ["Acts 2:1", "John 1:51 (angels ascending and descending on the Son of Man)", "Romans 12:1", "Jude 1:9"],
+        options: [
+          "Acts 2:1, describing wind and fire poured out during Jerusalem's Pentecost",
+          "John 1:51, picturing angels ascending and descending on the Son of Man",
+          "Romans 12:1, offering bodies as living sacrifices",
+          "Jude 1:9, Michael disputing over Moses' body",
+        ],
         correctIndex: 1,
-        explanation: "Jesus is the living meeting-place between heaven and earth.",
+        explanation: "In John 1:51, Jesus identifies Himself as the true living meeting-place linking heaven and earth.",
       },
     ],
     reflectionPrompt: "When have you realized only afterward that God was faithfully present in an unexpected, lonely season?",
@@ -149,15 +169,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Why did the mysterious wrestler ask 'What is your name?' (Gen 32:27)?",
-        options: ["He forgot", "To bring Jacob to confess his old identity ('Heel-Grabber/Deceiver') right before giving him the new name Israel", "For a census", "To banish him"],
+        options: [
+          "He forgot the exact family name of Isaac's younger twin before sunrise",
+          "To draw out confession of his scheming name before renaming him",
+          "To take a census before crossing the Jabbok",
+          "To banish Jacob permanently from Canaan's hills",
+        ],
         correctIndex: 1,
-        explanation: "Transformation begins with honest self-confession before God.",
+        explanation: "Naming himself 'Jacob' ('Heel-Grabber/Deceiver') led straight into grace bestowing the new name Israel (Gen 32:27–28).",
       },
       {
         prompt: "What lasting physical sign testified that Jacob truly encountered God at Peniel?",
-        options: ["A golden crown", "A permanent limp from his dislocated hip", "A scar on his shoulder", "Grey hair"],
+        options: [
+          "A gleaming crown showing triumph over Esau",
+          "A permanent limp resulting from his dislocated hip joint",
+          "A curved battle scar marking his shoulder beneath his shepherd's cloak",
+          "A sudden shock of silver hair appearing overnight before sunrise",
+        ],
         correctIndex: 1,
-        explanation: "The sunrise shone upon a man who could no longer strut in self-sufficiency.",
+        explanation: "Sunrise shone on a humbled man who could no longer strut in self-reliance—celebrated in Israel's table-side reminder (Gen 32:32).",
       },
     ],
     reflectionPrompt: "Where is God inviting you to stop clinging to control and instead cling wholly to His blessing?",
@@ -200,15 +230,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What makes Judah's pledge in Genesis 44:33 so astonishing compared to Genesis 37?",
-        options: ["He bribes Joseph", "Twenty-two years earlier Judah proposed selling Joseph; now he volunteers his own slavery to save Benjamin.", "He blames Simeon", "He flees Egypt"],
+        options: [
+          "He offers silver bars to bribe Egypt's vizier",
+          "He once sold Joseph; now he offers himself to spare Benjamin",
+          "He blames Simeon publicly to deflect Joseph's courtroom suspicion from Judah",
+          "He abandons the brothers at night to escape back toward Hebron",
+        ],
         correctIndex: 1,
-        explanation: "True repentance reverses the exact sin that once broke the family.",
+        explanation: "Judah uses 'father' fourteen times in Gen 44:18–34—proving deep repentance by volunteering to absorb the penalty himself.",
       },
       {
         prompt: "Why does Genesis 44 help explain Jacob's blessing in Genesis 49:8–10?",
-        options: ["Judah was the oldest", "Judah proves noble, sacrificial royal character worthy of carrying the scepter of Messiah", "Joseph forfeited his line", "Benjamin requested it"],
+        options: [
+          "Because Judah held birthright precedence as Jacob's biological firstborn son",
+          "Judah displays noble, self-giving character fitting Messiah's royal line",
+          "Because Joseph permanently forfeited all future leadership claims inside Egypt",
+          "Because Benjamin formally transferred his family scepter to Judah's sons",
+        ],
         correctIndex: 1,
-        explanation: "The royal tribe emerges through transformed, self-giving leadership.",
+        explanation: "The royal tribe carrying Gen 49:10's scepter emerges through transformed, sacrificial substitution—previewing the Lion of Judah.",
       },
     ],
     reflectionPrompt: "Who needs to see concrete, sacrificial fruit of growth—not just words—in your relationships?",
@@ -255,15 +295,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What literary contrast does Exodus 1 draw between Pharaoh and the Hebrew midwives?",
-        options: ["Pharaoh gets five titles", "Pharaoh remains completely unnamed, while Shiphrah and Puah are honored permanently by name", "Shiphrah moves to Babylon", "No contrast exists"],
+        options: [
+          "Pharaoh receives five proud throne titles while the midwives stay unnamed",
+          "Pharaoh stays unnamed while Shiphrah and Puah are honored by name",
+          "Shiphrah flees to Babylon while Pharaoh builds memorials",
+          "Both rulers and midwives stay unnamed in Exodus 1",
+        ],
         correctIndex: 1,
-        explanation: "God measures greatness by moral courage, not imperial power.",
+        explanation: "Scripture erases the superpower emperor's name while immortalizing two courageous Hebrew midwives who feared God over tyranny.",
       },
       {
         prompt: "Where else in the entire Old Testament does the Hebrew word *tēḇāh* ('basket/ark') appear?",
-        options: ["Solomon's temple", "Only in Genesis 6–9 for Noah's ark.", "Jonah's ship", "Esther's palace"],
+        options: [
+          "Cedar chests inside Solomon's sanctuary",
+          "Only in Genesis six through nine describing Noah's ark",
+          "The wooden cargo galley carrying Jonah southward away from Nineveh",
+          "The gilded ivory couch inside Xerxes' royal courtyard at Susa",
+        ],
         correctIndex: 1,
-        explanation: "Moses' rescue intentionally echoes Noah surviving the deluge to restart humanity.",
+        explanation: "Hebrew tēḇāh ('ark', Exod 2:3) deliberately echoes Noah surviving the deluge waters to launch a New Creation Exodus.",
       },
     ],
     reflectionPrompt: "What quiet act of faithfulness today might matter far more in God's story than loud worldly power?",
@@ -307,15 +357,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What happened when Israelites hoarded extra manna on ordinary weekdays (Days 1–5)?",
-        options: ["It multiplied", "It bred maggots and rotted overnight, exposing distrust of God's tomorrow", "It turned to gold", "Nothing happened"],
+        options: [
+          "It miraculously doubled overnight, rewarding energetic early morning gatherers",
+          "It spoiled and bred maggots, exposing distrust of tomorrow's provision",
+          "It turned into yellow nuggets traded for grain",
+          "It stayed fresh until Moses divided it Sabbath",
+        ],
         correctIndex: 1,
-        explanation: "Only on Day 6 ahead of Sabbath rest did double manna stay fresh.",
+        explanation: "Only on Day 6 ahead of Sabbath rest did double manna stay fresh—training freed slaves out of scarcity hoarding (Exod 16:19–24).",
       },
       {
         prompt: "Which New Testament apostle quotes Exodus 16:18 ('no shortage, no surplus') to teach Christian generosity?",
-        options: ["James", "Paul in 2 Corinthians 8:15", "Jude", "Luke"],
+        options: [
+          "James, teaching fair wages for harvest workers",
+          "Paul in 2 Corinthians 8:15, teaching joyful shared church generosity",
+          "Jude, condemning greedy false teachers inside scattered diaspora assemblies",
+          "Luke, describing crowds sharing barley loaves",
+        ],
         correctIndex: 1,
-        explanation: "God's economy treats daily abundance as shared provision, never anxious hoarding.",
+        explanation: "In 2 Cor 8:15, Paul cites Exod 16:18 to show daily abundance funds shared care rather than anxious hoarding.",
       },
     ],
     reflectionPrompt: "Where are you tempted to 'hoard overnight' out of anxiety instead of trusting God for tomorrow's manna?",
@@ -362,15 +422,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle error did Aaron commit in Exodus 32:5 besides casting the golden calf?",
-        options: ["He sold it to Moab", "He tried combining idolatry with YHWH worship by declaring 'a festival to the LORD.'", "He stopped praying forever", "He moved to Midian"],
+        options: [
+          "He sold melted gold scrap quietly to traveling Moabite desert caravan traders",
+          "He blended idolatry with Yahweh worship by proclaiming His festival",
+          "He ended sacrifices permanently at Mount Sinai",
+          "He left the camp to flee back toward Midian",
+        ],
         correctIndex: 1,
-        explanation: "Syncretism keeps religious labels while reshaping God into something controllable.",
+        explanation: "Syncretism is the subtlest trap: Exod 32:5 kept Yahweh's name while shrinking the living God into controllable metal.",
       },
       {
         prompt: "What three grounds did Moses appeal to while interceding in Exodus 32:11–13?",
-        options: ["Israel's goodness, wealth, and weapons", "God's redemption act, God's reputation among nations, and God's oath to Abraham, Isaac, and Jacob", "Aaron's age", "Mount Sinai's height"],
+        options: [
+          "Israel's goodness, gold, and desert arms",
+          "God's rescue act, global reputation, and sworn oath to patriarchs",
+          "Aaron's advanced priestly age and lifelong record serving Egypt's slaves",
+          "The sacred height of Mount Sinai overlooking the surrounding desert plains",
+        ],
         correctIndex: 1,
-        explanation: "Biblical intercession appeals to who God is and what God promised.",
+        explanation: "In Exod 32:11–13, Moses anchors intercession squarely in who God is and what God promised Abraham, Isaac, and Jacob.",
       },
     ],
     reflectionPrompt: "Are there subtle ways we try to slap God's name onto controllable habits or expectations?",
@@ -414,15 +484,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What New Testament event directly parallels the judgment at the launch of the Tabernacle in Leviticus 10?",
-        options: ["The feeding of 5,000", "Ananias and Sapphira at the launch of the Spirit-filled church (Acts 5)", "Paul's shipwreck", "Peter's vision"],
+        options: [
+          "Feeding five thousand beside Galilee's shore",
+          "Ananias and Sapphira at the launch of the Spirit-filled church",
+          "Paul's dramatic midnight shipwreck along the rocky coastline of Malta",
+          "Peter's rooftop vision at Joppa revealing Gentiles were declared clean",
+        ],
         correctIndex: 1,
-        explanation: "At major redemptive launches, God underscores the seriousness of His dwelling presence.",
+        explanation: "Both Lev 10 and Acts 5 mark major new-era launches of God's dwelling presence, underscoring that holiness is never treated casually.",
       },
       {
         prompt: "What ongoing teaching task does Leviticus 10:10–11 assign to Israel's priests?",
-        options: ["Collecting taxes", "Distinguishing holy from common, clean from unclean, and teaching all YHWH's statutes", "Building chariots", "Casting bronze idols"],
+        options: [
+          "Collecting annual border taxes to fund Judah's future royal cavalry stables",
+          "Distinguishing holy from common, clean from unclean, and teaching Torah",
+          "Building bronze chariots for camp gates",
+          "Casting brass bulls for the outer porch",
+        ],
         correctIndex: 1,
-        explanation: "Healthy spiritual leadership safeguards clear moral and doctrinal boundaries.",
+        explanation: "Lev 10:10–11 reveals Israel's priests were Bible teachers entrusted with safeguarding clear moral and sacred boundaries.",
       },
     ],
     reflectionPrompt: "How do you hold together *joyful closeness* with God and *deep, trembling reverence* for His holiness?",
@@ -468,15 +548,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What ultimate Eden-like blessing crowns Leviticus 26:12?",
-        options: ["Gold mining", "God walking freely among His people as their God", "Bigger chariots", "Zero rain"],
+        options: [
+          "Discovering rich gold beneath Judean hills",
+          "God walking freely among His people as their covenant God",
+          "Constructing iron chariots stronger than Egypt's famed imperial cavalry",
+          "Enjoying year-round cloudless skies without any seasonal autumn rain",
+        ],
         correctIndex: 1,
-        explanation: "The goal of every covenant is restored face-to-face fellowship with God.",
+        explanation: "Hebrew hithallēḵ in Lev 26:12 echoes God walking in Eden (Gen 3:8)—every covenant aims at restored face-to-face fellowship.",
       },
       {
         prompt: "How does Leviticus 26:44–45 differ radically from typical ancient Near Eastern treaties?",
-        options: ["It has no blessings", "Even after severe rebellion and exile, God promises not to cancel His covenant when Israel confesses", "It never mentions ancestors", "It lasts only 10 years"],
+        options: [
+          "It omitted blessings, listing only curses",
+          "Even after exile, God vows not to break His covenant",
+          "It deliberately avoided recalling any earlier oaths sworn to patriarchs",
+          "It set a brief ten-year expiration date requiring frequent renewals",
+        ],
         correctIndex: 1,
-        explanation: "God's faithfulness outlives Israel's worst collapse.",
+        explanation: "No pagan suzerain treaty ever ended like Lev 26:44–45—God's faithfulness outlives Israel's worst collapse when hearts confess.",
       },
     ],
     reflectionPrompt: "How does seeing God's discipline as *restorative* rather than *vindictive* change how you respond to conviction?",
@@ -522,15 +612,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What famous 1979 archaeological discovery preserved Numbers 6:24–26 on two rolled silver amulets?",
-        options: ["The Cyrus Cylinder", "The Ketef Hinnom silver scrolls (~600 BC) in Jerusalem", "The Merneptah Stele", "The Moabite Stone"],
+        options: [
+          "The Cyrus Cylinder letting exiles rebuild local shrines",
+          "The Ketef Hinnom silver amulets discovered in Jerusalem burial caves",
+          "The Merneptah Stele naming Israel in Egypt",
+          "The Moabite Stone recording Mesha's revolt",
+        ],
         correctIndex: 1,
-        explanation: "Ketef Hinnom remains the oldest known surviving biblical text.",
+        explanation: "Dated c. 600 BC, the two rolled Ketef Hinnom silver scrolls preserving Num 6:24–26 remain the oldest known biblical text fragments.",
       },
       {
         prompt: "Who actually confers the blessing spoken by the priests according to Numbers 6:27?",
-        options: ["The elders' council", "God Himself ('I will bless them') when His Name is placed on Israel", "The Nazirite", "Moses alone"],
+        options: [
+          "Elders' council ratifying seasonal petitions",
+          "God Himself, putting His own Name upon Israel to bless",
+          "The lay Nazirite offering temporary vows of consecrated separation",
+          "Moses alone acting as Israel's irreplaceable lifelong covenant mediator",
+        ],
         correctIndex: 1,
-        explanation: "Priests serve as conduits; YHWH is the sole source of blessing.",
+        explanation: "Priests only speak the words; Num 6:27 confirms Yahweh Himself is the sole source of blessing ('I will bless them').",
       },
     ],
     reflectionPrompt: "Do you habitually picture God's face as sternly annoyed—or beaming with Numbers 6:25 grace over you in Christ?",
@@ -573,15 +673,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "How did Moses respond when Joshua wanted to stop Eldad and Medad from prophesying in the camp?",
-        options: ["He exiled them", "He replied, 'Are you jealous for my sake? I wish all the LORD's people were prophets.'", "He fired Joshua", "He ended the council"],
+        options: [
+          "He exiled both men outside the eastern camp gate",
+          "He wished all the LORD's people were prophets filled with Spirit",
+          "He dismissed Joshua from serving as assistant",
+          "He dissolved the seventy-elder council quickly",
+        ],
         correctIndex: 1,
-        explanation: "Moses longed for widespread Spirit-empowerment—fulfilled on Pentecost (Acts 2).",
+        explanation: "Moses rejected turf jealousy in Num 11:29—uttering a prophetic wish fulfilled explosively across the church on Pentecost (Acts 2).",
       },
       {
         prompt: "How did God answer Moses' raw burnout plea in Numbers 11?",
-        options: ["Replacing Moses with Aaron", "Placing the Spirit on 70 elders to share the leadership burden with Moses", "Silencing Israel permanently", "Sending Moses home"],
+        options: [
+          "By replacing exhausted Moses permanently with his older brother Aaron",
+          "By placing the Spirit on seventy elders to share the burden",
+          "By silencing every grumbling tribe permanently under strict camp curfew",
+          "By releasing Moses early to return quietly home toward Midian",
+        ],
         correctIndex: 1,
-        explanation: "God meets honest exhaustion with community and shared grace.",
+        explanation: "Instead of shaming Moses' burnout plea, God answered with shared leadership—lighting seventy fresh lamps without dimming Moses' flame.",
       },
     ],
     reflectionPrompt: "Where might God be inviting you to share burdens—or joyfully celebrate someone else's gifting?",
@@ -625,15 +735,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What specific command did Moses disobey in Numbers 20:8–11?",
-        options: ["He refused to walk there", "God commanded him to *speak* to the rock, yet Moses angrily said 'we' and *struck* it twice", "He poured out the water", "He used Aaron's coat"],
+        options: [
+          "He refused walking into Kadesh's canyon",
+          "Told to speak, he said we and struck the rock twice",
+          "He poured out the miraculous spring water onto surrounding sand",
+          "He draped Aaron's priestly linen garment across the stone ledge",
+        ],
         correctIndex: 1,
-        explanation: "He blurred God's glory ('we') and portrayed God's generous mercy as bitter anger.",
+        explanation: "In Num 20:8–11, saying 'we' stole God's glory and angry striking misrepresented God's patient mercy as bitter exasperation.",
       },
       {
         prompt: "How does Scripture later redeem Moses' disappointment of not crossing the Jordan?",
-        options: ["It doesn't", "Moses finally stands inside the Promised Land talking with Jesus on the Mount of Transfiguration.", "Joshua sends him back", "Miriam returns"],
+        options: [
+          "He leaves disappointment unresolved forever",
+          "Moses stands inside the land speaking with Jesus at Transfiguration",
+          "Joshua leads Moses back before Jericho falls",
+          "Miriam returns alive near Bethlehem's ridge",
+        ],
         correctIndex: 1,
-        explanation: "Grace always has the final word over human failure.",
+        explanation: "Matt 17 fulfills grace's final word—Moses stood in glory inside the Promised Land beside the Christ he foreshadowed.",
       },
     ],
     reflectionPrompt: "When grief or frustration boils up, how can we avoid misrepresenting God's patient heart to others?",
@@ -677,15 +797,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What unique experience at Sinai anchors Moses' ban on making carved idols in Deuteronomy 4:12–15?",
-        options: ["Egypt ran out of gold", "Israel saw no physical form at Horeb—only fire and a speaking Voice.", "Moses disliked art", "Aaron broke the tools"],
+        options: [
+          "Egypt drained Canaan's gold during raids",
+          "Israel saw no form at Horeb, hearing only a speaking Voice",
+          "Moses personally disapproved of all carved decorative sanctuary craftsmanship",
+          "Aaron accidentally shattered the bronze casting tools inside the wilderness",
+        ],
         correctIndex: 1,
-        explanation: "Because God is uncontained, Spirit, and living, no statue can accurately capture Him.",
+        explanation: "Deut 4:12–15 anchors aniconism: because the living Creator speaks freely, no frozen statue can capture or control Him.",
       },
       {
         prompt: "What two traits in Deuteronomy 4:7–8 make surrounding nations marvel at Israel?",
-        options: ["Massive walls and gold", "A God so *near* whenever they pray, and remarkably *righteous* laws", "Tall kings and fast horses", "Secret temples"],
+        options: [
+          "Massive stone walls and royal gold stores",
+          "A God so near in prayer, plus remarkably righteous laws",
+          "Tall conquering monarchs paired with swift bronze-wheeled chariot brigades",
+          "Secret cliffside temples shielded from every curious neighboring nation's gaze",
+        ],
         correctIndex: 1,
-        explanation: "Intimacy with God plus visible justice was always meant to attract the nations.",
+        explanation: "Deut 4:7–8 reveals Israel's public apologetic: intimacy with God plus visible, humane justice meant to draw watching nations.",
       },
     ],
     reflectionPrompt: "Do people around you sense that God is *near* and *just* through how your life reflects His wisdom?",
@@ -728,15 +858,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "According to Moses in Deuteronomy 8:11–17, what spiritual danger threatens believers most during prosperity?",
-        options: ["Running out of songs", "Growing proud, forgetting God, and saying 'MY power and MY hands produced this wealth'", "Praying too much", "Giving too generously"],
+        options: [
+          "Shortage of temple songs as harvests grow",
+          "Forgetting God and crediting their own hands for produced wealth",
+          "Praying too frequently inside wealthy walled towns across Canaan's hills",
+          "Giving excessively generous portions away to neighboring foreign households",
+        ],
         correctIndex: 1,
-        explanation: "Gratitude turns blessings into worship; pride turns blessings into idols.",
+        explanation: "Deut 8:11–18 condemns amnesia, never wealth itself—gratitude traces every ability back to God's sustaining hand.",
       },
       {
         prompt: "How does Jesus use Deuteronomy 8:3 in the New Testament?",
-        options: ["He edits it out", "He quotes it directly against Satan's temptation to turn stones into bread (Matt 4:4)", "He reads it only to Pilate", "He forgets it"],
+        options: [
+          "He omitted it when summarizing Moses' sermons",
+          "He quotes it resisting Satan's temptation to turn stones to bread",
+          "He saved it solely for Pilate's quiet trial",
+          "He paraphrased it loosely by Galilee's shore",
+        ],
         correctIndex: 1,
-        explanation: "Spiritual survival depends even more on God's spoken Word than physical calories.",
+        explanation: "In Matt 4:4, Jesus wields Deut 8:3 ('every word from the mouth of God')—proving spiritual survival outweighs physical calories.",
       },
     ],
     reflectionPrompt: "What concrete habit helps you trace everyday blessings back to God's hand rather than self-credit?",
@@ -783,15 +923,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Why did God keep Moses' burial place permanently unknown (Deut 34:6)?",
-        options: ["Joshua forgot", "To protect Israel from turning Moses' tomb into an idolatrous shrine instead of following YHWH", "A flood washed it away", "Moab sold it"],
+        options: [
+          "Joshua lost track of the steep valley trail",
+          "To keep Israel from turning Moses' tomb into an idolatrous shrine",
+          "A flash flood washed marker stones downstream",
+          "Moab purchased the valley prior to departure",
+        ],
         correctIndex: 1,
-        explanation: "Even spiritual heroes must never displace God at the center of worship.",
+        explanation: "Deut 34:6 guarded pure worship: even Scripture's greatest human servants must never displace Yahweh at the center.",
       },
       {
         prompt: "What open-ended expectation closes the entire five books of the Torah in Deuteronomy 34:10?",
-        options: ["No more prophets are needed", "No prophet like Moses had risen *yet*—keeping Israel watching for the promised Messiah.", "Egypt will return", "The law is canceled"],
+        options: [
+          "Israel no longer needed future prophetic voices after crossing Jordan",
+          "No prophet like Moses had risen yet, keeping watch for Messiah",
+          "A future return to Egypt would eventually complete Sinai's covenant",
+          "The written Torah stood permanently canceled once Moses climbed Nebo",
+        ],
         correctIndex: 1,
-        explanation: "Deuteronomy 34 points straight forward to Acts 3:22 and Jesus.",
+        explanation: "Deut 34:10 closes Torah on an expectant cliffhanger—awaiting Deut 18:15's greater Prophet, fulfilled in Jesus (Acts 3:22).",
       },
     ],
     reflectionPrompt: "When you face an ending or an unfinished dream, how do the 'everlasting arms' steady your heart?",
@@ -839,15 +989,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing answer did the Commander of the LORD's army give when Joshua asked 'Are you for us or our enemies?'",
-        options: ["Always for Israel", "'Neither—but as Commander of the army of the LORD I have now come!'", "Wait until tomorrow", "Ask Aaron"],
+        options: [
+          "Always on Israel's side no matter what",
+          "Neither side—He arrives as Commander of the LORD's own army",
+          "Delay that answer quietly until dawn after Jericho's outer march",
+          "Consult Aaron's surviving sons first before entering any Canaanite battle",
+        ],
         correctIndex: 1,
-        explanation: "God is never co-opted into human agendas; humans must align with His holiness.",
+        explanation: "Josh 5:14 shatters tribal pride: God never enlists in our faction—we remove our sandals and bow onto His holy ground.",
       },
       {
         prompt: "Which Hebrew covenant word does Rahab request from the spies in Joshua 2:12?",
-        options: ["Gold (*zāhāb*)", "Covenant kindness/loyalty (*ḥesed*)", "Land (*ʾereṣ*)", "Crown (*keter*)"],
+        options: [
+          "Gold to flee westward toward coastal Tyre",
+          "Covenant loyalty and kindness, trusting Yahweh's supreme rule",
+          "Land, bargaining for fertile vineyard slopes bordering southern Jericho",
+          "Royal honor, requesting permanent civic titles inside Israel's capital",
+        ],
         correctIndex: 1,
-        explanation: "She asks to be treated with God's own loyal grace—and ends up in Matthew 1:5.",
+        explanation: "Hebrew ḥesed in Josh 2:12 marks Rahab's astonishing faith—bringing an outsider prostitute straight into Messiah's lineage (Matt 1:5).",
       },
     ],
     reflectionPrompt: "Where do you need to switch from asking 'Is God blessing my plan?' to 'Am I surrendering to His?'",
@@ -890,15 +1050,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What shocking warning did Joshua give Israel right after they vowed to serve the LORD (Josh 24:19)?",
-        options: ["God retired", "'You are not able to serve the LORD, for He is a holy, jealous God'—confronting shallow vows", "Return to Egypt", "Stop reading Torah"],
+        options: [
+          "God retired silently from active Canaan rule",
+          "You cannot serve this holy God carelessly while keeping rival idols",
+          "Israel should retrace its path back to Egypt",
+          "Torah readings should end after Joshua died",
+        ],
         correctIndex: 1,
-        explanation: "Half-hearted loyalty collapses; genuine worship throws away rival idols first (v. 23).",
+        explanation: "Josh 24:19 exposes shallow willpower—genuine covenant worship requires discarding foreign household gods first (v. 23).",
       },
       {
         prompt: "What two Patriarchal landmarks tie Shechem deep into Genesis history?",
-        options: ["Babel and Ur", "Abraham's first Canaan altar (Gen 12:7) and Joseph's burial site (Josh 24:32)", "Sinai and Horeb", "Moriah and Gaza"],
+        options: [
+          "Babel's ziggurat and Abraham's home in Ur",
+          "Abraham's first Canaan altar and Joseph's final burial plot",
+          "Mount Sinai's thunderous summit and Horeb's desert thornbush clearing",
+          "Mount Moriah's quiet peak and Philistia's coastal fortress of Gaza",
+        ],
         correctIndex: 1,
-        explanation: "God keeps generational promises across centuries in the very same valley.",
+        explanation: "Gen 12:7 and Josh 24:32 anchor Shechem as witness that God fulfills generational promises across centuries in the exact same valley.",
       },
     ],
     reflectionPrompt: "What subtle 'household god' competes with wholehearted devotion when you sing 'I will serve the Lord'?",
@@ -941,15 +1111,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "How did God neutralize Sisera's formidable 900 iron chariots according to Judges 5:4, 21?",
-        options: ["Buying them", "A torrential storm flooded the Kishon River, sweeping chariots and bogging them in mud", "Building a wall", "Sending lions"],
+        options: [
+          "Buying off drivers with silver before battle",
+          "A storm flooded the Kishon, bogging iron chariots in mud",
+          "Building towering timber barricades blocking the valley's western road",
+          "Releasing wild lions from Tabor's slopes to panic armored horses",
+        ],
         correctIndex: 1,
-        explanation: "God defeated worshippers of the storm-god Baal using a storm Himself.",
+        explanation: "Judges 5:4, 21 showcases sharp polemic: God humiliated worshippers of Baal (the storm deity) using a flash flood Himself.",
       },
       {
         prompt: "Why do Hebrew scholars place Judges 5 alongside Exodus 15?",
-        options: ["Both are proverbs", "Both preserve some of the earliest archaic Hebrew victory poetry in Scripture", "Both come from Exile", "Both are in Aramaic"],
+        options: [
+          "Both preserve wisdom proverbs from Solomon",
+          "Both preserve among the oldest archaic Hebrew victory poems in Scripture",
+          "Both come late from Persia after the exile",
+          "Both were written first in imperial Aramaic",
+        ],
         correctIndex: 1,
-        explanation: "Israel turned battlefield rescue into enduring congregational song immediately.",
+        explanation: "Judges 5 and Exod 15 share archaic poetic cadence celebrating Yahweh marching as Divine Warrior to rescue the oppressed.",
       },
     ],
     reflectionPrompt: "What modern 'iron chariot' intimidates your faith today that God can disarm in a single turn?",
@@ -992,15 +1172,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What irony surrounds the closer relative in Ruth 4:1–6 who refused to redeem Ruth?",
-        options: ["He became king", "He feared hurting his own estate/name, yet the narrator doesn't even preserve his name ('So-and-so').", "He moved to Egypt", "He built a shrine"],
+        options: [
+          "He took Judah's throne after declining",
+          "He guarded his estate and name, yet stayed unnamed in Scripture",
+          "He relocated swiftly to Egypt taking Naomi's prized barley fields",
+          "He erected a private memorial shrine honoring his own cautious wisdom",
+        ],
         correctIndex: 1,
-        explanation: "Self-protective hoarding erases legacy; costly *ḥesed* echoes into eternity.",
+        explanation: "Hebrew pǝlōnî ʾalmōnî ('Mr. So-and-So') contrasts self-protective hoarding with Boaz's costly ḥesed—winning eternal legacy in Ruth 4.",
       },
       {
         prompt: "Who was the royal descendant born from Boaz and Ruth's grandson Jesse?",
-        options: ["Saul", "King David (and ultimately Jesus.)", "Solomon's rival", "Hezekiah's scribe"],
+        options: [
+          "Saul, first warrior king fighting Philistia",
+          "King David, preparing the royal lineage reaching Jesus Himself",
+          "Absalom, the ambitious prince who briefly seized Jerusalem's outer gate",
+          "Hezekiah's royal scribe, preserving Judah's official historical court chronicles",
+        ],
         correctIndex: 1,
-        explanation: "Bethlehem's kindness quietly prepares Israel's greatest shepherd-king.",
+        explanation: "Amid Judges' dark chaos, Boaz and a Moabite widow's quiet faithfulness builds Bethlehem's line toward David and Messiah.",
       },
     ],
     reflectionPrompt: "Where might costly loyalty today be planting quiet seeds whose harvest reaches far past your lifetime?",
@@ -1043,15 +1233,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable messianic milestone appears for the first time in royal context at 1 Samuel 2:10?",
-        options: ["The building of Babylon", "Calling God's coming king His 'Anointed / Messiah' (*mǝšîḥô*) before Israel even has a king.", "Naming Cyrus", "Describing Rome"],
+        options: [
+          "Forecasting Babylon's distant brick walls",
+          "Calling God's coming king His Messiah before monarchy even began",
+          "Naming Persia's future conqueror Cyrus two centuries prior to exile",
+          "Describing Rome's imperial roads sweeping westward across the Mediterranean basin",
+        ],
         correctIndex: 1,
-        explanation: "Hannah's song prophesies the rise of God's righteous anointed King.",
+        explanation: "Hebrew mǝšîḥô ('His Anointed', 1 Sam 2:10) sets the royal keynote before Saul, David, or Jesus ever step onto the stage.",
       },
       {
         prompt: "Which New Testament hymn echoes Hannah's song almost line by line?",
-        options: ["The hymn in Philippians 2", "Mary's *Magnificat* in Luke 1:46–55", "The sermon on Mars Hill", "The letter of Philemon"],
+        options: [
+          "The majestic Christ hymn embedded inside Paul's letter to Philippi",
+          "Mary's Magnificat recorded inside the opening chapter of Luke",
+          "Paul's philosophical address delivered atop Athens' rocky Areopagus hill",
+          "Paul's brief personal appeal written on behalf of runaway Onesimus",
+        ],
         correctIndex: 1,
-        explanation: "Mary stands directly in Hannah's lineage of humble mothers celebrating God's great reversal.",
+        explanation: "Luke 1:46–55 weaves Hannah's exact great-reversal phrases—humble mothers heralding God's upside-down Kingdom.",
       },
     ],
     reflectionPrompt: "Do your prayers linger longer on the *gifts* you receive—or on celebrating *who the Rock Himself is*?",
@@ -1094,15 +1294,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial difference separates Saul's response to rebuke (1 Sam 15) from David's (2 Sam 12)?",
-        options: ["Saul was richer", "Saul spun excuses and blamed the people to guard his image, whereas David confessed cleanly", "David offered more sheep", "Saul wasn't king yet"],
+        options: [
+          "Saul commanded richer royal tribute treasuries",
+          "Saul spun excuses and blamed others; David confessed his sin plainly",
+          "David brought more sheep to Shiloh's altar",
+          "Saul lacked Samuel's public royal anointing",
+        ],
         correctIndex: 1,
-        explanation: "God heals honest repentance immediately; stubborn spin corrodes the heart.",
+        explanation: "Compare 1 Sam 15 with 2 Sam 12: honest repentance heals immediately, while image-guarding spin corrodes the heart.",
       },
       {
         prompt: "Why does Samuel compare stubborn rebellion to 'divination' (v. 23)?",
-        options: ["Saul studied stars", "Both attempt to control/manipulate the spiritual realm for self-interest instead of listening to God", "Divination was cheaper", "It refers to rams"],
+        options: [
+          "Saul consulted astrologers before Amalek",
+          "Both try manipulating God for self-interest instead of listening humbly",
+          "Divination fees cost less than offerings",
+          "The term describes hoarding spare rams",
+        ],
         correctIndex: 1,
-        explanation: "Selective religion treats God as a tool rather than Lord.",
+        explanation: "In 1 Sam 15:23, selective religion treats God as a tool to manage rather than Lord to obey.",
       },
     ],
     reflectionPrompt: "Is there a 'kept sheep' compromise you've quietly dressed up with spiritual-sounding excuses?",
@@ -1145,15 +1355,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What vital Torah rule did David violate during the *first* attempt to move the Ark (cf. 1 Chr 15:13)?",
-        options: ["Moving it at night", "Placing it on a Philistine-style ox cart instead of priests carrying it on poles on their shoulders", "Using trumpets", "Starting in Judah"],
+        options: [
+          "Transporting the chest at midnight instead of during bright noon",
+          "Using a Philistine ox cart rather than priests carrying poles",
+          "Sounding celebratory silver trumpets before entering Jerusalem's outer walls",
+          "Starting the royal procession from Judah rather than southern Hebron",
+        ],
         correctIndex: 1,
-        explanation: "Good intentions never replace careful obedience to God's Word.",
+        explanation: "David later confessed in 1 Chr 15:13 they neglected Torah's pole-bearing rule (Exod 25:14; Num 4:15)—sincere passion never replaces obedience.",
       },
       {
         prompt: "What did David's linen ephod (2 Sam 6:14) symbolize during the second procession?",
-        options: ["Military conquest", "Laying aside royal ego to worship humbly before the true King, YHWH", "Priestly usurpation", "Tax collection"],
+        options: [
+          "Expanding military authority over conquered Philistine coastal border towns",
+          "Setting aside royal ego to worship humbly before the King",
+          "Seizing Levitical priestly duties permanently away from Zadok's rightful house",
+          "Collecting special tribute levies funding the new Zion palace complex",
+        ],
         correctIndex: 1,
-        explanation: "Israel's greatest king willingly looked 'undignified' before his greater King.",
+        explanation: "Wearing a simple linen ephod (2 Sam 6:14), Israel's greatest king stood joyfully unselfconscious before Yahweh, unlike cynical Michal.",
       },
     ],
     reflectionPrompt: "Where might pride or worry about 'looking foolish' hold back your wholehearted gratitude before God?",
@@ -1197,15 +1417,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Nathan use a parable about a poor man's lamb instead of opening with a direct accusation?",
-        options: ["He forgot the facts", "To slip past David's royal defensiveness so David condemned the injustice honestly before seeing himself", "He feared Uriah", "Parables were shorter"],
+        options: [
+          "He temporarily forgot the exact details surrounding Bathsheba's royal summons",
+          "To slip past royal defenses so David condemned the wrong honestly",
+          "He feared Uriah's loyal battlefield companions might retaliate against him",
+          "Brief folk parables took far less time inside busy courts",
+        ],
         correctIndex: 1,
-        explanation: "David's shepherd heart still hated cruelty—Nathan woke up his buried conscience.",
+        explanation: "Nathan's story bypassed David's polished mask, awakening his buried shepherd conscience before dropping 'You are the man' (2 Sam 12:7).",
       },
       {
         prompt: "What happened the very moment David confessed plainly, 'I have sinned against the LORD'?",
-        options: ["He was jailed 7 years", "Nathan declared immediately, 'The LORD has taken away your sin'—even though earthly consequences lingered", "He lost his faith", "God refused to speak"],
+        options: [
+          "Nathan ordered seven years inside Hebron's fort",
+          "The LORD immediately forgave his sin, though earthly consequences remained",
+          "David lost his covenant faith after the rebuke",
+          "God stayed silent across David's later reign",
+        ],
         correctIndex: 1,
-        explanation: "Forgiveness is instantaneous; earthly discipline heals and humbles afterward.",
+        explanation: "2 Sam 12:13 shows zero probation before pardon—peace floods in the instant defenses drop, even as discipline humbles afterward (cf. Ps 51).",
       },
     ],
     reflectionPrompt: "Who has permission in your life to speak a courageous, loving 'Nathan' word if you develop a blind spot?",
@@ -1251,15 +1481,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What does Solomon's exact Hebrew request in 1 Kings 3:9 ('a discerning heart') literally translate to?",
-        options: ["A strong sword-arm", "A *listening heart* (*lēḇ šōmēaʿ*)", "A golden treasury", "A fast chariot"],
+        options: [
+          "An unbreakable sword-arm capable of subduing every neighboring empire fast",
+          "A listening heart attuned humbly to God and His people",
+          "A brimming golden treasury outshining Egypt's wealthiest northern trade hubs",
+          "A swift war-chariot fleet patrolling Israel's rugged border ridge roads",
+        ],
         correctIndex: 1,
-        explanation: "True wisdom listens humbly before speaking or ruling.",
+        explanation: "Hebrew lēḇ šōmēaʿ (1 Kgs 3:9) literally means 'listening heart'—wisdom starts with humble attunement, not raw IQ.",
       },
       {
         prompt: "What ancient paradise did the carved palm trees, blossoms, and guardian cherubim inside Solomon's temple deliberately recreate?",
-        options: ["Babylon's hanging walls", "The Garden of Eden.", "Egypt's pyramids", "Mount Sinai's tents"],
+        options: [
+          "Babylon's terraced hanging gardens famed across southern Mesopotamian plains",
+          "The lost Garden of Eden restored as a sacred sanctuary",
+          "Egypt's monumental stone pyramids towering along the western desert plateau",
+          "Sinai's temporary tent encampment pitched beside towering barren granite peaks",
+        ],
         correctIndex: 1,
-        explanation: "The sanctuary proclaimed that God still longs to dwell with humanity as in Eden.",
+        explanation: "Palm trees, open blossoms, and guardian cherubim (1 Kgs 6:18, 29) turned the temple into an architectural echo of Eden pointing toward Rev 22.",
       },
     ],
     reflectionPrompt: "If God asked *'What shall I give you?'* tonight, would your request sound like *lēḇ šōmēaʿ*—a listening heart?",
@@ -1302,15 +1542,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Why was calling down *fire from the sky* especially humiliating for the prophets of Baal?",
-        options: ["Baal hated water", "In Canaanite mythology, Baal was specifically the *storm and lightning god*—failing on his own specialty.", "Elijah owned fireworks", "Carmel was underwater"],
+        options: [
+          "Canaanite priests avoided open water always",
+          "Baal was hailed specifically as Canaan's storm and lightning god",
+          "Elijah hid imported oil under wet boulders",
+          "Carmel stayed flooded beneath coastal storms",
+        ],
         correctIndex: 1,
-        explanation: "Confirmed by the Ugaritic tablets from Ras Shamra.",
+        explanation: "Ugaritic tablets depict Baal wielding a lightning spear—failing to spark a fire exposed his utter impotence on his supposed home turf.",
       },
       {
         prompt: "What ultimate goal fueled Elijah's prayer in 1 Kings 18:37?",
-        options: ["Winning political office", "'So that these people will know that You, LORD, are God, and that You are turning their hearts back again.'", "Leaving Israel forever", "Building a bigger palace"],
+        options: [
+          "Securing high political influence inside King Ahab's royal ivory court",
+          "Turning Israel's wandering hearts back to know the true LORD",
+          "Departing northern Israel permanently to establish a school inside Egypt",
+          "Constructing a grander marble temple atop Mount Carmel's coastal ridge",
+        ],
         correctIndex: 1,
-        explanation: "True apologetics always aims at repentance and restored love for God.",
+        explanation: "In 1 Kgs 18:37, fire aimed at revival rather than ego—authentic apologetics longs for repentance and restored love for God.",
       },
     ],
     reflectionPrompt: "Are you 'hopping between two opinions' in any corner of life where God asks for wholehearted surrender?",
@@ -1353,15 +1603,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What almost kept Naaman from receiving his healing in 2 Kings 5:10–12?",
-        options: ["Elisha charged too much", "His wounded ego expecting grand VIP ritual instead of humbling himself in the muddy Jordan", "The river dried up", "His wife objected"],
+        options: [
+          "Elisha demanded exorbitant silver fees far exceeding Aram's royal chest",
+          "Pride expected grand ritual rather than dipping in muddy Jordan",
+          "A severe summer drought dried the Jordan Valley streambed completely",
+          "Naaman's anxious wife begged him to avoid unknown foreign waters",
+        ],
         correctIndex: 1,
-        explanation: "Pride refuses free, simple grace—humility receives it completely.",
+        explanation: "Free grace wounds proud expectations—once Naaman humbled himself seven times (2 Kgs 5:10–14), healing came effortlessly.",
       },
       {
         prompt: "How did Elisha handle Naaman's imperfect new-believer theology about carrying home dirt and bowing with his king?",
-        options: ["Revoked his healing", "Sent him gently with blessing: 'Go in peace.'", "Fined him 10 talents", "Demanded he stay in Samaria"],
+        options: [
+          "He immediately revoked the healing until Naaman passed doctrinal exams",
+          "He sent him gently home with the blessing go in peace",
+          "He imposed a ten-talent silver penalty for lingering imperfect notions",
+          "He insisted Naaman remain permanently inside Samaria for full retraining",
+        ],
         correctIndex: 1,
-        explanation: "Mature teachers give newborn faith room to grow steadily.",
+        explanation: "Elisha's patience in 2 Kgs 5:19 gives newborn faith breathing room to grow steadily.",
       },
     ],
     reflectionPrompt: "Where might pride make simple obedience feel 'beneath you' when God simply asks you to wash and trust?",
@@ -1407,15 +1667,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "To whom did King Josiah's royal delegation turn to authenticate the rediscovered Book of the Law?",
-        options: ["Nebuchadnezzar", "Huldah the prophetess in Jerusalem's Second Quarter", "A Samaritan priest", "Egypt's scribes"],
+        options: [
+          "Nebuchadnezzar's famed Babylonian astrologers",
+          "Huldah the prophetess dwelling inside Jerusalem's Second Quarter district",
+          "A Samaritan priest keeping mountaintop scrolls",
+          "Egypt's scribes cataloging ancient treaties",
+        ],
         correctIndex: 1,
-        explanation: "Huldah delivered the authoritative prophetic word confirming judgment and honoring Josiah's humility.",
+        explanation: "Huldah gave the authoritative prophetic word authenticating the rediscovered Book of the Law and honoring Josiah's humble heart (2 Kgs 22:14–20).",
       },
       {
         prompt: "How did Josiah react when he realized how far Judah had drifted from Scripture?",
-        options: ["He hid the scroll again", "He tore his robes in repentance, inquired of God, and read the entire Book publicly to everyone", "He blamed priests only", "He retired early"],
+        options: [
+          "He concealed the fragile scroll back beneath the temple storeroom floor",
+          "He tore his robes, sought God, and read Scripture publicly",
+          "He shifted full blame exclusively onto neglectful priests from Manasseh's era",
+          "He stepped down early from kingship to avoid confronting Judah's idols",
+        ],
         correctIndex: 1,
-        explanation: "Genuine revival always pairs open Bible reading with humble, concrete obedience.",
+        explanation: "2 Kgs 22:11–23:3 shows genuine revival always pairs open public Bible reading with humble, decisive obedience.",
       },
     ],
     reflectionPrompt: "What neglected truth in Scripture deserves to be 'dusted off' and read straight into your daily decisions this week?",
@@ -1458,15 +1728,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Which three canonical Psalms are skillfully woven together inside 1 Chronicles 16:8–36?",
-        options: ["Psalms 1, 2, 3", "Psalms 105, 96, and 106", "Psalms 22, 23, 24", "Psalms 119, 120, 121"],
+        options: [
+          "Psalms one, two, and three introducing Israel's royal wisdom prologue",
+          "Psalms 105, 96, and 106 fused into one master anthem",
+          "Psalms twenty-two, twenty-three, and twenty-four honoring the suffering shepherd",
+          "Psalms 119, 120, and 121 celebrating Torah alongside pilgrim ascents",
+        ],
         correctIndex: 1,
-        explanation: "Memory (105), global mission (96), and enduring mercy/doxology (106) combine into one master anthem.",
+        explanation: "1 Chr 16:8–36 weaves covenant memory (Ps 105), global mission (Ps 96), and enduring mercy/doxology (Ps 106) into timeless liturgy.",
       },
       {
         prompt: "Why did the post-exilic Chronicler devote so much space to Levitical musicians?",
-        options: ["He disliked soldiers", "To remind discouraged returnees that joyous, God-centered worship stands at the heart of Israel's calling", "To ban silence", "To fund a palace"],
+        options: [
+          "Because he disliked recording Israel's ancient military infantry tactics altogether",
+          "To remind discouraged returnees that joyous worship anchors Israel's calling",
+          "To prohibit quiet contemplative prayer inside post-exilic Jerusalem synagogues",
+          "To justify expanding luxury royal estates across the Persian province",
+        ],
         correctIndex: 1,
-        explanation: "Worship re-centers fragile communities on an unshakeable King.",
+        explanation: "Re-centering fragile returnees on joyful music around an unshakeable King gave small post-exilic Judea missionary courage.",
       },
     ],
     reflectionPrompt: "How might starting tough weeks with intentional thanksgiving (Ps 105) reframe anxious perspective?",
@@ -1510,15 +1790,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing tactical decision did Jehoshaphat make marching out toward the valley (2 Chr 20:21)?",
-        options: ["Hiring Egypt", "Stationing robed Levitical singers *in front of the army*, praising God's enduring love.", "Tunneling under Moab", "Surrendering weapons"],
+        options: [
+          "Hiring mercenary Egyptian chariot squadrons guarding Judea's southern desert passes",
+          "Sending Levitical singers ahead of the army praising God's love",
+          "Excavating secret supply tunnels beneath Moab's arid plateau fortresses",
+          "Surrendering Jerusalem's defensive weapons early to negotiate gentler tribute terms",
+        ],
         correctIndex: 1,
-        explanation: "He acted on God's promise *before* seeing a single result.",
+        explanation: "In 2 Chr 20:21, Jehoshaphat obeyed God's promise through active praise before seeing a single visible result.",
       },
       {
         prompt: "What honest confession closes Jehoshaphat's model crisis prayer in 2 Chronicles 20:12?",
-        options: ["We are invincible", "'We do not know what to do, **but our eyes are on You.**'", "Wait for winter", "Send more messengers"],
+        options: [
+          "Our armies remain invincible whenever united behind Judah's temple walls",
+          "We know not what to do, but our eyes are on You",
+          "Wait safely inside Jerusalem until winter rains halt invading troops",
+          "Dispatch urgent messengers requesting allied cavalry support from northern Samaria",
+        ],
         correctIndex: 1,
-        explanation: "Admitting helplessness while locking eyes on God transforms panic into peace.",
+        explanation: "2 Chr 20:12 captures faith's exact starting posture: honest weakness paired with unwavering trust fixed straight on God.",
       },
     ],
     reflectionPrompt: "Where do you need to pray 'I don't know what to do—but my eyes are on You' and praise *before* seeing the outcome?",
@@ -1564,15 +1854,25 @@ export const ADVANCED_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What unique literary trait sets the book of Esther apart from every other book except Song of Songs?",
-        options: ["Written in Greek", "The explicit name 'God' never appears—highlighting God's hidden providence inside 'ordinary' events.", "Zero kings appear", "Only poetry"],
+        options: [
+          "It was written entirely in classical Greek",
+          "God's explicit name never appears, highlighting hidden providence behind events",
+          "No monarch or palace decree appears inside it",
+          "It consists strictly of brief poetic couplets",
+        ],
         correctIndex: 1,
-        explanation: "God's faithfulness shines unmistakably even behind closed palace curtains.",
+        explanation: "Esther's silent-name artistry reassures diaspora believers that God steers sleepless nights and royal decrees even when heaven feels quiet.",
       },
       {
         prompt: "How does Mordecai balance God's sovereignty with human courage in Esther 4:14?",
-        options: ["Only Esther can save them", "He declares deliverance *will* arise regardless, yet challenges Esther to step forward for 'such a time as this'", "He urges fleeing to Egypt", "He cancels fasting"],
+        options: [
+          "Only Esther's personal royal charm can prevent Israel's complete extinction",
+          "Deliverance will arise anyway, yet Esther is called for this moment",
+          "Surviving Jewish households should flee secretly southward toward Egypt quickly",
+          "National fasting should cease immediately lest Haman grow more suspicious",
+        ],
         correctIndex: 1,
-        explanation: "God invites our courage without ever making His promise hostage to our comfort.",
+        explanation: "Esther 4:14 holds total confidence in God's promise together with personal courage—never making God's faithfulness hostage to our comfort.",
       },
     ],
     reflectionPrompt: "Where has God placed you right now—at work, school, or family—'for such a time as this'?",

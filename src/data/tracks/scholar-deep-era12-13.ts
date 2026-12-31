@@ -108,10 +108,10 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do textual scholars know John's nominative phrase apo ho ōn in Revelation 1:4 is an intentional theological tribute rather than poor Greek?",
         options: [
-          "Because classical Greek dictionaries list apo exclusively with the nominative case",
-          "Because John uses correct genitive endings after apo later in the very same sentence, showing he froze Exodus 3:14's divine Name on purpose",
-          "Because later Byzantine scribes unanimously preserved identical spelling without trying to smooth it",
-          "Because Revelation was originally composed in Latin and poorly translated into Greek",
+          "Because standard lexicons routinely permit apo with nominative nouns",
+          "Because John uses proper genitives right afterward, showing he froze Exodus 3:14's Name deliberately",
+          "Because Byzantine minuscules kept the nominative without smoothing it",
+          "Because patristic evidence proves Revelation was translated hastily into Greek from a lost Latin original",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
@@ -123,31 +123,31 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What subtle nuance separates John's third divine descriptor, ho erchomenos, from a standard future participle meaning 'who will be'?",
         options: [
-          "It frames God's eternity dynamically as personal arrival—He is the One actively coming into history",
-          "It restricts God's future activity strictly to the angelic realm rather than earth",
-          "It denies that God already existed before creation began",
-          "It suggests God's return remains uncertain depending on Roman politics",
+          "It frames God's eternity dynamically as personal arrival, the One actively coming into history",
+          "It confines God's future reign strictly to heavenly angelic assemblies apart from visible earth today",
+          "It implies God began exercising sovereign authority only after creation emerged",
+          "It renders redemption's timing contingent upon gradual Roman imperial reform",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Rev 1:4, 7–8",
         explanation:
-          "Instead of esomenos ('will be'), John writes ho erchomenos ('who is coming'), fusing timeless deity with imminent redemptive arrival.",
+          "Instead of esomenos ('will be'), John writes ho erchomenos (G2064, 'who is coming'), fusing timeless deity with imminent redemptive arrival.",
       },
       {
         prompt:
           "How does Revelation 1:5 balance present assurance with past accomplishment in describing Jesus' work for believers?",
         options: [
-          "Past affection paired with a future promise to forgive after death",
-          "Conditional love offered only after believers finish cleansing themselves",
-          "Continuous present-tense love (agapōnti) anchored to once-for-all completed freedom by His blood (lysanti)",
-          "Completed ancient love that gradually fades unless renewed by annual temple sacrifices",
+          "Past covenant affection coupled with a deferred promise to grant complete pardon after final judgment",
+          "Provisional grace extended conditionally after believers achieve steady moral purification through trial",
+          "Continuous present-tense love anchored to once-for-all completed freedom accomplished by Christ's blood",
+          "An initial historical acquittal that gradually requires annual liturgical renewal to remain fully secure",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Rev 1:5–6",
         explanation:
-          "The present participle agapōnti expresses ongoing active love right now, paired with the aorist lysanti testifying to decisive liberation accomplished at the cross.",
+          "The present participle agapōnti expresses ongoing active love right now, paired with the aorist lysanti (G3089; note Byzantine variant lousanti 'washed') testifying to decisive liberation accomplished at the cross.",
       },
     ],
     reflectionPrompt:
@@ -264,46 +264,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Revelation 4 deliberately encircle the blazing, lightning-flashing throne with an emerald rainbow (iris)?",
         options: [
-          "To signal that ancient Israel's temple curtains were woven exclusively in green silk",
-          "To indicate that angels use light signals to replace spoken speech around the throne",
-          "To predict that literal rainstorms would cease over the Mediterranean Sea",
-          "To evoke Genesis 9 and Ezekiel 1:28, showing that covenant mercy completely frames God's coming holiness and judgment",
+          "To mirror the emerald veil woven for Herod's Jerusalem sanctuary",
+          "To depict angelic light signals during intervals of heavenly worship",
+          "To signify the literal cessation of Mediterranean seasonal storms following the final judgment bowls",
+          "To evoke Genesis 9 and Ezekiel 1:28, showing covenant mercy frames God's holiness and judgment",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Rev 4:3; Gen 9:13; Ezek 1:28",
         explanation:
-          "The rainbow recalls God's Noahic covenant pledge and Ezekiel's vision of glory, ensuring that every sovereign act unfolding in subsequent chapters rests within mercy.",
+          "The emerald rainbow (iris, G2463) recalls God's Noahic covenant pledge (Gen 9:13) and Ezekiel's vision of glory (Ezek 1:28), ensuring that every sovereign act unfolding in subsequent chapters rests within mercy.",
       },
       {
         prompt:
           "What political and cultural irony resonates in the elders' acclamation 'our Lord and our God' (Rev 4:11) combined with flinging their crowns?",
         options: [
-          "It copies a standard Greek wedding vow recited exclusively in Ephesus",
-          "It reclaims imperial court language associated with Domitian and client-king wreath homage exclusively for the true Creator",
-          "It argues that Christians must overthrow Roman senators by armed rebellion immediately",
-          "It celebrates the historical coronation of King Solomon in Jerusalem",
+          "It adapts a standard Hellenistic guild pledge recited at annual civic banquets throughout Roman Ephesus",
+          "It reclaims imperial court language and client-king wreath homage exclusively for the true Creator",
+          "It summons vulnerable Asian house churches to launch immediate armed insurrection against Rome's senate",
+          "It reproduces the formal enthronement acclamation sung during Solomon's dedication of the first temple",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Rev 4:10–11",
         explanation:
-          "Roman court flattery hailed Domitian as Dominus et Deus Noster while client rulers presented golden wreaths; Rev 4 returns both honorifics strictly to the Creator.",
+          "Roman court flattery hailed Domitian as Dominus et Deus Noster while client rulers presented golden wreaths (aurum coronarium); Rev 4:10–11 returns both honorifics strictly to the Creator.",
       },
       {
         prompt:
           "What does the imperfect verb ekeito ('stood set') in Revelation 4:2 contribute alongside the fourteenfold repetition of thronos?",
         options: [
           "It stresses that God's throne was already firmly established and unshaken before any earthly crisis began",
-          "It shows the throne was temporarily constructed only for John's brief visit",
-          "It implies the throne would soon be dismantled when the seven seals open",
-          "It shifts focus away from God's sovereignty toward human free will",
+          "It depicts a movable judgment seat assembled temporarily for the duration of John's vision",
+          "It implies heavenly sovereignty awaits final ratification until the seventh sealed scroll opens before heaven",
+          "It shifts narrative weight away from God's rule toward unpredictable imperial choices",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Rev 4:2",
         explanation:
-          "Using ekeito depicts settled, immovable authority already standing in place, teaching readers to interpret chapters 6–20 from heaven's throne downward.",
+          "Using imperfect ekeito (G2749) depicts settled, immovable authority already standing in place, teaching readers to interpret chapters 6–20 from heaven's throne (thronos, G2362) downward.",
       },
     ],
     reflectionPrompt:
@@ -420,46 +420,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do the two perfect participles in Revelation 5:6—hestēkos ('standing') and esphagmenon ('having been slain')—work together?",
         options: [
-          "They indicate that Jesus switches periodically between suffering and reigning across eternity",
-          "They demonstrate that the Lamb conquered exclusively as a phantom without a physical resurrection",
-          "They portray the risen Christ standing fully alive while permanently bearing the abiding marks of His sacrificial death",
-          "They describe a purely future sacrifice that has not yet occurred in history",
+          "They indicate the Lamb alternates sequentially between phases of suffering and dominion across coming ages",
+          "They suggest the risen Christ won victory purely in spiritual appearance without bodily physical resurrection",
+          "They portray the risen Christ standing fully alive while permanently bearing the marks of His death",
+          "They point forward to a still-future heavenly sacrifice awaiting fulfillment once the seven seals open",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Rev 5:6; John 20:27",
         explanation:
-          "The perfect active hestēkos affirms unbroken risen life, while the perfect passive esphagmenon declares the ongoing, enduring reality of the cross's ransom marks.",
+          "The perfect active hestēkos (G2476) affirms unbroken risen life, while the perfect passive esphagmenon (G4969) declares the ongoing, enduring reality of the cross's ransom marks.",
       },
       {
         prompt:
           "What textual variant appears in Revelation 5:9 between Codex A / NA28 and later Byzantine manuscripts?",
         options: [
-          "Later copies replace 'blood' with 'gold' to soften sacrificial language",
-          "Earlier copies omit 'tribes and nations' to limit salvation to Israel",
-          "Codex A omits 'the Lamb' from the elders' new song",
-          "Codex A reads 'purchased for God [some] from every tribe' without 'us' (matching 'them' in v. 10), whereas Byzantine copies add 'us' for congregational singing",
+          "Later copies replace blood with redemption price to soften sacrificial imagery",
+          "Earlier uncials omit tribes and nations to align the hymn with Israel's census",
+          "Codex A omits the reference to the Lamb from the opening line of the song",
+          "Codex A omits us to match them in verse 10, while Byzantine copies add us for worship",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Rev 5:9–10",
         explanation:
-          "External witness support and consistency with v. 10's third-person 'them' favor omitting hēmas, showing the elders celebrate the Lamb's universal purchase across every nation.",
+          "External witness support (Codex A / 046 / NA28) and consistency with v. 10's third-person 'them' (autous) favor omitting hēmas ('us'), showing the elders celebrate the Lamb's universal purchase across every nation.",
       },
       {
         prompt:
           "Why is the closing doxology of Revelation 5:13 such a landmark moment in biblical monotheism?",
         options: [
-          "It elevates angels as co-creators beside God on the throne",
-          "Every creature gives identical, undivided worship to both the One seated on the throne and the Lamb",
-          "It restricts worship strictly to elders wearing golden crowns",
-          "It replaces praise of the Creator entirely with praise of the slain martyrs",
+          "It elevates living creatures beside God as co-equal agents of creation",
+          "Every creature gives identical, undivided worship to both the One on the throne and the Lamb",
+          "It limits praise strictly to the crowned elders representing Israel",
+          "It redirects all worship away from the Creator toward the vindicated endurance of faithful martyrs",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Rev 5:13; Isa 42:8",
         explanation:
-          "For a devout Jewish apostle steeped in Isaiah's warning that God shares His glory with no creature, directing cosmic proskynēsis equally to God and the Lamb is an unmistakable claim of Christ's deity.",
+          "For a devout Jewish apostle steeped in Isaiah's warning (Isa 42:8) that God shares His glory with no creature, directing cosmic proskynēsis (G4352) equally to God and the Lamb is an unmistakable claim of Christ's deity.",
       },
     ],
     reflectionPrompt:
@@ -576,46 +576,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does John's literary device in Revelation 7:4–9 echo the pattern he already established in Revelation 5:5–6?",
         options: [
-          "In both scenes, John hears a symbolic announcement (Lion / 144,000) and then turns to see its astonishing visual fulfillment (slaughtered Lamb / global multitude)",
-          "Both chapters contain the exact same numeric sum of Greek vowels",
-          "In both scenes, John hides inside a cave refusing to look upward",
-          "Both chapters quote exclusively from the book of Proverbs without referencing Isaiah",
+          "John hears a symbolic announcement and turns to see its astonishing visual fulfillment in both scenes",
+          "Both chapters share an identical numeric gematria sum derived from the Greek vowels naming the tribes",
+          "In both scenes John remains shielded behind the open door before turning back toward earthly crisis",
+          "Both passages draw exclusively on Proverbs wisdom imagery while avoiding allusions to Isaiah or Exodus",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Rev 5:5–6; 7:4–9",
         explanation:
-          "The hear-then-see pairing is a signature apocalyptic lens in Revelation, holding continuity and surprise together—here bridging Israel's covenant numbering with the global harvest.",
+          "The hear-then-see pairing (Lion/Lamb in ch. 5; 144,000/global multitude in ch. 7) is a signature apocalyptic lens in Revelation, holding continuity and surprise together.",
       },
       {
         prompt:
           "Which Old Testament festival best illuminates the crowd waving palm branches while God spreads His tent (skēnōsei) over them?",
         options: [
-          "The Day of Atonement fast (Yom Kippur)",
-          "Purim's celebration of Esther's deliverance",
-          "The Feast of Tabernacles (Sukkot), commemorating God's wilderness shelter and anticipated harvest joy",
-          "The Sabbatical Year cancellation of silver debts",
+          "The solemn autumn fast of Yom Kippur emphasizing silence and sacrificial blood inside the veil",
+          "The post-exilic feast of Purim celebrating providence and deliverance during the Persian dispersion",
+          "The Feast of Tabernacles, commemorating God's wilderness shelter and anticipated harvest joy",
+          "The Sabbatical Year release canceling outstanding agricultural debts across Israel's tribal allotments",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Rev 7:9, 15; Lev 23:40",
         explanation:
-          "Palm branches paired with God pitching His tabernacle (skēnōsei) weave Sukkot's wilderness shelter into the eternal feast of the nations.",
+          "Palm branches paired with God pitching His tabernacle (skēnōsei, G4637) weave Sukkot's (Lev 23:40) wilderness shelter into the eternal feast of the nations.",
       },
       {
         prompt:
           "How does Revelation 7:16–17 seamlessly combine two distinct passages from Isaiah?",
         options: [
-          "Isaiah 1 and Isaiah 66 warning against empty temple sacrifices",
-          "Isaiah 6 and Isaiah 7 announcing a sign for King Ahaz",
-          "Isaiah 40 and Isaiah 45 mocking wooden idols",
-          "Isaiah 49:10 (no hunger, thirst, or scorching heat) with Isaiah 25:8 (God wiping away every tear)",
+          "Isaiah 1 and Isaiah 66 rebuking hollow ritual divorced from justice",
+          "Isaiah 6 and Isaiah 7 pairing vision with the Immanuel sign for Ahaz",
+          "Isaiah 40 and Isaiah 45 mocking crafted wooden idol images",
+          "Isaiah 49:10 on protection from hunger and heat with Isaiah 25:8 on wiping tears",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Isa 49:10; 25:8",
         explanation:
-          "John fuses Isaiah's Second-Exodus journey protection with his end-time mountain banquet victory over sorrow and death.",
+          "John fuses Isaiah's Second-Exodus journey protection (Isa 49:10, no hunger, thirst, or scorching heat) with his end-time mountain banquet victory over sorrow and death (Isa 25:8, every tear wiped away).",
       },
     ],
     reflectionPrompt:
@@ -722,40 +722,40 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the textual variant '616' preserved in Papyrus 115 (and noted by Irenaeus) actually strengthen the Hebrew gematria link to Nero Caesar?",
         options: [
-          "It matches the Roman year Nero was born on the Palatine Hill",
-          "Dropping the final Hebrew nun (value 50) when transliterating Latin 'Nero Caesar' instead of Greek 'Nerōn Kaisar' shifts 666 precisely to 616",
-          "It proves John intended readers to subtract 50 from every modern currency total",
-          "It reflects the Greek spelling of 'Babylon' written backwards",
+          "It matches the consular year marking Nero's birth on Rome's Palatine",
+          "Dropping final Hebrew nun worth 50 shifts Greek Neron Kaisar to Latin Nero Caesar, yielding 616",
+          "It tells later readers to subtract fifty from modern economic figures",
+          "It reproduces the total value of the Greek name Babylon spelled inversely according to rabbinic custom",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Rev 13:18",
         explanation:
-          "Greek Nerōn Kaisar (נרון קסר) sums to 666, whereas Latin Nero Caesar (נרו קסר, omitting final nun = 50) yields 616—explaining why two early copies differ by exactly fifty.",
+          "Greek Nerōn Kaisar (נרון קסר) sums to 666, whereas Latin Nero Caesar (נרו קסר, omitting final nun = 50) yields 616—explaining why Papyrus 115, Codex C, and Irenaeus's note differ by exactly fifty.",
       },
       {
         prompt:
           "What Old Testament passage does the beast's mark on the right hand and forehead darkly parody?",
         options: [
-          "Leviticus 19's rules for trimming harvest corners",
-          "Numbers 1's census list for the tribe of Ephraim",
-          "Exodus 12's command to smear blood on wooden lintels",
-          "Deuteronomy 6:8, where Israel binds the Shema on hand and forehead as total allegiance of action and thought",
+          "Leviticus 19's covenant statute instructing landowners to leave harvest edges for vulnerable sojourners",
+          "Numbers 1's wilderness census assigning military banner placements across the twelve tribes of Israel",
+          "Exodus 12's Passover directive marking doorposts and lintels with blood against the passing destroyer",
+          "Deuteronomy 6:8, binding the Shema on hand and forehead as total allegiance of action and thought",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Rev 13:16; Deut 6:8",
         explanation:
-          "The beast mimics God's own covenant sign from the Shema (and Rev 7:3 / 14:1), demanding the loyalty of mind and daily work that belongs exclusively to God.",
+          "The beast's engraved stamp (charagma, G5480) mimics God's own covenant sign from the Shema (and Rev 7:3 / 14:1), demanding the loyalty of mind and daily work that belongs exclusively to God.",
       },
       {
         prompt:
           "Beyond its historical Nero gematria, what lasting theological meaning do scholars see in the triple-six figure ('a human number')?",
         options: [
-          "Repeated falling short of seven—human power pretending to be divine yet failing at every digit",
-          "Proof that material creation is inherently evil and cannot be redeemed",
-          "A secret blueprint predicting the exact month of the Second Coming",
-          "An ancient recipe for calculating Sabbath calendar leap years",
+          "Repeated falling short of seven, human power pretending to be divine yet failing at every digit",
+          "A dualistic warning portraying material creation as permanently corrupt and incapable of final redemption",
+          "A chronological cipher encoding the exact month inaugurating Christ's visible return",
+          "A priestly formula calculating intercalary Sabbath leap years during Roman exile",
         ],
         correctIndex: 0,
         kind: "context",
@@ -878,40 +878,40 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What notable fact about the lyrics of Revelation 15:3–4 highlights the unity of the Old and New Testaments?",
         options: [
-          "The song copies Caesar's military victory chant word for word to mock Rome",
-          "It is composed exclusively of Aramaic proverbs attributed to King Solomon",
-          "Though titled the Song of Moses and the Lamb, its lyrics weave a mosaic of OT hymns (Deut 32, Ps 86, Ps 111, Jer 10) celebrating God's works and global worship",
-          "It forbids Gentile believers from joining Israel's choir until the temple is rebuilt",
+          "The anthem mirrors Caesar's civic victory hymn verbatim to invert imperial propaganda through ironic parody",
+          "It adapts a collection of Aramaic wisdom proverbs attributed in Second Temple tradition to King Solomon",
+          "Its lyrics weave an Old Testament mosaic of hymns celebrating God's righteous works and global worship",
+          "It limits participation strictly to Israel's remnant until all nations adopt Sinai's ritual calendar",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Rev 15:3–4; Ps 86:9; Jer 10:7",
         explanation:
-          "Rather than copying Exod 15 verbatim, John blends Torah, Psalms, and Prophets into one unified New-Exodus hymn anchored in Moses and fulfilled in the Lamb.",
+          "Rather than copying Exod 15 verbatim, John blends Torah, Psalms, and Prophets (Deut 32:4, Ps 86:9, Ps 111:2, Jer 10:7) into one unified New-Exodus hymn anchored in Moses and fulfilled in the Lamb.",
       },
       {
         prompt:
           "What distinctive nuance does the rare Greek adjective hosios (G3741) carry at the pivot of Revelation 15:4 ('You alone are holy')?",
         options: [
           "Unwavering covenant loyalty, faithfulness, and uncorrupted goodness",
-          "Physical ceremonial distance from ordinary food and clothing",
-          "Purely intellectual superiority over ancient Greek philosophers",
-          "Ritual speed required to complete morning animal sacrifices",
+          "Strict ceremonial distance from ordinary food and daily labor",
+          "Contemplative wisdom surpassing classical Hellenic schools",
+          "Scrupulous precision observed during daily temple offerings",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Rev 15:4",
         explanation:
-          "Applied to God only twice in the NT (Rev 15:4; 16:5), hosios stresses faithful covenant goodness alongside transcendent holiness.",
+          "Applied to God only twice in the NT (Rev 15:4; 16:5), hosios (G3741) stresses faithful covenant goodness alongside transcendent holiness.",
       },
       {
         prompt:
           "What striking omission shapes the pastoral focus of the overcomers' victory song in Revelation 15:3–4?",
         options: [
-          "It leaves out any mention of God's justice toward oppressors",
-          "It omits any reference to the nations coming to worship",
-          "It avoids mentioning the Lamb in order to honor Moses exclusively",
-          "It never mentions the beast once—fixing attention completely on God's works, ways, holiness, and revealed justice",
+          "It omits any reference to vindicating justice enacted on behalf of suffering communities across history",
+          "It leaves unmentioned the prophetic expectation that Gentile nations will gather to worship before God",
+          "It refrains from naming the Lamb directly in order to keep dramatic focus solely upon Moses' Red Sea song",
+          "It never mentions the beast once, fixing attention solely on God's works, ways, holiness, and justice",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
@@ -1034,46 +1034,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the choice of kainos (in 'all things new,' Rev 21:5) paired with Romans 8:21 shape our hope for physical creation?",
         options: [
-          "It teaches that physical matter is permanently flawed and souls will float without bodies forever",
-          "It signals a temporary repair lasting only until another cosmic cycle begins",
-          "It implies God erases every personal memory of loved ones from former earthly life",
-          "It foregrounds qualitative renewal and restoration—God redeems and glorifies His creation rather than abandoning it",
+          "It confirms material creation remains inherently flawed and souls will dwell disembodied apart from earth",
+          "It indicates a temporary repair lasting merely until a subsequent cycle of cosmic decline repeats",
+          "It suggests God replaces former creation and human memory entirely with an unrelated spiritual order",
+          "It foregrounds qualitative renewal, showing God redeems and glorifies creation rather than abandoning it",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Rev 21:1, 5; Rom 8:21",
         explanation:
-          "In eschatological usage (Isa 65:17 LXX; Rev 21:5), kainos stresses transformed, renewed quality—rescuing the cosmos from decay rather than discarding God's handiwork.",
+          "In eschatological usage (Isa 65:17 LXX; Rev 21:5), kainos (G2537) stresses transformed, renewed quality—rescuing the cosmos from decay (Rom 8:21) rather than discarding God's handiwork.",
       },
       {
         prompt:
           "Why is the plural reading laoi autou ('His peoples') found in Codex א and A at Revelation 21:3 so striking compared to the singular 'people' in later copies?",
         options: [
-          "It hints that Israel's ancient covenant broke into competing religious factions",
-          "It signals that salvation applies strictly to angels rather than human families",
-          "It intentionally widens Israel's classic singular covenant formula to celebrate redeemed nations and cultures dwelling together with God",
-          "It proves scribes confused plural and singular endings throughout Revelation",
+          "It implies Israel's unified covenant family fractures permanently into competing regional assemblies",
+          "It suggests redeemed heavenly angels rather than diverse human nations constitute God's future dwelling",
+          "It widens Israel's classic singular covenant formula to celebrate redeemed nations dwelling with God",
+          "It reflects a minor grammatical slip repeated regularly across early uncial copies of Revelation",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Rev 21:3",
         explanation:
-          "Because scribes would naturally harmonize toward the familiar OT singular (e.g., Ezek 37:27), the harder plural laoi powerfully affirms multiethnic diversity inside the one covenant dwelling.",
+          "Because scribes would naturally harmonize toward the familiar OT singular (e.g., Ezek 37:27), the harder plural laoi autou (G2992, Codex א, A, NA28) powerfully affirms multiethnic diversity inside the one covenant dwelling.",
       },
       {
         prompt:
           "What Old Testament architectural shape does the New Jerusalem replicate in Revelation 21:16, explaining why John sees no inner temple in v. 22?",
         options: [
-          "A flat rectangular courtyard echoing the outer court of the Gentiles",
-          "A perfect cube matching the Holy of Holies (1 Kgs 6:20)—because the entire city IS God's direct dwelling place",
-          "A domed stone rotunda mirroring the Pantheon in Rome",
-          "A stepped Mesopotamian ziggurat reaching upward toward the stars",
+          "A broad rectangular courtyard mirroring the outer Gentile perimeter",
+          "A perfect cube matching the Holy of Holies, since the entire city IS God's direct dwelling",
+          "A domed rotunda echoing classical Roman imperial architecture",
+          "A stepped Mesopotamian ziggurat elevating sacred priestly chambers high above ordinary city streets",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Rev 21:16, 22; 1 Kgs 6:20",
         explanation:
-          "Only the Holy of Holies was cubed in OT architecture; scaling it to 12,000 stadia cubed declares that separation is gone and God's presence fills the whole city.",
+          "Only the Holy of Holies was cubed in OT architecture (1 Kgs 6:20); scaling it to 12,000 stadia cubed declares that separation is gone and God's presence fills the whole city.",
       },
     ],
     reflectionPrompt:
@@ -1190,46 +1190,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which classic Old Testament limitation experienced by Moses finds joyful reversal in Revelation 22:4?",
         options: [
-          "Exodus 33:20 ('no one may see My face and live') overturned into 'and they will see His face'",
-          "Israel's ban against eating unleavened bread during Passover week",
-          "Moses' inability to cross the Red Sea before Miriam played her tambourine",
-          "The instruction requiring bronze poles to lift the desert tabernacle curtains",
+          "Exodus 33:20's ban against seeing God's face overturned into direct communion",
+          "Leviticus 16's annual limit restricting veil entry to one high priest alone",
+          "Numbers 6's priestly blessing withheld during wilderness covenant rebellion",
+          "Deuteronomy 34's boundary keeping Moses from entering Canaan directly",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Rev 22:4; Exod 33:20",
         explanation:
-          "Where sin once barred even Moses from beholding God's unveiled face, the Lamb's removal of the curse brings redeemed servants into direct eternal communion.",
+          "Where sin once barred even Moses from beholding God's unveiled face (Exod 33:20), the Lamb's removal of the curse brings redeemed servants into direct eternal communion ('and they will see His face,' opsontai to prosōpon autou, G4383).",
       },
       {
         prompt:
           "What subtle grammatical witness to high Christology appears in Revelation 22:3–4?",
         options: [
-          "John switches exclusively to Hebrew verbs whenever naming the Lamb",
-          "After naming both 'God and the Lamb' on one shared throne, John uses strictly singular pronouns ('Him,' 'His face,' 'His name')",
-          "The verse describes two separate thrones placed at opposite ends of the city",
-          "The Lamb bows beside the servants while God alone receives priestly service",
+          "John shifts into uninflected Semitic verbs when naming the Lamb",
+          "After naming God and the Lamb on one shared throne, John uses strictly singular pronouns",
+          "The scene places two thrones on opposite banks of the crystal river",
+          "The Lamb stands beside the servants offering priestly homage while God alone sits enthroned above",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Rev 22:3–4",
         explanation:
-          "Pairing two persons with one throne and singular pronouns (autō / autou) binds Father and Lamb inside the single divine identity receiving sacred latreia.",
+          "Pairing two persons with one throne and singular pronouns (autō / autou) binds Father and Lamb inside the single divine identity receiving sacred latreia (G3000).",
       },
       {
         prompt:
           "Why should scholars avoid reading 'healing of the nations' (therapeian, Rev 22:2) as proof that diseases linger in the New Creation?",
         options: [
-          "Because the Greek word actually translates as 'silver taxation'",
-          "Because the tree loses all its leaves permanently after the first harvest",
-          "Because the leaves are metaphorical only for angels, not human nations",
-          "Because Rev 21:4 already abolished death and pain; echoing Ezek 47:12, the phrase depicts overflowing vitality, wholeness, and restored harmony",
+          "Because in late Koine papyri therapeia shifted strictly to mean civic taxation paid by former nations",
+          "Because Ezekiel describes the riverside trees shedding their seasonal foliage permanently after one harvest",
+          "Because the symbolic leaves apply strictly to angelic caretakers tending the garden rather than humanity",
+          "Because pain and death ended in chapter 21, so the phrase echoes Ezekiel 47:12's vitality and wholeness",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Rev 22:2; Ezek 47:12",
         explanation:
-          "Interpreted within its immediate literary context (21:4; 22:3) and Ezekiel 47:12 background, therapeian celebrates sustained health and life rather than recurring sickness.",
+          "Interpreted within its immediate literary context (21:4; 22:3) and Ezekiel 47:12 background, therapeian (G2322) celebrates sustained health, harmony, and life rather than recurring sickness.",
       },
     ],
     reflectionPrompt:
@@ -1350,46 +1350,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does John 1:1–3 use the contrast between imperfect ēn ('was') and aorist egeneto ('came into being') to echo Genesis 1:1?",
         options: [
-          "It argues that the Word gradually evolved into divinity during the Exodus",
-          "It proves John rejected the historical reality of Genesis 1's material cosmos",
-          "It distinguishes the uncreated, already-existing Word (ēn) from every created thing that came into being through Him (egeneto)",
-          "It restricts Christ's creative role strictly to forming human spirits rather than galaxies",
+          "It portrays the Logos ascending gradually into divine standing during Israel's historic Exodus deliverance",
+          "It signals John distanced his prologue from the concrete material creation narrated in Genesis 1",
+          "It distinguishes the uncreated, already-existing Word from every created thing made through Him",
+          "It restricts the Word's creative agency strictly to rational human minds rather than physical galaxies",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "John 1:1–3; Gen 1:1",
         explanation:
-          "Placing ēn on the Word and egeneto on 'all things' draws the sharpest possible line between the uncreated Creator and everything brought into existence.",
+          "Placing imperfect ēn (G1510) on the Word and aorist egeneto on 'all things' draws the sharpest possible line between the uncreated Creator and everything brought into existence.",
       },
       {
         prompt:
           "Why does careful Greek grammar reject both 'the Word was a god' and Sabellian confusion ('the Word is the Father') in John 1:1c (kai theos ēn ho logos)?",
         options: [
-          "Because the sentence lacks any verb linking the two nouns",
-          "Because John uses an article on ho logos while making anarthrous theos qualitative—affirming full shared divine essence alongside personal distinction (pros ton theon)",
-          "Because Greek never permits definite articles on the noun logos",
-          "Because the phrase was borrowed verbatim from Homer's Iliad",
+          "Because the clause omits a finite linking verb, leaving predicate emphasis wholly dependent on context",
+          "Because articular ho logos and qualitative anarthrous theos affirm shared deity alongside personal distinction",
+          "Because classical Greek grammar strictly forbids pairing definite articles beside the philosophical noun logos",
+          "Because the line echoes an unattested Aramaic paraphrase that collapses Father and Son into one mode",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "John 1:1",
         explanation:
-          "Qualitative anarthrous predicate nominative theos guards full deity without collapsing personal distinction between the Word and the Father.",
+          "Qualitative anarthrous predicate nominative theos guards full deity without collapsing personal distinction between the Word and the Father (pros ton theon, 'face to face with God').",
       },
       {
         prompt:
           "Which Old Testament grammatical fact sharpens John's claim that all things were made through the Word?",
         options: [
-          "Hebrew Qal bārāʾ ('created,' Gen 1:1) takes only God as its subject throughout Scripture",
-          "Genesis 1:1 omits any mention of heaven or earth",
-          "Hebrew verbs never distinguish singular from plural subjects",
-          "God relied on pre-existing chaos deities to speak light into being",
+          "Hebrew Qal bārāʾ for creating takes God alone as its subject throughout Scripture",
+          "Genesis 1:1 frames creation as ordering chaos waters without divine speech",
+          "Hebrew verbs never distinguish singular agents from plural council subjects",
+          "LXX replaced bārāʾ with passive verbs denoting impersonal cosmic emanation",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Gen 1:1; John 1:3",
         explanation:
-          "Reserving Qal bārāʾ strictly for God makes John 1:3's claim ('not one thing came into being without Him') an unmistakable declaration of Christ's deity.",
+          "Reserving Qal bārāʾ (H1254) strictly for God (ʾĔlōhîm) makes John 1:3's claim ('not one thing came into being without Him,' di' autou) an unmistakable declaration of Christ's deity.",
       },
     ],
     reflectionPrompt:
@@ -1506,46 +1506,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does First John 4:10 ('He loved us and sent His Son as an atoning sacrifice, hilasmos') resolve the sacred tension embedded in Exodus 34:7?",
         options: [
-          "By canceling God's holiness so that sin no longer carries any moral weight",
-          "By showing that God Himself absorbs the righteous cost of sin in Christ—keeping both merciful forgiveness (ḥesed) and just righteousness intact",
-          "By teaching that the God of Sinai retired and handed authority to a kinder deity",
-          "By advising believers to offer renewed animal sacrifices to complete Christ's work",
+          "By softening divine holiness so willful rebellion no longer bears genuine moral accountability before God",
+          "By showing God absorbs sin's righteous cost in Christ, keeping both mercy and justice intact",
+          "By replacing Sinai's covenant character with an unrelated deity revealed exclusively in the New Testament",
+          "By requiring ongoing ceremonial offerings alongside Christ's death to complete reconciliation before the Father",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Exod 34:6–7; 1 John 4:10",
         explanation:
-          "Where Exod 34:7 holds forgiveness and justice side by side, 1 John 4:10 (and Rom 3:25–26) reveals Calvary as the exact place mercy and righteousness meet.",
+          "Where Exod 34:7 holds forgiveness (ḥesed, H2617) and justice side by side, 1 John 4:10 (and Rom 3:25–26) reveals Calvary as the exact place mercy and righteousness meet in hilasmos (G2434).",
       },
       {
         prompt:
           "What concrete Hebrew bodily metaphor lies behind the phrase ʾereḵ ʾappayim ('slow to anger') in Exodus 34:6?",
         options: [
-          "Literally 'long of nostrils'—contrasting God's patient restraint against the flaring heat of quick anger",
-          "Literally 'swift of footsteps'—depicting immediate punishment of nations",
-          "Literally 'heavy of eyelids'—suggesting God ignores evil deeds",
-          "Literally 'broad of shoulders'—highlighting military armor strength",
+          "Literally long of nostrils, contrasting patient restraint against the heat of quick anger",
+          "Literally swift of footsteps, evoking decisive divine intervention against rival empires",
+          "Literally heavy of eyelids, portraying forbearance while delaying final moral reckoning",
+          "Literally broad of shoulders, symbolizing martial strength defending covenant borders",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Exod 34:6",
         explanation:
-          "Hebrew ʾap denotes both 'nose' and 'anger'; calling God 'long-nosed' gives unforgettable imagery to His unhurried patience after Israel's golden-calf failure.",
+          "Hebrew ʾap (H639) denotes both 'nose' and 'anger'; calling God 'long-nosed' (ʾereḵ ʾappayim, H750) gives unforgettable imagery to His unhurried patience after Israel's golden-calf failure.",
       },
       {
         prompt:
           "Why does careful reading insist on John's exact word order 'God is love' (1 John 4:8) rather than flipping it to 'love is God'?",
         options: [
-          "Because Greek grammar forbids nouns without articles from opening sentences",
-          "Because John borrowed the phrase directly from Babylonian wedding hymns",
-          "Because God's own righteous self-giving cross defines agapē, rather than letting human feelings redefine God",
-          "Because the verb estin always reverses subject and predicate in Koine Greek",
+          "Because classical Greek syntax prohibits nouns lacking definite articles from serving as clause subjects",
+          "Because John mirrors ancient Near Eastern bridal hymns reversing usual subject-predicate order for rhyme",
+          "Because God's righteous self-giving cross defines agapē, rather than human feelings redefining God",
+          "Because the Koine linking verb estin invariably forces readers to invert the surrounding nouns",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "1 John 4:8–10",
         explanation:
-          "Defining love by God's character and Calvary's hilasmos prevents culture from turning subjective passions or desires into an idol.",
+          "Defining love (agapē, G26) by God's character and Calvary's hilasmos prevents culture from turning subjective passions or desires into an idol.",
       },
     ],
     reflectionPrompt:
@@ -1662,46 +1662,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What major archaeological discovery decisively disproves claims that Christians rewrote Isaiah 53 after Jesus' crucifixion?",
         options: [
-          "The Code of Hammurabi discovered at Susa",
-          "The Rosetta Stone unearthed in Egypt's Nile delta",
-          "The Cyrus Cylinder celebrating Babylon's fall",
-          "The Great Isaiah Scroll (1QIsaᵃ, c. 125 BC) at Qumran, preserving Isaiah 53 essentially intact before Christ's birth",
+          "The ancient Code of Hammurabi cataloging cuneiform legal restitution principles from Susa",
+          "The trilingual Rosetta Stone unlocking Egyptian monumental royal inscriptions in the delta",
+          "The clay Cyrus Cylinder recounting Persian restoration policies for exiled regional peoples",
+          "The Great Isaiah Scroll from Qumran, preserving Isaiah 53 intact over a century before Christ",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Isa 53:5–6",
         explanation:
-          "Predating Christianity by over a century, 1QIsaᵃ matches the Masoretic text of Isaiah 53 with remarkable fidelity.",
+          "Predating Christianity by over a century (1QIsaᵃ, carbon-dated c. 125 BC), the Great Isaiah Scroll matches the Masoretic text of Isaiah 53—including its singular wound (ḥăḇûrāṯô)—with remarkable fidelity.",
       },
       {
         prompt:
           "What sacrificial nuance does the Greek verb anēnenken ('bore/carried up,' 1 Pet 2:24) carry from LXX Isaiah 53:12?",
         options: [
-          "It describes sweeping ashes down into a valley outside the city walls",
-          "It acts as the technical cultic verb for a priest carrying a sacrifice up onto the altar—here uniting altar and wooden tree (xylon)",
-          "It means hiding sin temporarily beneath a stone until the next Passover",
-          "It refers purely to carrying timber for constructing a synagogue roof",
+          "It evokes the Levitical duty of sweeping spent altar ashes outside the camp into a clean valley",
+          "It acts as the cultic verb for carrying a sacrifice up onto the altar, uniting altar and tree",
+          "It pictures concealing unconfessed transgression beneath memorial stones until the next annual Passover",
+          "It designates ordinary artisan labor hoisting cedar crossbeams onto Jerusalem's reconstructed sanctuary roof",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "1 Pet 2:24; Isa 53:12; Deut 21:23",
         explanation:
-          "Using anapherō casts Christ simultaneously as Priest offering up and Sacrifice lifted onto the altar-tree.",
+          "Using anapherō (anēnenken, G399) alongside xylon (G3586) casts Christ simultaneously as Priest offering up and Sacrifice lifted onto the altar-tree.",
       },
       {
         prompt:
           "How does Peter's immediate context in 1 Peter 2:24–25 focus the healing promised by Christ's singular bruise (tō mōlōpi)?",
         options: [
-          "Strictly on miraculous physical longevity in the Roman Empire",
-          "On gaining political immunity from Roman civic taxation",
-          "On turning straying sheep away from sin into righteous living under the Shepherd and Overseer of their souls",
-          "On replacing Israel's historical Exodus with a new calendar",
+          "Strictly on guaranteed physical healing across Roman assemblies",
+          "On securing civic exemption from imperial cult obligations",
+          "On turning straying sheep from sin into righteous living under the Shepherd of their souls",
+          "On replacing Israel's historic Red Sea deliverance entirely with a novel Gentile liturgical calendar",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "1 Pet 2:24–25; Isa 53:5–6",
         explanation:
-          "Keeping v. 24 ('dying to sins, living to righteousness') fused with v. 25 ('returned to the Shepherd') honors Peter's exact pastoral point without narrowing Isaiah's broader eschatological hope.",
+          "Keeping v. 24 ('dying to sins, living to righteousness') fused with v. 25 ('returned to the Shepherd and Overseer') honors Peter's exact pastoral point for Isaiah's singular bruise (tō mōlōpi, G3468) without narrowing Isaiah's broader eschatological hope.",
       },
     ],
     reflectionPrompt:
@@ -1818,46 +1818,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Hebrews 7 emphasize that the Melchizedek order predates Levi and Moses' Torah?",
         options: [
-          "To prove that Abraham's tithe established a superior, pre-Levitical royal priesthood uniting King and Priest forever without relying on Levitical genealogy",
-          "To argue that Moses disobeyed God when establishing the tribe of Levi",
-          "To require modern churches to rebuild a stone temple in Jerusalem",
-          "To suggest Jesus descended physically from Canaanite kings rather than Judah",
+          "Abraham's tithe established a pre-Levitical royal priesthood uniting King and Priest without Levitical lineage",
+          "It implies Moses exceeded divine instruction by separating Judah's crown from Levi's sanctuary priesthood",
+          "It directs post-exilic churches to restore stone-altar tithing inside a rebuilt Jerusalem sanctuary complex",
+          "It argues the Messiah traces biological lineage directly through Canaanite rulers rather than Judah's house",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Ps 110:4; Heb 7:1–17; Gen 14:18–20",
         explanation:
-          "Because Abraham blessed and tithed to Melchizedek centuries before Levi existed, the divine oath of Ps 110:4 installs a superior order not limited by mortal succession.",
+          "Because Abraham blessed and tithed to Melchizedek (Malḵî-Ṣeḏeq, H4442) centuries before Levi existed, the divine oath of Ps 110:4 installs a superior order not limited by mortal succession.",
       },
       {
         prompt:
           "What precise meaning does the rare Greek legal adjective aparabaton (G531, 'permanent') carry in Hebrews 7:24?",
         options: [
-          "Easily renewed every seven years during Jubilee celebrations",
-          "Temporary until earthly kings approve a new appointment",
-          "Non-transferable—a priesthood that never passes to a successor because Jesus lives forever",
-          "Reserved strictly for private family worship inside one's home",
+          "Renewable across seven-year cycles paralleling Israel's Sabbatical covenant release celebrations",
+          "Provisional until succeeding earthly monarchs ratify a fresh priestly ordination decree",
+          "Non-transferable, never passing to a successor because Jesus holds indestructible life forever",
+          "Confined strictly to private intercessory prayer conducted within faithful diaspora households",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Heb 7:23–25",
         explanation:
-          "Unlike mortal Levitical priests whose deaths constantly interrupted ministry, Christ's indestructible life keeps His priesthood unbroken and permanent.",
+          "Unlike mortal Levitical priests whose deaths constantly interrupted ministry, Christ's indestructible life keeps His aparabaton (G531) priesthood unbroken and permanent.",
       },
       {
         prompt:
           "How did Jesus Himself use Psalm 110:1 ('The LORD said to my Lord') when questioning religious leaders in Matthew 22:41–46?",
         options: [
-          "To prove that David secretly opposed the coming of a Messiah",
-          "To argue that Psalm 110 refers exclusively to King Hezekiah's recovery",
-          "To demonstrate that kings in Israel were permitted to burn temple incense",
-          "To show that the Messiah must be vastly greater than a mere human descendant of David, since David himself calls Him 'my Lord'",
+          "To suggest David's oracle cautiously resisted royal expectations surrounding a coming messianic heir",
+          "To argue the opening oracle addressed King Hezekiah's miraculous recovery strictly within eighth-century Judah",
+          "To establish precedent permitting Israelite monarchs to burn incense lawfully inside the temple sanctuary",
+          "To show the Messiah surpasses a mere human descendant of David, since David calls Him Lord",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Ps 110:1; Matt 22:41–46",
         explanation:
-          "The most-quoted OT psalm in the NT reveals both royal descent and transcendent Lordship in one single oracle formula.",
+          "The most-quoted OT psalm in the NT (nǝʾum YHWH laʾăḏōnî) reveals both royal descent and transcendent Lordship in one single oracle formula.",
       },
     ],
     reflectionPrompt:
@@ -1974,10 +1974,10 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What two essential guardrails must always travel together in faithful biblical scholarship according to Luke 24:27, 32 and John 5:39?",
         options: [
-          "Speed-reading large chapters without checking any original context or background",
-          "Honest grammatical-historical reading of the text AND humble, Christ-centered devotion that warms the heart",
-          "Academic skepticism paired with rejecting Old Testament prophecy",
-          "Purely emotional impressions that override plain historical syntax",
+          "Rapid canonical surveying across large sections while bypassing original historical syntax and literary context",
+          "Honest grammatical-historical reading paired with humble, Christ-centered devotion that warms the heart",
+          "Detached academic criticism maintaining skeptical neutrality toward Old Testament prophetic anticipation",
+          "Subjective devotional intuition prioritized freely above plain historical grammar and covenant context",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
@@ -1989,31 +1989,31 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What does the precise Greek force of Paul's hapax adjective theopneustos (G2315) in 2 Timothy 3:16 emphasize?",
         options: [
-          "Human authors felt emotionally stirred like ancient Greek dramatists",
-          "Translation committees receive miraculous inspiration when revising English editions",
-          "Old Testament writings expire permanently once the Gospels are written",
-          "Scripture originates from God Himself—literally 'God-breathed out'—making it wholly trustworthy for teaching, reproof, correction, and training",
+          "Human authors wrote under heightened emotional inspiration parallel to classical Attic tragic poets",
+          "Subsequent translation committees share identical miraculous protection when updating vernacular editions",
+          "Old Testament scrolls served merely provisional value until apostolic Gospels replaced earlier covenant texts",
+          "Scripture comes from God Himself, breathed out by Him and trustworthy for teaching and training",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "2 Tim 3:16–17",
         explanation:
-          "Passive-oriented theopneustos highlights divine origin ('breathed out by God'), echoing creative breath imagery rather than mere human poetic feeling.",
+          "Passive-oriented theopneustos (G2315) highlights divine origin ('breathed out by God'), echoing creative breath imagery (Gen 1:2; 2:7) rather than mere human poetic feeling.",
       },
       {
         prompt:
           "Which key academic discipline takes its name directly from Luke 24:27's verb diermēneusen ('He explained/interpreted')?",
         options: [
-          "Hermeneutics—the art and discipline of faithful Scripture interpretation",
-          "Homiletics—the study of pulpit voice projection",
-          "Numismatics—the cataloging of ancient bronze coins",
-          "Paleography—the dating of medieval wax seals",
+          "Hermeneutics, the discipline of faithful Scripture interpretation",
+          "Homiletics, the art of structured congregational preaching",
+          "Epigraphy, the transcription of ancient stone inscriptions",
+          "Paleography, the dating of antique handwritten manuscripts",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Luke 24:27",
         explanation:
-          "Intensifying hermēneuō with dia-, diermēneusen literally models thorough, faithful interpretation centered on the risen Christ.",
+          "Intensifying hermēneuō with dia-, diermēneusen (G1329) literally models thorough, faithful interpretation centered on the risen Christ.",
       },
     ],
     reflectionPrompt:
@@ -2130,46 +2130,46 @@ export const SCHOLAR_DEEP_ERA_12_13: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Jesus' self-title 'the Root and the Offspring of David' (Revelation 22:16) encapsulate the mystery of His person?",
         options: [
-          "It merely repeats the same poetic metaphor twice without distinct nuance",
-          "It implies King David authored the book of Revelation under a pseudonym",
-          "As Root He precedes David as divine Source/Creator, while as Offspring He descends from David as true human Messiah",
-          "It contrasts the peaceful reign of Solomon against earlier judges",
+          "It functions primarily as synonymous poetic parallelism emphasizing royal Davidic descent without distinct nuance",
+          "It echoes Second Temple traditions attributing apocalyptic revelations pseudonymously to Israel's monarch David",
+          "As Root He precedes David as divine Source, while as Offspring He descends as human Messiah",
+          "It contrasts Solomon's peaceful dynasty against earlier tribal judges",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Rev 22:16; Isa 11:1, 10",
         explanation:
-          "Uniting rhiza (Source/origin) and genos (royal descendant) packs full deity and full humanity side by side onto the closing page of the canon.",
+          "Uniting rhiza (G4491, Source/origin, Isa 11:10) and genos (G1085, royal descendant) packs full deity and full humanity side by side onto the closing page of the canon.",
       },
       {
         prompt:
           "Which early Aramaic Christian prayer preserved in 1 Corinthians 16:22 stands directly behind Greek 'Erchou, Kyrie Iēsou' (Rev 22:20)?",
         options: [
-          "Maranatha ('Our Lord, come!')—uniting Hebrew Amen, Aramaic longing, and Greek benediction at the canon's close",
-          "Talitha koum ('Little girl, get up')",
-          "Eloi, eloi, lema sabachthani",
-          "Hosanna in the highest",
+          "Maranatha, uniting Hebrew Amen, Aramaic longing, and Greek benediction",
+          "Talitha koum, calling sleeping saints gently back into physical life",
+          "Eloi, eloi, lema sabachthani, echoing Psalm 22's final cry of lament",
+          "Hosanna in the highest, welcoming the Davidic King into Jerusalem",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Rev 22:20; 1 Cor 16:22",
         explanation:
-          "Both Paul and John pair the Aramaic-rooted cry for Christ's return immediately beside the benediction of the grace of the Lord Jesus.",
+          "Both Paul (1 Cor 16:22) and John (Rev 22:20) pair the Aramaic-rooted cry for Christ's return ('Our Lord, come!') immediately beside the benediction of the grace of the Lord Jesus.",
       },
       {
         prompt:
           "Despite minor manuscript expansions in Revelation 22:21 ('with all' vs. 'with all the saints' vs. 'with all of you'), what single gift-word anchors every witness of the Bible's final verse?",
         options: [
-          "Nomos (Law) — closing with a final demand to earn approval",
-          "Charis (Grace) — testifying that from Genesis' light to Revelation's dawn, salvation rests in free gift",
-          "Krima (Judgment) — ending strictly with dread before God's throne",
-          "Sigē (Silence) — concluding with the absence of further revelation",
+          "Nomos, closing the canon with an enduring demand to maintain covenant fidelity by law",
+          "Charis, testifying that from creation's light to eternal dawn, salvation rests in free gift",
+          "Krima, concluding Scripture with sober reverence before the final courtroom of judgment",
+          "Sigē, signaling the reverent cessation of further prophetic speech awaiting Christ's return",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Rev 22:21",
         explanation:
-          "Codex A's shorter meta pantōn best explains the liturgical expansions, yet every witness unanimously finishes Scripture anchored in hē charis tou kyriou Iēsou.",
+          "Codex A's shorter meta pantōn best explains the liturgical expansions, yet every witness unanimously finishes Scripture anchored in hē charis tou kyriou Iēsou (G5485, 'grace').",
       },
     ],
     reflectionPrompt:

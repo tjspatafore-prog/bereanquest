@@ -42,15 +42,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "Why did John purposefully *omit* the definite article *ho* before *theos* in 'the Word was God' (John 1:1c)?",
-        options: ["To make Him 'a lesser god'", "To express **full divine nature qualitatively** *without* erasing personal distinction from the Father (*modalism*).", "Greek typo", "Lack of ink"],
+        options: ["To signal the Word was a lesser created angel beside God", "To state divine nature without confusing Him with the Father", "To mirror Aramaic poetic phrasing lacking definite articles", "To treat divinity as an abstract idea rather than a Person"],
         correctIndex: 1,
-        explanation: "Brilliant, pinpoint Greek balancing *one divine essence* with *distinct Father & Son.*",
+        explanation: "Omitting the article ho before theos in John 1:1c avoids modalism (making Word and Father identical) while asserting qualitatively that everything God is, the Word is.",
       },
       {
         prompt: "What dual richness resonates inside *katelaben* (John 1:5: 'darkness has not ___ it')?",
-        options: ["Seen or smelled", "Both **'understood/grasped'** AND **'overpowered/extinguished'**.", "Built or torn", "Bought or sold"],
+        options: ["Either clearly seen or dimly smelled through thick incense", "Both understood and overpowered or extinguished by force", "Either rebuilt in stone or torn apart by temple sieges", "Both purchased at market and sold for silver tribute"],
         correctIndex: 1,
-        explanation: "Even the darkest midnight cannot blow out one single match of Christ's light.",
+        explanation: "Greek katelaben in John 1:5 carries a deliberate double meaning: darkness has neither comprehended the Light nor overcome/extinguished it.",
       },
     ],
     reflectionPrompt: "How does knowing *eternity past hummed with Father–Son love* (*pros ton theon*) reassure lonely moments?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle scope-surprise sits inside John the Baptist's words '*the sin of the world*' (John 1:29)?",
-        options: ["Only Judea", "Uses **singular *hamartian*** (all human sin as one crushed mass.) + **'*of the WORLD*' (*kosmos*)**—zero ethnic limit.", "Only past sins", "Only apostles"],
+        options: ["It restricts redemption strictly to Judea's faithful remnant", "Singular sin paired with world breaks past every border", "It covers solely past offenses committed before Sinai law", "It applies exclusively to John's inner circle of disciples"],
         correctIndex: 1,
-        explanation: "Good news breaking clean past Israel's borders straight to every tribe.",
+        explanation: "Singular hamartian ('the sin') gathers human rebellion into one weight, while tou kosmou ('of the world') erases ethnic boundaries completely.",
       },
       {
         prompt: "Which *four* Old Testament motifs converge inside Jesus' title 'Lamb of God'?",
-        options: ["Flood, Babel, David, Job", "**Gen 22 (Isaac's provided lamb), Exod 12 (Passover), Lev 16 (scape/atonement), and Isa 53 (Suffering Servant).**", "Ruth, Esther, Ezra, Neh", "Four rivers"],
+        options: ["Noah's flood, Babel's tower, David's harp, and Job's ashes", "Genesis 22, Passover, Yom Kippur, and Isaiah 53", "Ruth's vow, Esther's fast, Ezra's scroll, and Nehemiah's wall", "Eden's four rivers converging inside Abraham's valley"],
         correctIndex: 1,
-        explanation: "The entire OT sacrificial system pointed toward that riverside morning.",
+        explanation: "John 1:29 fuses Isaac's provided lamb (Gen 22:8), the Passover lamb (Exod 12), the Yom Kippur goat (Lev 16), and the silent Servant (Isa 53:7).",
       },
     ],
     reflectionPrompt: "Do you quietly live like **John 1:29** left *your* sins outside *'of the world'*—instead of letting the Lamb lift them?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What dual meaning makes Greek *anōthen* (John 3:3) brilliant—and confused Nicodemus?",
-        options: ["'Old' vs. 'young'", "**Both 'again' *and* 'from above'.** (New birth is a fresh start sourced *from heaven.*)", "'Fast' vs. 'slow'", "'Loud' vs. 'soft'"],
+        options: ["Either grown older in wisdom or remaining childlike in trust", "Both born again and born from above by heaven's gift", "Either moving swiftly onward or waiting quietly in stillness", "Both speaking boldly aloud or praying silently at night"],
         correctIndex: 1,
-        explanation: "Every religious reform fails—we need *heaven-sent* new life.",
+        explanation: "Greek anōthen holds a classic double meaning ('again' and 'from above'); Nicodemus heard only 'a second physical birth,' missing the heavenly origin.",
       },
       {
         prompt: "What comforting encouragement sits inside Nicodemus' 3-appearance journey across John (chs. 3, 7, 19)?",
-        options: ["He stayed hidden", "Slow, cautious seekers can blossom over time into **bold, generous, unashamed followers.**", "He opposed Paul", "He left Judea"],
+        options: ["He retreated quietly into fear after his midnight visit", "A cautious seeker can grow into bold, daylight devotion", "He later opposed Paul's mission during early Jerusalem trials", "He emigrated away from Judea before Passover week arrived"],
         correctIndex: 1,
-        explanation: "Be patient with friends walking slowly from night toward daylight.",
+        explanation: "Nicodemus moves from night (John 3) to cautious courtroom defense (John 7) to bold daylight devotion bringing ~75 pounds of spices (John 19:39).",
       },
     ],
     reflectionPrompt: "Who in your circle is a quiet *'John 3' seeker*—needing patient, warm conversation rather than rushed pressure?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What primary meaning of Greek *houtōs* sharpens John 3:16 ('God *so* loved')?",
-        options: ["'Slightly'", "'**In this way / in this costly manner**'—specifically defined by *giving His one-of-a-kind Son.*", "'Temporarily'", "'Secretly'"],
+        options: ["Slightly or gently, describing calm emotional affection", "In this manner, defined by giving His unique Son", "Temporarily, awaiting future confirmation inside the temple", "Secretly, concealing mercy behind veiled prophetic riddles"],
         correctIndex: 1,
-        explanation: "God never just *felt* love—He *demonstrated* it concretely on a cross.",
+        explanation: "Greek houtōs ('in this way / manner') points to the lifted bronze serpent (v. 14) and the costly gift of the Son—God demonstrated love concretely.",
       },
       {
         prompt: "Why does the Old Testament example of *Isaac* (Heb 11:17.) clarify Greek *monogenēs* ('only/one-and-only')?",
-        options: ["Isaac was older", "Abraham *also had Ishmael*, proving *monogenēs* means **'unique, one-of-a-kind, irreplaceably beloved'**—not 'created'.", "Isaac was Roman", "No link"],
+        options: ["Isaac was Abraham's eldest child born inside Ur of Chaldea", "Abraham also had Ishmael, so monogenēs means unique", "Isaac held Roman citizen adoption matching Caesar's heirs", "Hebrews applies monogenēs exclusively to angelic messengers"],
         correctIndex: 1,
-        explanation: "Precision Greek protects Christ's eternal unique Sonship.",
+        explanation: "Because Abraham had Ishmael too, LXX usage for Isaac (cf. Heb 11:17) proves monogenēs (mono + genos) means 'one-of-a-kind / uniquely beloved,' not 'created.'",
       },
     ],
     reflectionPrompt: "Read **John 3:16–17** aloud *slowly*—noticing **'to save, not condemn'** echoing over your own conscience.",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What dramatic Greek verb shift intensifies John 6:54–58 after listeners objected in v. 52?",
-        options: ["Changed to 'sleep'", "Jesus replaced ordinary *esthiō* ('eat') with graphic ***trōgō* ('crunch / chew / feed on')**—demanding whole-hearted reception.", "Replaced with 'watch'", "Used Aramaic"],
+        options: ["Softened the metaphor by switching to a verb meaning rest", "Replaced esthiō with graphic trōgō, meaning chew or feed", "Shifted to a milder verb urging listeners merely to observe", "Switched into Aramaic idioms avoiding any physical imagery"],
         correctIndex: 1,
-        explanation: "Faith isn't sampling Christ politely—it is taking Him in as your very life.",
+        explanation: "From John 6:54 onward, Jesus swaps polite esthiō ('eat') for raw trōgō ('crunch / chew / feed on'), refusing to shrink into a casual snack and demanding whole-hearted reception.",
       },
       {
         prompt: "Which verse in the same discourse ensures we don't misunderstand Jesus crassly (literal cannibalism)?",
-        options: ["v. 5", "**John 6:63** ('The Spirit gives life; the flesh counts for nothing. The *words* I have spoken to you are Spirit and life.')", "v. 12", "v. 1"],
+        options: ["Verse 5 questioning where crowds might buy barley loaves", "John 6:63 explaining His words are Spirit and life", "Verse 12 gathering leftover fragments inside wicker baskets", "Verse 1 noting Passover approached across the eastern lake"],
         correctIndex: 1,
-        explanation: "Always let a speaker finish the chapter before misreading a bold metaphor.",
+        explanation: "John 6:63 provides the interpretive key: 'The Spirit gives life; the flesh counts for nothing. The words I have spoken to you are Spirit and life.'",
       },
     ],
     reflectionPrompt: "Do you sometimes treat Jesus like *casual weekend flavoring* instead of **John 6's essential daily bread**?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What unique manuscript reality creates the two respected readings of John 7:37–38?",
-        options: ["Lost chapter", "**Original Greek manuscripts contained no commas or periods**, allowing readers to link 'from *his* heart' to **either the believer OR *Jesus Himself***.", "Wrong book", "Hebrew variant"],
+        options: ["A damaged parchment page missing the final half of v. 38", "Original Greek lacked commas, shifting whose heart flows", "Two rival canonical Gospels recorded opposing feast dates", "A late Hebrew margin gloss entered Western Latin Bibles"],
         correctIndex: 1,
-        explanation: "Linking it directly to **Jesus** echoes Exod 17's struck rock, Ezek 47's temple, and John 19:34's side.",
+        explanation: "Unpunctuated Greek lets readers link 'from his heart' either to the believer or directly to Jesus—echoing Exodus 17's struck rock, Ezekiel 47's temple, and John 19:34's pierced side.",
       },
       {
         prompt: "What living temple reality does John explicitly explain the 'rivers of living water' symbolize (v. 39)?",
-        options: ["Rainstorms", "**The Holy Spirit**, poured out once Jesus was glorified.", "Jordan River", "Siloam"],
+        options: ["Heavy autumn rainstorms refilling dry Judean valley wadis", "The Holy Spirit poured out once Jesus was glorified", "The swollen Jordan River flooding past Jericho crossings", "The golden pitcher drawn daily from the Pool of Siloam"],
         correctIndex: 1,
-        explanation: "Every feast ritual simply pointed straight to Pentecost.",
+        explanation: "John 7:39 settles the imagery explicitly: the 'rivers of living water' symbolized the Holy Spirit, poured out in the new Pentecost era after Christ's glorification.",
       },
     ],
     reflectionPrompt: "Where are you running *dry* trying to pour out rivers yourself—instead of coming back to **v. 37 to drink**?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What sharp Greek verb contrast makes John 8:58 ('before Abraham *was*, *I AM*') vastly bigger than claiming 'I'm older'?",
-        options: ["Both verbs match", "Abraham **'came into being' (*genesthai*, aorist)** inside time; Jesus **'I AM' (*egō eimi*, timeless present)**—echoing Exod 3:14.", "Both are future", "Aramaic slang"],
+        options: ["Both verbs use past tenses indicating equal created rank", "Genesthai marks created birth; egō eimi marks timeless being", "Both clauses point forward toward an eschatological return", "The contrast reflects casual Aramaic slang without theology"],
         correctIndex: 1,
-        explanation: "He didn't claim mere antiquity—He claimed *uncreated divine eternity.*",
+        explanation: "Jesus contrasts Abraham's aorist genesthai ('came into being') with His own timeless present egō eimi ('I AM'), echoing Exodus 3:14 and Isaiah 43:10.",
       },
       {
         prompt: "What immediate reaction in John 8:59 confirms the crowd understood Jesus' words as a claim to deity?",
-        options: ["They laughed softly", "They immediately **picked up stones to execute Him** for blasphemy (Lev 24:16).", "They crowned Him", "They left quietly"],
+        options: ["They laughed dismissively at His strained Greek phrasing", "They grabbed stones to execute Him for blasphemy", "They bowed hastily and proclaimed Him David's new heir", "They departed silently back toward outer court gates"],
         correctIndex: 1,
-        explanation: "First-century ears needed zero footnote to recognize *egō eimi.*",
+        explanation: "Picking up stones (Leviticus 24:16 blasphemy penalty) proves first-century ears instantly recognized Jesus' egō eimi claim as divine identity.",
       },
     ],
     reflectionPrompt: "How does belonging to **the timeless *I AM*** steady your heart amid aging, change, and fleeting decades?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What richer shade distinguishes Greek *kalos* ('good', John 10:11) from *agathos*?",
-        options: ["'Cheap'", "'**Noble, admirable, heroically beautiful, authentic**'—contrasting the cowardly hired hand.", "'Strong'", "'Wealthy'"],
+        options: ["Affordable or humble, describing ordinary village wage earners", "Noble, admirable, and heroically beautiful in action", "Physically imposing, able to outrun approaching desert wolves", "Prosperous enough to pay multiple seasonal hired guards"],
         correctIndex: 1,
-        explanation: "Every stroke of the Cross displays the striking beauty of sacrificial love.",
+        explanation: "While agathos stresses moral uprightness, kalos highlights courageous nobility and beauty—contrasting the Shepherd who stays and dies with the fleeing mercenary.",
       },
       {
         prompt: "Who are the 'other sheep not of this pen' Jesus promises to gather in John 10:16?",
-        options: ["Angels", "**Gentile believers worldwide**—united with Jewish believers into *one flock under one Shepherd.*", "Samaritan priests only", "Animals"],
+        options: ["Heavenly angels awaiting summons around Zion's throne room", "Gentile believers united with Jews as one flock", "Samaritan priests preserving rival worship upon Gerizim", "Desert flocks grazing safely past Judea's southern border"],
         correctIndex: 1,
-        explanation: "Fulfilling Genesis 12:3 and Isaiah 49:6 inside one shared pasture.",
+        explanation: "John 10:16 announces one global flock (mia poimnē) under one Shepherd—uniting Gentile and Jewish believers to fulfill Genesis 12:3 and Ezekiel 34:23.",
       },
     ],
     reflectionPrompt: "Where do you tend to treat Christ's care like a *hired hand*—instead of resting inside His **unpaid, loyal heart**?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Greek grammar combination in John 10:30 (*hen esmen*) guards *both* unity and distinction between Father and Son?",
-        options: ["Both singular", "**Neuter *hen* ('one thing/essence' — *not* masculine 'one person')** paired with **plural verb *esmen* ('WE are').**", "Both past", "No verb"],
+        options: ["Both terms remain singular, fusing Father and Son into one", "Neuter hen marks one essence; plural esmen keeps two Persons", "Both verbs use past tenses pointing back to Sinai decrees", "The predicate omits its verb, leaving unity undefined"],
         correctIndex: 1,
-        explanation: "Every single syllable protects healthy Trinitarian orthodoxy.",
+        explanation: "Neuter hen ('one thing / essence,' not masculine heis) plus first-person plural esmen ('we are') simultaneously guards divine unity and personal distinction.",
       },
       {
         prompt: "How emphatically does Greek *ou mē apolōntai eis ton aiōna* guarantee believers' security in v. 28?",
-        options: ["'Possibly safe'", "Using the **strongest Greek double negative (*ou mē*)**: '**they shall *never, BY no MEANS* perish forever.**'", "'Only until fall'", "'If spotless'"],
+        options: ["It promises provisional safety while believers endure trials", "Double negative ou mē guarantees they never perish forever", "It restricts security strictly until the next autumn feast", "It conditions eternal life solely on spotless behavior"],
         correctIndex: 1,
-        explanation: "Eternal life rests inside *Christ's and the Father's* almighty hands.",
+        explanation: "Greek ou mē apolōntai eis ton aiōna employs the strongest possible double negation—holding believers permanently inside both the Son's and the Father's hands.",
       },
     ],
     reflectionPrompt: "How does picturing *double-hand security* (*Son + Father*) quiet fear about weak faith days?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What specific event finally triggered Jesus' declaration 'The *hour has come*.' in John 12:23?",
-        options: ["Herod's arrest", "**Gentile Greeks asking 'Sir, we want to see Jesus.'**—signaling the global harvest was ready.", "Passover rain", "Caiaphas' decree"],
+        options: ["Herod sending temple soldiers to seize Galilean pilgrims", "Gentile Greeks asking to see Jesus inside the court", "Heavy Passover rain interrupting evening candle rituals", "Caiaphas signing an urgent decree against Bethany friends"],
         correctIndex: 1,
-        explanation: "Every step of Jesus' death intentionally opened the door for *all* nations.",
+        explanation: "When Greeks (Hellēnes) came asking to see Him, Jesus declared the hour had arrived—signaling His death would unlock the global harvest for all nations (John 12:32).",
       },
       {
         prompt: "What eternal paradox anchors Jesus' wheat-kernel image in John 12:24–25?",
-        options: ["Save seeds in jars", "**Self-protective isolation stays *alone*; sacrificial surrender yields *abundant life and fruit*.**", "Never plant in spring", "Skip harvest"],
+        options: ["Hoarded seeds stay safest when stored inside sealed jars", "Clinging stays alone; sacrificial dying yields abundant fruit", "Spring sowing succeeds best when farmers avoid rocky hills", "Harvest joy depends solely on avoiding bitter winter cold"],
         correctIndex: 1,
-        explanation: "The Cross isn't tragedy—it is the planting of New Creation.",
+        explanation: "Using kokkos tou sitou ('wheat kernel') and wordplay on psychē ('life'), Jesus shows self-protection isolates while laying down life multiplies into harvest.",
       },
     ],
     reflectionPrompt: "Where do you feel tempted to keep *one tiny seed safe in a jar* instead of trusting **John 12:24** in the soil?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What warmer ancient reality does Greek *monai* ('rooms', John 14:2) convey far better than isolated 'mansions'?",
-        options: ["Separate islands", "**Spacious connected *rooms/suites* inside the Father's one shared family house** (echoing Galilean courtyard additions.)", "Hotels", "Tents"],
+        options: ["Distant marble islands reserved for honored solitary heroes", "Connected suites inside the Father's one shared home", "Temporary roadside inns sheltering pilgrims for one feast", "Woven desert tents pitched separately outside city walls"],
         correctIndex: 1,
-        explanation: "Derived from *menō* ('abide/dwell')—guaranteeing *closeness* forever, never solitary wealth.",
+        explanation: "Derived from menō ('abide / dwell'), monai echoes Galilean courtyard additions (insulae)—promising permanent closeness inside one Father's house rather than lonely mansions.",
       },
       {
         prompt: "What comforting goal crowns Jesus' promise 'I will come back' in John 14:3?",
-        options: ["Handing over gold keys", "'**To take you to be *with Me*, that you also may be where I am.**'", "Checking attendance", "Building walls"],
+        options: ["Handing over golden keys unlocking distant private estates", "Taking believers to Himself so they remain where He is", "Reviewing careful attendance ledgers beside heaven's gate", "Constructing taller courtyard walls guarding peaceful lawns"],
         correctIndex: 1,
-        explanation: "Eternity's supreme treasure is uninterrupted communion with Jesus Himself.",
+        explanation: "John 14:3 uses pros emauton ('to Myself'): heaven's ultimate reward is not real estate, but uninterrupted communion with Jesus Himself.",
       },
     ],
     reflectionPrompt: "How does picturing **one warm Courtyard Home** (instead of distant lonely mansions) reshape longing for heaven?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What ultimate diagnostic clue reveals the Holy Spirit's genuine work according to John 16:14?",
-        options: ["Loud noise only", "'**He will glorify *Me***'—always shining the spotlight cleanly onto **Jesus Christ**.", "Ignoring Scripture", "Promoting celebrity"],
+        options: ["Loud emotional displays crowding every weekly assembly", "He will glorify Me, shining the spotlight onto Jesus", "Setting aside written Scripture for newer ecstatic claims", "Elevating gifted speakers as celebrated community leaders"],
         correctIndex: 1,
-        explanation: "Wherever Jesus grows bigger and sweeter, the Spirit stands right in the center.",
+        explanation: "John 16:14 gives the Spirit's unmistakable signature: authentic Spirit work humbly shines the entire spotlight onto Jesus Christ.",
       },
       {
         prompt: "What core root defines 'sin' according to the Spirit's courtroom cross-examination in John 16:9?",
-        options: ["Small manners", "'**Because people do not believe in Me**'—rejecting the sole Savior God sent.", "Eating late", "Skipping festivals"],
+        options: ["Small breaches of social etiquette during synagogue meals", "Refusing to believe in Jesus as God's sent Savior", "Eating evening bread past prescribed Sabbath lamp hours", "Skipping annual regional pilgrimages toward Zion's gates"],
         correctIndex: 1,
-        explanation: "Faith in Jesus solves the deepest root—not merely trimming surface habits.",
+        explanation: "In John 16:9, the Spirit's courtroom cross-examination (elegchō) exposes sin at its deepest root: unbelief rejecting the sole Savior God sent.",
       },
     ],
     reflectionPrompt: "How does knowing *the Spirit handles courtroom convincing* lift anxious pressure off your conversations?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable truth about God's love closes Jesus' prayer in John 17:23?",
-        options: ["God tolerates us faintly", "'That the world may know that You **loved them *even as* You have loved Me.**'", "Love is reserved for 12", "Wait till heaven"],
+        options: ["God endures redeemed believers faintly out of duty", "The Father loves believers even as He loves His Son", "Such intimate affection applies solely to the twelve", "Believers must wait until resurrection before knowing love"],
         correctIndex: 1,
-        explanation: "United to Christ, believers share the *exact* royal affection of the Son.",
+        explanation: "John 17:23 uses kathōs ('even as'): united to Christ, believers share the very royal affection the Father lavishes on His eternal Son.",
       },
       {
         prompt: "What practical impact does Jesus directly link to visible Christian unity in John 17:21?",
-        options: ["Quieter buildings", "'**So that the world may believe** that You have sent Me.'", "Bigger walls", "Fewer churches"],
+        options: ["Quieter sanctuary halls free from theological debates", "So the world may believe the Father sent Jesus", "Stronger stone walls separating faithful house churches", "Fewer scattered congregations competing for local patrons"],
         correctIndex: 1,
-        explanation: "Petty division sabotages witness; reconciling love preaches louder than megaphones.",
+        explanation: "John 17:21 ties visible, reconciling Christian unity directly to apologetic witness—petty division weakens credibility while love proclaims Christ.",
       },
     ],
     reflectionPrompt: "Do you quietly assume God loves you *less warmly* than He loves Jesus—forgetting **John 17:23**?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What vital truth did soldiers falling backward at Jesus' words *egō eimi* (John 18:6) instantly prove?",
-        options: ["The ground was icy", "That **Jesus was never a helpless victim**—He surrendered completely *voluntarily* to save His flock.", "Torches exploded", "Judas tripped"],
+        options: ["Rain-slicked limestone sent the front rank sliding downhill", "Jesus was never helpless, surrendering freely to save His flock", "Exploding olive-oil torches startled the auxiliary guards", "Judas stumbled blindly against the front cohort's shields"],
         correctIndex: 1,
-        explanation: "One syllable showed who truly held all power in that dark olive grove.",
+        explanation: "When Jesus spoke egō eimi ('I AM,' John 18:6), an armed Roman speira fell back—proving His arrest happened entirely voluntarily, never by defeat.",
       },
       {
         prompt: "What tender Good-Shepherd priority did Jesus immediately enforce in John 18:8?",
-        options: ["Asking for horses", "'If you are looking for Me, then **let these men go**'—protecting His disciples from arrest.", "Negotiating bail", "Hiding Peter"],
+        options: ["Requesting borrowed horses to depart quickly toward Bethany", "Demanding His captors let His disciples go free", "Negotiating temporary bail before the high priest's guards", "Concealing Peter silently behind the olive press wall"],
         correctIndex: 1,
-        explanation: "Every step toward Calvary protected the fragile sheep behind Him.",
+        explanation: "In John 18:8, the Good Shepherd stepped straight into handcuffs while commanding 'let these men go,' shielding every fragile disciple from arrest.",
       },
     ],
     reflectionPrompt: "How does knowing **John 18:6** deepen awe at how *willingly* Jesus allowed Himself to be bound for you?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "Which evidence *inside John's own Gospel* cautions against rigidly splitting *agapaō* ('divine') from *phileō* ('lesser')?",
-        options: ["*Phileō* never occurs", "John uses ***phileō* for the Father's love for the Son (5:20)** and ***agapaō* for loving darkness (3:19)**—showing stylistic synonym variation.", "Peter spoke Latin", "Same word"],
+        options: ["Phileō never appears anywhere across John's Gospel text", "John uses phileō in 5:20 and agapaō for darkness in 3:19", "Peter replied solely in Latin idioms resisting word tiers", "Both questions repeated the exact same verb identically"],
         correctIndex: 1,
-        explanation: "Always verify word-study claims straight against the author's own wider usage.",
+        explanation: "John pairs four stylistic synonyms (agapaō/phileō, boskō/poimainō, arnia/probata, oida/ginōskō)—and uses phileō for the Father's love (5:20) and agapaō for loving darkness (3:19).",
       },
       {
         prompt: "What unmistakable pastoral drama gives John 21:15–17 its true emotional power?",
-        options: ["Fishing prices", "Jesus mirrors Peter's **three denials** with **three loving affirmations and three pastoral commissions.**", "Breakfast recipes", "Boat repairs"],
+        options: ["Negotiating morning market prices for Galilean catches", "Matching three denials with three affirmations and commissions", "Sharing practical lakeside recipes over burning charcoal", "Repairing frayed linen fishing nets beside shallow reeds"],
         correctIndex: 1,
-        explanation: "Grace never leaves repentance halfway—it puts Peter right back to work.",
+        explanation: "Rather than overstated verb tiers, John 21:15–17 shines because Jesus heals Peter's three denials with three loving affirmations and three pastoral commissions.",
       },
     ],
     reflectionPrompt: "Where do you appreciate *honest, context-checked Greek* sharpening the Gospel rather than sensational myths?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What structural roadmap does Acts 1:8 lay out for all 28 chapters of the Book of Acts?",
-        options: ["Alphabetical list", "**Jerusalem (chs. 1–7) → Judea & Samaria (chs. 8–12) → Ends of the earth (chs. 13–28).**", "Only Rome", "Twelve months"],
+        options: ["An alphabetical catalog listing every Mediterranean harbor", "Jerusalem, Judea and Samaria, then ends of the earth", "Twelve consecutive months tracking Paul's prison travels", "Rome alone as the sole destination closing Luke's record"],
         correctIndex: 1,
-        explanation: "Every chapter expands outward like concentric ripples across a pond.",
+        explanation: "Acts 1:8 sketches the entire 28-chapter roadmap: Jerusalem (chs. 1–7), Judea and Samaria (chs. 8–12), and ends of the earth (chs. 13–28).",
       },
       {
         prompt: "What did Greek *martys* ('witness', Acts 1:8) originally mean before acquiring the English sense 'martyr'?",
-        options: ["Soldier", "**Eyewitness giving honest courtroom testimony**—later earning the sense 'martyr' because so many died refusing to retract.", "Rich patron", "Scribe"],
+        options: ["A disciplined infantry soldier defending imperial roads", "An eyewitness giving honest courtroom testimony to facts", "A wealthy civic patron financing regional synagogue halls", "A trained scribe preserving official genealogical scrolls"],
         correctIndex: 1,
-        explanation: "You don't need every theological answer—just tell honestly what you witnessed.",
+        explanation: "Greek martys first meant a courtroom eyewitness; it only later acquired the English sense 'martyr' because so many witnesses refused to retract their testimony under death.",
       },
     ],
     reflectionPrompt: "Who inside *your* personal 'Jerusalem' (closest circle) needs a warm, honest witness of Christ's kindness?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What unmistakable clarity does Luke's word *dialektō* (Acts 2:6, 8) add to Pentecost's 'tongues'?",
-        options: ["Silence", "Crowd members literally heard **their own native hometown languages and dialects** declaring God's wonders.", "Only Greek", "Written notes"],
+        options: ["Complete liturgical silence echoing awe beside the altar", "Native hometown languages declaring God's mighty wonders", "Universal Koine Greek replacing every regional accent", "Quickly copied Hebrew notes distributed across pilgrims"],
         correctIndex: 1,
-        explanation: "Supernatural reversal of Babel's fractured communication.",
+        explanation: "Luke clarifies glōssais ('tongues') using tē idia dialektō ('in their own native dialect,' Acts 2:6, 8)—reversing Babel's confusion into intelligible praise.",
       },
       {
         prompt: "How does Pentecost's unity differ radically from the false unity chased at Babel (Gen 11)?",
-        options: ["Erasing all cultures", "Babel tried forcing uniform pride; **Pentecost unites diverse peoples *while honoring every language*.**", "Both failed", "Only priests spoke"],
+        options: ["Both stories erased distinct cultures to forge uniform law", "Babel forced uniform pride; Pentecost honors every tongue", "Both miracles scattered listeners permanently across seas", "Pentecost restricted speech strictly to trained priests"],
         correctIndex: 1,
-        explanation: "Forecasting **Revelation 7:9's** multicultural choir.",
+        explanation: "Where Babel attempted unity by erasing diversity in pride, Pentecost unites diverse peoples while honoring every language—forecasting Revelation 7:9.",
       },
     ],
     reflectionPrompt: "How does **Acts 2:6–11** celebrate *cultural and linguistic diversity* inside the church?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What richer depth distinguishes New Testament *koinōnia* (Acts 2:42) from casual social chatting?",
-        options: ["Just greeting", "**Deep partnership and shared life**—sharing burdens, joy, tables, and real material needs voluntarily.", "Secret club", "Paid dues"],
+        options: ["Brief polite greetings exchanged beside outer temple doors", "Deep shared life, burdens, tables, and voluntary generosity", "An exclusive secret association guarding mystery rituals", "Required annual membership dues funding civic banquets"],
         correctIndex: 1,
-        explanation: "True fellowship asks: *'Who at my table has an unspoken need?'*",
+        explanation: "Acts 2:42 uses koinōnia for deep partnership—bearing one another's burdens, meals, and genuine material needs voluntarily (kathoti an tis chreian eichen, v. 45).",
       },
       {
         prompt: "What charming picture lies behind the NT *hapax* phrase *aphelotēti kardias* ('sincere hearts', v. 46)?",
-        options: ["Golden vault", "**'Smooth, stone-free simplicity'**—uncomplicated, genuine joy free of hidden agendas or cliques.", "Locked gate", "High wall"],
+        options: ["A reinforced golden vault protecting shared church coins", "Smooth, stone-free simplicity free of hidden agendas", "A barred bronze gate shielding house churches from Rome", "High courtyard walls separating converts from neighbors"],
         correctIndex: 1,
-        explanation: "Sincere warmth made their faith irresistibly attractive to Jerusalem.",
+        explanation: "An NT hapax legomenon, aphelotēti kardias literally evokes a smooth, stone-free field—sincere, uncomplicated joy without cliques or jealousy.",
       },
     ],
     reflectionPrompt: "Which of **Acts 2:42's four pillars** (*teaching, fellowship, meals, prayer*) feels thinnest in your weekly rhythm?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What daring personal addition did Peter inject into Psalm 118:22 while addressing the Sanhedrin (Acts 4:11)?",
-        options: ["Skipped the verse", "Inserting '**by *YOU* builders**'—directly confronting the very council that rejected Jesus.", "Blamed Pilate only", "Changed stone to gold"],
+        options: ["He omitted the verse entirely to avoid offending elders", "He inserted by you builders, confronting the council directly", "He blamed Roman governor Pilate while excusing the priests", "He changed the rejected cornerstone into polished gold"],
         correctIndex: 1,
-        explanation: "Calling them to repentance right on the courtroom floor.",
+        explanation: "Quoting Psalm 118:22 in Acts 4:11, Peter adds hyph' hymōn ('by YOU builders'), turning the prophecy into a direct courtroom call to repentance.",
       },
       {
         prompt: "What astonished the council about Peter and John right after their sermon (Acts 4:13)?",
-        options: ["Their expensive robes", "Realizing these **un-credentialed, ordinary men** had unmistakable boldness—because **they had been *with Jesus.***", "Their Roman rank", "Their money"],
+        options: ["Their finely woven robes resembling wealthy priestly garb", "Ordinary un-credentialed men displaying boldness from Jesus", "Their unexpected Roman rank granting immunity from arrest", "Large silver donations offered freely beside Solomon's porch"],
         correctIndex: 1,
-        explanation: "Closeness to Jesus out-shines every worldly credential.",
+        explanation: "Greek agrammatoi kai idiōtai ('unschooled, ordinary') highlights that time spent with Jesus out-argued Jerusalem's finest credentials (Acts 4:13).",
       },
     ],
     reflectionPrompt: "Do people around you quietly notice *'they have been with Jesus'*—even without fancy titles?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What unique detail about Jesus' posture distinguishes Acts 7:55–56 from every other NT throne-vision?",
-        options: ["Kneeling", "Instead of *seated*, **Jesus is explicitly *STANDING* (*hestōta*)**—rising as Witness, Advocate, and Welcomer for Stephen.", "Walking east", "Sleeping"],
+        options: ["Kneeling quietly in solemn mourning beneath dark clouds", "Standing rather than seated, welcoming and advocating", "Walking slowly eastward past the heavenly crystal sea", "Resting still until final trumpet judgments sound aloud"],
         correctIndex: 1,
-        explanation: "Earth threw rocks; heaven gave a standing ovation.",
+        explanation: "Every other NT throne vision shows Jesus seated (Ps 110:1; Heb 1:3); only Acts 7:55–56 depicts Him standing (hestōta) to honor, advocate for, and welcome Stephen.",
       },
       {
         prompt: "What remarkable title distinction appears in Acts 7:56 (*'Son of Man'*)?",
-        options: ["Repeated 20× in Acts", "It is the **sole place outside the four Gospels** (except Rev) where *'Son of Man'* echoes Jesus' own Daniel 7:13 claim.", "Used by Peter", "Used by Pilate"],
+        options: ["It recurs twenty times across Luke's narrative in Acts", "It is the sole use outside the Gospels and Revelation", "Peter coined it first during his morning prison defense", "Pilate inscribed the phrase publicly over Golgotha's cross"],
         correctIndex: 1,
-        explanation: "Stephen died echoing Jesus' exact trial confession—and *forgiving* like Him too.",
+        explanation: "Acts 7:56 is the only place outside the four Gospels (plus Revelation's visions) where 'Son of Man' echoes Jesus' own Daniel 7:13 claim.",
       },
     ],
     reflectionPrompt: "Who watching *your* patience under unfairness might be a quiet future *'Saul'* softened by grace?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What vital future Pauline doctrine was literally born out of Jesus' question 'Why do you persecute *ME*?' (Acts 9:4)?",
-        options: ["Law-keeping", "**Mystical union with Christ / Church as the *Body of Christ***—what hits believers hits Jesus personally.", "Temple taxes", "Celibacy"],
+        options: ["Strict Torah preservation guiding early diaspora synagogues", "Union with Christ, viewing the church as His Body", "Annual temple tribute shared among Mediterranean saints", "Mandatory celibacy taught across early missionary teams"],
         correctIndex: 1,
-        explanation: "Head and body share *one inseparable life.*",
+        explanation: "Hearing 'Why do you persecute ME?' (Acts 9:4) planted the seed of Paul's entire 'in Christ' theology—Head and Body share one inseparable life.",
       },
       {
         prompt: "Which Old Testament pattern echoes inside Jesus calling Saul's name *twice* ('Saul, Saul.')?",
-        options: ["Curse formulas", "God's great **calling moments**: *Abraham, Abraham · Moses, Moses · Samuel, Samuel.*", "Funeral dirges", "Battle cries"],
+        options: ["Covenant curse formulas pronounced before battle arrays", "Great prophetic calling moments like Abraham and Moses", "Solemn funeral dirges sung beside limestone family tombs", "Tribal battle cries rallying Israel against eastern raids"],
         correctIndex: 1,
-        explanation: "Right at his lowest crime, grace drafted Saul into the prophetic lineage.",
+        explanation: "Doubling the name ('Saul, Saul') echoes God's great calling moments—Abraham, Abraham (Gen 22:11), Moses, Moses (Exod 3:4), and Samuel, Samuel (1 Sam 3:10).",
       },
     ],
     reflectionPrompt: "Who feels *far too hostile* to pray for today—until you remember **Saul on the Damascus highway**?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "Which three Old Testament texts did Paul weave together proving Jesus' resurrection in Acts 13:33–35?",
-        options: ["Gen 1, Josh 1, Est 4", "**Psalm 2:7, Isaiah 55:3, and Psalm 16:10.**", "Job 1, Prov 3, Ecc 1", "Jonah 1, Amos 1, Nah 1"],
+        options: ["Genesis 1, Joshua 1, and Esther 4 on royal providence", "Psalm 2:7, Isaiah 55:3, and Psalm 16:10", "Job 1, Proverbs 3, and Ecclesiastes 1 on wisdom", "Jonah 1, Amos 1, and Nahum 1 on foreign nations"],
         correctIndex: 1,
-        explanation: "Confirming Easter stood squarely at the climax of Israel's royal promises.",
+        explanation: "In Acts 13:33–35, Paul weaves Psalm 2:7 (enthronement), Isaiah 55:3 (David's sure mercies), and Psalm 16:10 (no decay) to anchor Easter in Israel's promises.",
       },
       {
         prompt: "What massive advantage of faith in Jesus over the Law of Moses does Acts 13:39 proclaim?",
-        options: ["Shorter sermons", "Being **justified from *everything***—even sins Moses' sacrificial system could never clear.", "No prayers", "Free land"],
+        options: ["Shorter synagogue homilies suited to Roman travelers", "Justification from everything Moses' law could never clear", "Complete exemption from weekly prayers and fasting vows", "Direct inheritance of fertile parcels across Galatia"],
         correctIndex: 1,
-        explanation: "No guilty memory sits outside Jesus' clearing verdict.",
+        explanation: "Acts 13:39 anticipates Romans: faith in the risen Christ justifies from everything (apō pantōn), even defiant sins Moses' sacrifices could never remove.",
       },
     ],
     reflectionPrompt: "Is there one stubborn guilt you quietly treat as *outside* **Acts 13:39's *'EVERYTHING'***?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable oxymoron did James speak to Jewish elders in Acts 15:14?",
-        options: ["'Build two temples'", "Combining *ethnē* ('outsider Gentiles') with ***laos* (Israel's exclusive covenant title.)**—'a *people* from the nations.'", "'Skip Amos'", "'Rename Rome'"],
+        options: ["Urging churches to build two separate marble temples", "Calling Gentiles a laos, Israel's exclusive covenant title", "Skipping Amos entirely to rely solely on Greek philosophy", "Renaming Imperial Rome as Israel's new prophetic capital"],
         correctIndex: 1,
-        explanation: "Every ear in Jerusalem felt the earthquake of grace tearing down the ethnic wall.",
+        explanation: "For 1,400 years LXX laos denoted Israel and ethnē denoted outsiders; James' phrase 'a people (laos) from the nations (ex ethnōn)' announced a seismic grace-quake.",
       },
       {
         prompt: "What Hebrew version of Peter's name did James intentionally use in Acts 15:14?",
-        options: ["Cephas", "**Symeon** (honoring deep Jewish covenant roots right while welcoming Gentiles.)", "Marcus", "Paulus"],
+        options: ["Cephas, preserving Jesus' original Aramaic nickname", "Symeon, echoing deep Jewish roots while welcoming Gentiles", "Marcus, nodding politely toward Roman diaspora visitors", "Paulus, matching his traveling companion's Latin name"],
         correctIndex: 1,
-        explanation: "Rooted in Israel's story, blossoming globally.",
+        explanation: "Calling Peter by his Hebrew name Symeon (Acts 15:14) grounds radical Gentile inclusion squarely inside Israel's covenant heritage.",
       },
     ],
     reflectionPrompt: "Do you carry *Acts 15:14's* dignity—never viewing any believer's culture as 'second-class' inside God's `laos`?",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What formal legal meaning sits inside Greek *anakrinō* ('examined', Acts 17:11)?",
-        options: ["Glanced quickly", "**Carefully cross-examining / investigating evidence** (same verb for courtroom trials, Luke 23:14.).", "Closed scrolls", "Memorized blindly"],
+        options: ["Glanced quickly across parchment margins between prayers", "Carefully cross-examined evidence like a courtroom check", "Closed synagogue scrolls until visiting elders departed", "Memorized dictated lectures blindly without raising doubts"],
         correctIndex: 1,
-        explanation: "Christianity invites thoughtful verification—never blind credulity.",
+        explanation: "Greek anakrinō is a formal courtroom examination verb (cf. Luke 23:14)—showing faith welcomes thoughtful verification rather than blind credulity.",
       },
       {
         prompt: "What twin balance defines true Berean 'nobility' (*eugenesteroi*) in Acts 17:11?",
-        options: ["Cynicism only", "Warm **eagerness/openness (*prothymia*)** *paired with* **daily Scripture verification (*anakrinō*)**.", "Suspicion only", "Skipping teaching"],
+        options: ["Sharp skepticism guarding against every visiting teacher", "Eager openness paired with daily Scripture verification", "Cautious suspicion keeping all new doctrines outside doors", "Skipping public sermons entirely to read strictly alone"],
         correctIndex: 1,
-        explanation: "Open heart + discerning mind keeps faith joyful and unshakeable.",
+        explanation: "Eugenesteroi ('noble-minded') in Acts 17:11 balances warm eagerness (prothymia) with faithful daily scrutiny of Scripture (anakrinō)—never arrogance or gullibility.",
       },
     ],
     reflectionPrompt: "After **400 Scholar lessons**, how does keeping *eager heart + testing scroll* protect your faith over decades?",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_18: Lesson[] = [
     quiz: [
       {
         prompt: "What single Greek adverb triumphantly closes the entire Book of Acts (28:31)?",
-        options: ["'Silently'", "'**Unhindered / without hindrance**' (*akōlytōs*)—showing Roman chains could not stop the Gospel.", "'At last'", "'Briefly'"],
+        options: ["Silently, honoring careful caution inside Nero's capital", "Unhindered, showing chains could not stop the Gospel", "At last, celebrating completion of every church mission", "Briefly, marking two short months prior to Paul's trial"],
         correctIndex: 1,
-        explanation: "Every setback inside Acts merely widened the reach of God's Kingdom.",
+        explanation: "Acts closes on the alpha-privative adverb akōlytōs ('completely unhindered')—even a Roman legal freedom word declaring the Gospel marches unobstructed.",
       },
       {
         prompt: "Why do scholars believe Luke intentionally omitted Paul's execution or later verdict at the end of Acts?",
-        options: ["He forgot", "Because **the *protagonist* of Acts isn't Paul—it's the *unhindered Word & Spirit*** continuing straight into our own lives.", "Paper ran out", "Rome censored it"],
+        options: ["Luke forgot the later date after departing for Macedonia", "Acts centers on the unhindered Word, leaving ch. 29 open", "Parchment supply ran short inside Paul's rented quarters", "Imperial Roman censors trimmed the final prison report"],
         correctIndex: 1,
-        explanation: "Acts ends on mission victory, inviting every reader into Chapter 29.",
+        explanation: "Because the true protagonist of Acts is the unhindered Word and Spirit—not merely Paul—Luke closes on mission victory, inviting every generation into the ongoing story.",
       },
     ],
     reflectionPrompt: "Where has a 'restriction' in your season quietly opened a surprising *akōlytōs* doorway you didn't expect?",

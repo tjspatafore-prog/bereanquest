@@ -79,14 +79,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader cites 'firstborn over all creation' (Col 1:15) to argue Jesus was the very first creature God made. How does immediate context and OT usage refute this?",
       options: [
-        "Verse 16 explicitly says *all things* were created in, through, and for Him, and Ps 89:27 uses 'firstborn' as a royal title of supreme rank and inheritance.",
-        "Greek 'firstborn' (*prōtotokos*) always meant the youngest member of a household who later earned promotion.",
-        "Paul is quoting a Roman census formula about property taxes rather than making any claim about Christ's origin.",
-        "Verse 15 refers only to Jesus' earthly birth in Bethlehem and ignores His pre-existence before creation.",
+        "Verse 16 says all things were created through and for Him, and Psalm 89 uses firstborn as a royal title of supreme rank.",
+        "The title firstborn indicates Christ appeared as a transitional mediator bridging the gap between God and material creation.",
+        "Paul uses creation language primarily to describe the new spiritual order launched after Jesus' earthly ministry began.",
+        "The hymn affirms His exalted honor over the angels while leaving His eternal origin deliberately open for debate.",
       ],
       correctIndex: 0,
       explanation:
-        "A creature cannot create 'all things' (v. 16) or hold everything together (v. 17). Paired with Ps 89:27 and Col 1:18 ('firstborn from among the dead'), *prōtotokos* declares Christ's unrivaled royal preeminence over both creation and new creation.",
+        "A creature cannot create 'all things' (v. 16) or hold everything together (v. 17). Paired with Ps 89:27 and Col 1:18 ('firstborn from among the dead'), Greek prōtotokos declares Christ's unrivaled royal preeminence over both creation and new creation.",
       kind: "hermeneutics",
       connectionRef: "Ps 89:27",
     },
@@ -164,14 +164,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: When Paul warns against 'philosophy and empty deception' (Col 2:8), what is he targeting in this letter?",
       options: [
-        "All secular literacy, mathematics, and medical study undertaken by Christians in Roman cities.",
-        "The entire Old Testament law code, which Paul calls deceptive human mythology with zero value.",
-        "Human-invented spiritual add-ons—traditions and elemental rules that treat Christ as insufficient for fullness and maturity.",
-        "Only formal university lectures taught inside Athens by Epicurean professors.",
+        "Any careful intellectual inquiry or secular education undertaken by Christians living in Greco-Roman cities.",
+        "Israel's entire covenant heritage in the Old Testament, which Paul treats as superseded human tradition.",
+        "Syncretistic spiritual add-ons and elemental rules that treat Christ as insufficient for fullness and maturity.",
+        "Formal philosophical schools in Athens alone, which seldom influenced local house churches in the Lycus Valley.",
       ],
       correctIndex: 2,
       explanation:
-        "Col 2:8–23 defines the threat: syncretistic teachings claiming believers need extra rituals, visions, or ascetic rules beyond Christ. Paul counters with sufficiency: 'in Him you have been made complete' (v. 10).",
+        "Col 2:8–23 defines the threat clearly: syncretistic teachings claiming believers need extra rituals, visions, or ascetic rules beyond Christ. Paul counters with sufficiency: 'in Him you have been made complete' (v. 10).",
       kind: "hermeneutics",
       connectionRef: "Col 2:16–23",
     },
@@ -258,14 +258,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone reads Col 3:1–5 as a self-improvement ladder—'put to death sin first, and then your life will be hidden with Christ.' What structural clue reverses that order?",
       options: [
-        "Verses 1–4 are addressed exclusively to apostles, whereas vv. 5–17 apply to ordinary converts trying to earn salvation.",
-        "Paul uses the word 'therefore' after already declaring in vv. 1–3 that believers *have been raised* and *died*—ethics flow from accomplished union with Christ.",
-        "Col 3:5 teaches that believers do not actually struggle with sin once they are baptized in water.",
-        "Setting one's mind on things above means withdrawing physically from all family duties and public vocations.",
+        "Paul presents moral striving as the decisive entry condition qualifying believers to share Christ's hidden life.",
+        "He writes 'therefore' after saying believers already died and were raised, so ethics flow from union with Christ.",
+        "The contrast implies that water baptism instantly eliminates every recurring temptation inside the Christian life.",
+        "Setting the mind on things above calls believers to step back from ordinary family duties and public vocations.",
       ],
       correctIndex: 1,
       explanation:
-        "Paul anchors every command (vv. 5, 8, 12) in finished gospel indicatives (vv. 1, 3: 'you have been raised... you died... your life is now hidden'). Christian transformation expresses new identity rather than attempting to purchase it.",
+        "Paul anchors every command (vv. 5, 8, 12) in finished gospel indicatives (vv. 1–3: 'you have been raised... you died... your life is now hidden'). Christian transformation expresses accomplished identity rather than attempting to purchase it.",
       kind: "hermeneutics",
       connectionRef: "Rom 6:4–11",
     },
@@ -352,14 +352,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers argue Philemon endorses Roman slavery because Paul sends Onesimus back without explicitly outlawing the institution. Which textual feature counters that reading?",
       options: [
-        "Paul tells Philemon to keep Onesimus permanently chained in the fields so he can repay his financial loss.",
-        "Paul asks Philemon to verify Roman legal statutes before deciding whether Christians may worship beside slaves.",
-        "Paul writes privately to Philemon alone and hides the letter from the rest of the Lycus Valley church.",
-        "Paul tells the whole house church to watch as he insists Philemon welcome Onesimus 'no longer as a slave, but... as a beloved brother'—and hints at doing 'even more than I ask' (v. 21).",
+        "Paul instructs Philemon to preserve existing household rank unchanged so outsiders will not criticize the new faith.",
+        "He defers entirely to Roman legal procedure, treating Onesimus' spiritual standing as separate from daily life.",
+        "He frames the request as a quiet private favor between close friends without involving the surrounding congregation.",
+        "He addresses the whole house church publicly, calling Onesimus a beloved brother and hinting at doing even more.",
       ],
       correctIndex: 3,
       explanation:
-        "By reading the appeal aloud to the house church (v. 2), reframing Onesimus as a beloved brother 'both in the flesh and in the Lord' (v. 16), promising full repayment (v. 18–19), and trusting Philemon will do 'even more' (v. 21), Paul dissolves the dehumanizing logic of slavery from the inside.",
+        "By reading the appeal aloud to the house church (v. 2), reframing Onesimus as 'no longer as a slave, but... a beloved brother both in the flesh and in the Lord' (v. 16), absorbing his debt (vv. 18–19), and anticipating Philemon will do 'even more' (v. 21), Paul dissolves slavery's dehumanizing logic from within.",
       kind: "hermeneutics",
       connectionRef: "Gal 3:28",
     },
@@ -437,14 +437,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Paul write 'of whom I *am* the worst' (present tense, 1 Tim 1:15) and follow it immediately with the creed in 3:16?",
       options: [
-        "He was secretly continuing to persecute Christians in Ephesus while writing the letter.",
-        "He believed personal guilt can never be forgiven until a believer reaches the end of life.",
-        "He frames himself as a lasting sample of Christ's unlimited patience, anchoring church life not in human perfection but in the revealed mystery of Christ.",
-        "He wanted to disqualify himself from writing further apostolic letters to Timothy.",
+        "He worries that ongoing public opposition in Ephesus proves his past guilt remains only partially resolved.",
+        "He uses dramatic self-reproach to remind young leaders that personal assurance arrives only at the end of life.",
+        "He frames himself as a sample of Christ's patience, anchoring the church in Christ, not perfection.",
+        "He contrasts his former conduct with Timothy's blameless background to highlight why younger leaders must take over.",
       ],
       correctIndex: 2,
       explanation:
-        "Paul does not indulge false humility or ongoing rebellion; v. 16 explicitly states the purpose ('so that in me... Christ Jesus might display His perfect patience'). Accurate self-awareness fuels awe, not despair—culminating in doxology (1:17) and Christ-centered confession (3:16).",
+        "The present tense ('of whom I am the worst,' 1 Tim 1:15) reflects awe, not ongoing rebellion or despair: v. 16 states the purpose—'so that in me... Christ Jesus might display His perfect patience'—culminating in doxology (1:17) and the creed of 3:16.",
       kind: "hermeneutics",
       connectionRef: "Rom 5:8",
     },
@@ -531,14 +531,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: People often quote 1 Tim 6:10 as 'money is the root of all evil' and conclude wealthy Christians must be sinning. How does reading vv. 10 and 17–19 together correct both errors?",
       options: [
-        "Verse 10 condemns the *love* (craving) of money as a root of all kinds of evil, and vv. 17–19 never tell rich believers to despise material gifts—they charge them to be humble and generous.",
-        "Verse 17 applies only to Roman senators who had not yet converted to Christianity.",
-        "Paul contradicts v. 10 in v. 17 because he forgot what he had dictated earlier in the letter.",
-        "Godliness with contentment means refusing every paycheck and living exclusively on temple donations.",
+        "Verse 10 condemns craving money as a root of evil, while vv. 17–19 call wealthy believers to humility and generosity.",
+        "The letter condemns wealth strictly during periods of persecution while praising surplus as a sign of favor in peace.",
+        "Verse 17 softens v. 10 for prominent patrons whose financial gifts kept struggling urban house churches afloat.",
+        "Contentment requires divesting every material comfort so spiritual maturity can flourish free from earthly attachment.",
       ],
       correctIndex: 0,
       explanation:
-        "Precision matters: money itself is an amoral tool, and God 'richly provides us with everything for our enjoyment' (v. 17). The spiritual snare is *philargyria*—loving money as a rival god (v. 10).",
+        "Precision matters: money itself is amoral, and God 'richly provides us with everything for our enjoyment' (v. 17). The snare is philargyria—the love or craving of money as a rival god (v. 10). Paul coaches affluent believers toward open-handed generosity (vv. 18–19).",
       kind: "hermeneutics",
       connectionRef: "Matt 6:24",
     },
@@ -625,14 +625,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: In Titus 2:11–14, what actually powers the ethical instructions given to older and younger Cretan believers in vv. 1–10?",
       options: [
-        "Fear that Crete's Roman governor would revoke church meeting permits if believers broke island customs.",
-        "Pure willpower inspired by Epimenides' ancient poetry about disciplined Cretan citizens.",
-        "The conviction that good works must first accumulate enough merit before God's grace can forgive anyone.",
-        "The appearing of God's saving *grace*, which actively tutors (*paideuousa*) believers because Christ already gave Himself to redeem them as His own people.",
+        "Civic prudence aimed at protecting fragile congregations from losing the respect of Cretan local authorities.",
+        "Disciplined moral resolve inspired by classical poetry praising honorable self-control in challenging settings.",
+        "A careful ladder of good works establishing the readiness required before saving grace can take full effect.",
+        "God's saving grace, which trains believers because Christ redeemed them as His own.",
       ],
       correctIndex: 3,
       explanation:
-        "Notice the conjunction 'For' opening v. 11! Sound ethics (vv. 1–10) do not generate grace—grace generates sound ethics, educating believers patiently as they await Christ's appearing (v. 13).",
+        "Notice the conjunction 'For' opening v. 11. Sound ethics (vv. 1–10) do not generate grace—grace generates sound ethics, tutoring (paideuousa) believers patiently as they await Christ's appearing (v. 13).",
       kind: "hermeneutics",
       connectionRef: "Eph 2:8–10",
     },
@@ -710,14 +710,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader says Titus 3:5 proves water baptism automatically regenerates a person regardless of faith, or else proves no physical mercy appears in v. 8. How does context balance vv. 5–8?",
       options: [
-        "Verse 5 attributes salvation solely to human ritual precision rather than God's mercy or the Spirit.",
-        "Verses 5–7 ground salvation exclusively in God's mercy, Spirit renewal, and justification by grace—and v. 8 shows that those who have *believed God* then devote themselves to good deeds.",
-        "Verse 7 teaches believers become heirs only after maintaining a spotless moral record for seven years.",
-        "The 'righteous deeds' rejected in v. 5 include loving one's neighbor after conversion, making v. 8 contradictory.",
+        "Verse 5 ties regeneration directly to faithful ritual execution rather than focusing on the Spirit's renewing work.",
+        "Verses 5–7 ground salvation in God's mercy and Spirit; v. 8 shows believers then pursue good deeds.",
+        "The passage presents justification as an initial step that must later be secured through persistent community service.",
+        "Paul contrasts inner rebirth with public kindness, implying that social goodwill distracts from pure doctrinal trust.",
       ],
       correctIndex: 1,
       explanation:
-        "Paul explicitly rules out self-earned salvation ('not by the righteous deeds we had done, but according to His mercy'), unites 'washing of rebirth' with 'renewal by the Holy Spirit,' and roots active good works (v. 8) in trusting God.",
+        "Paul rules out self-earned salvation ('not by the righteous deeds we had done, but according to His mercy'), unites 'washing of rebirth' with 'renewal by the Holy Spirit,' and roots active good works (v. 8) in trusting God.",
       kind: "hermeneutics",
       connectionRef: "Rom 3:24–28",
     },
@@ -795,14 +795,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Verse 13 promises, 'if we are faithless, He remains faithful, for He cannot disown Himself.' In light of v. 12 ('if we deny Him, He will also deny us'), what does v. 13 actually mean?",
       options: [
-        "God's covenant loyalty does not fluctuate with human weakness—He stays true to His own holy character, both in saving mercy and in keeping His word against persistent denial.",
-        "It guarantees that someone who deliberately rejects Christ permanently will still be welcomed into His reign.",
-        "It cancels out the warning of v. 12 because Paul changed his theology mid-sentence while writing.",
-        "It means God relies on faithful human leaders to keep the gospel alive after apostles die.",
+        "God stays true to His holy character—faithful in mercy to faltering saints and faithful to His word against denial.",
+        "God's unconditional loyalty ensures that even deliberate, final rejection of Christ still ends in shared royal reign.",
+        "Paul softens the stark warning of v. 12 out of concern that struggling disciples might lose confidence in grace.",
+        "The promise means divine faithfulness offsets human apathy by raising up future generations without demanding fidelity.",
       ],
       correctIndex: 0,
       explanation:
-        "Reading vv. 11–13 as a balanced rhythmic saying prevents distortion. God cannot violate His own nature: He faithfully keeps His promises of life to faltering saints *and* faithfully upholds His warning if someone repudiates Him.",
+        "Reading vv. 11–13 as a balanced saying prevents distortion: God cannot disown His own nature. He remains faithful in mercy toward weak believers and faithfully upholds His warning (v. 12) against persistent denial.",
       kind: "hermeneutics",
       connectionRef: "Num 23:19",
     },
@@ -889,14 +889,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: When Paul writes 'All Scripture is God-breathed' (2 Tim 3:16), which Scriptures had Timothy known 'from infancy' (v. 15) and what purpose do they serve?",
       options: [
-        "Only newly composed Greek philosophical treatises, read primarily to win scholarly debates in Athens.",
-        "Exclusively the Gospels written after Paul's death, which replaced the Old Testament entirely.",
-        "Primarily the Old Testament Scriptures (already carrying canonical authority alongside growing apostolic witness), given to make people wise for salvation in Christ and equipped for every good work.",
-        "Secret oral traditions reserved for elders and withheld from families and young believers.",
+        "Recently circulated Greek moral writings valued chiefly for equipping young teachers to answer educated critics.",
+        "Early written Gospels and epistles alone, replacing Israel's older scrolls once the apostolic mission expanded.",
+        "Primarily the Old Testament alongside apostolic witness, making people wise for salvation and equipped.",
+        "Private catechetical notes reserved for appointed elders rather than households teaching children from early youth.",
       ],
       correctIndex: 2,
       explanation:
-        "Timothy's Jewish mother and grandmother (1:5) taught him the Hebrew Scriptures 'from infancy' (3:15). Paul insists those very texts point to salvation through faith in Christ—and Scripture's goal isn't trivia mastery, but whole-life equipping (v. 17).",
+        "Timothy's Jewish mother and grandmother (1:5) taught him the Hebrew Scriptures 'from infancy' (3:15). Paul insists those texts point to salvation through faith in Christ—equipping believers for every good work (v. 17).",
       kind: "hermeneutics",
       connectionRef: "2 Pet 1:20–21",
     },
@@ -974,14 +974,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader stumbles on Heb 5:8–9 ('He learned obedience from what He suffered. And having been made perfect...') and thinks Jesus must once have been disobedient or morally flawed. How do we read this rightly?",
       options: [
-        "Before His baptism Jesus struggled with hidden doubt, and only overcame sin after His crucifixion.",
-        "Hebrews borrows Greek myths about flawed demigods earning immortality through heroic trials.",
-        "Only human priests in Aaron's line were sinless; Jesus needed suffering to wash away His own ignorance.",
-        "Sinless from birth (4:15), Jesus *experienced firsthand* what costly obedience feels like under real suffering—thus being 'made complete' (*teleiōtheis*) as our fully qualified, empathetic High Priest.",
+        "Jesus matured gradually from ordinary human frailty, overcoming early hesitation before achieving full obedience.",
+        "The author echoes classical heroic themes where a noble figure earns divine standing by passing painful tests.",
+        "Hebrews hints that suffering purified Jesus' own shortcomings so He could qualify to represent flawed worshippers.",
+        "Sinless throughout, Jesus experienced costly obedience in suffering, becoming fully qualified as our High Priest.",
       ],
       correctIndex: 3,
       explanation:
-        "Context interprets vocabulary: Heb 4:15 affirms Jesus was 'without sin,' and Heb 5:9 specifies the result—becoming the source of eternal salvation. *Teleioō* denotes vocational completion/qualification (like dedicating a priest), not moral rescue from sin.",
+        "Heb 4:15 explicitly affirms Jesus was 'without sin.' In 5:8–9, Greek teleiōtheis ('made complete') denotes vocational completion and priestly qualification—experiencing firsthand what costly obedience feels like under real suffering.",
       kind: "hermeneutics",
       connectionRef: "Heb 4:15",
     },
@@ -1059,14 +1059,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Heb 2:16 emphasize that Jesus 'helps... the descendants of Abraham' rather than angels?",
       options: [
-        "Because rescuing humanity required entering real human flesh and blood, experiencing temptation and death firsthand to atone for sin and become our sympathetic priest.",
-        "Because Jesus lacked sufficient power to rule over spiritual beings or heavenly realms.",
-        "Because only physical descendants of Abraham without faith in Christ are covered by His intercession.",
-        "Because angels were entirely responsible for creating humanity's mortal weakness.",
+        "Rescuing humanity required entering real flesh and blood, sharing temptation and death to become our sympathetic priest.",
+        "Jesus limited His saving work strictly to the physical sphere because spiritual beings already enjoyed full access to God.",
+        "The phrase confines His priestly intercession exclusively to ethnic Israelites who trace lineage back to Abraham.",
+        "Hebrews contrasts human fragility with angelic strength to suggest angels remain indifferent to human redemption.",
       ],
       correctIndex: 0,
       explanation:
-        "In Hebrews 1–2, Jesus' temporary 'lower than the angels' status (2:9) was not demotion—it was the indispensable rescue mission. You cannot represent mortals as a faithful High Priest or defeat human death from outside humanity (vv. 14, 17).",
+        "In Hebrews 1–2, Jesus' temporary 'lower than the angels' status (2:9) was not demotion—it was the indispensable rescue mission. Representing mortals as a faithful High Priest required sharing real humanity and defeating death from within (vv. 14, 17).",
       kind: "hermeneutics",
       connectionRef: "Gal 3:29",
     },
@@ -1144,14 +1144,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone claims Heb 3:3–6 dismisses Moses as a failed leader whose ministry contradicted Jesus. What does the text actually teach?",
       options: [
-        "Moses lied to Israel at Sinai, forcing God to send Jesus to undo Moses' teachings.",
-        "Hebrews *affirms* Moses was 'faithful as a servant in all God's house' (quoting Num 12:7), specifically *testifying* forward to Christ—the Son and Builder *over* that same house.",
-        "The 'house' in v. 6 refers exclusively to Herod's stone temple in Jerusalem before AD 70.",
-        "Hebrews teaches that Old Testament saints were never truly part of God's household.",
+        "Moses served as a temporary rival to Christ whose faulty leadership forced God to institute a wholly different house.",
+        "It affirms Moses was faithful inside God's house pointing forward to Christ, the Son and Builder over that same house.",
+        "The comparison restricts Moses' faithfulness to Sinai's rituals while placing believers inside an unrelated new temple.",
+        "It implies Old Testament believers stood outside God's true household until the Messiah established it at Easter.",
       ],
       correctIndex: 1,
       explanation:
-        "This is classic lesser-to-greater continuity, not dismissal. Both Moses and Jesus were faithful to God; Moses served faithfully *inside* the house pointing forward (v. 5), while Christ stands as the divine Builder and Son *over* it (vv. 3–6).",
+        "This is classic lesser-to-greater continuity, not dismissal. Quoting Numbers 12:7, Hebrews honors Moses as faithful *inside* the house testifying forward (v. 5), while Christ stands as the divine Builder and Son *over* it (vv. 3–6).",
       kind: "hermeneutics",
       connectionRef: "Num 12:7",
     },
@@ -1229,14 +1229,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People often quote Heb 4:12 ('the word of God is living and active...') solely as a slogan for winning arguments. How do vv. 11 and 13–16 reshape its pastoral role?",
       options: [
-        "It threatens believers who fail to memorize exact Greek syntax that they will be exposed in court.",
-        "It separates soul from spirit strictly to prove a Greek philosophical view of human anatomy.",
-        "It warns against drifting into unbelief like the wilderness generation, yet immediately drives exposed, vulnerable hearts straight to the merciful Throne of Grace—not into shame.",
-        "It argues that spoken prophecies have ended and no believer needs prayer or priestly help anymore.",
+        "It equips believers to pinpoint logical flaws in opponents' speech so sound doctrine prevails in public disputes.",
+        "It maps the inner boundary between soul and spirit to guide disciplined practices of private self-examination.",
+        "It warns against wilderness unbelief yet leads exposed, vulnerable hearts straight to the merciful Throne of Grace.",
+        "It teaches that written Scripture supersedes spoken encouragement, removing the need for mutual warning in community.",
       ],
       correctIndex: 2,
       explanation:
-        "Read across the paragraph break! The Word lays us completely bare before God (vv. 12–13) *precisely so* we run to the sympathetic High Priest who gives timely mercy and grace (vv. 14–16). Truth wounds in order to heal.",
+        "Read across the paragraph break! God's living Word lays us completely bare (vv. 12–13) specifically to drive needy hearts to the sympathetic High Priest who gives timely mercy and grace (vv. 14–16). Truth wounds in order to heal.",
       kind: "hermeneutics",
       connectionRef: "Gen 2:2–3",
     },
@@ -1305,14 +1305,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: After the severe warning passage earlier in Heb 6, why does the author pivot immediately to Abraham's oath and our anchor behind the curtain (vv. 13–20)?",
       options: [
-        "To imply Abraham never experienced moments of doubt or waiting before receiving God's promise.",
-        "To argue that God's spoken promise alone is unreliable unless confirmed by a second temple ceremony.",
-        "To suggest Christians should avoid all Old Testament narratives and focus solely on sea metaphors.",
-        "To shift salvation's certainty away from human performance so anxious believers anchor firmly in God's unchangeable oath and Christ's active intercession.",
+        "To imply that steadfast patriarchs never wrestled with waiting or uncertainty while holding on to promised blessings.",
+        "To indicate that a divine promise alone carries less weight unless accompanied by a solemn ceremonial confirmation.",
+        "To draw attention away from earlier stern warnings by introducing a lighter illustration unrelated to perseverance.",
+        "To shift certainty off human performance so anxious believers anchor in God's oath and Christ's active intercession.",
       ],
       correctIndex: 3,
       explanation:
-        "Hebrews uses stern warnings to wake up drifting hearts, then anchors assurance squarely in *God's* faithfulness—it is impossible for God to lie (v. 18), and Jesus already sits inside the sanctuary as our *prodromos* (v. 20).",
+        "After stern warnings that wake drifting hearts, Hebrews anchors assurance squarely in God's faithfulness: it is impossible for God to lie (v. 18), and Jesus already sits behind the curtain as our forerunner (prodromos, v. 20).",
       kind: "hermeneutics",
       connectionRef: "Gen 22:16–18",
     },
@@ -1381,14 +1381,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Readers sometimes take Heb 7:3 ('without father or mother or genealogy') to mean Melchizedek was literally a space-time-bending alien or uncreated angel. What Jewish reading principle explains this line?",
       options: [
-        "Genesis intentionally omits Melchizedek's genealogy and obituary—unlike every other patriarch—so his *literary* portrait functions typologically as a fitting picture of the Son's eternal priesthood.",
-        "Hebrews reveals Melchizedek actually possessed no human body when he carried bread and wine to Abraham.",
-        "The author argues Genesis 14 was purely fictional allegory with no historical encounter.",
-        "Because Levi lacked a written family tree, Melchizedek must have been Moses' hidden ancestor.",
+        "Genesis omits Melchizedek's lineage and death, letting him picture Christ's eternal priesthood.",
+        "Hebrews unveils that Melchizedek was a heavenly messenger visiting Abraham briefly without possessing an earthly origin.",
+        "The author reads Genesis 14 as pure symbolic fiction crafted solely to preview future messianic expectations.",
+        "Because no Levitical register recorded him, later teachers assumed Melchizedek derived from an unrecorded angelic order.",
       ],
       correctIndex: 0,
       explanation:
-        "In a book built on genealogies (*toledot*), Genesis' sudden silence around Melchizedek's parents, birth, and death is striking! Hebrews reads that deliberate silence typologically ('*like* the Son of God') without denying Melchizedek was a real king of Salem.",
+        "In a book built on genealogies (toledot), Genesis' sudden silence regarding Melchizedek's parents, birth, and death is striking. Hebrews reads that deliberate silence typologically ('like the Son of God') without denying Melchizedek was a real king of Salem.",
       kind: "hermeneutics",
       connectionRef: "Gen 14:18–20",
     },
@@ -1457,14 +1457,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone reads 'the first one is obsolete' (Heb 8:13) and concludes the Old Testament God changed His mind or that Sinai's tabernacle was an evil mistake. How do vv. 5 and 8 answer that claim?",
       options: [
-        "God originally designed Sinai's tabernacle against His own will to punish Abraham's descendants.",
-        "The Old Testament never anticipated a new covenant, so Hebrews had to invent the idea from Greek philosophy.",
-        "Verse 5 honors the tabernacle as a God-given 'copy and shadow' pointing to heaven, and v. 8 shows *the OT itself* (Jer 31) announced the new covenant—because fault lay with human disobedience, not God's character.",
-        "Calling a covenant 'new' means believers should stop reading all Old Testament prophets permanently.",
+        "God reluctantly instituted Sinai's sanctuary as a temporary concession before later changing course toward grace.",
+        "Israel's prophets offered no anticipation of renewal, leaving the apostles to develop a wholly new framework.",
+        "Verse 5 honors the tabernacle as a God-given shadow, and Jeremiah 31 itself foretold the new covenant after human failure.",
+        "Describing the first covenant as obsolete signals that Old Testament writings retain historical interest without authority.",
       ],
       correctIndex: 2,
       explanation:
-        "A shadow isn't wicked—it proves light is shining and tells you the true shape of what approaches! Moreover, Hebrews' entire case for the 'obsolete' first covenant comes straight from the OT prophet Jeremiah.",
+        "A shadow is not wicked—it proves light is shining and outlines what approaches! And Hebrews draws its entire case for the 'new' covenant straight from the OT prophet Jeremiah (31:31–34); fault lay with human disobedience, not God's character.",
       kind: "hermeneutics",
       connectionRef: "Jer 31:31–34",
     },
@@ -1533,14 +1533,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does Heb 9:8–10 reveal about the *Holy Spirit's* own teaching role in the Old Testament tabernacle?",
       options: [
-        "The Spirit opposed the tabernacle completely and only began working in the world after Pentecost.",
-        "The Spirit deliberately designed the repeated rituals as a visual parable signaling that full, open access to God's presence waited for Christ's 'time of reform.'",
-        "Animal sacrifices cleansed the human conscience perfectly until Rome destroyed the temple in AD 70.",
-        "The inner furnishings in vv. 2–5 are purely decorative details with zero theological significance.",
+        "The Spirit viewed the tabernacle merely as an external barrier that concealed God until the prophets replaced it.",
+        "The Spirit designed those repeated rites as a parable showing open access waited for Christ's time of reform.",
+        "Repeated sacrifices fully purified the worshiper's conscience until their effectiveness ceased at the exile.",
+        "The sanctuary layout preserved decorative cultural customs without intending any forward-looking theological lesson.",
       ],
       correctIndex: 1,
       explanation:
-        "Verse 8 credits the Holy Spirit directly for the tabernacle's layout: the closed veil acted as a God-authored object lesson (*parabolē*, v. 9) showing that the final, conscience-cleansing entry would arrive with the Messiah.",
+        "Verse 8 credits the Holy Spirit directly for the tabernacle's layout: the closed veil acted as a God-authored object lesson (parabolē, v. 9) signaling that final, conscience-cleansing access waited for Messiah's 'time of reform.'",
       kind: "hermeneutics",
       connectionRef: "Lev 16:15–16",
     },
@@ -1618,14 +1618,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many readers hear 'without the shedding of blood there is no forgiveness' (Heb 9:22) as proof God is bloodthirsty. What context in vv. 15–22 and Lev 17:11 reframes it?",
       options: [
-        "Hebrews is explaining covenant ratification and the *costly gift of life*—under both Moses' will (*diathēkē*) and Christ's self-giving death, forgiving real rebellion costs the Mediator's own life.",
-        "Hebrews insists believers today must still sprinkle literal goat blood on scrolls to ratify forgiveness.",
-        "The word 'nearly' in v. 22 proves God does not take sin seriously at all under either covenant.",
-        "Only pagan Roman courts required wills to involve death; Exodus 24 contained no blood ceremony.",
+        "It depicts covenant ratification and costly life poured out, where forgiving rebellion costs the Mediator's own life.",
+        "It establishes a rigid universal law requiring literal blood for every single offense without any exception in Torah.",
+        "The qualifier 'nearly' implies that minor moral failures could be resolved cleanly without any serious divine response.",
+        "It draws chiefly on Roman inheritance customs rather than echoing Israel's historic covenant ratification at Sinai.",
       ],
       correctIndex: 0,
       explanation:
-        "First, notice the careful word *nearly* (v. 22)—Torah even allowed flour for the poor (Lev 5:11). Second, blood represents *life poured out* (Lev 17:11), not divine cruelty. God Himself bears the mortal cost of our pardon inside the Son's voluntary self-gift (vv. 14, 26).",
+        "Note the careful qualifier 'nearly' (v. 22)—Torah allowed flour for the poor (Lev 5:11). Second, blood signifies life poured out (Lev 17:11), not divine cruelty; under both Moses' covenant (diathēkē, Exod 24:6–8) and Christ's voluntary self-gift, God Himself bears the mortal cost of pardon.",
       kind: "hermeneutics",
       connectionRef: "Exod 24:6–8",
     },
@@ -1703,14 +1703,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People sometimes treat Heb 10:25 ('do not neglect meeting together') merely as an attendance guilt-trip. How do vv. 19–24 reframe church gathering?",
       options: [
-        "Believers must attend meetings strictly to repeat animal-like sin offerings every Sunday.",
-        "Meeting together is only required for church officers and optional for mature laypeople.",
-        "Attending church is what earns the right to enter the Most Holy Place after death.",
-        "Because Christ *already* tore the veil open (vv. 19–21), gathering is the joyful lifeline where we help one another hold hope and provoke love and good deeds under pressure.",
+        "It frames weekly attendance as a sacred duty necessary to keep the believer's standing secure before God.",
+        "It presents communal gathering primarily as a venue for teaching doctrine while personal encouragement happens alone.",
+        "It restricts the exhortation to mature members expected to oversee struggling converts inside small house churches.",
+        "Because Christ opened the veil, gathering is our lifeline to hold hope and stir one another toward love and good deeds.",
       ],
       correctIndex: 3,
       explanation:
-        "Notice the 'Therefore' in v. 19. Gathering is never framed as a burden to purchase God's favor; it is a privilege of the new and living way—vital precisely because isolated believers drift when persecution intensifies (vv. 23–25).",
+        "Notice the 'Therefore' in v. 19: gathering is never a burden purchasing God's favor. Because Christ opened the new and living way, meeting together sustains hope and mutual encouragement as pressure intensifies (vv. 23–25).",
       kind: "hermeneutics",
       connectionRef: "Matt 27:51",
     },
@@ -1797,14 +1797,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many quote Heb 11:1 as 'faith is blindly wishing for things with zero evidence.' How does the legal term *hypostasis* and the examples in vv. 7–16 refute 'blind faith'?",
       options: [
-        "Noah built an ark solely because he guessed the weather without any warning from God.",
-        "Hebrews defines faith as ignoring reality and pretending hard trials never actually happened.",
-        "In Greek papyri *hypostasis* meant a binding title deed or solid assurance; biblical faith rests firmly on *God's spoken promise and past track record*, moving forward in tangible obedience.",
-        "Abraham stayed permanently in Ur until God handed him the full architectural blueprints for Jerusalem.",
+        "It highlights heroic optimism that moves forward bravely even when God has left no clear promise or word behind.",
+        "It defines biblical trust as turning attention away from concrete circumstances to focus solely on unseen ideals.",
+        "Hypostasis meant a solid title deed; biblical faith rests on God's spoken promise and acts in tangible obedience.",
+        "It implies mature believers receive unmistakable visual proof before stepping out into uncertain future callings.",
       ],
       correctIndex: 2,
       explanation:
-        "Every saint in Heb 11 acted on *God's trustworthy revelation*—God commanded Noah (v. 7), called Abraham (v. 8), and promised Sarah (v. 11). Faith isn't wishful optimism; it is concrete reliance on a faithful God before the final chapter arrives.",
+        "Every saint in Heb 11 acted on God's trustworthy revelation—God warned Noah (v. 7), called Abraham (v. 8), and promised Sarah (v. 11). In Greek papyri, hypostasis meant a binding title deed or solid assurance, never blind wishing.",
       kind: "hermeneutics",
       connectionRef: "Rev 21:2–3",
     },
@@ -1882,14 +1882,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People often picture Heb 12:1's 'cloud of witnesses' as departed saints peering down like stadium fans cheering us on. How does the context of ch. 11 sharpen that image?",
       options: [
-        "It promises dead ancestors intervene directly to control earthly sports contests and business decisions.",
-        "They are primarily *testifiers* (Greek *martyres*) whose completed lives in ch. 11 testify to us that God is faithful—motivating us to fix our eyes squarely on *Jesus* (v. 2), not the crowd.",
-        "It teaches believers must pray directly to Old Testament patriarchs to gain strength for endurance.",
-        "The 'witnesses' refer to critical Roman spectators trying to trip Christian runners.",
+        "It imagines departed saints actively observing our daily choices and lending hidden help during hard moments.",
+        "They are testifiers whose completed lives bear witness to God's faithfulness, turning our eyes straight to Jesus.",
+        "It invites believers to model endurance by fixing primary devotion on Israel's greatest heroes alongside the Messiah.",
+        "The cloud symbolizes surrounding pressures and skeptics whose scrutiny pushes Christian runners toward greater focus.",
       ],
       correctIndex: 1,
       explanation:
-        "In Greek, *martys* means someone who bears witness (used consistently in Heb 11 for those 'commended'). Their faith-filled lives testify *to* God's trustworthiness—while v. 2 directs our gaze straight onto Jesus, the pioneer and perfecter.",
+        "In Greek, martys (witness) refers to one who testifies—used throughout Heb 11 for saints commended for faith. Their completed lives testify *to* God's trustworthiness, directing our gaze straight onto Jesus, the pioneer and perfecter (v. 2).",
       kind: "hermeneutics",
       connectionRef: "Hag 2:6",
     },
@@ -1967,14 +1967,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Verse 8 ('Jesus Christ is the same yesterday and today and forever') is sometimes read as opposing all growth or change in church methods. How does vv. 9–14 anchor its true meaning?",
       options: [
-        "It commands believers to rebuild Moses' tabernacle unchanged inside every new generation.",
-        "It forbids churches from ever translating Scripture out of ancient Hebrew and Greek.",
-        "It guarantees earthly cities and political borders will remain permanently identical forever.",
-        "It anchors *Christ's unchanging covenant faithfulness* as the antidote to 'strange teachings' (v. 9)—reassuring believers who must step *outside* familiar comfort zones to follow Him.",
+        "It safeguards historic worship patterns by discouraging congregations from adapting methods across new generations.",
+        "It promises earthly institutions and sacred traditions stay unchanged when faithfully protected against cultural drift.",
+        "It urges believers to preserve familiar insider security rather than stepping outside established religious comfort zones.",
+        "It anchors Christ's unchanging faithfulness against strange teachings, freeing saints to follow Him outside the camp.",
       ],
       correctIndex: 3,
       explanation:
-        "Because the *Person and grace* of Christ never shift (v. 8–9), believers can leave shifting earthly institutions and insider security ('here we have no permanent city,' v. 14) with steady confidence.",
+        "Because Christ's Person and grace never shift (vv. 8–9), believers can reject 'strange teachings' and step confidently outside familiar insider security ('here we have no permanent city,' v. 14) to share His reproach.",
       kind: "hermeneutics",
       connectionRef: "Lev 16:27",
     },
@@ -2061,14 +2061,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People sometimes read 'the prophets... searched and investigated carefully' (1 Pet 1:10–12) as if Old Testament authors wrote meaningless code they couldn't grasp at all. What does Peter actually emphasize?",
       options: [
-        "By the *Spirit of Christ*, OT prophets genuinely foresaw Messiah's sufferings and subsequent glories—serving future believers—and their focus was discovering *when and in what setting* God would unfold it.",
-        "Old Testament prophets wrote purely by human guesswork and only accidentally paralleled Jesus' life.",
-        "Angels secretly authored the prophets' books and hid them from Jesus' apostles until AD 60.",
-        "Verse 12 declares that the Old Testament no longer has any teaching value for Christians today.",
+        "The Spirit of Christ revealed Messiah's sufferings and glories, and prophets searched for when and how they would unfold.",
+        "The prophets spoke purely from faithful longing, discerning little of how suffering and glory related to the Messiah.",
+        "Peter suggests prophetic meaning stayed entirely hidden until later apostles supplied new interpretations after Easter.",
+        "He implies Israel's prophets labored strictly for their own era while angels later reapplied their words to Christ.",
       ],
       correctIndex: 0,
       explanation:
-        "The Spirit of Christ inspired real prophetic foresight (v. 11)—the mystery lay in *timing and historical fulfillment*, which even angels stoop (*parakypsai*, echoing John 20:5) to gaze at in wonder (v. 12)!",
+        "By the Spirit of Christ, OT prophets genuinely foresaw Messiah's sufferings and subsequent glories (v. 11). Their eager inquiry centered on the timing and setting of fulfillment—a mystery even angels stoop (parakypsai, cf. John 20:5) to admire (v. 12).",
       kind: "hermeneutics",
       connectionRef: "Isa 40:6–8",
     },
@@ -2137,14 +2137,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Verse 9 ('a chosen people, a royal priesthood') is often read individually as 'I don't need a church—I'm my own private priest.' How does v. 5 guard against that misread?",
       options: [
-        "Verse 5 limits priesthood exclusively to wealthy elders who donate stone buildings.",
-        "Verse 5 says believers never offer any kind of spiritual sacrifice to God anymore.",
-        "Every noun in vv. 5 and 9 is *corporate*: individual 'living stones' cannot form a 'spiritual house' alone, and 'royal priesthood' belongs to the *people* united in Christ.",
-        "Only Jewish believers from Levi's line inherit the title 'royal priesthood' in Peter's letter.",
+        "It affirms each believer's private standing before God while treating local church belonging as a helpful option.",
+        "It reserves temple language strictly for ordained leaders who offer public worship on behalf of ordinary members.",
+        "Every noun is corporate: lone stones cannot form a spiritual house, and royal priesthood belongs to the united people.",
+        "It restricts the title royal priesthood to historic Israel while naming Gentile converts a separate spiritual temple.",
       ],
       correctIndex: 2,
       explanation:
-        "A single brick sitting on a sidewalk isn't a temple! Peter lifts Exodus 19's *communal* vocation straight onto the whole body—so every believer serves *both* directly before God and inseparably alongside fellow stones (vv. 5, 9–12).",
+        "A single brick on a sidewalk is not a temple! Lifting Exodus 19:5–6's communal vocation straight onto the church, Peter keeps every noun corporate—so direct access to God goes hand in hand with belonging alongside fellow living stones (vv. 5, 9–12).",
       kind: "hermeneutics",
       connectionRef: "Exod 19:5–6",
     },
@@ -2213,14 +2213,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some read 1 Pet 2:24 ('by His stripes you were healed') as a blanket guarantee against every physical illness, while others reduce v. 21 to mere moral imitation. What do vv. 21–25 hold together?",
       options: [
-        "Jesus suffered merely to show servants how to stay quiet, without bearing anyone's sin on the cross.",
-        "Peter uses 'healed' primarily for *our return from sin's estrangement to righteousness and the Shepherd* (vv. 24–25)—and grounds ethical endurance inside Christ's *unique substitutionary cross*, not mere imitation.",
-        "Verse 18 commands modern Christians to endorse slavery and remain silent when witnessing illegal abuse.",
-        "The 'tree' in v. 24 is unrelated to Calvary and refers only to Israel's wilderness bronze serpent.",
+        "It emphasizes Christ's silent endurance strictly as a moral model without teaching substitutionary sin-bearing.",
+        "Healing points primarily to returning from sin to righteousness, grounded in Christ's unique substitutionary cross.",
+        "Verse 24 guarantees complete physical healing in this life while separating bodily relief from moral transformation.",
+        "Peter treats servant suffering as a timeless endorsement of submission even when believers face clear systemic injustice.",
       ],
       correctIndex: 1,
       explanation:
-        "The grammar of vv. 24–25 ties Isaiah's 'healing' straight to dying to sin, living to righteousness, and stray sheep returning to the Shepherd. Christ is both our *unique sin-bearer* and our living *tracing-sheet* example.",
+        "The grammar of vv. 24–25 links Isaiah's 'healing' directly to dying to sin, living for righteousness, and stray sheep returning to the Shepherd. Christ serves both as our unique sin-bearer and as our tracing-sheet example (v. 21).",
       kind: "hermeneutics",
       connectionRef: "Isa 53:4–9",
     },
@@ -2289,14 +2289,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What high-Christological clue sits quietly inside Peter's quotation of Isa 8:12–13 in 1 Pet 3:14–15?",
       options: [
-        "Peter deletes the reference to God completely because he believes fear is irrelevant in the Roman Empire.",
-        "Peter argues angels should be revered alongside Christ as equal lords of the church.",
-        "Peter proves Isaiah was addressing Roman emperors rather than eighth-century Judah.",
-        "Where Isaiah 8:13 says to regard *YHWH of Hosts* as holy, Peter seamlessly reads *Christ as Lord*—placing Jesus inside Israel's unique divine identity.",
+        "Peter softens Isaiah's stark call to reverence God so persecuted believers sound gentler before anxious neighbors.",
+        "He redirects reverence from Israel's Creator toward angelic guardians appointed to watch over suffering churches.",
+        "He borrows Isaiah's wording loosely as civic advice encouraging Christians to respect honorable imperial magistrates.",
+        "Where Isaiah says to regard YHWH as holy, Peter reads Christ as Lord, placing Jesus inside God's unique identity.",
       ],
       correctIndex: 3,
       explanation:
-        "First-century Jewish monotheists never casually transferred YHWH-texts to a creature. Applying Isa 8:13 straight to 'Christ as Lord' reveals the apostles' earliest worshipful conviction of Jesus' full deity.",
+        "First-century Jewish monotheists never casually transferred YHWH-texts to a creature. Reading Isa 8:13's 'YHWH of Hosts' seamlessly as 'Christ as Lord' reveals the earliest apostles' worshipful conviction of Jesus' full deity.",
       kind: "hermeneutics",
       connectionRef: "Isa 8:12–13",
     },
@@ -2383,14 +2383,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does 1 Pet 4:15–16 clarify about suffering 'as a Christian'—and how does that prevent martyrdom complexes?",
       options: [
-        "Peter distinguishes clearly between suffering *for the name of Christ* and suffering deserved consequences as a wrongdoer or 'meddler'—true honor rests solely on righteous endurance.",
-        "Any criticism a believer receives online or in public automatically proves the Spirit of glory rests on them.",
-        "Believers should deliberately provoke local authorities into arresting them to prove loyalty.",
-        "Verse 17 teaches God sends suffering exclusively to punish believers who failed to pay taxes.",
+        "He separates suffering for Christ's name from deserved pushback as a wrongdoer or meddler, honoring righteous endurance.",
+        "He assures believers that any public backlash against outspoken conviction automatically shares in Christ's sufferings.",
+        "He counsels disciples to provoke cultural friction intentionally so steadfast loyalty stays unmistakably visible.",
+        "He suggests suffering functions mainly as divine correction directed exclusively at believers who overlook social duty.",
       ],
       correctIndex: 0,
       explanation:
-        "Not all pushback is persecution! Peter insists Christians should never earn rebuke for harming others or busybody meddling (v. 15). Only suffering *for doing good and bearing Christ's name* (vv. 16, 19) shares in His cross.",
+        "Not all pushback is persecution! Peter insists Christians should never earn rebuke for harming others or busybody meddling (v. 15). Only suffering for doing good and bearing Christ's name (vv. 16, 19) shares in His cross.",
       kind: "hermeneutics",
       connectionRef: "John 13:4–5",
     },
@@ -2468,14 +2468,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone cites 2 Pet 1:20 ('no prophecy of Scripture comes from one's own interpretation') to forbid ordinary Christians from reading the Bible without a priest. What does v. 21 reveal it actually addresses?",
       options: [
-        "Ordinary believers should avoid reading the prophets until Jesus personally returns in glory.",
-        "Only Roman church councils are permitted to own copies of prophetic scrolls.",
-        "Verse 21 clarifies the *origin* of prophecy: prophets didn't invent Scripture out of personal opinion or private willpower—they spoke from God as the Holy Spirit carried them along.",
-        "Human personality and writing style were completely bypassed, turning prophets into unconscious robots.",
+        "It reserves authoritative Bible reading strictly for trained officials who can prevent diverse personal conclusions.",
+        "It cautions ordinary believers against studying difficult prophetic scrolls without formal apostolic commentary.",
+        "Verse 21 clarifies prophetic origin: prophets spoke from God as the Spirit carried them, not from private opinion.",
+        "It implies divine inspiration bypassed authors' distinct personalities so every prophet wrote in uniform style.",
       ],
       correctIndex: 2,
       explanation:
-        "The Greek *epilyseōs* paired with v. 21 ('For no such prophecy was ever brought forth by the will of man') targets *prophetic origin*, not banning lay reading! Peter just told *every* believer in v. 19: 'you will do well to pay attention to it.'",
+        "Paired with v. 21 ('no such prophecy was ever brought forth by the will of man'), epilyseōs addresses *prophetic origin*, not banning lay reading. Peter just commended *every* believer in v. 19: 'you will do well to pay attention to it.'",
       kind: "hermeneutics",
       connectionRef: "Matt 17:1–5",
     },
@@ -2553,14 +2553,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What historic insight about the New Testament canon hides inside 2 Pet 3:15–16?",
       options: [
-        "Peter rejects Paul's epistles because some sections proved too difficult for Anatolian congregations.",
-        "Within the apostles' own lifetime, Peter already groups *all* of Paul's letters alongside 'the other Scriptures' (*graphas*), while warning against unstable twisting.",
-        "Paul secretly dictated 2 Peter directly after Peter's martyrdom in Rome.",
-        "Early Christians waited until the fourth century before treating any apostolic letters as authoritative.",
+        "Peter voices deep caution toward Paul's epistles, urging distant churches to prefer oral traditions over his letters.",
+        "Within the apostles' lifetime, Peter already groups Paul's letters with Scripture and warns against twisting.",
+        "He places Paul's letters in a lower devotional tier intended to encourage churches without sharing prophetic authority.",
+        "Early congregations generally waited centuries before viewing any apostolic letters as carrying scriptural standing.",
       ],
       correctIndex: 1,
       explanation:
-        "Notice the phrase 'as they do the *other* Scriptures' (v. 16)! Far from waiting centuries for a late council to invent inspiration, earliest apostolic churches already received Paul's letters as authoritative *Graphē*.",
+        "Look at the phrase 'as they do the other Scriptures' (graphas, v. 16). Far from waiting for a fourth-century council, earliest apostolic churches already received Paul's letters as authoritative Scripture.",
       kind: "hermeneutics",
       connectionRef: "Isa 65:17",
     },
@@ -2629,14 +2629,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many quote 2 Pet 3:8 ('a day is like a thousand years') to build rigid mathematical end-times timelines (e.g., 6,000 years = 6 days). What is Peter's actual point in vv. 8–9?",
       options: [
-        "Every biblical prophecy must be multiplied mathematically by 1,000 to discover its hidden calendar date.",
-        "Jesus promised to delay His return for exactly 2,000 years before opening the sky.",
-        "Because 'a thousand years are like a day' reverses equally, God stands outside human impatience.",
-        "Echoing Ps 90:4, Peter is teaching *theology of patience*, not a secret cipher: God does not perceive delay like impatient humans, and every extra day is intentional mercy inviting repentance (v. 9).",
+        "It furnishes a literal chronological ratio helping faithful readers map world history onto six-thousand-year spans.",
+        "It hints that Messiah's promised return remains postponed indefinitely until human impatience completely subsides.",
+        "It reassures scoffers that prophetic timeframes were always symbolic poetry unrelated to an actual future reckoning.",
+        "Echoing Psalm 90, it teaches a theology of patience: every extra day is intentional mercy inviting repentance.",
       ],
       correctIndex: 3,
       explanation:
-        "Notice the symmetry in v. 8 ('a day is like a thousand years, *and* a thousand years are like a day'). If it were a math formula, it would cancel itself out! The point is explicitly pastoral: 'the Lord is not slow... but is patient' (v. 9).",
+        "Notice the reversible symmetry of v. 8 ('a day is like a thousand years, and a thousand years are like a day')—as a math cipher it cancels itself out! Its explicit point is pastoral: 'the Lord is not slow... but is patient' (v. 9).",
       kind: "hermeneutics",
       connectionRef: "Ps 90:4",
     },
@@ -2705,14 +2705,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People sometimes fear 'we must walk as Jesus walked' (2:6) crushes grace, or treat 1:9 as a magic reset button. How do 1:8–2:2 hold holiness and mercy together?",
       options: [
-        "John expects real honesty about sin (1:8–10), aims to keep us *from* sinning (2:1), provides Jesus' advocacy when we *do* stumble (2:1–2), and links genuine relationship to obedient love (2:3–6).",
-        "Walking in the light means achieving sinless perfection before claiming fellowship with other Christians.",
-        "Confession in 1:9 works solely to protect believers from physical sickness rather than cleansing guilt.",
-        "Because Jesus is the Advocate in 2:1, keeping His commandments (2:3) is totally irrelevant to Christian assurance.",
+        "John urges honest confession, aims to keep us from sinning, offers Christ's advocacy, and ties love to obedience.",
+        "He sets sinless perfection as the true standard of fellowship while reserving confession for newly converted believers.",
+        "He treats Christ's advocacy as reducing the importance of keeping His commands once someone trusts His atonement.",
+        "He limits cleansing confession chiefly to relational misunderstandings rather than addressing serious moral failures.",
       ],
       correctIndex: 0,
       explanation:
-        "Notice John's pastoral brilliance: 'I am writing these things to you so that you will not sin. *But if anyone does sin*...' (2:1). Honesty replaces hypocrisy, and Christ's paid sacrifice powers joyful obedience.",
+        "John holds holiness and mercy together effortlessly (1:8–2:6): 'I am writing these things to you so that you will not sin. But if anyone does sin...' (2:1). Honesty replaces hypocrisy, and Christ's advocacy fuels joyful obedience.",
       kind: "hermeneutics",
       connectionRef: "John 14:16",
     },
@@ -2790,14 +2790,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many sensitive believers panic over 1 John 3:6 & 9 ('cannot go on sinning'), fearing one mistake proves they were never born again. How does Greek aspect and 1 John 1:8–2:1 resolve the tension?",
       options: [
-        "John contradicted himself between chapter 1 and chapter 3 because he had forgotten what he wrote earlier.",
-        "Genuine believers literally become unable to commit even a single accidental sin after baptism.",
-        "The *present tense* verbs describe *habitual, unrepentant practice*—the settled pattern of life—not a single stumble, which John already told believers to bring to Christ our Advocate (1:9; 2:1).",
-        "Chapter 3 was addressed exclusively to angels, not to struggling earthly congregations.",
+        "John shifts standards mid-letter, demanding higher moral consistency in chapter 3 than he expected in chapter 1.",
+        "Mature believers actually lose every internal capacity to commit even momentary failures after being born again.",
+        "The present tense describes habitual, unrepentant sin as a lifestyle, not a stumble brought to Christ our Advocate.",
+        "He addresses the warning strictly to outsiders claiming faith, leaving genuine believers outside its moral call.",
       ],
       correctIndex: 2,
       explanation:
-        "The same apostle who wrote 'if we say we have no sin, we deceive ourselves' (1:8) writes 3:9! In Greek, present continuous verbs denote an *ongoing, defiant lifestyle* ('practices sin'), contrasting sharply with a believer who grieves, confesses, and grows.",
+        "The same apostle who wrote 'if we say we have no sin, we deceive ourselves' (1:8) also wrote 3:9. Greek present continuous aspect depicts an ongoing, defiant pattern ('practices sin'), contrasting sharply with a believer who grieves, confesses, and grows (1:9; 2:1).",
       kind: "hermeneutics",
       connectionRef: "John 3:16",
     },
@@ -2884,14 +2884,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many quote 'God is love' (1 John 4:8) to argue 'love' means affirming every idea or teacher without boundaries. How do 4:1–3 and 4:10–21 correct that misread?",
       options: [
-        "John forbids Christians from testing prophets because discerning truth allegedly violates love.",
-        "John *defines* love objectively through truth and the cross: testing spirits by the real Incarnation (4:2), God's atoning sacrifice (4:10), and active love for brothers (4:20–21).",
-        "'God is love' means every spiritual claim is equally true regardless of what it says about Jesus.",
-        "Love in 1 John 4:18 eliminates all awe or reverence before God on the day of judgment.",
+        "Love suspends critical discernment so believers refrain from questioning sincerity among diverse religious voices.",
+        "John defines love through truth and the cross: testing spirits by the Incarnation, atonement, and love for brothers.",
+        "The phrase elevates warm acceptance above specific claims about whether Jesus truly came in real human flesh.",
+        "Assurance rooted in divine love removes every meaningful sense of accountability on the final day of judgment.",
       ],
       correctIndex: 1,
       explanation:
-        "Notice how tightly *truth* and *love* weave together: the same chapter defining 'God is love' (vv. 8, 16) opens by calling us to *test the spirits* (v. 1) and defines love by the Son's atoning sacrifice (v. 10), not sentimental slogans.",
+        "Truth and love intertwine inseparably: the same chapter stating 'God is love' (vv. 8, 16) opens by commanding believers to 'test the spirits' (v. 1), anchors love in the Son's atoning sacrifice (v. 10), and demands active love for neighbors (vv. 20–21).",
       kind: "hermeneutics",
       connectionRef: "John 1:14",
     },
@@ -2978,14 +2978,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some cite 2 John 1:10–11 ('do not receive him into your home or even greet him') to shun struggling neighbors or curious skeptics from their dinner table. How does context—plus 3 John—prevent that abuse?",
       options: [
-        "John forbids Christians from speaking kindly to anyone outside their immediate congregation.",
-        "2 John addresses *only* financial lending to distant cities, never doctrinal teaching about Jesus.",
-        "3 John cancels out 2 John completely because John wrote 3 John years later after changing his mind.",
-        "2 John targets *traveling false teachers* using house-church hospitality to spread anti-Incarnation deception (v. 7)—not hurting seekers—while 3 John rebukes Diotrephes for shutting doors on faithful brothers.",
+        "John encourages believers to sever everyday hospitality toward curious skeptics or struggling neighbors across town.",
+        "The warning regulates purely commercial agreements with distant travelers without addressing doctrine about Jesus.",
+        "Third John softens Second John's earlier boundary, shifting toward unconditional welcome for all traveling teachers.",
+        "Second John blocks platforming anti-Incarnation deceivers, while Third John rebukes shutting out faithful brothers.",
       ],
       correctIndex: 3,
       explanation:
-        "Reading these twin postcards together preserves wisdom: refusing to platform/endorse active deceivers (2 Jn 10) never licenses cold rudeness toward curious neighbors or controlling turf-wars against faithful Christians (3 Jn 9–10).",
+        "Reading these twin postcards side by side preserves wisdom: refusing to endorse or platform active deceivers (2 Jn 7, 10–11) never licenses coldness toward curious neighbors or controlling turf-wars against faithful Christians (3 Jn 9–10).",
       kind: "hermeneutics",
       connectionRef: "Matt 10:40–42",
     },
@@ -3063,14 +3063,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People sometimes read Jude's intense tone—or his citations of Jewish texts like Enoch (v. 14)—as license for harsh, combative attacks on anyone with sincere questions. How do vv. 3–4, 9, and 22 correct that?",
       options: [
-        "Jude encourages believers to insult opposing teachers aggressively so they leave town quickly.",
-        "Quoting Enoch in v. 14 means believers should treat every ancient book outside the Bible as equal to Scripture.",
-        "Even Michael refused slanderous boasting (v. 9), and Jude writes against *unrepentant infiltrators twisting grace into abuse* (v. 4)—not honest doubters, whom he urges us to treat with mercy (v. 22).",
-        "Because 'the faith was once for all delivered' (v. 3), believers no longer need to study or teach Scripture today.",
+        "He cites Enoch to hint that every ancient apocalyptic scroll deserves equal canonical authority beside Scripture.",
+        "He urges believers to confront critics aggressively whenever defending foundational church doctrine against distortion.",
+        "Even Michael refused slander; Jude targets abusive infiltrators, not honest doubters needing mercy and care.",
+        "Because the faith was delivered once for all, ongoing careful study and patient teaching become unnecessary.",
       ],
       correctIndex: 2,
       explanation:
-        "Precision matters: Jude distinguishes sharply between predatory deceivers sneaking into love feasts (vv. 4, 12) and sincere strugglers needing gentle rescue (vv. 22–23). Contending earnestly for truth never excuses abusive arrogance.",
+        "Precision matters: Jude draws a firm line between predatory deceivers sneaking into love feasts to abuse grace (vv. 4, 12) and sincere strugglers needing gentle rescue (vv. 22–23). Even Michael avoided slanderous railing (v. 9).",
       kind: "hermeneutics",
       connectionRef: "Jude 1:22–25",
     },
@@ -3148,14 +3148,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many treat Rev 1:12–16 as a literal portrait sketch—asking whether Jesus physically carries a metal sword out of His mouth in heaven. How does apocalyptic genre (and v. 20) guide us?",
       options: [
-        "Revelation is *apocalyptic symbolism drawn directly from OT Scripture* (Dan 7, Dan 10, Isa 49:2, Exod 25): Jesus Himself translates the seven stars and lampstands symbolically right in v. 20.",
-        "John invented random surreal imagery with no roots in Old Testament prophecy or sanctuary worship.",
-        "The symbols mean Jesus literally ignores earthly congregations until the physical end of the world.",
-        "White hair in v. 14 implies Jesus grew frail and elderly after ascending to heaven.",
+        "It uses apocalyptic OT symbolism drawn from Daniel, Isaiah, and Exodus; Jesus Himself explains the stars in v. 20.",
+        "The description captures literal physical measurements of Jesus' heavenly appearance meant for devotional visualization.",
+        "John coins wholly original imagery unrelated to Israel's Scriptures to signal a brand-new era of revelation.",
+        "The sword and blazing eyes depict distant judgment reserved strictly for the closing hour of world history.",
       ],
       correctIndex: 0,
       explanation:
-        "Revelation uses ~500+ OT hyperlinks like vivid political cartoons/icons revealing spiritual reality! The sword from His mouth symbolizes His decisive spoken word (Isa 49:2; Heb 4:12), and white hair unites Him with the Ancient of Days (Dan 7:9).",
+        "Revelation weaves over 500 OT hyperlinks like vivid icons revealing spiritual reality (Dan 7, Dan 10, Isa 49:2, Exod 25). The sword from His mouth pictures His decisive spoken word, white hair links Him with the Ancient of Days, and v. 20 explicitly interprets the stars and lampstands.",
       kind: "hermeneutics",
       connectionRef: "Dan 7:9–14",
     },
@@ -3224,14 +3224,14 @@ export const ADVANCED_GUIDES_PART_7: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People sometimes read Smyrna's 'ten days' of suffering (Rev 2:10) as a rigid literal forecast of exactly 240 hours. How does Revelation's biblical numbering (cf. Dan 1:12) clarify it?",
       options: [
-        "Every single persecuted believer in Smyrna was released from Roman chains precisely on the tenth morning.",
-        "Echoing brief testing periods like Dan 1:12, 'ten days' symbolizes a *real yet strictly limited* season—assuring saints that Jesus, not Caesar, holds the stopwatch over suffering.",
-        "Jesus is predicting that Smyrna's persecution would endure for exactly ten consecutive centuries.",
-        "It promises faithful believers will never face physical imprisonment or death under Roman rule.",
+        "It forecasts an exact ten-day crackdown ending with every imprisoned believer released unharmed from Roman custody.",
+        "Ten days signals a real yet limited season, showing Jesus sets the bound on suffering.",
+        "It represents ten consecutive Roman emperors whose reigns would bring uninterrupted hostility against Asia Minor.",
+        "It offers reassuring poetry implying that faithful congregations in Smyrna would escape physical death altogether.",
       ],
       correctIndex: 1,
       explanation:
-        "Note the immediate clause: 'Be faithful, *even unto death*' (v. 10)! Like Dan 1:12's ten-day test, 'ten days' comforts threatened saints with the truth that hostility is bounded, purposeful, and powerless over eternal life ('the second death,' v. 11).",
+        "Note the very next clause: 'Be faithful, even unto death' (v. 10). Echoing Dan 1:12's ten-day testing period, 'ten days' comforts threatened saints with the truth that hostility is strictly bounded—and powerless over eternal life ('the second death,' v. 11).",
       kind: "hermeneutics",
       connectionRef: "Isa 44:6",
     },

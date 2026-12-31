@@ -32,10 +32,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus' command not to worry about tomorrow's food echo God's wilderness training in Exodus 16?",
       options: [
-        "Israel received fresh manna one day at a time, teaching daily dependence on God rather than hoarding",
-        "Israel stored seven years of grain in Egypt's granaries during a global famine",
-        "Israel was forbidden to eat anything that grew on the ground during Sinai worship",
-        "Israel bought daily bread from Moabite merchants using temple half-shekel taxes",
+        "Israel gathered fresh manna daily, learning trust over hoarding",
+        "Israel relied on Moses to strike rock springs across the desert",
+        "Israel rested each seventh day to honor the Creator's provision",
+        "Israel ate unleavened bread in haste before departing from Egypt",
       ],
       correctIndex: 0,
       explanation:
@@ -75,10 +75,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament promise does Jesus' vision of many coming 'from the east and the west' (Matt 8:11) directly fulfill?",
       options: [
-        "Moses' command that only Levites may enter the inner courtyard of the tabernacle",
-        "God's covenant pledge to Abraham that all families of the earth would be blessed through his offspring",
-        "Solomon's treaty sending cedar logs from Lebanon to build the temple porch",
-        "Daniel's decree requiring every satrap to worship facing Babylon three times daily",
+        "Israel's call to welcome foreigners who keep the Sabbath covenant",
+        "God's promise to bless all families on earth through Abraham",
+        "Solomon's prayer opening the temple to distant nations in need",
+        "Zechariah's vision of nations streaming up to seek the Lord",
       ],
       correctIndex: 1,
       explanation:
@@ -118,10 +118,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which later New Testament letter echoes the exact 'trade everything in joy for Christ' attitude of Matthew 13:44–46?",
       options: [
-        "Jude warning against clouds without rain and wandering stars",
-        "Philemon asking that Onesimus be welcomed back as a brother",
-        "Philippians 3:7–8, where Paul counts all former gains as loss for the surpassing worth of knowing Christ",
-        "James 2 explaining that Abraham was justified when offering Isaac on the altar",
+        "Romans 8:18, weighing present trials against future glory",
+        "Hebrews 11:26, valuing Christ's reproach over Egypt's wealth",
+        "Philippians 3:7–8, counting past gains as loss for Christ",
+        "2 Corinthians 4:7, holding precious treasure in fragile clay",
       ],
       correctIndex: 2,
       explanation:
@@ -161,10 +161,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament verse uniquely identifies Yahweh as the One who walks upon the sea—making Jesus' approach unmistakable?",
       options: [
-        "Joshua 3:15, describing the Jordan River overflowing its banks at harvest",
-        "1 Kings 17:1, announcing three years without dew or rain over Israel",
-        "Jonah 1:4, describing a ship threatening to break apart near Tarshish",
-        "Job 9:8, declaring that God alone stretches out the heavens and treads on the waves of the sea",
+        "Psalm 77:19, picturing God's hidden path through the great sea",
+        "Isaiah 43:2, promising God's presence through rushing rivers",
+        "Psalm 107:29, describing God stilling the storm to a whisper",
+        "Job 9:8, saying God alone treads on the waves of the sea",
       ],
       correctIndex: 3,
       explanation:
@@ -204,10 +204,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the Father's command 'Listen to Him!' (Matt 17:5) fulfill Moses' prophecy in Deuteronomy 18:15?",
       options: [
-        "Moses promised God would raise up a prophet like him and commanded Israel, 'You must listen to him'",
-        "Moses promised the Levites would build a permanent stone temple on Mount Hermon",
-        "Moses foretold that Elijah would replace the Torah with a brand-new alphabet",
-        "Moses instructed Joshua to keep the ark hidden inside a cave until Messiah came",
+        "Moses promised a prophet like him and urged Israel to listen",
+        "Moses predicted a coming high priest from the order of Levi",
+        "Moses foretold the glory cloud resting forever on Mount Zion",
+        "Moses declared that Joshua would finish giving Israel true rest",
       ],
       correctIndex: 0,
       explanation:
@@ -247,10 +247,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament boast does Jesus' call to forgive 'seventy-seven times' (Matt 18:22) directly invert?",
       options: [
-        "Noah's pledge never to build another cedar boat on dry land",
-        "Lamech's boast in Genesis 4:24 that he would avenge himself seventy-sevenfold",
-        "Samson's vow to repay the Philistines with thirty linen garments",
-        "Gideon's fleece test asking for dry ground and morning dew",
+        "Jacob's seven years of labor exchanged for Rachel's hand",
+        "Lamech's boast of avenging himself seventy-sevenfold",
+        "Daniel's seventy weeks set to bring lasting restoration",
+        "Israel's sevenfold cycle of Sabbaths leading to Jubilee",
       ],
       correctIndex: 1,
       explanation:
@@ -290,10 +290,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament prophet already declared that God forgives sins AND heals bodily brokenness together—just like Mark 2:5–12?",
       options: [
-        "Obadiah promising judgment against Edom's high rock fortresses",
-        "Haggai rebuking the people for living in paneled houses before finishing the temple",
-        "Psalm 103:3, praising the Lord 'who forgives all your iniquities and heals all your diseases'",
-        "Esther fasting three days before approaching King Xerxes' inner court",
+        "Isaiah 53:5, speaking of peace and healing brought by wounds",
+        "Jeremiah 31:34, promising God will remember sins no more",
+        "Psalm 103:3, praising God who forgives sin and heals disease",
+        "Ezekiel 36:25, pledging clean water to wash away impurity",
       ],
       correctIndex: 2,
       explanation:
@@ -333,10 +333,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which prophetic passage does Jesus quote in Mark 4:12 ('ever seeing but never perceiving') to explain hardened hearts?",
       options: [
-        "Proverbs 3:5, urging trust in the Lord with all your heart",
-        "Malachi 3:10, challenging Israel to bring the whole tithe into the storehouse",
-        "Ruth 1:16, pledging lifelong loyalty beside Naomi",
-        "Isaiah 6:9–10, God's commissioning warning that stubborn hearts resist clear truth",
+        "Isaiah 2:3, inviting nations to stream toward Mount Zion",
+        "Isaiah 11:1, foretelling a shoot rising from Jesse's stump",
+        "Isaiah 40:3, preparing a desert highway for the Lord",
+        "Isaiah 6:9–10, warning stubborn hearts resist clear truth",
       ],
       correctIndex: 3,
       explanation:
@@ -376,10 +376,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the bleeding woman's healing in Mark 5:27–29 overturn the purity rule found in Leviticus 15:25–27?",
       options: [
-        "Instead of ritual impurity spreading to Jesus, His unstoppable holiness and power flow outward to cleanse her",
-        "Jesus instructed her to stay outside the town gate for another seven winters",
-        "Jesus refused to speak to her until two priests signed a scroll",
-        "Jesus required her to offer a pair of doves before touching her garment",
+        "Instead of impurity spreading to Jesus, His holiness cleanses her",
+        "Jesus postponed her restoration until she met the local priests",
+        "Jesus replaced the ritual code by declaring physical touch neutral",
+        "Jesus limited His cleansing power to those inside the synagogue",
       ],
       correctIndex: 0,
       explanation:
@@ -419,10 +419,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament psalm celebrates the same generous welcome of head anointing and overflowing blessing that Simon skipped?",
       options: [
-        "Psalm 137 lamenting exile by the rivers of Babylon",
-        "Psalm 23:5, where the Lord prepares a table and anoints His guest's head with oil",
-        "Psalm 88 ending alone in the shadows of darkness",
-        "Psalm 109 calling down covenant curses on deceitful accusers",
+        "Psalm 45:7, anointing the royal bridegroom with oil of joy",
+        "Psalm 23:5, preparing a table and anointing a guest with oil",
+        "Psalm 133:2, depicting fragrant oil flowing on Aaron's head",
+        "Psalm 92:10, pouring fresh oil over the steadfast worshiper",
       ],
       correctIndex: 1,
       explanation:
@@ -462,14 +462,14 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Torah command quoted by the lawyer in Luke 10:27 does Jesus widen beyond tribal borders?",
       options: [
-        "Exodus 23:19 forbidding boiling a young goat in its mother's milk",
-        "Numbers 15:38 commanding blue cords on the corners of garments",
-        "Leviticus 19:18, 'Love your neighbor as yourself' (plus v. 34 extending love to the foreigner)",
-        "Deuteronomy 25:4 instructing farmers not to muzzle an ox while treading grain",
+        "Deuteronomy 10:18, defending the orphan, widow, and foreigner",
+        "Exodus 23:4–5, returning even an enemy's stray ox or donkey",
+        "Leviticus 19:18, loving your neighbor and the foreigner",
+        "Proverbs 25:21, offering food and water to a hungry rival",
       ],
       correctIndex: 2,
       explanation:
-        "The lawyer hoped to shrink 'neighbor' to insiders; Jesus echoes Leviticus 19:18 and 19:34, showing mercy crosses every ethnic and religious boundary.",
+        "The lawyer hoped to shrink 'neighbor' to insiders; Jesus echoes Leviticus 19:18 ('Love your neighbor as yourself') and 19:34 (extending love to the foreigner), showing mercy crosses every ethnic and religious boundary.",
       kind: "connection",
       connectionRef: "Leviticus 19:18",
     },
@@ -505,10 +505,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Where else does Luke use the phrase 'at the feet of' to describe formal discipleship under a famous teacher?",
       options: [
-        "Acts 16:25 when Paul and Silas sing hymns while locked in inner stocks",
-        "Luke 2:7 when Mary lays the newborn Jesus in an animal feeding trough",
-        "Acts 27:27 when sailors sense land near Malta on the fourteenth night",
-        "Acts 22:3, where Paul recalls being trained 'at the feet of Gamaliel'",
+        "Acts 4:35, placing gifts down at the apostles' feet in unity",
+        "Acts 16:29, falling down trembling before Paul and Silas",
+        "Acts 10:25, Cornelius bowing down at Peter's arriving feet",
+        "Acts 22:3, Paul recalling training at Gamaliel's feet",
       ],
       correctIndex: 3,
       explanation:
@@ -548,14 +548,14 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament span curiously mirrors the invalid's 'thirty-eight years' of waiting by the pool (John 5:5)?",
       options: [
-        "Israel's thirty-eight years of wilderness wandering between Kadesh Barnea and crossing the Zered (Deut 2:14)",
-        "David's thirty-three years ruling over united Israel in Jerusalem",
-        "Noah's forty days and forty nights of rainfall inside the ark",
-        "Hezekiah's fifteen extra years granted after his tearful prayer",
+        "Israel's thirty-eight years wandering between Kadesh and Zered",
+        "David's thirty-three years reigning over Israel in Jerusalem",
+        "Solomon's seven years constructing the house of God on Moriah",
+        "Moses' forty years shepherding flocks in the land of Midian",
       ],
       correctIndex: 0,
       explanation:
-        "John often frames signs against Israel's history: as Joshua led a generation past 38 years of paralysis into rest, Jesus ('Yeshua') speaks life on the Sabbath.",
+        "Deuteronomy 2:14 marks thirty-eight years of wilderness waiting. As Joshua led a generation past paralysis into rest, Jesus ('Yeshua') speaks life on the Sabbath.",
       kind: "connection",
       connectionRef: "Deuteronomy 2:14",
     },
@@ -591,10 +591,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which prophecy of Isaiah comes visibly alive when Jesus opens the eyes of a man born blind in John 9?",
       options: [
-        "Isaiah 2:4 promising swords beaten into plowshares across Mount Zion",
-        "Isaiah 35:5, announcing that when God comes to save, 'the eyes of the blind will be opened'",
-        "Isaiah 14:12 describing the fall of Babylon's proud morning star",
-        "Isaiah 45:1 naming Cyrus as the king who releases Judean exiles",
+        "Isaiah 1:18, promising scarlet sins washed white as snow",
+        "Isaiah 35:5, saying the eyes of the blind will open",
+        "Isaiah 55:1, inviting the thirsty to come to free waters",
+        "Isaiah 40:31, renewing strength like soaring eagles' wings",
       ],
       correctIndex: 1,
       explanation:
@@ -634,10 +634,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Torah fairness law stands behind the vineyard owner paying every laborer promptly 'when evening came' (Matt 20:8)?",
       options: [
-        "Leviticus 25:10 sounding the ram's horn on the fiftieth Year of Jubilee",
-        "Exodus 12:7 brushing Passover lamb blood across both doorposts and lintel",
-        "Deuteronomy 24:15, commanding employers to pay poor day laborers before the sun goes down",
-        "Numbers 6:5 forbidding a Nazirite from cutting hair during a vow",
+        "Leviticus 23:22, leaving field edges for the poor",
+        "Exodus 21:2, setting Hebrew servants free in year seven",
+        "Deuteronomy 24:15, paying day laborers before sunset",
+        "Leviticus 25:10, proclaiming liberty on the fiftieth year",
       ],
       correctIndex: 2,
       explanation:
@@ -677,14 +677,14 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament covenant promised Israel an eternal King—the title 'Son of David' shouted by Bartimaeus?",
       options: [
-        "The rainbow covenant made with Noah after the floodwaters receded",
-        "The bronze serpent lifted in the wilderness during Numbers 21",
-        "The boundary treaty agreed upon by Jacob and Laban at Gilead",
-        "God's promise to David in 2 Samuel 7:12–16 that his royal throne would stand forever",
+        "God's promise to Noah establishing the rainbow covenant",
+        "God's oath to Abraham numbering his heirs like the stars",
+        "God's covenant at Sinai forming Israel into royal priests",
+        "God's pledge to David of an eternal royal throne",
       ],
       correctIndex: 3,
       explanation:
-        "Calling Jesus 'Son of David' invokes 2 Samuel 7's royal promise right outside Jericho—Israel's first entry point under Joshua—just before Jesus rides into Jerusalem.",
+        "In 2 Samuel 7:12–16, God promised David his house and throne would stand forever. Calling Jesus 'Son of David' invokes that royal covenant right outside Jericho—just before Palm Sunday.",
       kind: "connection",
       connectionRef: "2 Samuel 7:16",
     },
@@ -720,14 +720,14 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which later event in John's Gospel hauntingly echoes Abraham's warning that some won't believe 'even if someone rises from the dead'?",
       options: [
-        "John 11–12, when leaders plot to kill both Jesus and the raised Lazarus of Bethany",
-        "Acts 10, when Cornelius receives a vision sending him to summon Peter from Joppa",
-        "Mark 6, when Herod throws a birthday banquet for his Galilean nobles",
-        "Luke 2, when Simeon holds the infant Messiah in the temple courts",
+        "Leaders plotting to kill both Jesus and the raised Lazarus",
+        "Thomas refusing to believe without touching Jesus' scars",
+        "The Sanhedrin bribing guards to silence the empty tomb",
+        "Athenian thinkers mocking Paul's word on resurrection",
       ],
       correctIndex: 0,
       explanation:
-        "In a stunning real-life parallel, another man named Lazarus rose from the tomb in John 11—yet hardened leaders still refused to believe, plotting against both Jesus and Lazarus (John 12:10).",
+        "In John 11–12, another man named Lazarus really rose from the tomb—yet hardened leaders still refused to believe, plotting against both Jesus and Lazarus (John 12:10).",
       kind: "connection",
       connectionRef: "John 12:10",
     },
@@ -763,10 +763,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament foreigner healed of leprosy in 2 Kings 5 likewise returned in humble gratitude to glorify Israel's God?",
       options: [
-        "Balaam the seer traveling from the rivers of Aram",
-        "Naaman the Syrian commander, who returned to Elisha confessing there is no God except in Israel",
-        "Nebuchadnezzar building a golden image on the plain of Dura",
-        "Pharaoh Neco marching north to fight at Carchemish",
+        "Rahab of Jericho, who welcomed Israel's spies in peace",
+        "Naaman of Syria, who returned to praise Israel's God",
+        "Ruth of Moab, who pledged lifelong loyalty to Naomi",
+        "Caleb the Kenizzite, who followed the Lord faithfully",
       ],
       correctIndex: 1,
       explanation:
@@ -806,14 +806,14 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament verse uses the same Greek 'mercy seat' word family (hilastērion) as the tax collector's cry in Luke 18:13?",
       options: [
-        "1 Corinthians 13:4 stating that love is patient and kind",
-        "Hebrews 11:1 defining faith as assurance of things hoped for",
-        "Romans 3:25, presenting Jesus as the sacrifice of atonement (hilastērion) through His blood",
-        "Ephesians 6:17 calling Scripture the sword of the Spirit",
+        "Romans 5:1, announcing peace with God through our Lord",
+        "1 John 4:10, noting God sent His Son out of pure love",
+        "Romans 3:25, calling Christ the mercy seat through blood",
+        "Galatians 2:16, teaching justification comes by faith",
       ],
       correctIndex: 2,
       explanation:
-        "The tax collector begged God for mercy-seat atonement (hilasthēti); Paul reveals Jesus Himself is that mercy seat (hilastērion) justifying sinners by faith apart from boasting.",
+        "The tax collector begged God for mercy-seat atonement (hilasthēti); Romans 3:25 reveals Jesus Himself is that sacrifice of atonement (hilastērion), justifying sinners by faith apart from boasting.",
       kind: "connection",
       connectionRef: "Romans 3:25",
     },
@@ -849,10 +849,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament law explicitly established the 'fourfold' repayment Zacchaeus pledged out of transformed joy?",
       options: [
-        "Deuteronomy 17:17 warning kings not to multiply horses or silver",
-        "Leviticus 23:24 commanding a trumpet blast on the first day of the seventh month",
-        "Numbers 19:2 requiring an unblemished red heifer outside the camp",
-        "Exodus 22:1, which mandated fourfold restitution when someone stole and disposed of a sheep",
+        "Leviticus 6:5, adding a fifth to restore what was taken",
+        "Numbers 5:7, making full restitution after confession",
+        "Deuteronomy 19:19, repaying what a false witness sought",
+        "Exodus 22:1, mandating fourfold payback for a stolen sheep",
       ],
       correctIndex: 3,
       explanation:
@@ -892,10 +892,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does John 11:44 contrast with Jesus' own empty tomb in John 20:6–7 weeks later?",
       options: [
-        "Lazarus emerged still bound in grave clothes needing help, while Jesus left His linens neatly behind—conquering death permanently",
-        "Lazarus was buried beneath the Jordan River while Jesus stayed in Bethany",
-        "Lazarus refused to leave the cave until Pentecost morning",
-        "Both tombs were guarded around the clock by Herod's palace archers",
+        "Lazarus exited still bound, while Jesus left His linens folded",
+        "Lazarus rose after three days, while Jesus rose on day four",
+        "Lazarus needed a prophet's prayer, while Jesus awoke at dawn",
+        "Lazarus walked out unseen, while Jesus greeted the guards",
       ],
       correctIndex: 0,
       explanation:
@@ -935,10 +935,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament widow similarly entrusted her very last bit of sustenance to God and experienced miraculous care?",
       options: [
-        "Michal warning David through an upper-story window at night",
-        "The widow of Zarephath in 1 Kings 17:12–16, sharing her final handful of flour and oil with Elijah",
-        "Rahab tying a scarlet cord from Jericho's outer mudbrick wall",
-        "Deborah singing beneath a palm tree between Ramah and Bethel",
+        "Hannah, who dedicated her young son Samuel to the sanctuary",
+        "The widow of Zarephath, who shared her final flour and oil",
+        "Abigail, who brought generous provisions to spare her home",
+        "The Shunammite woman, who built a room for Elisha's visits",
       ],
       correctIndex: 1,
       explanation:
@@ -978,10 +978,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament hymn sums up the exact downward path of humility Jesus acted out with basin and towel?",
       options: [
-        "Revelation 4's twenty-four elders casting golden crowns before the throne",
-        "Luke 1:46–47 celebrating Mary's joy in God her Savior",
-        "Philippians 2:6–8, where Christ took the form of a servant and humbled Himself to the cross",
-        "Hebrews 1:3 proclaiming Christ sustains the universe by His powerful word",
+        "Colossians 1:15–17, praising Christ as image of the unseen God",
+        "John 1:14, announcing the Word pitched His tent among humanity",
+        "Philippians 2:6–8, Christ taking a servant's form to the cross",
+        "Hebrews 2:14–15, sharing flesh and blood to break death's hold",
       ],
       correctIndex: 2,
       explanation:
@@ -1021,10 +1021,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which loss in Genesis 3:23–24 does Jesus' promise of 'Paradise' to a dying criminal triumphantly reverse?",
       options: [
-        "The confusion of human languages at the unfinished Tower of Babel",
-        "The famine that drove Jacob's sons down into Egypt for grain",
-        "The tearing of Israel's united kingdom into north and south",
-        "Humanity's exile from the Garden of Eden, blocked by cherubim and a flaming sword",
+        "Israel's long forty years of wandering outside Canaan",
+        "Judah's seventy years of captivity in foreign Babylon",
+        "Noah's year waiting inside the sealed wooden vessel",
+        "Humanity's exile from Eden guarded by the flaming sword",
       ],
       correctIndex: 3,
       explanation:
@@ -1064,10 +1064,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament prophecy best explains Jesus' question, 'Was it not necessary for the Christ to suffer... and then enter His glory?'",
       options: [
-        "Isaiah 53:5–12, foretelling the Servant pierced for transgressions and afterward exalted",
-        "Psalms 150 calling cymbals, harps, and trumpets to praise the Lord",
-        "Proverbs 31 praising a noble wife who strengthens her household",
-        "Ezra 1 recording Cyrus's edict allowing exiles to rebuild the temple",
+        "Isaiah 53:5–12, the Servant pierced and afterward exalted",
+        "Psalm 110:1–4, the royal priest seated at God's right hand",
+        "Daniel 7:13–14, the Son of Man given eternal dominion",
+        "Zechariah 9:9–10, the humble King bringing lasting peace",
       ],
       correctIndex: 0,
       explanation:
@@ -1107,14 +1107,14 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Thomas's confession 'My Lord and my God!' (John 20:28) close the loop opened in John 1:1?",
       options: [
-        "It reveals that John the Baptist returned from the dead to baptize Thomas",
-        "It echoes John 1:1's opening declaration ('the Word was God') as an eyewitness worship confession",
-        "It fulfills Abraham's purchase of the Cave of Machpelah near Hebron",
-        "It establishes that only locked-door assemblies could receive the Spirit",
+        "It answers Pilate's courtroom question about the nature of truth",
+        "It echoes the opening verse declaring that the Word was God",
+        "It completes the promise given beside the water jars at Cana",
+        "It fulfills Nicodemus's confession of a teacher sent from God",
       ],
       correctIndex: 1,
       explanation:
-        "John's Gospel forms a grand bookend: it opens declaring the Word was God (John 1:1) and climaxes with Thomas addressing the risen Jesus directly as 'My Lord and my God!'",
+        "John's Gospel forms a grand bookend: it opens declaring 'the Word was God' (John 1:1) and climaxes with Thomas addressing the risen Jesus directly as 'My Lord and my God!' (John 20:28).",
       kind: "connection",
       connectionRef: "John 1:1",
     },
@@ -1150,10 +1150,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which earlier scene in John directly shares the rare Greek word for 'charcoal fire' (anthrakia) with John 21:9?",
       options: [
-        "The wedding jars of stone filled with water at Cana (John 2:6)",
-        "Nicodemus visiting Jesus under cover of night (John 3:2)",
-        "The high priest's courtyard fire where Peter denied knowing Jesus (John 18:18)",
-        "The bronze cross-title written in three languages above Golgotha (John 19:20)",
+        "The night crossing when Peter stepped onto Galilee's waves",
+        "The upper room meal when Jesus promised Peter would return",
+        "The courtyard charcoal fire where Peter denied knowing Him",
+        "The olive garden arrest where Peter drew a sudden sword",
       ],
       correctIndex: 2,
       explanation:
@@ -1193,10 +1193,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament image springs alive as the healed beggar enters the temple 'walking and leaping and praising God'?",
       options: [
-        "Ecclesiastes 3 noting there is a time to tear and a time to mend",
-        "Jonah fleeing west toward Tarshish inside a cargo vessel",
-        "Nehemiah inspecting broken city walls secretly by moonlight",
-        "Isaiah 35:6, declaring that in God's salvation era 'the lame will leap like a deer'",
+        "Psalm 42:1, longing like a deer for flowing water streams",
+        "Isaiah 52:7, celebrating swift feet bearing news of peace",
+        "Habakkuk 3:19, placing sure feet upon the rugged heights",
+        "Isaiah 35:6, promising the lame will leap like a deer",
       ],
       correctIndex: 3,
       explanation:
@@ -1236,10 +1236,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which Old Testament psalm does Peter quote in Acts 4:11 ('the stone you builders rejected') to confront the Sanhedrin?",
       options: [
-        "Psalm 118:22, celebrating the rejected stone God makes into the cornerstone",
-        "Psalm 1:1 warning against walking in the counsel of the wicked",
-        "Psalm 51:10 begging God to create a clean heart after failure",
-        "Psalm 121:1 lifting weary eyes toward the hills for help",
+        "Psalm 118:22, the rejected stone made the cornerstone",
+        "Psalm 2:7, declaring the anointed King God's chosen Son",
+        "Psalm 16:10, assuring the Holy One would not see decay",
+        "Psalm 110:1, seating the Messiah at God's right hand",
       ],
       correctIndex: 0,
       explanation:
@@ -1279,10 +1279,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which dying prayer of Jesus on the cross does Stephen nearly word-for-word mirror in Acts 7:60?",
       options: [
-        "Mark 15:34, 'My God, My God, why have You forsaken Me?'",
-        "Luke 23:34, 'Father, forgive them, for they do not know what they are doing'",
-        "John 19:28, saying 'I am thirsty' before receiving sour wine",
-        "John 19:30, declaring 'It is finished' with His final breath",
+        "Luke 23:46, commending His spirit to the Father's hands",
+        "Luke 23:34, praying the Father would forgive His killers",
+        "Mark 15:34, echoing the opening cry of Psalm 22's lament",
+        "John 19:30, proclaiming His saving work fully finished",
       ],
       correctIndex: 1,
       explanation:
@@ -1322,10 +1322,10 @@ export const INTERMEDIATE_GUIDES_PART_4: Record<string, IntermediateStudyGuide> 
       prompt:
         "Besides Isaiah 53:7–8 quoted in Acts 8:32–33, which later Isaiah promise is fulfilled when an excluded foreign eunuch joins God's people?",
       options: [
-        "Isaiah 6:1 describing seraphim with six wings flying above the throne",
-        "Isaiah 40:3 calling for a straight desert highway before a herald",
-        "Isaiah 56:3–5, promising foreigners and eunuchs an everlasting name inside God's house",
-        "Isaiah 7:14 offering King Ahaz the sign of a child named Immanuel",
+        "Isaiah 49:6, shining God's salvation to the far nations",
+        "Isaiah 19:24–25, blessing Egypt alongside Israel in peace",
+        "Isaiah 56:3–5, promising eunuchs a name in God's house",
+        "Isaiah 60:3, drawing foreign kings toward Zion's light",
       ],
       correctIndex: 2,
       explanation:

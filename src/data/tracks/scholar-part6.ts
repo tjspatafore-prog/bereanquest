@@ -42,15 +42,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What vital distinction separates Greek *ptōchos* (G4434) from *penēs* in Matt 5:3?",
-        options: ["*Ptōchos* means wealthy", "*Ptōchos* means completely destitute / empty-handed beggar—total reliance on grace.", "No difference", "Refers to soldiers"],
+        options: ["Ptōchos denotes prosperous merchants practicing thrift", "Ptōchos means destitute beggar relying wholly on grace", "Both terms are strictly interchangeable rural idioms", "Ptōchos refers exclusively to retired Roman soldiers"],
         correctIndex: 1,
-        explanation: "Every grace gift begins admitting we bring zero leverage.",
+        explanation: "Unlike penēs (the working poor), ptōchos describes utter destitution—every Kingdom gift starts admitting we bring zero leverage."
       },
       {
         prompt: "What tense shift sets Beatitudes #1 (v. 3) and #8 (v. 10) apart as literary bookends?",
-        options: ["Past tense", "**Present tense** ('theirs **IS** the Kingdom of heaven'—right now.)", "Subjunctive", "Imperative"],
+        options: ["Both switch into past tense recalling Sinai victory", "Present tense marks theirs is the Kingdom right now", "Subjunctive mood signals a conditional future reward", "Imperative verbs command disciples to earn endurance"],
         correctIndex: 1,
-        explanation: "Wrapping the entire ethical manifesto inside already-given Kingdom joy.",
+        explanation: "Beatitudes #1 (v. 3) and #8 (v. 10) use present tense ('is'), bracketing future-tense promises inside already-given Kingdom joy."
       },
     ],
     reflectionPrompt: "Where do you silently try to act *self-sufficient* instead of receiving v. 3's joyful *ptōchos* freedom?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What grammatical reason explains why Matthew wrote *Petros* (masculine) alongside *petra* (feminine) in Matt 16:18?",
-        options: ["Zero relation", "In Greek, a man's personal name takes masculine (*Petros*) while bedrock takes feminine (*petra*)—echoing Aramaic *Kēpāʾ*.", "Latin typo", "Two different places"],
+        options: ["Two completely unrelated roots borrowed from distant dialects", "Masculine Petros fits a man's name while feminine petra marks bedrock", "A Latin scribal correction inserted during late antique copying", "Deliberate geographic contrast separating Caesarea from Jerusalem"],
         correctIndex: 1,
-        explanation: "Rich nuance respected across both Protestant and Catholic scholarship.",
+        explanation: "In Greek, a man's name takes masculine Petros while bedrock takes feminine petra—both echoing the single Aramaic title Kēpāʾ."
       },
       {
         prompt: "Whose authority stands behind the guarantee 'the gates of Hades will not prevail'?",
-        options: ["Peter's perfection", "Jesus' solemn promise: '*I* will build *MY* church.'", "Roman protection", "Rich patrons"],
+        options: ["Peter's unshakeable personal consistency under pressure", "Jesus' promise that He Himself builds His church", "Imperial legal protection granted across Judea and Rome", "Generous patrons funding early house assemblies"],
         correctIndex: 1,
-        explanation: "The church endures across centuries solely because Christ builds and guards her.",
+        explanation: "The church survives every era solely because Christ sovereignly commits: 'I will build My church.'"
       },
     ],
     reflectionPrompt: "How does remembering *'*I* will build *MY* church'* lift anxious burden off imperfect Christians today?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "Which ancient prophet's desperate prayer does Mark's fierce verb *schizō* ('torn open', 1:10) answer?",
-        options: ["Isaiah 64:1 ('Oh, that You would rend the heavens and come down.')", "Jonah 1", "Amos 3", "Esther 2"],
+        options: ["Isaiah 64:1", "Jonah 1:17", "Amos 3:7", "Esther 2:17"],
         correctIndex: 0,
-        explanation: "God tears the sky at Jordan—and tears the Temple veil at Golgotha.",
+        explanation: "Mark's fierce verb schizō ('torn open') answers Isaiah 64:1 ('rend the heavens and come down')—matching the torn Temple veil at Golgotha."
       },
       {
         prompt: "What stylistic Greek signature repeats ~41 times giving Mark its urgent, action-packed pace?",
-        options: ["*Selāh*", "*Euthys* ('immediately / at once', G2112)", "*Logos*", "*Amen*"],
+        options: ["selāh", "euthys", "logos", "amēn"],
         correctIndex: 1,
-        explanation: "Classic vivid storytelling reflecting Peter's eyewitness energy.",
+        explanation: "Repeating euthys ('immediately/at once,' G2112) roughly 41 times drives Mark's urgent, action-packed eyewitness tempo."
       },
     ],
     reflectionPrompt: "Do you picture God's sky as *tightly sealed*—or *ripped wide open* welcoming His children since Mark 1:10?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial nuance distinguishes Greek *anti* in *lytron anti pollōn* (Mark 10:45)?",
-        options: ["'Near'", "'In the place of / in exchange for' (direct substitution.)", "'Against only'", "'Above'"],
+        options: ["Beside or alongside in shared struggle", "In place of, marking direct substitution", "Over against in rhetorical disagreement", "Far above in transcendent detachment"],
         correctIndex: 1,
-        explanation: "Calvary exchanges Jesus' spotless life for captive sinners.",
+        explanation: "Greek anti in lytron anti pollōn carries substitutionary force ('in exchange for'), depicting Christ giving His life in place of captives."
       },
       {
         prompt: "Which massive Old Testament prophecy informs 'for many' (*pollōn*) in Mark 10:45?",
-        options: ["Isaiah 53:11–12 (*rabbîm* — 'many'.)", "Job 1", "Esther 9", "Ruth 1"],
+        options: ["Isaiah 53:11–12", "Job 1:6–12", "Esther 9:20–22", "Ruth 1:16–17"],
         correctIndex: 0,
-        explanation: "Jesus consistently read His own mission straight through Isaiah 53.",
+        explanation: "Mark's 'for many' (pollōn) echoes Hebrew rabbîm in Isaiah 53:11–12—Jesus consistently framed His mission through the Suffering Servant."
       },
     ],
     reflectionPrompt: "Where do you feel the difference between trying to *impress* a ruler vs. serving out of joy for a King who *paid your ransom*?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What richer theological meaning emerges from the oldest Greek manuscript reading *eudokias* (genitive, G2107)?",
-        options: ["'Good luck to all'", "'Peace on earth to those *on whom God's gracious favor rests.*' (matching Qumran *bǝnê rāṣôn*.)", "'Rome rules'", "'Winter snow'"],
+        options: ["Goodwill achieved strictly through disciplined civic virtue", "Peace toward those on whom God's gracious favor rests", "Temporary imperial harmony sustained by Roman legions", "Quiet seasonal calm observed during winter festivals"],
         correctIndex: 1,
-        explanation: "Peace flows down as God's unearned gift of goodwill.",
+        explanation: "The earliest Greek witness reads genitive eudokias ('of His good pleasure'), echoing Qumran's bǝnê rāṣôn—peace flows from God's free favor."
       },
       {
         prompt: "Which Roman imperial propaganda titles does Luke 2:11 boldly assign to baby Jesus?",
-        options: ["Consul & Senator", "'Savior' (*Sōtēr*) and 'Lord' (*Kyrios*)—outshining Caesar Augustus.", "General", "Tribune"],
+        options: ["Consul and Senator of the eastern provinces", "Savior and Lord, outshining Caesar Augustus", "Supreme Tribune and Prefect of Judea", "Chief Magistrate and Imperial Legate"],
         correctIndex: 1,
-        explanation: "The manger quietly announced who the *real* Lord of history was.",
+        explanation: "Calling the Bethlehem newborn Sōtēr ('Savior') and Kyrios ('Lord') quietly challenged Roman imperial propaganda honoring Caesar."
       },
     ],
     reflectionPrompt: "How does shifting from *'peace if humans behave'* to *'peace from God's favor'* deepen Christmas wonder?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What visceral meaning pulses inside Greek *splagchnizomai* (G4697) in Luke 15:20?",
-        options: ["Polite pity", "Deep gut-level, stomach-wrenching compassion (mirroring Hebrew *raḥămîm*.)", "Cold surprise", "Brief annoyance"],
+        options: ["Polite sympathy offered cautiously from a distance", "Deep gut-level, stomach-wrenching compassion", "Detached surprise upon recognizing a lost son", "Brief hesitation before setting fair terms"],
         correctIndex: 1,
-        explanation: "The Gospel's signature word describing Jesus' tender heart.",
+        explanation: "Greek splagchnizomai (mirroring Hebrew raḥămîm) is the Gospel's signature word for Jesus' visceral, gut-deep compassion."
       },
       {
         prompt: "Which line of his rehearsed apology did the father refuse to let his returning son even finish?",
-        options: ["'I sinned against heaven'", "'Make me like one of your hired servants.'", "'Father'", "None"],
+        options: ["'I have sinned against heaven and before you'", "'Make me like one of your hired servants'", "'Father, I am no longer worthy of your name'", "'Give me back the portion I wasted abroad'"],
         correctIndex: 1,
-        explanation: "Grace refuses to demote beloved children into nervous hired hands.",
+        explanation: "The father interrupts before his son can ask for hired-servant status—grace refuses to demote beloved children into nervous employees."
       },
     ],
     reflectionPrompt: "What 'hired-servant speech' have you been rehearsing in your heart toward God—when He simply calls you *home*?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "Which modern Bible-study discipline descends straight from Greek *diermēneuō* (G1329, Luke 24:27)?",
-        options: ["Archaeology", "'Hermeneutics' (the art & science of faithfully interpreting Scripture.)", "Geography", "Musicology"],
+        options: ["Biblical archaeology", "Hermeneutics", "Sacred geography", "Textual paleography"],
         correctIndex: 1,
-        explanation: "Jesus modeled canonical, Christ-centered hermeneutics on Easter Sunday.",
+        explanation: "English 'hermeneutics' (faithfully interpreting Scripture) derives directly from Greek diermēneuō in Luke 24:27."
       },
       {
         prompt: "What twin verb (*dianoigō*, 'open') links Scripture study and recognition in Luke 24:31–32?",
-        options: ["Closing doors", "Jesus *opened their eyes* at the table AND *opened the Scriptures* on the road.", "Reading loud", "Writing notes"],
+        options: ["He closed the synagogue scrolls and departed quietly", "He opened both their eyes and the Scriptures", "He recited prophetic verses aloud along the mountain", "He wrote summary notes for the returning disciples"],
         correctIndex: 1,
-        explanation: "Word and Table work together to reveal the living Jesus.",
+        explanation: "Repeating dianoigō ('open') unites Scripture exposition on the road and table recognition at Emmaus—Word and Table reveal Christ together."
       },
     ],
     reflectionPrompt: "When was the last time a passage of Scripture made your heart *'burn within you'*—and what sparked it?",
@@ -402,15 +402,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What vital scholarly term derives straight from Greek *exēgēsato* (G1834, 'made Him known', John 1:18)?",
-        options: ["*Eisegesis*", "'Exegesis' (drawing out and unfolding the true meaning.)", "*Apocalypse*", "*Canon*"],
+        options: ["Eisegesis", "Exegesis", "Apocalypse", "Canonization"],
         correctIndex: 1,
-        explanation: "Jesus Himself faithfully unfolds the Father's exact heart.",
+        explanation: "English 'exegesis' (drawing out true meaning) stems directly from exēgēsato in John 1:18—Jesus faithfully unfolds the Father's heart."
       },
       {
         prompt: "Which remarkable reading appears in the earliest Greek papyri (P66, P75, Sinaiticus, Vaticanus) of John 1:18?",
-        options: ["*Monogenēs theos* ('the one and only Son, who is Himself God.')", "'An angel'", "'A prophet only'", "Omitted"],
+        options: ["Monogenēs theos, the one and only who is God", "Monogenēs angelos, the first heavenly messenger", "Monogenēs prophētēs, the supreme final teacher", "Monogenēs pais, the humble covenant servant"],
         correctIndex: 0,
-        explanation: "Framing John 1:1 and 1:18 with twin declarations of full deity.",
+        explanation: "Early papyri (P66, P75, Sinaiticus, Vaticanus) read monogenēs theos, bookending John 1:1 and 1:18 with twin confessions of full deity."
       },
     ],
     reflectionPrompt: "Whenever a distorted rumor paints God as cold or cruel, how does holding up Jesus' *exegesis* clarify the truth?",
@@ -453,15 +453,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What jarring verb switch does Jesus make in John 6:54–58 once listeners start grumbling?",
-        options: ["Polite *esthiō* ('eat') → vivid *trōgō* (G5176, 'chew / crunch / feed deeply.')", "No switch", "Stops speaking", "Switches to Latin"],
+        options: ["From esthiō 'eat' to vivid trōgō 'chew deeply'", "From trōgō 'chew' to polite esthiō 'dine'", "From Greek narrative straight into Latin verbs", "From present imperatives to future predictions"],
         correctIndex: 0,
-        explanation: "Calling for total, personal internalization of His cross-given life.",
+        explanation: "When listeners grumble, Jesus intensifies polite esthiō into vivid trōgō (G5176, 'munch/chew'), calling for deep internalization of His life."
       },
       {
         prompt: "Which verse nine lines later clarifies Jesus was speaking *spiritually* rather than woodenly (literalism)?",
-        options: ["John 6:63 ('The Spirit gives life.. My words are Spirit and life.')", "John 6:1", "John 6:14", "John 6:22"],
+        options: ["John 6:63", "John 6:14", "John 6:22", "John 6:41"],
         correctIndex: 0,
-        explanation: "Read the whole discourse before flattening metaphor.",
+        explanation: "John 6:63 clarifies 'The Spirit gives life; the flesh counts for nothing. My words are Spirit and life,' guarding against wooden literalism."
       },
     ],
     reflectionPrompt: "Are you merely *admiring* Jesus on a platter—or truly *feeding daily* on His life and words?",
@@ -504,15 +504,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable verb tense contrast defines 'Before Abraham *was born*, *I AM*' (John 8:58)?",
-        options: ["No contrast", "Abraham *came into being* (*genesthai*, aorist) vs. Jesus' timeless eternal *'I AM'* (*egō eimi*, present).", "Both future", "Both past"],
+        options: ["Both verbs share the identical future indicative mood", "Aorist genesthai contrasts timeless present egō eimi", "Abraham's name takes a passive participle of action", "Both clauses use imperfect tense for ongoing memory"],
         correctIndex: 1,
-        explanation: "Exactly matching *ēn* vs. *egeneto* from John 1:1–3.",
+        explanation: "John contrasts Abraham 'coming into being' (aorist genesthai) with Jesus' timeless 'I AM' (present egō eimi), echoing John 1:1–3."
       },
       {
         prompt: "What immediate reaction in v. 59 proves listeners heard a direct claim to deity?",
-        options: ["They applauded", "They picked up stones to execute Him for blasphemy.", "They left quietly", "They laughed"],
+        options: ["They applauded His clever rabbinical riddle", "They picked up stones to execute Him for blasphemy", "They filed quietly toward the outer courtyard", "They summoned Roman officers to collect tribute"],
         correctIndex: 1,
-        explanation: "Zero ambiguity existed in first-century Jewish ears.",
+        explanation: "Grabbing stones in v. 59 leaves zero doubt that first-century Jewish ears heard an unmistakable claim to divine deity."
       },
     ],
     reflectionPrompt: "How does worshiping the **eternal *I AM*** right inside humble Jesus steady your prayers across fleeting years?",
@@ -555,15 +555,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What warm village architecture clarifies Greek *monai* (G3438, 'rooms') better than isolated 'mansions'?",
-        options: ["Stone castles", "Galilean *insula* courtyards where sons added adjoining living rooms right onto the Father's home.", "Desert caves", "Marble banks"],
+        options: ["Detached marble villas scattered across distant estates", "Family insula courtyards adding adjoining rooms to home", "Secluded desert monasteries carved along steep cliffs", "Walled imperial treasuries guarding separate inheritances"],
         correctIndex: 1,
-        explanation: "Heaven emphasizes warm family *closeness*, never isolated luxury.",
+        explanation: "Greek monai ('rooms') recalls Galilean family compounds built around a shared courtyard—heaven stresses closeness, not isolated luxury."
       },
       {
         prompt: "Which familiar Johannine verb shares the exact root of *monai* ('dwelling places')?",
-        options: ["*Menō* ('abide / remain / dwell'—cf. John 15.)", "*Ballō*", "*Graphō*", "*Blepo*"],
+        options: ["menō", "ballō", "graphō", "blepō"],
         correctIndex: 0,
-        explanation: "Abiding *in Jesus now* blossoms into abiding in *Dad's house forever.*",
+        explanation: "Monai shares the exact root of menō ('abide/remain,' John 15)—abiding in Jesus today blossoms into abiding in the Father's house forever."
       },
     ],
     reflectionPrompt: "Does imagining heaven as *one warm shared courtyard with Jesus* comfort your heart deeper than distant 'gold mansions'?",
@@ -606,15 +606,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What does Jesus' prayer 'For them I sanctify (*hagiazō*, G37) Myself' mean in John 17:19?",
-        options: ["He had secret sins", "As High Priest, He consecrates Himself wholeheartedly as the spotless sacrifice for His people.", "He washed His robe", "He retired"],
+        options: ["He sought cleansing from minor ceremonial contact", "He consecrated Himself as High Priest and offering", "He withdrew from public teaching before Passover", "He transferred priestly garments to His apostles"],
         correctIndex: 1,
-        explanation: "Consecration literally means 'set apart for God's holy mission.'",
+        explanation: "In John 17:19, hagiazō means 'set apart for sacred mission'—Jesus dedicates Himself as the spotless sacrifice for His people."
       },
       {
         prompt: "What astonishing witness convinces the skeptical world in v. 21 & v. 23?",
-        options: ["Tall spires", "Visible, Christ-like loving unity among believers—mirroring Father & Son.", "Political victory", "Loud debates"],
+        options: ["Grand stone sanctuaries overshadowing local forums", "Visible, Christ-like loving unity among believers", "Decisive political leverage inside imperial courts", "Skilled rhetorical victory in public debates"],
         correctIndex: 1,
-        explanation: "Unity in truth proclaims the Gospel louder than slogans.",
+        explanation: "John 17:21 and 23 point to believers' loving unity—mirroring Father and Son—as the unmistakable witness to a skeptical world."
       },
     ],
     reflectionPrompt: "Sit quietly for 30 seconds letting **John 17:23** sink in: *the Father loves me EVEN AS He loves Jesus.*",
@@ -657,15 +657,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "Which verse in John's own Gospel warns against claiming *phileō* is merely a 'weak/inferior' love?",
-        options: ["John 5:20 (the Father *phileō*-loves the Son.) & 11:3 (Jesus *phileō*-loved Lazarus.)", "John 1:1", "Mark 1:1", "Zero verses"],
+        options: ["John 5:20 and John 11:3", "John 1:1 and John 1:14", "Mark 1:1 and Mark 1:11", "Luke 2:14 and Luke 2:52"],
         correctIndex: 0,
-        explanation: "Always check how the *same author* actually uses a word across their book.",
+        explanation: "In John 5:20 the Father phileō-loves the Son, and in 11:3 Jesus phileō-loves Lazarus—warning against treating phileō as weak or inferior."
       },
       {
         prompt: "What subtle pride-check sits inside Jesus asking Peter 'more than *these*?' (v. 15)?",
-        options: ["Comparing fish catches", "Gently recalling Peter's boast 'Even if all fall away, I will not.'—now humbly restored.", "Comparing boats", "No echo"],
+        options: ["Comparing the size of Peter's catch against John's boat", "Echoing Peter's boast 'even if all fall away'", "Testing whether Peter could calculate temple tax shares", "Contrasting Galilean fishermen with Jerusalem scribes"],
         correctIndex: 1,
-        explanation: "Forgiven Peter replies simply: 'Lord, You know I love You.'",
+        explanation: "Asking 'more than these?' delicately recalls Peter's earlier overconfident boast, welcoming humble restoration without shame."
       },
     ],
     reflectionPrompt: "Why does *checking an author's own usage* keep our Bible study honest, humble, and accurate?",
@@ -708,15 +708,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What primary everyday meaning did Greek *martys* (G3144) carry when Jesus spoke Acts 1:8?",
-        options: ["Soldier", "An eyewitness giving truthful testimony in court.", "Priest", "Philosopher"],
+        options: ["A veteran soldier guarding an imperial frontier", "An eyewitness giving truthful court testimony", "A sanctuary priest offering daily grain incense", "A wandering philosopher debating civic virtue"],
         correctIndex: 1,
-        explanation: "Later faithful witness under persecution gave English the word 'martyr'.",
+        explanation: "In Acts 1:8, martys simply meant a truthful eyewitness; later persecution fused faithful testimony with dying for Christ."
       },
       {
         prompt: "Which Old Testament prophet shapes both 'My witnesses' and 'to the ends of the earth'?",
-        options: ["Isaiah (43:10 & 49:6)", "Jonah", "Haggai", "Obadiah"],
+        options: ["Isaiah 43:10 and 49:6", "Jonah 1:2 and 3:2", "Haggai 1:4 and 2:9", "Obadiah 1:1 and 1:17"],
         correctIndex: 0,
-        explanation: "The early church stepped seamlessly inside Isaiah's global servant mission.",
+        explanation: "Both 'My witnesses' and 'ends of the earth' echo Isaiah (43:10; 49:6), placing the early church inside Isaiah's global servant mission."
       },
     ],
     reflectionPrompt: "What *one honest eyewitness line* about what Jesus changed in you feels easiest to share naturally?",
@@ -762,15 +762,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What financial contrast makes Paul's *logizomai* argument crystal clear in Romans 4:4–5?",
-        options: ["Gold vs. bronze", "Wages *owed* for labor vs. pure unmerited *gift* credited to faith.", "Taxes vs. rent", "Loans vs. coins"],
+        options: ["Inherited gold compared with traded bronze coins", "Wages owed for labor vs. a gift credited to faith", "Annual temple tithes compared with civic rents", "Short-term loans compared with shared harvest grain"],
         correctIndex: 1,
-        explanation: "The instant you try to earn it, grace ceases to be grace.",
+        explanation: "Romans 4:4–5 sharpens logizomai: earned wages create obligation, whereas credited righteousness comes strictly as an unmerited gift."
       },
       {
         prompt: "Who remarkably stands described as the recipient of God's justifying faith in v. 5?",
-        options: ["Spotless elites", "'The ungodly.' (empty-handed sinners trusting Jesus.)", "Priests alone", "Angels"],
+        options: ["Moral elites perfected through disciplined study", "The ungodly who trust empty-handed in Jesus", "Priestly families faithfully guarding ritual vows", "Angelic stewards serving around heaven's throne"],
         correctIndex: 1,
-        explanation: "Good news for *real* sinners everywhere.",
+        explanation: "Calling God the One who 'justifies the ungodly' (v. 5) announces astonishingly good news for real sinners everywhere."
       },
     ],
     reflectionPrompt: "Where are you still treating God like an *hourly payroll manager* instead of resting in v. 5's free credit?",
@@ -813,15 +813,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What unique compound verb appears *only once in the entire NT* in Romans 8:37?",
-        options: ["*Agapaō*", "*Hypernikaō* (G5245 — 'we are more than conquerors / super-victors.')", "*Graphō*", "*Blepo*"],
+        options: ["agapaō", "hypernikaō", "graphō", "blepō"],
         correctIndex: 1,
-        explanation: "Every setback becomes a trophy platform for Christ's unstoppable love.",
+        explanation: "Hypernikaō (G5245, 'more than conquerors' or 'super-victors') appears solely in Romans 8:37 across the entire New Testament."
       },
       {
         prompt: "What two unforgettable 'no' bookends hold all of Romans 8 tightly locked?",
-        options: ["No rain / no wind", "'No condemnation' (8:1) AND 'No separation' (8:39).", "No songs / no tears", "No laws / no hope"],
+        options: ["No rain and no wind", "No condemnation and no separation", "No songs and no tears", "No laws and no temple"],
         correctIndex: 1,
-        explanation: "Total security resting squarely in Christ Jesus our Lord.",
+        explanation: "Romans 8 locks believer security inside twin bookends: 'no condemnation' (8:1) and 'no separation' (8:39)."
       },
     ],
     reflectionPrompt: "Which of the ten forces in vv. 38–39 whispers loudest right now—and hear Christ interceding for *you* in v. 34.",
@@ -864,15 +864,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial historical consensus surrounds 1 Corinthians 15:3–5 across even skeptical scholars?",
-        options: ["Written in AD 400", "It preserves a formal early creed circulating within *2–5 years* of Jesus' crucifixion.", "Borrowed from Greece", "Only 1 witness"],
+        options: ["Composed in AD 400 to counter imperial councils", "A creed circulating 2–5 years after the cross", "Adapted from Hellenistic mystery myths in Ephesus", "Derived from a single anonymous visionary report"],
         correctIndex: 1,
-        explanation: "Way too early for myths or legendary drift to invent an empty tomb.",
+        explanation: "Even skeptical historians agree 1 Corinthians 15:3–5 preserves an early pre-Pauline creed too early for legendary drift."
       },
       {
         prompt: "What does the **Greek Perfect Passive** tense *egēgertai* ('has been raised', v. 4) emphasize?",
-        options: ["Happened once and stopped", "Raised on Easter morning *and still living and reigning right now.*", "Future hope only", "Metaphor"],
+        options: ["He rose temporarily before returning to the grave", "He was raised and remains alive and reigning now", "He will rise physically only at the final harvest", "His message symbolically endured beyond Calvary"],
         correctIndex: 1,
-        explanation: "We worship a *presently* risen Savior.",
+        explanation: "Perfect passive egēgertai ('has been raised') celebrates a past Easter victory with continuous present reality."
       },
     ],
     reflectionPrompt: "How does knowing **1 Cor 15:3–5** goes back to **within 5 years of Calvary** bolster bold confidence sharing the resurrection?",
@@ -915,15 +915,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What dual meaning enriches Paul's *hapax* verb *katoptrizomai* (G2734) written to mirror-famous Corinth?",
-        options: ["Hide and run", "Both *beholding* as in a mirror AND *reflecting* glory outward like a mirror.", "Breaking glass", "Polishing coins"],
+        options: ["Hiding quietly and withdrawing from public view", "Both beholding in a mirror and reflecting glory", "Shattering old idols and melting bronze frames", "Polishing metal coins for market inspection"],
         correctIndex: 1,
-        explanation: "Contemplating Christ quietly transforms us into His radiant witnesses.",
+        explanation: "Written to mirror-famous Corinth, katoptrizomai (G2734) enriches v. 18 with both beholding Christ's glory and reflecting it outward."
       },
       {
         prompt: "Why does *metamorphoō* (G3339) appear in the **Present Passive** ('are being transformed')?",
-        options: ["One-time instant jump", "Ongoing, gradual inner change performed *by the Spirit* as we behold Christ.", "Human willpower alone", "Only future"],
+        options: ["An instant, completed leap accomplished at conversion", "Ongoing gradual change wrought by the Spirit as we behold", "Self-directed discipline perfected through human willpower", "A future event postponed until the final resurrection"],
         correctIndex: 1,
-        explanation: "Sanctification is steady, Spirit-powered beholding—never anxious hustling.",
+        explanation: "Present passive metamorphoō ('are being transformed') highlights steady, Spirit-powered inner renewal—never anxious hustling."
       },
     ],
     reflectionPrompt: "What are you *beholding* longest each day—and how is that gently shaping what you reflect?",
@@ -966,15 +966,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What does Granville Sharp's Rule (`Article + Noun + kai + Noun`, no 2nd article) prove in Titus 2:13?",
-        options: ["Two separate beings", "Both 'great God' AND 'Savior' refer cleanly to **one single Person: Jesus Christ.**", "Future tense only", "Unclear grammar"],
+        options: ["Two separate divine beings acting in sequence", "God and Savior name one Person, Jesus Christ", "Future tense shifts the subject away from Jesus", "Ambiguous syntax leaves identity undetermined"],
         correctIndex: 1,
-        explanation: "Confirmed identically across New Testament usage including 2 Peter 1:1.",
+        explanation: "Granville Sharp's Rule (Article + Noun + kai + Noun, no second article) binds both titles squarely to one Person: Jesus Christ."
       },
       {
         prompt: "Which other NT verse shares this exact identical 'God and Savior Jesus Christ' TSKS construction?",
         options: ["2 Peter 1:1", "Mark 1:1", "Philemon 1:1", "Jude 1:1"],
         correctIndex: 0,
-        explanation: "Both Paul AND Peter speak in complete Christological harmony.",
+        explanation: "2 Peter 1:1 repeats the exact TSKS Greek construction ('our God and Savior Jesus Christ'), echoing Paul in complete harmony."
       },
     ],
     reflectionPrompt: "How does mastering *even tiny grammar details* like one definite article protect the deepest beauty of Scripture?",
@@ -1017,15 +1017,15 @@ export const SCHOLAR_PART_6: Lesson[] = [
     quiz: [
       {
         prompt: "What distinct joyful celebration nuance separates *sabbatismos* (G4520) from mere tired sleep in Heb 4:9?",
-        options: ["Boredom", "Joyful, active Sabbath-festival rest—ceasing frantic self-saving work just as God rested Day 7.", "Strict fasting", "Hidden isolation"],
+        options: ["Passive fatigue drifting into dreamless slumber", "Joyful Sabbath rest ceasing frantic works", "Strict weekly fasting observed in silent solitude", "Permanent withdrawal from active church service"],
         correctIndex: 1,
-        explanation: "The ultimate rest of trusting Christ's completed work.",
+        explanation: "Sabbatismos (G4520) captures celebratory Sabbath rest—ceasing anxious self-saving effort just as God rested on Day 7."
       },
       {
         prompt: "What does Greek *eukairos* ('to help us in our time of need', v. 16) literally emphasize?",
-        options: ["Delayed help", "'Well-timed / right-in-the-nick-of-time' mercy arriving precisely when needed.", "Rare help", "Earned help"],
+        options: ["Delayed assistance arriving after hardship concludes", "Well-timed mercy arriving precisely when needed", "Rare relief granted exclusively to tested leaders", "Earned reward proportional to sustained fasting"],
         correctIndex: 1,
-        explanation: "God's mercy never misses its cue.",
+        explanation: "Greek eukairos literally means 'well-timed' or 'right in the nick of time'—God's grace never misses its cue."
       },
     ],
     reflectionPrompt: "What frantic 'work of self-saving' are you ready to lay down right here entering Jesus' *sabbatismos* rest?",

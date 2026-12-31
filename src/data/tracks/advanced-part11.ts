@@ -47,15 +47,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What three guardrails distinguish sound *biblical typology* from arbitrary allegory?",
-        options: ["Hidden codes, dreams, numerology", "Historical reality, genuine textual correspondence, and escalation in Christ.", "Ignoring grammar completely", "Private intuition only"],
+        options: ["Secret numeric codes, prophetic dreams, and symbolic color patterns", "Historical reality, genuine textual correspondence, and escalation in Christ", "Bypassing literal grammar completely in pursuit of timeless spiritual ideals", "Private devotional intuition confirmed by vivid feelings during quiet reading"],
         correctIndex: 1,
-        explanation: "Good interpretation honors what happened *then* before tracing how Christ fulfills it *bigger.*",
+        explanation: "Sound typology respects what actually happened then before tracing how Christ fulfills and escalates the pattern on a grander scale.",
       },
       {
         prompt: "Why do OT typological heroes (Moses, David, priests) all show noticeable flaws?",
-        options: ["To disappoint readers", "So our hunger stays aimed past imperfect shadows toward the *flawless* Antitype, Jesus.", "By editorial error", "To prove history fails"],
+        options: ["To discourage readers from expecting moral obedience under grace", "So longing moves past imperfect shadows toward Christ the flawless antitype", "Because editors preserved contradictory legends without harmonizing details", "To prove history degenerates until miraculous intervention replaces it"],
         correctIndex: 1,
-        explanation: "Every cracked vessel makes the spotless Lamb shine unmistakably brighter.",
+        explanation: "Every cracked Old Testament shadow—Moses, David, repeated lambs—sharpens our hunger for the spotless Lamb who fulfills them perfectly.",
       },
     ],
     reflectionPrompt: "Which Old Testament story feels *twice as vivid* now when you trace its escalation toward Jesus?",
@@ -101,15 +101,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Why do Proverbs 26:4 ('do not answer a fool') and 26:5 ('ANSWER a fool') sit directly side by side?",
-        options: ["A scribe forgot to delete one", "To teach *discernment*—proverbs are wise guidelines applied to the right situation, not robotic formulas.", "One applies only to kings", "They mean the same thing"],
+        options: ["An exhausted copyist combined two competing regional scrolls without harmonizing them", "To teach discernment: proverbs guide judgment rather than acting as formulas", "The first maxim governs ordinary citizens while the second governs kings", "They employ ironic synonyms urging listeners never to speak with fools"],
         correctIndex: 1,
-        explanation: "Knowing *when* to stay silent vs. *when* to reply is the heart of biblical wisdom.",
+        explanation: "Placing Proverbs 26:4 and 26:5 side by side teaches that wisdom reads the room—knowing when silence beats reply and when a word is needed.",
       },
       {
         prompt: "What vital distinction keeps readers from misreading Old Testament narrative stories?",
-        options: ["Only read red letters", "Descriptive (what *happened*) does not always mean prescriptive (what God *commands* us to copy).", "Skip Genesis 12–50", "All heroes are sinless"],
+        options: ["Limiting authority strictly to sayings attributed directly to Jesus", "What Scripture describes happening does not automatically prescribe imitation", "Bypassing Genesis chapters as outdated ancient tribal narratives", "Assuming every commended figure modeled sinless faithfulness throughout life"],
         correctIndex: 1,
-        explanation: "The Bible paints raw flawed humans honestly so grace stands out clearly.",
+        explanation: "Biblical narrative paints flawed humans honestly; reading descriptive history as prescriptive command misses the narrator's moral framing.",
       },
     ],
     reflectionPrompt: "Which biblical genre (*Law, Narrative, Poetry, Wisdom, Prophecy, Apocalyptic*) feels trickiest for you to read naturally right now?",
@@ -155,15 +155,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable editorial choice did Jesus make reading Isaiah 61:1–2 aloud in Nazareth (Luke 4:18–20)?",
-        options: ["He read it backwards", "He stopped *mid-sentence* right after 'the year of the LORD's favor,' omitting 'the day of vengeance'—because we live inside that gap of grace.", "He changed 'poor' to 'rich'", "He skipped Isaiah 61:1"],
+        options: ["He reversed the sequence of lines to signal judgment precedes restoration", "He stopped before the vengeance clause, framing this season of grace", "He substituted the wealthy for the poor to welcome elite synagogue patrons", "He skipped the opening clause claiming the Spirit had anointed him"],
         correctIndex: 1,
-        explanation: "Prophetic foreshortening splits Messiah's First Coming (favor) from His Second (final justice).",
+        explanation: "Closing the scroll in Luke 4:19–20 right after 'the year of the Lord's favor' dramatizes prophetic foreshortening—an extended gap of mercy before final justice.",
       },
       {
         prompt: "What does the phrase 'Already / Not Yet' describe in New Testament Kingdom theology?",
-        options: ["Confusion", "The Kingdom has *already* launched in Christ's ministry, yet awaits its *not yet* final consummation at His return.", "No Kingdom exists yet", "Old Testament only"],
+        options: ["An unresolved tension showing early apostles disagreed over end-times timing", "The kingdom already broke in through Christ, yet awaits full consummation", "A cautious claim that God's rule remains purely future until Jesus returns", "An Old Testament paradigm retired once the new covenant took effect"],
         correctIndex: 1,
-        explanation: "It prevents both cynical despair *and* arrogant perfectionism while waiting for Jesus.",
+        explanation: "'Already / Not Yet' guards believers against both cynical despair and premature triumphalism while awaiting Christ's return.",
       },
     ],
     reflectionPrompt: "How does living inside Jesus' 'comma of grace' spark urgency *and* patience toward people who don't know Him yet?",
@@ -209,15 +209,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What vital theological order sits inside both Hittite-era treaties and Exodus 19–20?",
-        options: ["Law first, rescue if earned", "Grace/historical rescue *first* ('I carried you on eagles' wings'), followed by grateful loyalty/stipulations.", "Curses only", "No history"],
+        options: ["Obedience comes first; rescue follows only once loyalty is thoroughly proven", "Grace and prior rescue come first, followed by grateful covenant obedience", "Severe covenant curses stand alone without recalling past acts of kindness", "Diplomatic treaties omit history completely, listing rigid penalties without context"],
         correctIndex: 1,
-        explanation: "Every biblical covenant anchors obedience strictly inside prior liberating love.",
+        explanation: "Both second-millennium Hittite treaties and Exodus 19–20 anchor stipulations inside prior kindness—'I carried you on eagles' wings' precedes Sinai's law.",
       },
       {
         prompt: "Why did Israel place *two* stone tablets inside the Ark of the Covenant?",
-        options: ["In case one cracked", "Standard treaty practice kept *two full copies*—one for the Great King and one for the vassal—both living under God's roof.", "Five commands each only", "For two tribes"],
+        options: ["One tablet served as a backup in case desert heat cracked stone", "Treaty practice kept two full copies—one for king, one for vassal", "The Ten Commandments split evenly so five filled each stone tablet", "Duplicate copies served divided tribes after Solomon's sudden death"],
         correctIndex: 1,
-        explanation: "God and Israel shared one dwelling house holding their mutual covenant bond.",
+        explanation: "Ancient treaties stored one full copy with the suzerain and one with the vassal—both went inside the Ark because God and Israel shared one dwelling.",
       },
     ],
     reflectionPrompt: "Where do you accidentally flip Exodus 19 → 20 backwards (treating obedience as earning rescue rather than gratitude)?",
@@ -264,15 +264,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What 6-stage progression traces God's dwelling presence across the entire Bible?",
-        options: ["Rome to Egypt", "Eden → Tabernacle → Temple → Jesus (Incarnation) → Church (Spirit) → New Jerusalem.", "Sinai to Babel only", "Only stone buildings"],
+        options: ["Exodus marching out of Egypt straight toward imperial Rome", "Eden, Tabernacle, Temple, Jesus, the Church, and the New Jerusalem", "Sinai's peak shifting briefly to Babel's unfinished brickyard", "A sequence limited strictly to stone buildings inside Judea"],
         correctIndex: 1,
-        explanation: "Every stage brings heaven and earth steadily closer until zero veil remains.",
+        explanation: "Every stage across Scripture brings God's dwelling closer—culminating in Revelation 21:3 when no veil remains between heaven and earth.",
       },
       {
         prompt: "Why does John see no separate stone temple building inside the New Jerusalem (Rev 21:22)?",
-        options: ["Worship was canceled", "Because the Lord God Almighty and the Lamb *themselves* are its temple—God fills everything directly.", "Gold ran out", "Only angels enter"],
+        options: ["Worship ended altogether once humanity reached sinless peace", "God Almighty and the Lamb themselves are the city's living temple", "Gold reserves ran out after building the jeweled city walls", "Sanctuary spaces remain open strictly for attending angels"],
         correctIndex: 1,
-        explanation: "When the sun fills the room, you don't need a pocket flashlight anymore.",
+        explanation: "In Revelation 21:22, when God's presence saturates all of creation directly, a separate stone sanctuary becomes unnecessary.",
       },
     ],
     reflectionPrompt: "How does viewing *yourself and your church* as God's temporary Stage-5 living temple reshape how you treat everyday spaces?",
@@ -318,15 +318,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What complementary picture did the *two goats* of Yom Kippur (Lev 16) convey together?",
-        options: ["Two rival gods", "Goat #1 symbolized *atonement/blood payment* inside the sanctuary; Goat #2 symbolized *banishing confessed guilt* far out of the camp.", "Rich vs. poor offerings", "North vs. south"],
+        options: ["Two rival deities appeased separately to safeguard borders", "One goat enacted blood atonement; the other banished confessed guilt away", "Separate ransom prices dividing wealthy elites from rural laborers", "Parallel offerings marking northern and southern tribes before exile"],
         correctIndex: 1,
-        explanation: "Jesus satisfies justice *and* carries our shame as far as east is from west.",
+        explanation: "Together the two goats of Leviticus 16 display the full Cross: paying the debt (propitiation) and carrying shame far out of sight (expiation).",
       },
       {
         prompt: "What Greek word summarizes the finality of Jesus' sacrifice in Hebrews 9:12?",
-        options: ["Every autumn", "*Once for all* (*ephapax*)—obtaining eternal redemption without ever needing repetition.", "Temporary", "Weekly"],
+        options: ["Every autumn, mirroring the unbroken annual rhythm of Levitical sanctuary feasts", "Once for all, securing eternal redemption without needing future repetition", "Temporarily, covering past failures until believers maintain consistent moral fidelity", "Weekly, recalling fresh forgiveness bestowed during gathered covenant bread-breaking"],
         correctIndex: 1,
-        explanation: "That explains why Hebrews emphasizes Jesus *sat down*—the job is finished.",
+        explanation: "Hebrews 9:12 uses *ephapax* ('once for all')—explaining why the risen Priest sat down, because the work is permanently finished.",
       },
     ],
     reflectionPrompt: "Do you still treat yesterday's confessed sin like it's sitting inside the camp—instead of carried far into the wilderness?",
@@ -372,15 +372,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What striking visual twist happens between Revelation 5:5 and Revelation 5:6?",
-        options: ["John hears a lion and sees a dragon", "John *hears* 'the Lion of the tribe of Judah,' turns, and *sees* a **Lamb looking as if it had been slain**—standing alive.", "He sees Solomon", "He hears nothing"],
+        options: ["John hears a lion approaching yet sees a defeated dragon", "John hears of Judah's Lion yet sees a slain Lamb standing alive", "He expects David's throne yet sees Solomon's ivory seat", "He hears utter silence until seven sealed trumpets blast"],
         correctIndex: 1,
-        explanation: "Christ's supreme victory was achieved through sacrificial love at Calvary.",
+        explanation: "Revelation 5:5–6 redefines royal power forever: Christ conquers evil through sacrificial love at Calvary, never through bullying dominance.",
       },
       {
         prompt: "Which Genesis chapter first links the royal scepter permanently to the tribe of Judah?",
-        options: ["Genesis 1", "Genesis 49:8–12 (Jacob's prophetic blessing over Judah.)", "Genesis 11", "Genesis 22"],
+        options: ["Genesis 1, entrusting dominion evenly across all descendants of first Adam", "Genesis 49, recording Jacob's prophetic blessing over the tribe of Judah", "Genesis 11, dispersing proud city builders across seventy surrounding languages", "Genesis 22, confirming Abraham's covenant oath upon Mount Moriah's summit"],
         correctIndex: 1,
-        explanation: "Over 2,000 years before John saw Patmos' vision, Jacob pointed straight to Judah's Lion.",
+        explanation: "More than two millennia before Patmos, Genesis 49:8–12 linked the royal scepter to Judah—fulfilled in the Lion-Lamb.",
       },
     ],
     reflectionPrompt: "Where do you instinctively reach for *bullying lion-tactics* when Christ invites *sacrificial lamb-strength*?",
@@ -426,15 +426,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What exact Greek word does Luke 9:31 use for Jesus' upcoming death and resurrection in Jerusalem?",
-        options: ["*Logos*", "*Exodos* ('departure/exodus'.)—marking the Cross as humanity's ultimate liberation.", "*Nomos*", "*Manna*"],
+        options: ["Logos, presenting the Cross as divine wisdom unveiled before Greek thinkers", "Exodos, framing the Cross and resurrection as humanity's ultimate deliverance", "Nomos, identifying Jesus' death as the final written statute for Israel", "Manna, depicting the crucified Messiah as bread sustaining wilderness pilgrims"],
         correctIndex: 1,
-        explanation: "Every Exodus motif—Passover blood, deliverance, Spirit guidance—climaxes in Christ.",
+        explanation: "On the Mount of Transfiguration (Luke 9:31), Moses and Elijah discussed Jesus' *exodos* ('departure/exodus')—marking Calvary as the climactic liberation.",
       },
       {
         prompt: "Which Old Testament road-building prophecy frames the very opening verses of Mark's Gospel (Mark 1:2–3)?",
-        options: ["Jeremiah 52", "Isaiah 40:3 (combined with Exod 23:20 and Mal 3:1)—'Prepare the way for the LORD.'", "Psalm 150", "Song of Songs 1"],
+        options: ["Jeremiah 52, recounting Babylon's destruction of Solomon's palace and temple walls", "Isaiah 40, calling wilderness builders to prepare the Lord's highway", "Psalm 150, summoning every instrument and breathing creature into joyful song", "Song of Songs 1, celebrating springtime devotion between bridegroom and bride"],
         correctIndex: 1,
-        explanation: "Mark signals immediately that Israel's long-awaited New Exodus has arrived in Jesus.",
+        explanation: "Mark 1:2–3 weaves Isaiah 40:3 with Exodus 23:20 and Malachi 3:1—announcing immediately that Israel's long-awaited New Exodus has dawned in Jesus.",
       },
     ],
     reflectionPrompt: "Are there lingering 'Egypt habits' God has already broken off—yet still tempt you to look backward in nostalgia?",
@@ -480,15 +480,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What three radical economic resets triggered when the ram's horn sounded the 50th-year Jubilee (Lev 25)?",
-        options: ["Higher taxes, walls, wars", "Canceling debts, freeing Israelite indentured servants, and returning ancestral family land.", "Moving to Babylon", "Doubling grain tithes"],
+        options: ["Raising imperial taxes, repairing border walls, and conscripting regional garrison troops", "Canceling debts, freeing indentured servants, and restoring ancestral family land", "Relocating indebted clans toward Babylon under negotiated foreign treaty terms", "Doubling grain tithes to fortify storehouses against seven-year regional droughts"],
         correctIndex: 1,
-        explanation: "Jubilee prevented permanent generational poverty and reminded everyone that *God* owns the earth.",
+        explanation: "Leviticus 25 built a 50th-year reset preventing generational poverty traps and reminding Israel that God alone owns the land.",
       },
       {
         prompt: "On which sacred day did Jubilee's liberation trumpet (*yôḇēl*) blow?",
-        options: ["New Moon", "Yom Kippur (the Day of Atonement.)", "Purim", "Dedication"],
+        options: ["Monthly New Moon marking renewed agricultural planting cycles", "Yom Kippur, the solemn annual Day of Atonement", "Purim, celebrating Esther's rescue of scattered Persian exiles", "Dedication honoring the purified Second Temple altar"],
         correctIndex: 1,
-        explanation: "Social liberation flowed straight out of *atonement and forgiveness*—never separated.",
+        explanation: "Sounding the *yôḇēl* horn on Yom Kippur linked social liberation directly to atonement and forgiveness—never separating mercy from justice.",
       },
     ],
     reflectionPrompt: "What small habit of weekly *Sabbath trust* frees you from living like an exhausted machine?",
@@ -534,15 +534,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What proves Gentile salvation was God's *Plan A* long before the New Testament?",
-        options: ["Paul invented it", "Genesis 12:3 already vowed through Abraham's family *all nations on earth* would be blessed—fulfilled in Rev 7:9.", "Israel asked for it", "Babylon forced it"],
+        options: ["Paul pioneered global outreach only after Jerusalem synagogues rejected him", "Genesis vowed all nations would be blessed through Abraham's family", "Israel formally petitioned Sinai for permission to welcome neighboring Gentiles", "Babylonian captivity forced reluctant exiles to adopt foreign mission strategies"],
         correctIndex: 1,
-        explanation: "Every chosen servant in Scripture is blessed *to become a blessing* onward.",
+        explanation: "Genesis 12:3 placed all families of the earth at the heart of God's Plan A—culminating unbroken in Revelation 7:9.",
       },
       {
         prompt: "Does Revelation 7:9 erase cultural and linguistic diversity in heaven?",
-        options: ["Yes, one uniform culture", "No—John explicitly sees *every nation, tribe, people, and language* unified together in praise.", "Only Hebrew remains", "Only Greek remains"],
+        options: ["Yes, redeemed peoples merge into one uniform culture without local distinctions", "No, every nation, tribe, people, and language remains distinctly unified", "Only ancient Hebrew survives as the sole spoken language around the throne", "Only Koine Greek endures because apostles originally circulated letters in Greek"],
         correctIndex: 1,
-        explanation: "God loves the rich symphony of His diverse human family singing one shared chorus.",
+        explanation: "Revelation 7:9 preserves human diversity—God delights in the rich harmony of every culture singing one chorus to the Lamb.",
       },
     ],
     reflectionPrompt: "How can you intentionally pray for—or celebrate fellowship with—believers from cultures different than your own?",
@@ -588,15 +588,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Which key theological belief divided Pharisees from Sadducees in both Matthew 22 and Acts 23?",
-        options: ["Whether Jerusalem existed", "Pharisees affirmed bodily *resurrection*, angels, and the wider OT; Sadducees accepted only Torah and denied resurrection.", "Eating fish", "Paying tithes"],
+        options: ["Whether Jerusalem remained the sole legitimate Judean sanctuary", "Bodily resurrection, angels, and the wider canon versus Torah alone", "Whether devout Jews could eat fish caught on Gentile shores", "Whether annual tithes applied evenly across rural Galilean towns"],
         correctIndex: 1,
-        explanation: "That explains why Jesus used *Exodus 3:6*—from the Torah itself!—to answer the Sadducees.",
+        explanation: "Pharisees affirmed bodily resurrection, angels, and the full OT; Sadducees held strictly to the Torah and denied resurrection—explaining Jesus' Torah-only proof.",
       },
       {
         prompt: "How did Jesus prove the resurrection from God's words to Moses at the burning bush (Matt 22:32)?",
-        options: ["Listing David's psalms", "God said 'I *AM* the God of Abraham, Isaac, and Jacob'—present tense, proving He is God of the *living.*", "Quoting Isaiah 53", "Mentioning Enoch"],
+        options: ["He assembled a string of David's psalms affirming deliverance from Sheol", "God used the present tense, proving he rules over the living", "He cited Isaiah's suffering servant prophecy foretelling life beyond the grave", "He appealed to Enoch's mysterious translation as universal proof for immortality"],
         correctIndex: 1,
-        explanation: "If Abraham stayed alive to God, covenant union beats the grave.",
+        explanation: "Quoting Exodus 3:6 in Matthew 22:32 ('I am the God of Abraham'), Jesus answered Sadducees strictly from Torah—covenant union outlasts death.",
       },
     ],
     reflectionPrompt: "When a season feels like '400 silent years,' how does intertestamental history reassure you God is still paving roads behind the scenes?",
@@ -642,15 +642,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What is the *Septuagint* (abbreviated LXX), and why do NT writers quote it so often?",
-        options: ["A Roman poem", "The ~250 BC Greek translation of the Old Testament—the everyday Scripture read across the Greek-speaking world.", "A secret gospel", "Only the book of Psalms"],
+        options: ["A popular Roman epic poem celebrating imperial order across ancient Greece", "The Greek Old Testament translation read across the Mediterranean world", "A hidden apocryphal gospel preserved solely among Qumran desert ascetics", "A liturgical songbook translating only Israel's psalms into Latin meter"],
         correctIndex: 1,
-        explanation: "Roughly two-thirds of Old Testament quotations in the NT follow the Septuagint's Greek.",
+        explanation: "Translated in Alexandria around 250–100 BC, the Septuagint (LXX) served as the everyday Scripture of Greek-speaking believers—supplying ~2/3 of NT OT citations.",
       },
       {
         prompt: "What core shared meaning unites Hebrew 'ears You opened/dug' (Ps 40:6) and Greek 'a body You prepared' (Heb 10:5)?",
-        options: ["Opposite ideas", "Wholehearted, embodied obedience to God's will—surpassing empty animal rituals.", "A temple statue", "Silence"],
+        options: ["Two unrelated ideas that crept together through careless Alexandrian manuscript copying", "Wholehearted embodied obedience surpassing empty repetition of animal sacrifices", "A carved sanctuary statue symbolizing Israel's silent devotion before YHWH", "Solemn liturgical silence practiced whenever Levitical choirs paused between psalms"],
         correctIndex: 1,
-        explanation: "Good translation honors meaning accurately across distinct cultural idioms.",
+        explanation: "Psalm 40:6's Hebrew idiom ('ears you dug') and Hebrews 10:5's LXX wording ('body you prepared') express the same heart of total obedience.",
       },
     ],
     reflectionPrompt: "How does knowing God loves *translated, understandable Scripture* inspire gratitude for your own readable Bible?",
@@ -696,15 +696,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What common Greco-Roman expectation did Jesus overturn in Luke 14:12–14?",
-        options: ["Eating outdoors", "*Reciprocal patronage*—inviting only wealthy peers who boost your status and repay the favor.", "Using olive oil", "Washing hands"],
+        options: ["Reclining in open courtyards where passersby freely overheard private banquet talk", "Reciprocal patronage—inviting wealthy peers who repay favors and boost status", "Serving pressed olive oil first before guests washed travel-worn feet", "Practicing strict ceremonial handwashing before tasting bread inside Pharisaic homes"],
         correctIndex: 1,
-        explanation: "Invite those who *cannot* repay you—God Himself delights to reward generous love.",
+        explanation: "In Luke 14:12–14, Jesus disrupts Mediterranean patronage networks—inviting those unable to repay shifts reward entirely to God at the resurrection.",
       },
       {
         prompt: "Why does recognizing *honor/shame* culture enrich our reading of the Cross?",
-        options: ["It replaces sin", "It helps us hear how radically Jesus absorbed *public humiliation* to crown shamed sinners with dignity and honor.", "It skips forgiveness", "No value"],
+        options: ["It replaces courtroom forgiveness entirely with purely social rehabilitation categories", "It reveals how Christ bore public shame to bestow eternal honor", "It shifts attention away from atonement toward ancient Roman dining etiquette", "It offers minimal insight because biblical theology relies strictly on guilt"],
         correctIndex: 1,
-        explanation: "Jesus saves both guilty consciences *and* humiliated hearts.",
+        explanation: "The Cross addresses both guilt/innocence and honor/shame—clearing guilty consciences while crowning humiliated sinners with dignity.",
       },
     ],
     reflectionPrompt: "Who could you bless or invite this month with zero expectation of return favor or social credit?",
@@ -750,15 +750,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What specific failure triggers God's courtroom judgment against corrupt powers in Psalm 82:2–4?",
-        options: ["Bad music", "Defending the wicked and failing to uphold justice for the weak, fatherless, poor, and oppressed.", "Small temples", "Wrong calendar"],
+        options: ["Neglecting temple melodies appointed for harvest liturgies", "Defending the wicked while neglecting the weak, fatherless, and oppressed", "Building modest sanctuaries shorter than neighboring shrines", "Altering festival calendars without consulting high priests"],
         correctIndex: 1,
-        explanation: "God measures *every* spiritual and human authority by how it treats the vulnerable.",
+        explanation: "In Psalm 82:2–4, God measures every spiritual and earthly power strictly by how faithfully it champions justice for the vulnerable.",
       },
       {
         prompt: "How does Colossians 1:16 completely crush cosmic fear or dualism?",
-        options: ["Denying invisible realms exist", "Declaring *all* thrones, powers, rulers, and authorities—visible *and* invisible—were created **by and for Christ.**", "Claiming Satan equals God", "Limiting Christ to Judea"],
+        options: ["By denying that invisible spiritual beings or hostile powers truly exist", "By declaring every throne and power was created through and for Christ", "By picturing evil and goodness as equal forces balanced throughout history", "By restricting Christ's active rule exclusively to the land of Judea"],
         correctIndex: 1,
-        explanation: "Zero rival power competes on equal footing with the Creator-Son.",
+        explanation: "Colossians 1:16 dissolves cosmic dualism: no spiritual ruler competes equally with the Creator-Son who holds every throne.",
       },
     ],
     reflectionPrompt: "How does Colossians 1:16–20 dissolve fear when world news or spiritual warfare feels overwhelming?",
@@ -804,15 +804,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What three core criteria guided early churches in *recognizing* the 27 New Testament books?",
-        options: ["Popularity polls only", "Apostolic connection, doctrinal harmony with the Gospel, and wide recognition across early churches.", "Constantine's decree in 325", "Shortest word count"],
+        options: ["Majority popularity votes tabulated annually among wealthy Mediterranean urban congregations", "Apostolic connection, doctrinal harmony, and wide recognition across early churches", "Emperor Constantine's binding council decree promulgated at Nicaea in 325", "Brevity and ease of copying onto single standardized papyrus sheets"],
         correctIndex: 1,
-        explanation: "The core four Gospels and Paul's letters were already treasured ~150+ years before Constantine.",
+        explanation: "Early churches recognized—rather than invented—the canon long before Constantine, anchored in apostolicity, orthodoxy, and widespread catholicity.",
       },
       {
         prompt: "What vivid nautical image sits inside 2 Peter 1:21 ('carried along by the Holy Spirit')?",
-        options: ["An anchor dropped", "Wind filling a ship's sails (*pherō*)—the Spirit steering human writers without erasing their unique voices.", "Sinking cargo", "Calm fog"],
+        options: ["A heavy iron anchor dropped into calm harbor silt to halt drift", "Wind filling sails, steering writers without erasing their unique voices", "Waterlogged cargo shifted rapidly downward beneath a breaking wooden deck", "Motionless fog obscuring rocky shoals until sudden morning daylight returns"],
         correctIndex: 1,
-        explanation: "Luke still sounds like a doctor and Amos like a shepherd—yet *both* carry God's true Word.",
+        explanation: "In 2 Peter 1:21, *pherō* ('borne along', cf. Acts 27:15) pictures the Spirit filling human authors' sails—preserving both distinctive style and divine truth.",
       },
     ],
     reflectionPrompt: "How does knowing Christianity invites *eyewitness scrutiny* (Luke 1:1–4) steady confidence when skeptics ask hard questions?",
@@ -860,15 +860,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing claim does Hebrews 1:8 make quoting Psalm 45:6 directly to the Son?",
-        options: ["He is an archangel", "'Your throne, O **God**, will last forever and ever.'—explicitly affirming Jesus' deity.", "He is Moses' equal", "He waits for Solomon"],
+        options: ["He ranks as the foremost archangel created prior to heavenly hosts", "He addresses the Son directly as God reigning forever on the throne", "He serves as Moses' equal partner mediating a parallel Sinai covenant", "He awaits Solomon's restored line before assuming permanent royal authority"],
         correctIndex: 1,
-        explanation: "The author piles up seven OT citations to leave zero doubt Jesus far outranks every angel.",
+        explanation: "Quoting Psalm 45:6 in Hebrews 1:8—'Your throne, O God, will last forever'—crowns seven OT citations affirming Jesus' full deity above every angel.",
       },
       {
         prompt: "How did Jesus 'learn obedience' according to Hebrews 5:8?",
-        options: ["By sinning first", "Not turning from rebellion, but *experiencing firsthand* what costly obedience feels like through human suffering.", "Studying in Athens", "Reading letters"],
+        options: ["By turning away from early youthful rebellion toward disciplined temple devotion", "By experiencing firsthand what costly obedience feels like through human suffering", "By studying classical ethical philosophy inside prominent academies across Athens", "By absorbing written prophetic admonitions circulating among exiled Jewish elders"],
         correctIndex: 1,
-        explanation: "He didn't just teach courage from heaven—He walked every painful mile Himself.",
+        explanation: "Hebrews 5:8 does not imply sinfulness; rather, Jesus walked inside human tears and suffering so he could sympathize fully as our Priest.",
       },
     ],
     reflectionPrompt: "When you feel tempted to 'drift back' to old comforts, which picture helps most—Jesus' *cosmic majesty* (ch. 1) or *tears* (ch. 5)?",
@@ -911,15 +911,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What three distinct 'appearings' of Jesus anchor Hebrews 9:24–28?",
-        options: ["Birth, baptism, temple", "Past (removing sin at the Cross), Present (advocating for us in heaven *right now*), and Future (bringing complete salvation).", "Three angels", "Three kings"],
+        options: ["His birth in Bethlehem, Jordan baptism, and clearing of Jerusalem's temple", "Past cross removing sin, present heavenly advocacy, and future saving return", "Three angelic visitations proclaiming deliverance across consecutive prophetic eras", "Three anointed Israelite kings anticipating a restored united monarchy"],
         correctIndex: 1,
-        explanation: "Every tense—past, present, and future—rests securely in Christ's finished work.",
+        explanation: "Hebrews 9:24–28 anchors past, present, and future completely in Christ's appearing—sin removed, advocating now, returning for full salvation.",
       },
       {
         prompt: "Why does the author compare Christ's Second Coming (v. 28) to the High Priest emerging from the Holy of Holies?",
-        options: ["To collect taxes", "Just as crowds watched eagerly for proof atonement succeeded, Jesus returns confirming *total salvation*—not to bear sin again.", "To offer another lamb", "To restart yearly feasts"],
+        options: ["To collect renewed annual sanctuary taxes from scattered diaspora believers", "His return confirms atonement succeeded, bringing salvation rather than bearing sin", "To present an additional spotless lamb inside the restored earthly court", "To reinstate Israel's cyclical autumn pilgrimage calendar across every nation"],
         correctIndex: 1,
-        explanation: "Believers can wait *eagerly*—never trembling in panic.",
+        explanation: "Just as waiting crowds exhaled when the High Priest walked out alive, Jesus returns in Hebrews 9:28 confirming complete salvation.",
       },
     ],
     reflectionPrompt: "Which tense of Jesus' work—*past* Cross, *present* pleading for you, or *future* return—speaks deepest peace to you today?",
@@ -965,15 +965,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What encouraging detail does James 1:5 add about how God responds when we ask for wisdom?",
-        options: ["He checks our GPA", "He gives *generously to all **without finding fault*** (zero scolding or eye-rolling.)", "Only elders qualify", "Wait seven years"],
+        options: ["He evaluates scholarly diligence closely before granting insight", "He gives generously to everyone who asks without scolding or reproach", "He reserves practical discernment strictly for seasoned church elders", "He delays answering seven years to cultivate silent endurance"],
         correctIndex: 1,
-        explanation: "Admitting we lack wisdom is the single posture God eagerly rewards.",
+        explanation: "James 1:5 promises generous, fault-free giving—God never rolls his eyes when humble believers admit they lack wisdom.",
       },
       {
         prompt: "What Genesis truth grounds James 3:9's warning against cursing other people?",
-        options: ["Humans live briefly", "Every human being is **made in God's likeness** (Gen 1:27)—so attacking them insults their Maker.", "Words are expensive", "Angels listen"],
+        options: ["Human lifespans pass briefly like morning vapor drifting across dry hills", "Every human bears God's likeness, so cursing them dishonors their Maker", "Careless public slanders incur steep restitution fines beneath civic law", "Guardian angels transcribe every spoken boast directly inside heavenly ledgers"],
         correctIndex: 1,
-        explanation: "Dignity for *every* neighbor flows straight out of creation in God's image.",
+        explanation: "James 3:9 roots dignity in Genesis 1:27—praising God while cursing people stamped with his image is a bitter-spring contradiction.",
       },
     ],
     reflectionPrompt: "Where do you need to pray James 1:5 for generous, un-scolding wisdom before speaking into a tense situation?",
@@ -1016,15 +1016,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What paradoxical identity does Peter assign to scattered believers in 1 Peter 1:1?",
-        options: ["Imperial elites", "*Elect exiles*—deeply chosen and cherished by God while living as strangers in the world's value system.", "Wealthy merchants", "Permanent tourists"],
+        options: ["Imperial elites destined to govern Rome's northern Anatolian frontier provinces", "Elect exiles—chosen by God yet strangers to the world's values", "Prosperous diaspora merchants thriving securely across major Aegean coastal ports", "Permanent wanderers detached from every earthly civic responsibility or neighborhood"],
         correctIndex: 1,
-        explanation: "Belonging securely to heaven frees believers to love earth bravely without fitting in.",
+        explanation: "Calling scattered believers 'elect exiles' (1 Peter 1:1) marries deep heavenly belonging with courageous cultural distinctiveness.",
       },
       {
         prompt: "What is the purpose of 'fiery trials' according to Peter's goldsmith picture (1 Peter 1:6–7)?",
-        options: ["Punishment only", "To prove and purify the *genuineness* of faith—far more valuable than perishable gold.", "To crush hope", "To earn salvation"],
+        options: ["To serve purely as penalty reminding believers of unresolved past failures", "To prove and refine genuine faith like fire purifying perishable gold", "To gradually extinguish fragile hope so disciples abandon earthly expectations", "To accumulate redemptive merit offsetting future weakness during persecution"],
         correctIndex: 1,
-        explanation: "Fire burns away fakes and polishes true trust until it brings praise at Jesus' appearing.",
+        explanation: "Like a goldsmith skimming slag in 1 Peter 1:6–7, trials test and polish authentic trust until it brings praise at Jesus' appearing.",
       },
     ],
     reflectionPrompt: "Where do you feel like a slightly out-of-place 'exile' right now—and how does *imperishable hope* lift your chin?",
@@ -1070,15 +1070,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Jesus seem 'slow' to fulfill His promise to return according to 2 Peter 3:9?",
-        options: ["He forgot", "He is *patient* with humanity, not wanting anyone to perish, but everyone to come to repentance.", "History lacks meaning", "Angels delayed Him"],
+        options: ["He overlooked earlier covenants while focusing on new realms", "He is patient, desiring everyone to turn in repentance before judgment", "History drifts cyclically without possessing final moral reckoning", "Unsettled angelic disputes postponed the hour of final renewal"],
         correctIndex: 1,
-        explanation: "Every delayed sunrise is pure evangelistic mercy.",
+        explanation: "In 2 Peter 3:9, apparent delay is never amnesia—it is evangelistic patience keeping mercy's door open longer.",
       },
       {
         prompt: "What remarkable early-canon clue appears in 2 Peter 3:15–16 regarding the Apostle Paul?",
-        options: ["Peter never read Paul", "Peter explicitly groups *Paul's letters* alongside 'the other **Scriptures**' (*graphas*).", "Paul wrote 2 Peter", "Letters were burned"],
+        options: ["Peter confessed he had never examined any letter composed by Paul", "Peter ranks Paul's letters alongside the other Scriptures", "Historical evidence shows Paul actually ghostwrote Peter's farewell epistle", "Disputed apostolic letters had been ordered destroyed during Nero's purge"],
         correctIndex: 1,
-        explanation: "Apostolic writings were already recognized as Scripture while the apostles themselves still lived.",
+        explanation: "In 2 Peter 3:15–16, *graphas* ('Scriptures') confirms apostolic letters were already recognized as inspired Scripture inside the first century.",
       },
     ],
     reflectionPrompt: "How does knowing **'grace AND knowledge'** grow together (3:18) guard you against cold head-knowledge OR shallow slogans?",
@@ -1124,15 +1124,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What dual test does John set for discerning genuine Spirit-led teaching in 1 John 4?",
-        options: ["Loud miracles and wealth", "Confessing Jesus Christ *truly came in the flesh* (Incarnation.) + visible *love* for brothers and sisters.", "Dream journals", "Temple pedigree"],
+        options: ["Dramatic public miracles paired with visible prosperity proving divine favor", "Confessing Jesus came in flesh alongside visible love for neighbors", "Private dream journals matching secret spiritual knowledge revealed to elders", "Direct genealogical descent from faithful Levitical priests inside Jerusalem"],
         correctIndex: 1,
-        explanation: "Sound truth about Jesus *always* bears visible love toward nearby people.",
+        explanation: "1 John 4 links doctrine (real Incarnation, v. 2) and ethics (active love, vv. 8, 20)—truth about Jesus always produces visible love.",
       },
       {
         prompt: "Why does John say he wrote 1 John in 5:13?",
-        options: ["To keep believers guessing", "So that those who believe in the name of the Son of God may **KNOW** they have eternal life.", "To replace the Gospels", "To collect offerings"],
+        options: ["Keeping believers guessing until judgment confirms faithfulness", "So those believing in God's Son know they possess eternal life", "Superseding the four written Gospels across Ephesian churches", "Organizing relief offerings supporting scattered Judea assemblies"],
         correctIndex: 1,
-        explanation: "God loves giving His children steady assurance rooted in Christ, never anxious guesswork.",
+        explanation: "1 John 5:13 offers rock-solid assurance—God wants children anchored in Christ's life, never paralyzed by anxious guesswork.",
       },
     ],
     reflectionPrompt: "Where does lingering *fear of punishment* still need 1 John 4:18's *first-moving, perfected love* to push it out?",
@@ -1178,15 +1178,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "How do 2 John and 3 John perfectly balance each other on Christian hospitality?",
-        options: ["Both ban travelers", "2 John guards against *hosting false teachers denying Christ*; 3 John urges *generously welcoming genuine Gospel workers*.", "Both condemn Gaius", "They contradict"],
+        options: ["Both command believers to close homes completely against all strangers", "Second John refuses false teachers; Third John welcomes genuine gospel workers", "Both publicly rebuke Gaius for extending risky generosity toward travelers", "They offer contradictory advice revealing fractured leadership inside Ephesus"],
         correctIndex: 1,
-        explanation: "Discernment protects truth; generous hospitality fuels mission.",
+        explanation: "Read as twin postcards, 2 John guards doctrinal truth while 3 John opens wide doors to authentic mission—avoiding both naivety and gatekeeping.",
       },
       {
         prompt: "What sinful attitude drove Diotrephes to reject messengers in 3 John 9?",
-        options: ["Poverty", "He *'loves to be first'*—egotistical control destroying joyful fellowship.", "Confusion", "Fear of boats"],
+        options: ["Severe household poverty preventing him from feeding unexpected traveling preachers", "Loving to be first, letting egotistical control fracture Christian fellowship", "Honest doctrinal confusion about whether Gentile converts were genuinely welcomed", "Anxious fear that hostile harbor authorities monitored foreign mission vessels"],
         correctIndex: 1,
-        explanation: "Healthy leadership shares tables instead of guarding turf.",
+        explanation: "In 3 John 9, Diotrephes' prideful territoriality shut doors on true gospel workers—healthy leaders share tables rather than guarding status.",
       },
     ],
     reflectionPrompt: "Do you naturally lean more toward *gullible openness* or *guarded Diotrephes-control*—and how do 2 & 3 John restore balance?",
@@ -1232,15 +1232,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising 'teacher' trains believers to say no to ungodliness in Titus 2:11–12?",
-        options: ["Harsh threats", "The **grace of God** that has appeared, bringing salvation (*paideuousa* = tutoring us patiently).", "Roman law", "Island poets"],
+        options: ["Stern threats of swift judgment discouraging lapses in island morality", "God's appearing grace, patiently tutoring believers to say no to ungodliness", "Strict civic enforcement backed by Roman harbor magistrates across Crete", "Popular moral proverbs borrowed verbatim from ancient Cretan epic poets"],
         correctIndex: 1,
-        explanation: "Legalism manages appearances; *grace* transforms desires from inside out.",
+        explanation: "In Titus 2:11–12, *paideuousa* pictures grace itself as coach and mentor—transforming desires from inside out rather than managing appearances.",
       },
       {
         prompt: "What vivid Greek word stands behind 'make the teaching about God our Savior *attractive*' (Titus 2:10)?",
-        options: ["Hide it", "*Kosmeō* (source of 'cosmetic'.)—adorning the Gospel through visible integrity and beauty.", "Shout it loudly", "Debate fiercely"],
+        options: ["Keeping sincere devotion discreetly concealed inside private family dining rooms", "Adorning the gospel beautifully through visible integrity and kind conduct", "Broadcasting bold theological proclamations loudly across crowded Cretan harbors", "Refuting cynical philosophers fiercely inside formal civic debate chambers"],
         correctIndex: 1,
-        explanation: "Trustworthy, kind lives become the sharpest advertisement for Jesus in cynical cultures.",
+        explanation: "Greek *kosmeō* in Titus 2:10 (root of 'cosmetic') shows trustworthy, gracious everyday lives making the Gospel visually compelling to skeptics.",
       },
     ],
     reflectionPrompt: "Who is one older or younger believer you can encourage inside Titus 2's healthy multi-generation circle?",
@@ -1286,15 +1286,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle misquote of 1 Timothy 6:10 do people often repeat incorrectly?",
-        options: ["'Money is great'", "Saying 'money is evil' instead of Paul's exact words: 'the **LOVE** of money is a root of all kinds of evil.'", "Skipping v. 17", "Only for kings"],
+        options: ["Claiming wealth guarantees favor and tranquil family harmony", "Saying money is evil instead of the love of money", "Restricting stewardship warnings strictly to wealthy Roman patrons", "Assuming generous giving applies exclusively to kings and priests"],
         correctIndex: 1,
-        explanation: "God richly gives resources for enjoyment *and* generous eternal investment.",
+        explanation: "1 Timothy 6:10 pinpoints the *love* of money—not currency itself—as a root of evil; God richly provides good things for enjoyment and generosity.",
       },
       {
         prompt: "What does Paul tell young Timothy counters cultural skepticism about youth (1 Tim 4:12)?",
-        options: ["Wait until age 50", "Setting a consistent example in *speech, conduct, love, faith, and purity*.", "Argue louder", "Buy finer robes"],
+        options: ["Deferring public leadership patiently until reaching fifty respected years", "Setting an example in speech, conduct, love, faith, and purity", "Debating hostile critics louder to establish unmistakable doctrinal dominance", "Acquiring finer robes signaling prosperity and dignity before Ephesian elders"],
         correctIndex: 1,
-        explanation: "Visible character earns respect faster than any birth certificate.",
+        explanation: "In 1 Timothy 4:12, Paul urges Timothy to overcome skepticism about youth through consistent character—earning respect faster than age alone.",
       },
     ],
     reflectionPrompt: "How can you turn one financial enjoyment this month into *rich generosity* seizing 'the life that is truly life'?",
@@ -1340,15 +1340,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What does Greek *theopneustos* ('inspired', 2 Tim 3:16) literally mean?",
-        options: ["Humanly clever", "**God-breathed**—created by God's own life-giving breath, equipping us for every good work.", "Only poetry", "Written in stone"],
+        options: ["Cleverly crafted human wisdom refined through centuries of scribal study", "God-breathed, carrying his life-giving breath to equip every good work", "Inspired strictly in poetic hymns rather than ordinary historical chronicles", "Dictated mechanically onto stone tablets apart from human voice or style"],
         correctIndex: 1,
-        explanation: "Every chapter of Scripture carries the vital, equipping breath of its living Author.",
+        explanation: "In 2 Timothy 3:16, *theopneustos* literally means 'God-breathed'—echoing Genesis 2:7's life-giving breath equipping believers for every good work.",
       },
       {
         prompt: "According to 2 Timothy 4:8, who else receives the 'crown of righteousness' besides Paul?",
-        options: ["Only martyrs", "**all** who have longed for Christ's appearing.", "Only apostles", "Only elders"],
+        options: ["Courageous martyrs who sealed their witness under imperial Roman execution", "All who have longed eagerly for Christ's glorious appearing", "Original eyewitness apostles personally commissioned during Christ's Galilean ministry", "Faithful presiding elders who shepherded persecuted churches across Asia Minor"],
         correctIndex: 1,
-        explanation: "Every ordinary believer finishing faithfully receives the exact same joyful reward.",
+        explanation: "In 2 Timothy 4:8, the crown of righteousness isn't reserved for heroes alone—every ordinary believer finishing faithfully shares the joyful reward.",
       },
     ],
     reflectionPrompt: "When you picture your own finish line decades from now, what daily faithfulness matters most to keep in step today?",
@@ -1394,15 +1394,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Greek word *apokalypsis* ('Revelation') actually mean?",
-        options: ["Total destruction", "**An unveiling / pulling back the curtain**—revealing who *really* reigns behind earthly empires.", "Secret doom", "Confusion"],
+        options: ["Final catastrophic destruction ending earth without lasting hope", "An unveiling pulling back the curtain on who truly reigns", "Coded warnings engineered to frighten hesitant Roman believers", "Deliberate confusion concealing victory until persecution ended"],
         correctIndex: 1,
-        explanation: "Revelation is written to give persecuted believers fearless *worship and hope.*",
+        explanation: "Greek *apokalypsis* means 'unveiling'—Revelation pulls back Caesar's propaganda curtain to show the slain Lamb ruling history for fearless worship.",
       },
       {
         prompt: "What comforting gesture follows Jesus' terrifying blazing appearance in Revelation 1:17?",
-        options: ["He strikes John silent", "He places His right hand gently on John saying, 'Do not be afraid. I am the First and the Last.'", "He vanishes", "He sends Michael"],
+        options: ["He strikes John temporarily silent until final prophetic visions conclude", "He lays his right hand gently on John, calming fear", "He withdraws instantly into blazing cloudlight to shield John's eyes", "He dispatches the archangel Michael to interpret every throne symbol"],
         correctIndex: 1,
-        explanation: "The majestic Sovereign of the cosmos stays intimately gentle toward His own.",
+        explanation: "In Revelation 1:17, the majestic Lord holding death's keys touches fainted John tenderly—'Do not be afraid. I am the First and the Last.'",
       },
     ],
     reflectionPrompt: "Where do you need the 'curtain pulled back' this week to see *Christ's throne* standing higher than today's headlines?",
@@ -1449,15 +1449,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "Which three Old Testament anointed offices converge flawlessly in Jesus' title *Messiah / Christ*?",
-        options: ["Judge, builder, scribe", "**Prophet** (God's final Word), **Priest** (forever intercessor), and **King** (sovereign Lord).", "Soldier, merchant, poet", "Levite, elder, farmer"],
+        options: ["Judge, master builder, and royal scribe overseeing written civic decrees", "Prophet, Priest, and King united flawlessly inside one Messiah", "Valiant soldier, maritime merchant, and inspired liturgical poet of Zion", "Temple Levite, village elder, and faithful Galilean vineyard keeper"],
         correctIndex: 1,
-        explanation: "Every office Israel anointed with oil pointed straight to Jesus.",
+        explanation: "In Israel, oil anointed prophets, priests, and kings separately—*Messiah/Christ* unites final Word (Prophet), forever intercessor (Priest), and sovereign Lord (King).",
       },
       {
         prompt: "Which distinct human need does each of Jesus' three offices heal?",
-        options: ["Only poverty", "Prophet heals *ignorance*, Priest heals *guilt*, King conquers *rebellion and evil*.", "All three do taxes", "None"],
+        options: ["All three focus solely on relieving material poverty worldwide", "Prophet heals ignorance, Priest heals guilt, King conquers evil", "All three oversee temple taxes across diaspora provinces", "No distinct human wound matches Israel's three offices"],
         correctIndex: 1,
-        explanation: "We need a Teacher, an Advocate, AND a reigning Protector—Jesus is all three.",
+        explanation: "Jesus' triple office leaves zero gap in salvation: we need a Teacher (Prophet), an Advocate (Priest), and a reigning Protector (King).",
       },
     ],
     reflectionPrompt: "Which of Jesus' three offices—*Prophet, Priest, or King*—do you need to lean on most consciously today?",
@@ -1504,15 +1504,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable parallel connects the Day of Pentecost (Acts 2) back to Mount Sinai (Exodus 32)?",
-        options: ["Zero link", "Both fell at the 50-day Shavuot milestone—yet Exodus 32 lost ~3,000 lives, while Acts 2 *saved* ~3,000 souls by the Spirit.", "Both built temples", "Both stopped fishing"],
+        options: ["No historical or thematic bridge ties Sinai's law-giving to Pentecost", "Exodus lost three thousand lives; Pentecost saved three thousand souls", "Both festivals inaugurated permanent stone temples replacing portable desert sanctuaries", "Both events suspended coastal fishing economies across northern Galilee briefly"],
         correctIndex: 1,
-        explanation: "The Spirit writes God's law directly inside hearts with life-giving joy.",
+        explanation: "Falling at the same 50-day Shavuot milestone, Exodus 32 lost ~3,000 lives after idolatry, whereas Acts 2 gained ~3,000 through the life-giving Spirit.",
       },
       {
         prompt: "Which phrase in Romans 8:15 proves the Holy Spirit gives *adoption*, not anxious slavery?",
-        options: ["'Run faster'", "'By Him we cry, ***Abba, Father.***'", "'Pay double'", "'Keep silent'"],
+        options: ["Run faster along the narrow course until final victory arrives", "By the Spirit we cry out warmly, Abba, Father", "Pay double restitution to prove genuine inward devotion before God", "Keep reverent silence whenever intimidating trials shake daily confidence"],
         correctIndex: 1,
-        explanation: "The Spirit replaces slave-fear with confident, beloved childship.",
+        explanation: "In Romans 8:15, the cry 'Abba, Father' replaces anxious slavery with confident, beloved adoption inside God's household.",
       },
     ],
     reflectionPrompt: "Where do you tend to treat the Holy Spirit like a forgotten doctrine instead of welcoming Him as your daily Comforter?",
@@ -1559,15 +1559,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing structural unity appears in Revelation 21:12–14 inside the Bride-City?",
-        options: ["Separate walls for Jews and Gentiles", "**12 gates** named for Israel's 12 tribes joined seamlessly to **12 foundations** named for Jesus' 12 apostles—one united people.", "Only Rome's name", "Empty gates"],
+        options: ["Segregated outer walls honoring Jewish and Gentile heritages", "Twelve tribal gates joined onto twelve apostolic foundations as one people", "Imperial Roman inscriptions commemorating peaceful governance", "Unmarked empty gates symbolizing erasure of Israel's memory"],
         correctIndex: 1,
-        explanation: "Old and New Testaments compose one indivisible family redeemed by one Lamb.",
+        explanation: "Revelation 21:12–14 unites Israel's 12 tribes and Christ's 12 apostles inside one Bride-City—one indivisible people redeemed by one Lamb.",
       },
       {
         prompt: "Which Greek word connects Israel's Old Testament assembly (*qāhāl*) directly to the New Testament 'church'?",
-        options: ["*Logos*", "*Ekklēsia* ('called-out assembly').", "*Agapē*", "*Shalom*"],
+        options: ["Logos, signifying divine reason permeating the ordered created cosmos", "Ekklēsia, naming the called-out assembly across both covenants", "Agapē, emphasizing self-giving loyalty uniting diverse Mediterranean households", "Shalom, capturing wholeness restored between fractured nations and God"],
         correctIndex: 1,
-        explanation: "The church continues God's unbroken covenant story beginning with Abraham and Sinai.",
+        explanation: "In the Septuagint (LXX), Hebrew *qāhāl* (Israel's assembly) translates directly as *ekklēsia*—linking Sinai's gathering seamlessly to the New Testament church.",
       },
     ],
     reflectionPrompt: "Where do you need fresh *Bridegroom-like patience* toward an imperfect local church instead of walking away cynically?",
@@ -1614,15 +1614,15 @@ export const ADVANCED_PART_11: Lesson[] = [
     quiz: [
       {
         prompt: "What three prepositions in Romans 11:36 capture the complete scope of God's sovereignty across Scripture?",
-        options: ["Above, below, beside", "**FROM Him** (Source), **THROUGH Him** (Sustainer), and **FOR Him** (Goal) are all things.", "Before, during, after", "Near, far, inside"],
+        options: ["Above, below, and beside every boundary of created physical space", "From him, through him, and for him are all things", "Before, during, and after every fleeting chapter of human history", "Near, far, and inside the quiet sanctuary of believing hearts"],
         correctIndex: 1,
-        explanation: "Every chapter of history originates in God, runs by His power, and culminates in His glory.",
+        explanation: "Romans 11:36 anchors all of reality in God: Source ('from him'), Sustainer ('through him'), and Goal ('for him').",
       },
       {
         prompt: "Which two Genesis 3 tragedies are permanently reversed in Revelation 22:1–5?",
-        options: ["Fishing and farming", "**The curse is completely abolished**, and humanity once again has **free access to the Tree of Life and God's face.**", "Night and sleep only", "Rivers and trees"],
+        options: ["Fishing and farming labor suspended beside crystal rivers", "The curse ends, opening the Tree of Life and God's face", "Night and sleep vanished while exile gates stayed shut", "Rivers and fruit trees vanished behind jeweled masonry"],
         correctIndex: 1,
-        explanation: "What broke in Genesis 3 ends completely healed—and even richer—in Revelation 22.",
+        explanation: "Revelation 22:1–5 reverses Genesis 3 completely: no curse remains, the Tree of Life stands open, and God's people see his face.",
       },
     ],
     reflectionPrompt: "After finishing the Advanced Track journey, which *one truth about God's character* stays stamped deepest on your heart?",

@@ -17,10 +17,15 @@ import {
   NotebookPen,
   Ruler,
   Sparkles,
+  Users,
   XCircle,
 } from "lucide-react";
 import type { Lesson } from "@/data/tracks";
 import type { BsbVerse, InterlinearToken, LexiconEntry } from "@/lib/bsb";
+import { getCodexCardById, getLessonCodexCardIds } from "@/data/god-codex";
+import { getLessonLiveItOut } from "@/data/live-it-out";
+import { buildCounselorDiscussionCard } from "@/data/crews";
+import { AudioListenButton } from "./AudioListenButton";
 import { useProgress } from "./Providers";
 import { WordStudyDrawer } from "./WordStudyDrawer";
 import { PdfDownloadButton } from "./PdfDownloadButton";
@@ -75,14 +80,42 @@ export function LessonStudio({
   nextLessonSlug: string | null;
   nextLessonTitle: string | null;
 }) {
-  const { state, completeLesson, saveNote } = useProgress();
+  const {
+    state,
+    completeLesson,
+    saveNote,
+    recordEngagementXp,
+    updateReadingComfort,
+  } = useProgress();
   const isOriginalLangTrack = lesson.track === "scholar" || lesson.track === "word-study";
   const [interlinearOn, setInterlinearOn] = useState(isOriginalLangTrack);
   const [selectedStrongs, setSelectedStrongs] = useState<string | null>(null);
   const [activeChip, setActiveChip] = useState<number>(0);
   const [showMeta, setShowMeta] = useState(false);
+  const [showGroupMode, setShowGroupMode] = useState(false);
   const [intermediateSplit, setIntermediateSplit] = useState(false);
   const [selectedCrossRef, setSelectedCrossRef] = useState<ParsedScriptureRef | null>(null);
+
+  const fontScale = state.readingComfort?.fontScale ?? "normal";
+  const relaxedLines = state.readingComfort?.lineHeight === "relaxed";
+  const focusMode = Boolean(state.readingComfort?.focusMode);
+  const audioEarned = state.audioListenedLessons.includes(lesson.id);
+  const reflectionEarned = state.reflectedLessons.includes(lesson.id);
+  const liveItOutEarned = state.completedLiveItOut.includes(lesson.id);
+  const liveItOutText = getLessonLiveItOut(lesson);
+  const codexCards = getLessonCodexCardIds(lesson)
+    .map((id) => getCodexCardById(id))
+    .filter((c): c is NonNullable<typeof c> => Boolean(c));
+  const counselorCard = buildCounselorDiscussionCard(lesson);
+  const firstPassageText =
+    passages[0]?.verses.map((v) => v.t).join(" ") || lesson.subtitle;
+  const comfortClass = `${
+    fontScale === "xlarge"
+      ? "text-[1.15rem]"
+      : fontScale === "large"
+      ? "text-[1.07rem]"
+      : ""
+  } ${relaxedLines ? "leading-[1.95]" : ""}`;
 
   const isBeginnerGuided = lesson.track === "beginner" && Boolean(lesson.beginnerGuide);
   const isIntermediateGuided =
@@ -123,6 +156,7 @@ export function LessonStudio({
   const handleSaveReflection = async () => {
     if (!reflection.trim()) return;
     await saveNote(`lesson:${lesson.id}`, `Reflection: ${lesson.title}`, reflection.trim());
+    await recordEngagementXp(lesson.id, "reflection");
     setSavedReflection(true);
   };
 
@@ -135,7 +169,7 @@ export function LessonStudio({
   };
 
   return (
-    <div className="mx-auto max-w-6xl px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+    <div className={`mx-auto ${focusMode ? "max-w-3xl" : "max-w-6xl"} px-4 sm:px-6 py-8 sm:py-10 space-y-8 transition-all`}>
       {/* Breadcrumb */}
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Link
@@ -152,6 +186,115 @@ export function LessonStudio({
         )}
       </div>
 
+      {/* Reading Comfort, Universal Audio & Counselor Group Bar */}
+      <div className="scholar-surface px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <AudioListenButton
+            ttsUrl={`/api/tts?lesson=${encodeURIComponent(lesson.slug)}&passage=0`}
+            fallbackText={`${lesson.title}. ${firstPassageText}`}
+            label={audioEarned ? "Listen Again" : "Listen (+15 XP)"}
+            compact
+            autoHighlight={
+              state.learningStyle === "listen" || Boolean(state.readingComfort?.autoAudio)
+            }
+            onListened={() => recordEngagementXp(lesson.id, "audio")}
+          />
+          {(lesson.track === "beginner" || lesson.track === "intermediate") && (
+            <button
+              type="button"
+              onClick={() => setShowGroupMode((v) => !v)}
+              className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition inline-flex items-center gap-1.5 cursor-pointer ${
+                showGroupMode
+                  ? "border-[var(--gold)] bg-[var(--gold-soft)] text-[var(--ink)]"
+                  : "border-[var(--border)] bg-[var(--card)] text-[var(--ink-muted)] hover:border-[var(--gold)]"
+              }`}
+            >
+              <Users className="h-3.5 w-3.5 text-[var(--gold)]" />
+              <span>{showGroupMode ? "Hide Group Mode" : "Lead With a Group"}</span>
+            </button>
+          )}
+        </div>
+
+        <div className="flex flex-wrap items-center gap-1.5 text-xs">
+          <span className="text-[10px] uppercase tracking-wider font-bold text-[var(--ink-muted)] mr-1 hidden sm:inline">
+            Comfort
+          </span>
+          {(["normal", "large", "xlarge"] as const).map((sz, i) => (
+            <button
+              type="button"
+              key={sz}
+              onClick={() => updateReadingComfort({ fontScale: sz })}
+              className={`px-2 py-1 rounded-md border font-bold cursor-pointer ${
+                fontScale === sz
+                  ? "border-[var(--gold)] bg-[var(--gold-soft)] text-[var(--ink)]"
+                  : "border-[var(--border)] bg-[var(--card)] text-[var(--ink-muted)]"
+              }`}
+              title={`Text size: ${sz}`}
+            >
+              {i === 0 ? "A" : i === 1 ? "A+" : "A++"}
+            </button>
+          ))}
+          <button
+            type="button"
+            onClick={() =>
+              updateReadingComfort({ lineHeight: relaxedLines ? "normal" : "relaxed" })
+            }
+            className={`px-2.5 py-1 rounded-md border font-semibold cursor-pointer ${
+              relaxedLines
+                ? "border-[var(--gold)] bg-[var(--gold-soft)] text-[var(--ink)]"
+                : "border-[var(--border)] bg-[var(--card)] text-[var(--ink-muted)]"
+            }`}
+          >
+            Airy
+          </button>
+          <button
+            type="button"
+            onClick={() => updateReadingComfort({ focusMode: !focusMode })}
+            className={`px-2.5 py-1 rounded-md border font-semibold cursor-pointer ${
+              focusMode
+                ? "border-[var(--gold)] bg-[var(--gold-soft)] text-[var(--ink)]"
+                : "border-[var(--border)] bg-[var(--card)] text-[var(--ink-muted)]"
+            }`}
+          >
+            Focus
+          </button>
+        </div>
+      </div>
+
+      {/* Counselor / Cabin Group Discussion Mode */}
+      {showGroupMode && (
+        <section className="rounded-2xl border-2 border-[var(--primary)]/35 bg-[var(--card)] p-5 sm:p-6 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-[var(--primary)] dark:text-[var(--gold)]">
+              <Users className="h-4 w-4" /> Counselor &amp; Small-Group Guide
+            </div>
+            <span className="text-xs text-[var(--ink-muted)]">
+              ~{counselorCard.estimatedMinutes} min · {counselorCard.passageSummary}
+            </span>
+          </div>
+          <p className="text-sm text-[var(--ink-muted)] leading-relaxed">
+            <strong className="text-[var(--ink)]">Open with:</strong> {counselorCard.storyFocus}
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {counselorCard.discussionQuestions.map((q, idx) => (
+              <div key={idx} className="scholar-surface p-3.5 text-sm">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[var(--gold)] block mb-1">
+                  Discussion Question {idx + 1}
+                </span>
+                {q}
+              </div>
+            ))}
+          </div>
+          <div className="rounded-xl bg-[var(--emerald-soft)]/55 border border-[var(--emerald)]/30 p-3.5 text-xs sm:text-sm italic">
+            <strong className="not-italic text-[var(--emerald)] block mb-0.5 text-[10px] uppercase tracking-widest">
+              Closing Group Prayer
+            </strong>
+            {counselorCard.closingPrayer}
+          </div>
+        </section>
+      )}
+
+      <div className={comfortClass}>
       <LessonHighlighter lesson={lesson} trackName={trackName}>
       {/* Header Banner */}
       <div className="scholar-card p-6 sm:p-8 space-y-4">
@@ -890,18 +1033,61 @@ export function LessonStudio({
         <p className="text-sm sm:text-base leading-relaxed text-[var(--ink)]/90">
           <RichText text={lesson.godCharacterRecap.summary} onScriptureRefClick={onRefClick} />
         </p>
+        {codexCards.length > 0 && (
+          <div className="pt-2 border-t border-[var(--gold)]/30 flex flex-wrap items-center gap-2 text-xs">
+            <span className="font-semibold text-[var(--ink-muted)]">Codex Cards:</span>
+            {codexCards.map((card) => (
+              <Link
+                key={card.id}
+                href={`/codex?card=${card.id}`}
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full font-semibold border border-[var(--gold)]/50 bg-[var(--card)] hover:border-[var(--gold)] transition"
+              >
+                <Sparkles className="h-3 w-3 text-[var(--gold)]" />
+                <span>{card.name}</span>
+              </Link>
+            ))}
+          </div>
+        )}
       </section>
       </LessonHighlighter>
+      </div>
+
+      {/* Live It Out Today (+25 XP Heart Challenge) */}
+      <section className="scholar-card p-5 sm:p-6 border-l-4 border-l-[var(--emerald)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="space-y-1">
+          <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-widest text-[var(--emerald)]">
+            <Heart className="h-3.5 w-3.5" /> Live It Out Today
+          </div>
+          <p className="text-sm sm:text-base leading-relaxed text-[var(--ink)]">
+            {liveItOutText}
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={() => recordEngagementXp(lesson.id, "live_it_out")}
+          className={`shrink-0 px-4 py-2.5 rounded-xl text-xs font-semibold inline-flex items-center gap-2 transition cursor-pointer ${
+            liveItOutEarned
+              ? "bg-[var(--emerald-soft)] text-[var(--emerald)] border border-[var(--emerald)]/40"
+              : "btn-primary"
+          }`}
+        >
+          <CheckCircle2 className="h-4 w-4" />
+          <span>{liveItOutEarned ? "Lived It Out · +25 XP" : "I'll Do This (+25 XP)"}</span>
+        </button>
+      </section>
 
       {/* Knowledge Check Quiz */}
       <section className="scholar-card p-6 sm:p-8 space-y-6">
         <div>
           <p className="text-xs uppercase tracking-widest text-[var(--gold)] font-semibold">
-            Active Recall Check
+            Check What Stuck · Zero-Shame Practice
           </p>
           <h2 className="font-serif-scripture text-2xl font-semibold mt-0.5">
-            Complete the Quiz to Earn +{lesson.xpReward} XP
+            Finish &amp; Claim +{lesson.xpReward} XP
           </h2>
+          <p className="text-xs text-[var(--ink-muted)] mt-1">
+            Wrong answers never punish your streak—you earn full quest XP for showing up, plus +25 bonus XP for a perfect check.
+          </p>
         </div>
 
         <div className="space-y-6">
@@ -1049,12 +1235,18 @@ export function LessonStudio({
           <button
             onClick={handleSaveReflection}
             disabled={!reflection.trim()}
-            className="btn-outline px-4 py-2 text-xs font-semibold disabled:opacity-40"
+            className="btn-outline px-4 py-2 text-xs font-semibold disabled:opacity-40 cursor-pointer"
           >
-            {savedReflection ? "✓ Saved to Journal" : "Save Reflection"}
+            {savedReflection
+              ? reflectionEarned
+                ? "✓ Saved to My Stones (+20 XP)"
+                : "✓ Saved to My Stones"
+              : reflectionEarned
+              ? "Save Reflection"
+              : "Save Reflection (+20 XP)"}
           </button>
           <Link href="/journal" className="text-xs text-[var(--gold)] hover:underline">
-            View all journal notes →
+            View My Stones →
           </Link>
         </div>
       </section>

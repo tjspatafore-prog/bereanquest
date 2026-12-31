@@ -42,15 +42,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What core Hebrew question (*ḥinnām*) drives the entire drama opened in Job 1?",
-        options: ["'How rich is Uz?'", "'Does Job love God ***for nothing / freely***—even when earthly blessings disappear?'", "'Where is Uz?'", "'Who wrote Torah?'"],
+        options: ["How vast is Job's estate scattered across eastern Uz", "Does Job fear God for nothing once earthly perks vanish", "Where did the unknown Chaldean raiders gather warhorses", "Who among Job's elder friends wrote earlier wisdom laws"],
         correctIndex: 1,
-        explanation: "Exposing whether worship is sincere love or a self-serving bribe.",
+        explanation: "Ḥinnām ('for nothing / freely') drives Job 1's entire courtroom test: exposing whether worship is sincere love or merely a self-serving bargain for blessings.",
       },
       {
         prompt: "What grammatical feature marks *haś-śāṭān* in Job 1:6?",
-        options: ["Plural verb", "A **definite article (*ha-*)** denoting a legal **title/role ('the Accuser / Adversary')** strictly under God's control.", "Greek loanword", "Feminine suffix"],
+        options: ["A plural verb implying rival deities sharing heaven's throne", "A definite article marking a legal prosecutor under God", "A rare Greek loanword inserted after Alexander's conquest", "A feminine suffix indicating abstract cosmic misfortune"],
         correctIndex: 1,
-        explanation: "Evil never operates as God's equal—only inside strict sovereign limits.",
+        explanation: "Haś-śāṭān carries the definite article ha- ('the Accuser / Adversary')—a legal prosecutor role strictly subordinate to God's sovereign leash, never God's equal.",
       },
     ],
     reflectionPrompt: "Would your love for God survive *ḥinnām*—knowing Him even when visible perks slow down?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "Why does the literal Hebrew text of Job 2:9 read '*bless* God and die' instead of '*curse* God'?",
-        options: ["Job's wife meant praise", "It is a **reverent scribal euphemism** (*bēraḵ* replacing 'curse')—reluctant to write 'curse God' directly on Scripture.", "Aramaic error", "Greek typo"],
+        options: ["Job's wife urged earnest praise right before peaceful death", "A reverent scribal euphemism replacing the words curse God", "An Aramaic copy error confusing two similar sounding verbs", "A Greek translator footnote softened for synagogue readers"],
         correctIndex: 1,
-        explanation: "The same reverent substitution appears in Job 1:5, 1:11, 2:5, and 1 Kings 21:10.",
+        explanation: "Reverent scribes avoided printing 'curse God' on sacred parchment, swapping in its opposite bēraḵ ('bless')—seen in Job 1:5, 1:11, 2:5, 2:9, and 1 Ki 21:10.",
       },
       {
         prompt: "What vital realism shines in Job's response to trouble in Job 2:10?",
-        options: ["Blaming luck", "'Shall we accept **good** from God, and not **trouble**?'—holding faith anchored in *one* sovereign God.", "Fleeing Uz", "Offering gold"],
+        options: ["Attributing sudden storms solely to impersonal desert luck", "Accepting both good and trouble from one sovereign God", "Fleeing Uz quickly until hostile raiding bands withdrew", "Offering double gold sacrifices hoping to calm misfortune"],
         correctIndex: 1,
-        explanation: "God remains trustworthy on sunny *and* stormy days alike.",
+        explanation: "Job 2:10 holds faith anchored squarely in one sovereign God: 'Shall we accept good from God, and not trouble?' He stays trustworthy in sun and storm alike.",
       },
     ],
     reflectionPrompt: "Do we remember to show *gentleness toward grieving loved ones*—even when their hurt speaks clumsy words?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What richer nuance of Niphal *niḥam* (Job 42:6) rescues Job's ending from bleak self-hatred?",
-        options: ["'I run away'", "'**I am comforted / find peace**' (concerning dust and ashes)—the exact root as *Isaiah 40:1*.", "'I quit prayer'", "'I blame friends'"],
+        options: ["I flee far away from friends who misread my grief", "I am comforted and find peace concerning dust and ashes", "I abandon prayer completely until my fortunes double", "I charge my three counselors before Uz's gate elders"],
         correctIndex: 1,
-        explanation: "Meeting God personally transformed bitter questioning into quiet humble comfort.",
+        explanation: "Niphal niḥam (Job 42:6) shares the root of Noah and Isa 40:1 ('Comfort!')—reading 'I am comforted / find peace', rescuing the climax from bleak self-loathing.",
       },
       {
         prompt: "What dramatic sensory shift crowns Job 42:5?",
-        options: ["Smell → taste", "'My **ears had heard** of You, but now my **eyes have seen** You.' (second-hand → first-hand.)", "Touch → sound", "Silence → war"],
+        options: ["From smelling burnt smoke to tasting sweet harvest figs", "From ears hearing hearsay to eyes seeing God firsthand", "From grasping cold ashes to hearing distant harp songs", "From enduring silence to shouting war decrees aloud"],
         correctIndex: 1,
-        explanation: "Suffering stripped hollow hearsay straight into living encounter.",
+        explanation: "Job 42:5 turns textbook rumor into living encounter: 'My ears had heard of You, but now my eyes have seen You.' Suffering deepened second-hand knowledge into sight.",
       },
     ],
     reflectionPrompt: "Where has hardship shifted your faith from *'ears heard rumors'* to *'eyes saw Him myself'*?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What dual richness sits inside Hebrew *rēʾšîṯ* ('beginning', Prov 1:7—echoing Gen 1:1)?",
-        options: ["Middle and end", "**Both the *starting point* AND the *chief, controlling foundation*** of all knowledge.", "Small and hidden", "Temporary"],
+        options: ["Both the midpoint milestone and the final closing seal", "Both the starting point and chief foundation of knowledge", "A small hidden clue gradually left behind by mature sages", "A temporary stage replaced once formal schooling concludes"],
         correctIndex: 1,
-        explanation: "You never 'graduate past' the fear of the LORD—it powers every stage.",
+        explanation: "Rēʾšîṯ (echoing Gen 1:1 bǝrēʾšîṯ) means both starting-line and controlling chief principle. Nobody ever graduates past the fear of the LORD—it powers every stage.",
       },
       {
         prompt: "How did Israel's wisdom foundation (*yirʾaṯ YHWH*) differ sharply from Egyptian manuals like *Amenemope*?",
-        options: ["No writing used", "Anchored wisdom inside loving reverence for a **personal Covenant God**, not abstract impersonal order.", "Only for sailors", "Banned music"],
+        options: ["Israelite scribes avoided writing wisdom down on papyrus", "It anchored wisdom in a personal Covenant God, not order", "It limited guidance strictly to sailors crossing coastal seas", "It prohibited music and poetry inside royal wisdom halls"],
         correctIndex: 1,
-        explanation: "In Scripture, knowing reality rightly begins with knowing its Maker.",
+        explanation: "Unlike Egyptian manuals such as Amenemope anchored in impersonal order, yirʾaṯ YHWH anchors wisdom in loving reverence for a personal Covenant God.",
       },
     ],
     reflectionPrompt: "Where do you need *humble awe*—welcoming honest correction instead of defending ego?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What vital Hebrew distinction helped Athanasius refute Arius' reading of Proverbs 8:22 at Nicaea?",
-        options: ["Skipping v. 22", "Hebrew uses ***qānāh*** ('possessed/brought forth'—like a parent's *own* eternal wisdom.), **not *bārāʾ*** ('create from nothing').", "Saying God lacked wisdom", "Quoting Homer"],
+        options: ["He argued chapter 8 belonged solely to apocryphal books", "Hebrew uses qānāh meaning possessed, not bārāʾ meaning create", "He suggested God existed briefly without active wisdom", "He appealed to Homer's usage of verbs describing craftsmen"],
         correctIndex: 1,
-        explanation: "God *always* possessed His own eternal Wisdom—never having a moment without Him.",
+        explanation: "Arius leaned on LXX ektisen ('created'); Athanasius pointed to Hebrew qānāh ('possessed / acquired / brought forth', as Gen 4:1; 14:19)—never bārāʾ ('create from nothing'). God always possessed His eternal Wisdom.",
       },
       {
         prompt: "What heartwarming emotion describes personified Wisdom looking toward human beings in Proverbs 8:31?",
-        options: ["Suspicion", "**Rejoicing and delighting** (*šaʿăšuʿîm*) in the human race.", "Indifference", "Fear"],
+        options: ["Guarded suspicion watching how fragile creatures stumble", "Rejoicing and delighting warmly in the human race", "Cool detachment hovering silently above distant oceans", "Protective fear anticipating future Eden rebellion"],
         correctIndex: 1,
-        explanation: "Joy—not grim obligation—lies behind every star and heartbeat.",
+        explanation: "Proverbs 8:31 depicts Wisdom full of šaʿăšuʿîm ('delight / rejoicing') toward humanity—joy, never grim obligation, stands behind every star and heartbeat.",
       },
     ],
     reflectionPrompt: "How does picturing **God *delighting playfully* in Creation** soften stiff, joyless images of faith?",
@@ -300,15 +300,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What ironic contrast sits directly side-by-side in Proverbs 18:10 and 18:11?",
-        options: ["Two towers", "The **Name of the LORD** is a *real* strong tower (v. 10); **wealth** is merely a fortress '*in the rich person's imagination*' (v. 11).", "Dogs and lions", "Bread and wine"],
+        options: ["Stone citadels stand stronger than wooden caravan gates", "God's Name is a real tower; wealth is an imagined wall", "Guard dogs protect fields better than distant roaring lions", "Daily bread sustains bodies longer than aged palace wine"],
         correctIndex: 1,
-        explanation: "Money makes a useful tool—and a pathetic savior.",
+        explanation: "Proverbs 18:10–11 places reality beside illusion: the Name of YHWH is a real fortress (niśgāḇ), whereas wealth is only a high wall 'in the rich person's imagination.' Money makes a terrible savior.",
       },
       {
         prompt: "What striking Hebrew idiom energizes Proverbs 18:21 ('power of the tongue')?",
-        options: ["'Breath of air'", "'Death and life are in the ***hand*** (*yāḏ*) of the tongue.'—words act as powerfully as physical hands.", "'Song of birds'", "'Silver coin'"],
+        options: ["Life and death drift softly inside fleeting breath of air", "Death and life rest inside the hand of the human tongue", "Joy and sorrow echo gently like morning song of birds", "Honor and shame weigh evenly like stamped silver coins"],
         correctIndex: 1,
-        explanation: "Every sentence plants real seeds whose fruit we eventually taste.",
+        explanation: "Proverbs 18:21 literally says 'in the hand (yāḏ) of the tongue'—words physically wound or heal like hands, planting seeds whose fruit we eventually taste.",
       },
     ],
     reflectionPrompt: "Who could receive *five life-giving words* from your tongue today—lifting someone out of quiet discouragement?",
@@ -351,15 +351,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What forceful meaning hides inside Hebrew *ḥayil* in Proverbs 31:10 (*ʾēšeṯ ḥayil*)?",
-        options: ["Shyness", "**Noble strength / warrior valor / excellence**—the exact word praising Gideon, Boaz, and Ruth.", "Silence", "Fragility"],
+        options: ["Quiet shyness withdrawing discreetly from civic trade", "Noble strength and warrior valor praised across Scripture", "Soft silence deferring every decision inside court gates", "Delicate fragility shielding ladies from tiring harvests"],
         correctIndex: 1,
-        explanation: "Every line celebrates courageous wisdom, leadership, generosity, and vigor.",
+        explanation: "ʾĒšeṯ ḥayil shares the battle-valor root crowning Gideon (Judg 6:12), Boaz (Ruth 2:1), and Ruth (Ruth 3:11)—celebrating courageous wisdom, leadership, generosity, and vigor.",
       },
       {
         prompt: "What thematic bookend connects Proverbs 1:7 directly to Proverbs 31:30?",
-        options: ["Silver coins", "The ***fear of the LORD*** (*yirʾaṯ YHWH*)—framing the entire 31-chapter book.", "Vineyards", "Ships"],
+        options: ["Silver trade coins accumulated along Mediterranean coasts", "The fear of the LORD framing Proverbs start to finish", "Tended hillside vineyards yielding autumn festival wine", "Sturdy merchant ships sailing safely past island harbors"],
         correctIndex: 1,
-        explanation: "In Hebrew canon, **Ruth** follows immediately as a living *ʾēšeṯ ḥayil* portrait.",
+        explanation: "Yirʾaṯ YHWH ('fear of the LORD') bookends Prov 1:7 and 31:30. In the Hebrew canon, Ruth follows immediately as a living ʾēšeṯ ḥayil portrait.",
       },
     ],
     reflectionPrompt: "How does reading **Proverbs 31** as *'woman of valor'*—a celebration, never a crushing checklist—shift appreciation?",
@@ -402,15 +402,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What physical metaphor makes Hebrew *heḇel* (38× in Ecclesiastes) far richer than 'meaningless'?",
-        options: ["Heavy stone", "**'Vapor / breath / smoke'**—brief, real, beautiful, yet impossible to permanently grasp or control.", "Deep ocean", "Rusty iron"],
+        options: ["Crushing granite stone weighing down weary human backs", "Brief vapor, breath, or smoke impossible to grasp tight", "Unfathomable deep ocean hiding treasures below cold tides", "Corroded rusty iron crumbling quickly beneath desert rain"],
         correctIndex: 1,
-        explanation: "Every earthly gift vanishes if squeezed—yet brings joy when thanked for as *brief gift.*",
+        explanation: "Heḇel (38× in Ecclesiastes, same consonants as Abel, Gen 4) means winter breath/vapor/mist—real, visible, beautiful, yet un-hoardable. Gifts shine when thanked for, not squeezed.",
       },
       {
         prompt: "What perspective does Qoheleth repeat 29× ('under the sun') to frame his honest frustration?",
-        options: ["Summer noon", "Life viewed **purely from earthly mortal limits**—before raising eyes *above* the sun to God.", "Desert travel", "Winter storms"],
+        options: ["Scorching midday summer hours drying out southern crops", "Life seen strictly from mortal limits before looking up", "Exhausting desert marches lacking shaded palm oases", "Harsh winter storms obscuring clear coastal starlight"],
         correctIndex: 1,
-        explanation: "Making Ecclesiastes the sharpest evangelistic mirror for modern secular exhaustion.",
+        explanation: "Repeating 'under the sun' 29× frames Qoheleth's perspective purely within mortal earthly horizons—making Ecclesiastes a piercing mirror for secular exhaustion.",
       },
     ],
     reflectionPrompt: "Where are you frantically trying to *trap vapor in a jar* instead of enjoying it lightly and thanking God?",
@@ -453,15 +453,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What grammatical feature explains the surprising plural form *bôrǝʾeḵā* ('your Creator', Eccl 12:1)?",
-        options: ["Polytheism", "Hebrew **plural of majesty**—honoring the incomparable splendor of the One God (just like *ʾĔlōhîm*.)", "Scribe typo", "Dual form"],
+        options: ["Residual polytheism borrowed from early Canaanite poets", "Hebrew plural of majesty honoring the One God's splendor", "An accidental copyist error merging two neighboring lines", "A dual ending symbolizing twin forces of light and dark"],
         correctIndex: 1,
-        explanation: "Priceless grammar nuance matching Genesis 1:1 and Isaiah 54:5.",
+        explanation: "Like ʾĔlōhîm (Gen 1:1) and 'Maker' in Isa 54:5, plural bôrǝʾeḵā ('your Creator', Eccl 12:1) is a Hebrew plural of majesty magnifying God's incomparable grandeur.",
       },
       {
         prompt: "How does Ecclesiastes 12:14 paradoxically *rescue* human life from seeming meaningless?",
-        options: ["Erasing memory", "Proving **God brings every deed—even hidden ones—into account**, guaranteeing our choices carry eternal weight.", "Shortening years", "Ignoring justice"],
+        options: ["By erasing painful mortal memory once earthly breath ends", "Showing God brings every deed into account with weight", "By shortening exhausting decades spent beneath harsh sun", "By overlooking quiet injustices committed inside darkness"],
         correctIndex: 1,
-        explanation: "Unseen faithfulness matters forever to the One who watches.",
+        explanation: "Ecclesiastes 12:14 rescues life from futility: because God brings every deed—even hidden ones—into account, unseen faithfulness matters forever.",
       },
     ],
     reflectionPrompt: "What *unseen kindness* this week feels small—yet echoes cleanly past Ecclesiastes 12:14?",
@@ -504,15 +504,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What iconic biblical covenant formula mirrors Song of Songs 2:16 ('My beloved is mine and I am his')?",
-        options: ["Babel's boast", "**'I will be your God, and you will be My people.'**—mutual belonging rooted in grace.", "Egypt's treaty", "Noah's list"],
+        options: ["Babel's proud boast reaching upward past cloudy heights", "I will be your God and you will be My people in grace", "Pharaoh's grain treaty binding Goshen through dry years", "Noah's lineage list dividing clans after floodwaters fell"],
         correctIndex: 1,
-        explanation: "Every covenant in Scripture pulses with mutual, delighted love.",
+        explanation: "Dôḏî lî waʾănî lô ('My beloved is mine and I am his', Song 2:16) mirrors Scripture's central covenant formula: mutual, delighted belonging rooted in grace.",
       },
       {
         prompt: "What wise relational warning hides inside 'catch for us the little foxes' (Song 2:15)?",
-        options: ["Start hunting", "Small, unchecked compromises or resentments quietly ruin blossoming love if ignored.", "Build bigger walls", "Leave the garden"],
+        options: ["Begin royal hunts protecting harvest stores from wolves", "Small unchecked compromises quietly ruin blossoming love", "Construct taller limestone walls circling desert groves", "Abandon tender gardens once seasonal rain clouds return"],
         correctIndex: 1,
-        explanation: "Tender devotion stays protected when we catch small drifts early.",
+        explanation: "'Catch for us the little foxes' (Song 2:15) warns that minor resentments or neglected drifts spoil vibrant love if ignored early.",
       },
     ],
     reflectionPrompt: "Is there any tiny *'little fox'* habit needing loving attention before it nibbles away joyful fellowship?",
@@ -555,15 +555,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What real setting anchors Hebrew *yāḵaḥ* ('reason together / settle the matter', Isa 1:18)?",
-        options: ["A marketplace", "A **formal courtroom trial/dispute**—where the Judge surprisingly announces total pardon and cleansing.", "A wedding", "A harvest"],
+        options: ["A noisy outdoor bazaar where merchants haggle over wool", "A formal courtroom trial ending in surprising full pardon", "A festive wedding courtyard celebrating covenant betrothal", "A bustling wheat harvest dividing tithes among villagers"],
         correctIndex: 1,
-        explanation: "God never sweeps guilt under a rug—He faces it squarely and washes it white.",
+        explanation: "Niphal yāḵaḥ ('reason together / settle the dispute', Isa 1:18) is courtroom litigation language—where the Judge surprisingly announces impossible snow-white cleansing.",
       },
       {
         prompt: "What striking Psalm 22 link hides inside the Hebrew word *tôlaʿ* ('crimson', Isa 1:18)?",
-        options: ["Mountain snow", "The crimson dye insect (*tôlaʿaṯ*)—exact rare word Christ speaks in **Psalm 22:6 ('I am a worm')**, crushed to redeem us.", "Silver coin", "Cedar wood"],
+        options: ["High mountain snows drifting across Lebanon's tall peaks", "The crimson dye insect tôlaʿaṯ echoed in Psalm 22:6", "Stamped silver coins minted under Hezekiah's treasury", "Fragrant cedar planks shaved smoothly for temple doors"],
         correctIndex: 1,
-        explanation: "Crimson dye meant permanent stain—until Jesus bleached it white as snow.",
+        explanation: "Crimson dye (tôlaʿaṯ, kermes insect) left permanent stain—exact rare word Christ speaks in Ps 22:6 ('I am a worm'), crushed to bleach our guilt white as snow.",
       },
     ],
     reflectionPrompt: "What stain still feels *'double-dyed permanent'* in your memory—needing **Isaiah 1:18's impossible snow**?",
@@ -606,15 +606,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "How does biblical Hebrew express an ultimate superlative (e.g. 'holiest') since it lacks an '-est' suffix?",
-        options: ["Capital letters", "**Repeating the adjective**—here uniquely **three times (*Qādōš. Qādōš. Qādōš.*)**.", "Drawing stars", "Adding numbers"],
+        options: ["Writing adjectives in oversized royal script along margins", "Repeating the word—here uniquely three times for holiness", "Drawing flanking star emblems beside the divine title", "Appending ordinal numbers marking rising rank in prose"],
         correctIndex: 1,
-        explanation: "Echoed again eternally around the throne in **Revelation 4:8.**",
+        explanation: "Lacking an '-est' suffix, Hebrew raises volume via repetition (2× strong, 3× infinite summit). Holiness is the only divine attribute tripled (Qādōš × 3, echoed in Rev 4:8).",
       },
       {
         prompt: "What vital theological order shines between Isaiah 6:7 and Isaiah 6:8?",
-        options: ["Send first, forgive later", "**Atonement/cleansing (*kippēr*, v. 7) comes *first*, turning trembling guilt into eager volunteering ('Send me.', v. 8).**", "Only angels go", "Skip repentance"],
+        options: ["Commission first, offering cleansing only after return", "Atonement comes first, turning guilt into Send me zeal", "Angelic messengers alone step forward into hostile towns", "Repentance stays postponed until foreign exiles finish"],
         correctIndex: 1,
-        explanation: "Mission flows naturally out of forgiven lips—never anxious self-merit.",
+        explanation: "Isaiah 6:7 (atonement/cleansing, kippēr) precedes 6:8 ('Send me'). Mission flows naturally out of forgiven lips—never anxious self-merit.",
       },
     ],
     reflectionPrompt: "Do you volunteer *'Send me.'* trying to *earn* cleansing—or overflowing *because* the coal already touched your lips?",
@@ -657,15 +657,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial pre-Christian historical fact refutes the claim that *Matthew* invented the 'virgin' rendering of Isaiah 7:14?",
-        options: ["Rome voted on it", "Jewish translators of the **Septuagint (LXX) ~200 BC** already translated *ʿalmāh* as ***parthenos* ('virgin')** long before Jesus' birth.", "Jerome coined it", "Mark edited it"],
+        options: ["Roman magistrates endorsed the Greek wording in court", "LXX Jewish scholars rendered ʿalmāh as parthenos c. 200 BC", "Jerome coined the term virgin while compiling the Vulgate", "Mark edited earlier Hebrew drafts circulating in Galilee"],
         correctIndex: 1,
-        explanation: "Matthew cited the standard Greek Bible already treasured in Jewish synagogues.",
+        explanation: "Two centuries before Jesus' birth, Jewish translators of the Septuagint rendered ʿalmāh as parthenos ('virgin')—proving Matthew cited the standard Greek Bible already read in synagogues.",
       },
       {
         prompt: "Across all 7 clear Old Testament uses of Hebrew *ʿalmāh*, what consistent social status does it describe?",
-        options: ["Elderly widow", "A **young woman of marriageable age**—in every clear context, unmarried/virgin (e.g. Rebekah, Miriam).", "Foreign queen", "Priestess"],
+        options: ["An elderly widow mourning an earlier royal marriage pact", "A young woman of marriageable age, unmarried in clear cases", "A foreign queen ruling tributaries beyond southern Judah", "A consecrated priestess tending vows inside local shrines"],
         correctIndex: 1,
-        explanation: "And **Immanuel** ('God with us.') reveals the miracle's supreme purpose.",
+        explanation: "Across all 7 clear OT occurrences (e.g., Rebekah, Miriam), ʿalmāh describes a young marriageable unmarried woman. And Immanuel ('God with us') unveils the miracle's heart.",
       },
     ],
     reflectionPrompt: "How does knowing **honest Hebrew & LXX history** strengthen confidence answering tough questions gracefully?",
@@ -708,15 +708,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What *one-chapter-away* cross-reference proves *ʾĒl Gibbôr* ('Mighty God', Isa 9:6) truly means divine *YHWH*, not merely 'hero'?",
-        options: ["Genesis 1", "**Isaiah 10:21**—using the exact identical phrase *ʾĒl Gibbôr* explicitly for **YHWH Himself.**", "Judges 5", "Ruth 4"],
+        options: ["Genesis 1 proclaiming God speaking light out of darkness", "Isaiah 10:21 applying the exact phrase directly to YHWH", "Judges 5 praising valiant leaders marching from Ephraim", "Ruth 4 blessing Boaz beside Bethlehem's crowded gate"],
         correctIndex: 1,
-        explanation: "Isaiah himself gives us the clearest lexicon entry right inside the next chapter.",
+        explanation: "One chapter later, Isaiah 10:21 uses the identical Hebrew phrase ʾĒl Gibbôr unmistakably for YHWH Himself—Isaiah supplies his own sharpest lexicon entry.",
       },
       {
         prompt: "Which region plunged into exile first in 732 BC (Isa 9:1)—becoming the exact launchpad of Jesus' ministry (Matt 4:15)?",
-        options: ["Egypt", "**Galilee** (Zebulun and Naphtali — 'Galilee of the Gentiles'.).", "Moab", "Tyre"],
+        options: ["Egypt along the bustling western delta trading crossroads", "Galilee of Zebulun and Naphtali, first to see darkness", "Moab perched high along eastern cliffs above the river", "Tyre dominating coastal cedar shipping across the sea"],
         correctIndex: 1,
-        explanation: "God loves flashing the brightest sunrise right into the *first* place darkness struck.",
+        explanation: "Galilee (Zebulun and Naphtali) fell into darkness first in 732 BC (Isa 9:1) and became Jesus' launchpad (Matt 4:15). God flashes sunrise right where darkness struck first.",
       },
     ],
     reflectionPrompt: "Which of the child's four throne names (*Counselor, Mighty God, Everlasting Father, Prince of Peace*) steadies you most today?",
@@ -759,15 +759,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What ironic reversal turns Ugaritic death-mythology upside down in Isaiah 25:8?",
-        options: ["Death grows bigger", "In pagan myth, *Mot* (Death) **swallowed** everyone; Isaiah promises **God will *swallow DEATH* forever.**", "Humans forget food", "Only priests feast"],
+        options: ["Death widens its jaws until every mortal empire yields", "Myth says Mot swallows all; God swallows Death forever", "Survivors abandon feasts fearing grief spoils aged wine", "Only ordained priests receive shelter beneath Zion's veil"],
         correctIndex: 1,
-        explanation: "Quoted triumphantly by Paul in **1 Corinthians 15:54**.",
+        explanation: "In Ugaritic myth, Mot (Death) swallowed everyone; Isaiah 25:8 flips it inside out—God swallows Death forever (billaʿ ham-māweṯ lāneṣaḥ), cited triumphantly in 1 Cor 15:54 and Rev 21:4.",
       },
       {
         prompt: "Who sits invited at God's aged-wine mountain feast in Isaiah 25:6?",
-        options: ["Only royal kings", "'**All peoples**' (*kol-hāʿammîm*)—stripping away death's shroud over *all nations.*", "Only Judah", "Only angels"],
+        options: ["Exclusively royal monarchs bearing cedar tribute gifts", "All peoples, removing death's shroud over every nation", "Solely surviving exiles descending from Judah's hills", "Only heavenly angels serving around Zion's inner table"],
         correctIndex: 1,
-        explanation: "Every race and tribe receives a seat at the Resurrection banquet.",
+        explanation: "Isaiah 25:6 invites kol-hāʿammîm ('all peoples') to God's aged-wine mountain feast—every race and tribe receives a seat at the Resurrection banquet.",
       },
     ],
     reflectionPrompt: "Who do you long to hug beside **Isaiah 25:6–8's** table once every shroud and tear vanishes?",
@@ -810,15 +810,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What tender Hebrew idiom sits behind 'speak tenderly' (*dabbǝrû ʿal-lēḇ*, Isa 40:2)?",
-        options: ["Shout from walls", "'**Speak straight *to the heart***'—the same warm courtship idiom used in Hosea 2:14.", "Write invoices", "Read quietly"],
+        options: ["Shout stern warnings downward from tall watchtower walls", "Speak straight to the heart, matching Hosea's courtship", "Draft formal ledgers confirming exile debts ended cleanly", "Whisper soft decrees inside sealed inner temple rooms"],
         correctIndex: 1,
-        explanation: "God heals exile shame with gentle romantic warmth, never icy lecturing.",
+        explanation: "Dabbǝrû ʿal-lēḇ ('speak tenderly', Isa 40:2) literally means 'speak to the heart'—the warm courtship idiom of Hosea 2:14. God heals shame with tenderness, never icy lecturing.",
       },
       {
         prompt: "What striking contrast joins Isaiah 40:10 right to Isaiah 40:11?",
-        options: ["Two rivers", "The **mighty warrior arm** that reigns over history (v. 10) **carries tiny lambs close to His heart** and leads mother-ewes gently (v. 11).", "King vs. merchant", "Day vs. winter"],
+        options: ["Two mighty rivers dividing northern valleys from deserts", "The warrior arm ruling nations gently cradles tiny lambs", "A wealthy king debating fair trade with coastal merchants", "Bright summer noon giving way to crisp winter twilight"],
         correctIndex: 1,
-        explanation: "In God, supreme power and supreme tenderness are *one single heart.*",
+        explanation: "Isaiah 40:10 (mighty warrior arm) flows straight into 40:11 (cradling lambs close to His chest). In God, supreme power and supreme tenderness are one single heart.",
       },
     ],
     reflectionPrompt: "Do you picture God's mighty arm moving *too fast* for your exhaustion—forgetting **40:11** slows down gently?",
@@ -861,15 +861,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What physical craft echoes behind Hebrew *qāwāh* ('hope/wait', Isa 40:31) and *ḥālap* ('renew')?",
-        options: ["Digging ditches", "**Braiding fragile cords into strong rope (*qāwāh*)** and **swapping/exchanging** our weakness for God's strength (*ḥālap*).", "Casting bronze", "Baking flour"],
+        options: ["Excavating deep ditches to channel sudden winter floods", "Braiding weak threads into rope and swapping strength", "Smelting molten bronze carefully inside clay cliff molds", "Grinding barley flour evenly prior to baking flat loaves"],
         correctIndex: 1,
-        explanation: "Waiting on God is active *weaving-together*, never passive boredom.",
+        explanation: "Qāwāh (from qāw, 'cord/line') pictures braiding fragile threads tightly into strong rope; ḥālap pictures swapping our exhaustion for God's strength.",
       },
       {
         prompt: "Why is ending Isaiah 40:31 with *'walk and not be faint'* (*after* soaring and running.) so wise?",
-        options: ["Anti-climactic typo", "Sustaining steady **ordinary daily walking** takes deeper endurance than brief dramatic mountaintop highs.", "Eagles stopped flying", "No roads"],
+        options: ["An accidental anti-climax weakening soaring eagle imagery", "Ordinary daily walking demands deeper endurance than highs", "Aged eagles gradually lose feathers along high rock ridges", "Exiles lacked wide paved highways crossing toward Judah"],
         correctIndex: 1,
-        explanation: "Grace shines brightest carrying ordinary *faithful* days.",
+        explanation: "Soaring → running → walking (Isa 40:31) crowns steady everyday faithfulness—grace shines brightest carrying ordinary Tuesdays without fainting.",
       },
     ],
     reflectionPrompt: "Do you feel *empty-tanked* today—ready to practice *ḥālap* (trading zero strength for His)?",
@@ -912,15 +912,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What vital honesty shines in Isaiah 43:2's Hebrew conjunction *kî* ('*when* you pass through the waters… fire')?",
-        options: ["Believers skip rivers", "God doesn't promise **zero** floods or fires—He promises ***His unfailing presence* bringing you cleanly through them.**", "Only Israel swims", "Fire lasts 1 day"],
+        options: ["Faithful believers bypass deep rivers without getting wet", "God promises presence through floods, not storm-free roads", "Only Israel crosses safely while neighboring tribes sink", "Fiery refining seasons never last past one single day"],
         correctIndex: 1,
-        explanation: "Peace doesn't come from denying storms—it comes from knowing *Who* walks inside them.",
+        explanation: "Hebrew kî ('when', not 'if', Isa 43:2) keeps Scripture honest: God never promises zero floods or fires—He promises His unbreakable accompaniment cleanly through them.",
       },
       {
         prompt: "Which three intimacy verbs establish belonging in Isaiah 43:1?",
-        options: ["Sold, moved, forgot", "**Created (*bārāʾ*), formed (*yāṣar*), and redeemed (*gāʾal*)**—culminating in 'you are **Mine.**'", "Built, broke, left", "None"],
+        options: ["Sold away, relocated east, and forgotten beneath rubble", "Created, formed, and redeemed—ending in you are Mine", "Built tightly, broken once, and abandoned beside valleys", "Tested sharply, exiled far, and judged without defense"],
         correctIndex: 1,
-        explanation: "You are loved by your Maker, your Potter, AND your Kinsman-Redeemer.",
+        explanation: "Isaiah 43:1 piles up three belonging verbs: bārāʾ (created), yāṣar (molded like a potter), and gāʾal (redeemed as Kinsman)—crowned by lî-ʾāttāh ('you are Mine').",
       },
     ],
     reflectionPrompt: "Where do you need to whisper **Isaiah 43:1's *'I called you by name; you are Mine.'*** over self-doubt today?",
@@ -963,15 +963,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What simple, grace-filled verb invites the entire earth to salvation in Isaiah 45:22?",
-        options: ["'Climb.'", "'**Turn/Look** (*pānāh*) to Me and be saved, all you ends of the earth.'", "'Pay.'", "'Build.'"],
+        options: ["Climb high mountains proving enduring moral stamina", "Turn and look to Me and be saved, all ends of earth", "Pay substantial grain tithes releasing prior guilt debts", "Build sturdy stone altars honoring ancestral covenants"],
         correctIndex: 1,
-        explanation: "Anyone anywhere can lift their eyes—making salvation pure gift, never heavy labor.",
+        explanation: "Pānāh ('turn/look', Isa 45:22—the verse that converted teenage Charles Spurgeon) echoes Num 21's bronze serpent. Anyone anywhere can lift their eyes; salvation is pure gift.",
       },
       {
         prompt: "Which iconic New Testament Christ-hymn quotes Isaiah 45:23's oath ('every knee will bow') directly for Jesus?",
-        options: ["Luke 2", "**Philippians 2:10–11** (also Romans 14:11.) — worshiping Jesus squarely as *YHWH.*", "James 1", "Jude 1"],
+        options: ["Luke 2 echoing angelic peace above Bethlehem's hills", "Philippians 2:10–11 naming Jesus as Lord of every knee", "James 1 urging steady wisdom amid varied earthly trials", "Jude 1 warning rebels against distorting sovereign grace"],
         correctIndex: 1,
-        explanation: "Irrefutable proof the earliest church worshiped Jesus as the one true God.",
+        explanation: "Philippians 2:10–11 (and Rom 14:11) lifts YHWH's oath from Isa 45:23 directly onto Jesus—irrefutable proof the earliest church worshiped Jesus squarely as the one true God.",
       },
     ],
     reflectionPrompt: "Are you exhausting yourself *analyzing* life's puzzles—when **Isa 45:22** simply whispers: *'Turn and look to Me'*?",
@@ -1014,15 +1014,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What forceful verb (*ḥāqaq*, Isa 49:16) distinguishes God's remembrance from faded ink?",
-        options: ["Lightly painted", "**Permanently engraved / chiseled** (as into stone or metal.) onto the palms of His hands.", "Written in sand", "Whispered once"],
+        options: ["Lightly traced in ink fading quickly beneath warm sun", "Permanently engraved and chiseled directly onto His palms", "Sketched gently across smooth sand washed flat by tides", "Spoken briefly once during a fleeting evening vision"],
         correctIndex: 1,
-        explanation: "Pointing poetically forward to the permanent nail-scars of our risen Savior.",
+        explanation: "Ḥāqaq ('engraved/chiseled', Isa 49:16) marks permanent carving into stone or metal—pointing poetically forward to the permanent nail-scars of our risen Savior.",
       },
       {
         prompt: "Which human bond does God cite—and vow to *exceed*—in Isaiah 49:15?",
-        options: ["Business partners", "A **nursing mother's tender compassion** for the child of her womb.", "Soldiers", "Kings"],
+        options: ["Loyal business partners sharing long caravan journeys", "A nursing mother's fierce compassion for her own child", "Battlefield comrades shielding one another under spears", "Generous monarchs pardoning loyal court administrators"],
         correctIndex: 1,
-        explanation: "God never forgets—not for one single heartbeat.",
+        explanation: "Isaiah 49:15 takes humanity's deepest instinctive bond—a nursing mother's compassion—and vows God's loyalty outlasts even that.",
       },
     ],
     reflectionPrompt: "When loneliness claims *'God forgot me'*, how does **Isa 49:16** rewrite that lie?",
@@ -1065,15 +1065,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What dual translation debate surrounds the rare Hebrew verb *yazzeh* in Isaiah 52:15?",
-        options: ["'Run' vs. 'hide'", "'**Sprinkle**' (priestly Yom Kippur blood cleansing.) vs. '**startle**' (leaving watching kings stunned speechless.)", "'Build' vs. 'buy'", "'Write' vs. 'sing'"],
+        options: ["To flee swiftly versus to linger safely beside tents", "To sprinkle atonement blood versus to startle watching kings", "To erect tall walls versus to purchase coastal fields", "To inscribe royal decrees versus to sing victory hymns"],
         correctIndex: 1,
-        explanation: "Every nuance honors Christ's astonishing cleansing shock across all nations.",
+        explanation: "Rare Hebrew yazzeh (Isa 52:15) carries both 'sprinkle' (priestly Yom Kippur blood, 20+× in Torah) and 'startle' (leaving kings stunned speechless). Both glow in Christ.",
       },
       {
         prompt: "Which Gospel famously flips Isaiah 52:13's exaltation verbs straight onto the Cross itself?",
-        options: ["Mark", "**John** (calling the crucifixion Jesus being '**lifted up**' — 3:14; 8:28; 12:32.)", "Luke", "James"],
+        options: ["Mark emphasizing rapid urgent movement across Judea", "John calling the crucifixion Jesus being lifted up high", "Luke tracing compassionate healing across border towns", "James applying prophetic humility to daily wise speech"],
         correctIndex: 1,
-        explanation: "In God's upside-down Kingdom, Golgotha *is* the start of His glorification.",
+        explanation: "John (3:14; 8:28; 12:32) flips Isa 52:13's triple exaltation straight onto the Cross. In God's upside-down Kingdom, Golgotha launches His glorification.",
       },
     ],
     reflectionPrompt: "Where do you see Jesus turning *unrecognizable humiliation* into speechless awe today?",
@@ -1116,15 +1116,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What forceful Hebrew verb (*hipgîaʿ*, Isa 53:6) describes how God placed our guilt onto the Servant?",
-        options: ["Set softly nearby", "**'Caused to strike / slam violently down upon Him.'** (like a blow landing squarely on our substitute.)", "Tucked behind", "Scattered abroad"],
+        options: ["Placed lightly beside Him until evening fasts finished", "Caused to strike and slam violently down upon Him", "Tucked safely behind His robe far from public view", "Scattered widely across valleys leaving Him untouched"],
         correctIndex: 1,
-        explanation: "Calvary wasn't an accident—it was our full moral collision absorbed willingly by Love.",
+        explanation: "Hipgîaʿ (Hiphil of pāgaʿ, Isa 53:6) pictures a blow striking squarely down on our substitute. Calvary was no accident—it was our moral collision absorbed willingly by Love.",
       },
       {
         prompt: "What exact pronoun bookend (*kullānû*) wraps Isaiah 53:6 from start to finish?",
-        options: ["'Few of us'", "'**all of us**' (went astray) … the iniquity of '**all of us**' (laid on Him).", "'Only priests'", "'Just Isaiah'"],
+        options: ["A few of us wandered while few received full pardon", "All of us strayed; all of our guilt landed upon Him", "Only priests strayed while common flocks stayed clean", "Solely Isaiah lamented while neighbors walked upright"],
         correctIndex: 1,
-        explanation: "If the first *all* includes your sins, the second *all* guarantees your rescue.",
+        explanation: "Kullānû ('all of us') bookends Isa 53:6 from start to finish: if the first 'all' includes your sins, the second 'all' guarantees your rescue.",
       },
     ],
     reflectionPrompt: "Read **Isaiah 53:5–6** replacing *'us / our'* with **your own first name**—and pause thirty seconds in quiet gratitude.",
@@ -1167,15 +1167,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What unmistakable miracle must happen between Isaiah 53:9 (death & burial) and 53:10–11 ('see His offspring, prolong His days')?",
-        options: ["A twin brother steps in", "**Bodily Resurrection.**—rising alive after offering His life as *ʾāšām*.", "Exile ends quietly", "A poem change"],
+        options: ["A surviving twin stepped quietly into the Servant's role", "Bodily resurrection after giving His life as an ʾāšām", "Babylon's exile ended softly without further bloodshed", "Later editors appended an unrelated victory ode below"],
         correctIndex: 1,
-        explanation: "Isaiah 53 proclaims both Good Friday *and* Easter Sunday 700 years early.",
+        explanation: "Dead and buried in v. 9, yet seeing offspring (zeraʿ) and prolonging His days in vv. 10–11 demands bodily Resurrection—Good Friday and Easter 700 years early.",
       },
       {
         prompt: "Which Hebrew verb stem powers 'My righteous Servant will *justify* many' (Isa 53:11)?",
-        options: ["Passive", "**Hiphil causative (*yaṣdîq*)**—literally *declaring/causing many to stand righteous* by bearing their guilt.", "Reflexive", "Negative"],
+        options: ["Niphal passive emphasizing silent endurance under trial", "Hiphil causative yaṣdîq declaring many to stand righteous", "Hithpael reflexive highlighting inner self-improvement", "Simple negative particle limiting mercy to tiny clans"],
         correctIndex: 1,
-        explanation: "Direct Old Testament foundation of **Romans 3–5.**",
+        explanation: "The Hiphil causative yaṣdîq ('will justify many', Isa 53:11) means declaring/causing many to stand righteous by bearing their guilt—direct OT foundation of Romans 3–5.",
       },
     ],
     reflectionPrompt: "How does knowing *Jesus looks at you and feels **satisfied** (`v. 11`)* heal lingering guilt over whether you disappoint Him?",
@@ -1218,15 +1218,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What specific context immediately explains *why* God's thoughts are 'higher than our thoughts' in Isaiah 55:8–9?",
-        options: ["Astronomy math", "His astonishing **readiness to abundantly pardon (`v. 7`.)**—far more generous than stingy human vengeance.", "Military tactics", "Weather charts"],
+        options: ["Complex astronomical charts calculating distant star paths", "His stunning eagerness to abundantly pardon guilty sinners", "Shrewd military strategies outsmarting towering empires", "Unpredictable rain patterns filling dry desert ravines"],
         correctIndex: 1,
-        explanation: "Never rip v. 8 out of v. 7—God's transcendence shines brightest in *free pardon.*",
+        explanation: "Never rip Isa 55:8–9 out of v. 7: God's thoughts tower far above stingy human vengeance specifically because He freely and abundantly pardons.",
       },
       {
         prompt: "How does Paul apply 'the sure mercies of David' (Isa 55:3) in Acts 13:34?",
-        options: ["Building walls", "As proof **Jesus rose from the dead, never again returning to decay**, securing David's forever oath.", "Ending feasts", "Moving east"],
+        options: ["As permission to rebuild Jerusalem's shattered city walls", "As proof Jesus rose never returning to bodily decay", "As notice that seasonal harvest feasts ended forever", "As counsel urging exiles to move farther east safely"],
         correctIndex: 1,
-        explanation: "Eternal promises require a living eternal King.",
+        explanation: "In Acts 13:34, Paul cites Isa 55:3 ('sure mercies of David', ḥasdê ḏāwiḏ) as proof Jesus rose from the dead permanently—eternal promises demand a living eternal King.",
       },
     ],
     reflectionPrompt: "Where do you still quietly try *bringing cash* to buy something **Isaiah 55:1** offers completely free?",
@@ -1269,15 +1269,15 @@ export const SCHOLAR_PART_15: Lesson[] = [
     quiz: [
       {
         prompt: "What striking Hebrew letter-play powers 'a crown of beauty instead of ashes' (Isa 61:3)?",
-        options: ["Zero wordplay", "**Exact 3-letter anagram**: ***ʾēper*** ('ashes', `אֵפֶר`) rearranged becomes ***pǝʾēr*** ('crown/beauty', `פְּאֵר`).", "Rhyme only", "Greek pun"],
+        options: ["Simple rhyming vowels creating soft lullaby cadence", "An exact three-letter anagram flipping ashes into crown", "A Greek pun borrowed later during Maccabean rededication", "Standard literal pairing lacking any consonant wordplay"],
         correctIndex: 1,
-        explanation: "God wastes nothing—He transforms grief's very raw material into splendor.",
+        explanation: "ʾĒper (אֵפֶר, 'ashes') and pǝʾēr (פְּאֵר, 'crown/headdress') swap the exact same three consonants (ʾ-p-r → p-ʾ-r) in Isa 61:3—God rearranges grief's raw material into splendor.",
       },
       {
         prompt: "Which familiar Gospel word translates Hebrew *bāśar* ('preach good news', Isa 61:1) in the Greek Septuagint?",
-        options: ["*Nomos*", "***Euangelizō*** (source of **evangelism / Gospel.**)", "*Logos*", "*Agapē*"],
+        options: ["Nomos representing covenant instruction given on Sinai", "Euangelizō giving us the words evangelism and Gospel", "Logos signifying spoken wisdom shaping primeval order", "Agapē naming self-giving love practiced inside homes"],
         correctIndex: 1,
-        explanation: "Jesus stood up in Nazareth announcing *that* Gospel had arrived in flesh.",
+        explanation: "The LXX translates Hebrew bāśar ('preach good news', Isa 61:1) as euangelizō—source of 'evangelism' and 'Gospel', proclaimed fulfilled by Jesus at Nazareth.",
       },
     ],
     reflectionPrompt: "What painful *ʾēper* (ash heap) can you hand to the Master Poet trusting Him to rearrange it into *pǝʾēr*?",

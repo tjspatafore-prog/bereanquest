@@ -44,15 +44,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What makes the covenant ceremony in Genesis 15:17 shockingly different from typical ancient treaties?",
-        options: ["Birds weren't allowed", "Only God (firepot & torch) walked between the pieces while Abraham slept.", "No animals were cut", "Both kings signed wax"],
+        options: [
+          "Birds were excluded from the ancient treaty rite",
+          "Only God passed between the pieces while Abraham slept",
+          "Olive branches replaced the usual halved animals",
+          "Clay tablets sealed the oath instead of vows",
+        ],
         correctIndex: 1,
-        explanation: "God unilaterally guarantees fulfillment—even at the cost of His own self-pledge.",
+        explanation: "Whereas typical ancient split-animal treaties obligated both sides to walk through the blood aisle, Genesis 15:17 shows only the smoking firepot and blazing torch (representing Yahweh) passing through—taking the entire covenant pledge upon Himself.",
       },
       {
         prompt: "Why does God wait 400 years before giving Canaan to Abraham's descendants (v. 16)?",
-        options: ["He forgot", "'The iniquity of the Amorites is not yet full'—showing God's patient justice", "Bad maps", "No ships"],
+        options: [
+          "Israel lacked the military population needed to settle fortified cities",
+          "The iniquity of the Amorites was not yet full",
+          "God postponed the promise until Egypt voluntarily released its captives",
+          "The land remained uninhabited until the Abrahamic tribes grew larger",
+        ],
         correctIndex: 1,
-        explanation: "God judges nations neither rashly nor unjustly.",
+        explanation: "Genesis 15:16 highlights God's patient justice: He refuses to judge nations rashly or prematurely, waiting until Amorite sin reaches full measure.",
       },
     ],
     reflectionPrompt: "How does watching God walk between the pieces *alone* reshape your sense of security in His promises?",
@@ -95,15 +105,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which later biblical landmark does 2 Chronicles 3:1 identify as Mount Moriah?",
-        options: ["Mount Sinai", "The Temple Mount in Jerusalem", "Mount Carmel", "Mount Nebo"],
+        options: [
+          "Mount Sinai in the wilderness",
+          "The Temple Mount in Jerusalem",
+          "Mount Carmel overlooking the coast",
+          "Mount Nebo east of the Jordan",
+        ],
         correctIndex: 1,
-        explanation: "Two millennia of redemptive geography converge on one single ridge.",
+        explanation: "2 Chronicles 3:1 explicitly identifies Mount Moriah as the ridge where Solomon built Jerusalem's Temple, linking two millennia of sacrificial geography to Christ.",
       },
       {
         prompt: "According to Hebrews 11:19, what astonishing faith enabled Abraham to say 'We will return to you' (Gen 22:5)?",
-        options: ["He secretly brought a spare goat", "He reasoned God could raise Isaac from the dead", "He hoped to lie", "He knew a storm would stop it"],
+        options: [
+          "He secretly brought a spare lamb hidden along the ridge",
+          "He reasoned that God could raise Isaac from the dead",
+          "He expected the servants to intervene before the climb ended",
+          "He hoped a passing caravan would buy back the sacrifice",
+        ],
         correctIndex: 1,
-        explanation: "Resurrection hope pulsed even inside Abraham's darkest test.",
+        explanation: "Hebrews 11:19 states that Abraham trusted God's promise so deeply that he reasoned God could even raise Isaac from the dead.",
       },
     ],
     reflectionPrompt: "Compare Genesis 22:12 with Romans 8:32. How does 'did not spare His own Son' reveal the Father's heart?",
@@ -146,15 +166,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "When Moses begs 'Show me Your glory' (v. 18), what does God promise to pass in front of him?",
-        options: ["A golden chariot", "'All My goodness' and His proclaimed Name", "Ten lightning bolts", "A map of Egypt"],
+        options: [
+          "A throne chariot ringed by seraphim",
+          "All His goodness and His proclaimed covenant Name",
+          "A map showing Canaan's tribal borders",
+          "A blazing pillar mirroring Egypt's",
+        ],
         correctIndex: 1,
-        explanation: "God's crowning splendor is His ethical goodness and compassionate Name.",
+        explanation: "When Moses asks to see God's glory (*kāḇôḏ*), God defines His crowning splendor primarily through His moral goodness (*ṭûḇ*) and compassionate Name (Exod 33:18–19).",
       },
       {
         prompt: "Why does Moses refuse God's offer of an angel leading them to Canaan without God's own Presence?",
-        options: ["He distrusted angels", "Promised land without God Himself is worthless—Presence defines God's people.", "He wanted to stay at Sinai forever", "Fear of rain"],
+        options: [
+          "He feared an angelic guide would refuse to fight the kings of Canaan",
+          "The promised land without God Himself lacks what defines Israel",
+          "He wanted Israel to remain permanently encamped beside Mount Sinai",
+          "He doubted an angel could remember the terms of the Sinai treaty",
+        ],
         correctIndex: 1,
-        explanation: "God's nearness is always the prize, never merely His perks.",
+        explanation: "Exodus 33:15–16 reveals that God's personal nearness—not merely the land or its blessings—is the indispensable center of covenant identity.",
       },
     ],
     reflectionPrompt: "Would you still want heaven's 'milk and honey' if God's Presence stayed behind—what does v. 15 recalibrate?",
@@ -197,15 +227,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What distinct halves of Jesus' atonement do the two goats of Yom Kippur illustrate?",
-        options: ["Law and politics", "Inward blood cleansing/propitiation AND outward removal/expiation of guilt", "Past and future taxes", "Winter and summer"],
+        options: [
+          "The ceremonial laws for Israel and the civil statutes for kings",
+          "Inward sanctuary cleansing and outward removal of confessed guilt",
+          "The annual offerings for spring harvests and autumn wine presses",
+          "The temporary forgiveness of priests and permanent blessing of elders",
+        ],
         correctIndex: 1,
-        explanation: "Calvary both satisfies divine holiness AND carries our sins completely out of sight.",
+        explanation: "Together the two goats portray one complete atonement: the slain goat's blood sprinkled inside the veil satisfies holiness (propitiation), while the live scapegoat (*ʿăzāʾzēl*) carries confessed guilt away into the wilderness (expiation).",
       },
       {
         prompt: "Why did the High Priest remove his ornate gold garments on Yom Kippur?",
-        options: ["To move faster", "To enter God's Holy of Holies in humble plain white linen", "They were lost", "Only for kings"],
+        options: [
+          "To imitate the humble dress worn by ordinary pilgrims outside",
+          "To enter the Holy of Holies in humble plain white linen",
+          "To prevent the heavy breastpiece from obscuring the blood basin",
+          "To reserve the gilded robes strictly for the Feast of Booths",
+        ],
         correctIndex: 1,
-        explanation: "Anticipating Christ's humble incarnation and priestly self-offering (Heb 9).",
+        explanation: "Setting aside his splendid royal vestments to wear simple white linen dramatized humility before God's holiness, anticipating Christ's self-emptying priesthood (Lev 16:4; Phil 2:6–8).",
       },
     ],
     reflectionPrompt: "How does imagining the second goat vanishing beyond the horizon help silence recurring guilt over confessed sin?",
@@ -248,15 +288,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What 1967 archaeological discovery in Jordan independently names 'Balaam son of Beor'?",
-        options: ["The Deir Alla Plaster Inscription", "The Rosetta Stone", "The Moabite Stone", "Dead Sea Copper Scroll"],
+        options: [
+          "The Deir Alla Plaster Inscription",
+          "The Mesha Stele from Moab",
+          "The Siloam Tunnel Inscription",
+          "The Elephantine Aramaic Papyri",
+        ],
         correctIndex: 0,
-        explanation: "Confirms Balaam was famous across the ancient Levant well beyond Israel.",
+        explanation: "Excavated in Jordan in 1967, the Deir Alla plaster text (c. 840–760 BC) explicitly names 'Balaam son of Beor, seer of the gods,' confirming his renown outside Israel.",
       },
       {
         prompt: "Which New Testament visitors followed a 'star' echoing Balaam's oracle?",
-        options: ["Roman soldiers", "The Magi from the East (Matthew 2:1–2)", "Herod's tax men", "Greek sailors"],
+        options: [
+          "Roman centurions stationed in Judea",
+          "The Magi arriving from the East",
+          "Herodian envoys dispatched from Galilee",
+          "Greek proselytes visiting the Temple",
+        ],
         correctIndex: 1,
-        explanation: "Mesopotamian scholars finally watched the Star of Jacob rise over Bethlehem.",
+        explanation: "Matthew 2:1–2 portrays eastern scholars (*Magi*) tracking the star echoing Numbers 24:17's rising Star and Scepter out of Jacob.",
       },
     ],
     reflectionPrompt: "How does God turning hired curses into blessing reassure you when unfair words fly your way?",
@@ -299,15 +349,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What double-meaning wordplay drives 2 Samuel 7 using Hebrew *bayiṯ* ('house')?",
-        options: ["Farm vs. tent", "David wants to build God a temple 'house,' while God promises David a royal dynasty 'house'.", "Gold vs. cedar", "North vs. south"],
+        options: [
+          "A modest family tent compared with a fortified stone palace",
+          "David offering a temple house while God promises an eternal dynasty house",
+          "A regional shrine in Shiloh replaced by a northern shrine in Dan",
+          "A temporary sanctuary built for harvest festivals and fasting",
+        ],
         correctIndex: 1,
-        explanation: "God flips the favor upside down into an everlasting covenant.",
+        explanation: "Hebrew *bayiṯ* ('house') repeats throughout 2 Samuel 7: David proposes building Yahweh a cedar temple, and Yahweh reverses the offer by promising David an everlasting royal dynasty fulfilled in Christ.",
       },
       {
         prompt: "Which archaeological stone inscription confirms the phrase 'House of David' in the 9th century BC?",
-        options: ["Tel Dan Stele", "Behistun Cliff", "Cyrus Cylinder", "Code of Hammurabi"],
+        options: [
+          "The Tel Dan Stele",
+          "The Behistun Inscription",
+          "The Cyrus Cylinder",
+          "The Code of Hammurabi",
+        ],
         correctIndex: 0,
-        explanation: "First discovered in northern Israel in 1993.",
+        explanation: "Discovered in northern Israel in 1993, the 9th-century BC Tel Dan Stele refers directly to the royal 'House of David' (*bytdwd*).",
       },
     ],
     reflectionPrompt: "Has God ever said a gentle 'no' to one of your good ideas while quietly building something far more enduring?",
@@ -350,15 +410,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What pagan misconception does Solomon demolish in 1 Kings 8:27?",
-        options: ["The idea that God stays trapped inside a human-built temple", "The idea of singing", "The idea of sacrifice", "The use of cedar wood"],
+        options: [
+          "That God can be confined inside a human-built temple",
+          "That prayer should be offered only by consecrated priests",
+          "That animal sacrifices replace humble repentance of heart",
+          "That cedar wood carries inherent protective sanctity",
+        ],
         correctIndex: 0,
-        explanation: "God graciously chooses to dwell *in relationship*, never confined by stone.",
+        explanation: "Unlike surrounding pagan myths claiming stone shrines trapped deities, Solomon declares in 1 Kings 8:27 that even the highest heavens cannot contain God.",
       },
       {
         prompt: "Who specifically does Solomon urge God to answer in 1 Kings 8:41–43?",
-        options: ["Only priests", "The foreigner from a distant land who prays toward God's Name", "Only rich merchants", "Only kings"],
+        options: [
+          "Only Levitical priests inside the court",
+          "The foreigner from a distant land praying toward God's Name",
+          "Only wealthy merchants funding upkeep",
+          "Only royal envoys along Israel's border",
+        ],
         correctIndex: 1,
-        explanation: "Global missionary heart beating right inside Solomon's temple dedication.",
+        explanation: "Even at the Temple dedication, Solomon prayed for the foreigner from afar—so that all peoples of the earth would know Yahweh's Name (1 Kgs 8:41–43).",
       },
     ],
     reflectionPrompt: "How do you balance reverence for God's cosmic bigness with bold confidence that He hears *one* foreigner's cry?",
@@ -401,15 +471,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising thing does God *omit* when finally answering Job from the whirlwind?",
-        options: ["His wisdom", "A detailed explanation of why Job suffered (the heavenly scene in chapters 1–2)", "Star names", "Questions"],
+        options: [
+          "A declaration affirming His sovereign governance over natural forces",
+          "A detailed explanation of the heavenly wager behind Job's suffering",
+          "A rebuke correcting the simplistic retribution theology of Job's friends",
+          "A poetic tour of stars, weather, and wild creatures beyond human control",
+        ],
         correctIndex: 1,
-        explanation: "God offers *trust in His vast character* rather than shrinking Himself to human spreadsheets.",
+        explanation: "God never hands Job the behind-the-scenes transcript from chapters 1–2; instead, He invites Job into humbled trust in His vast, attentive wisdom (Job 38–42).",
       },
       {
         prompt: "What happens in Job 38:7 when God lays the earth's cornerstone?",
-        options: ["Total silence", "Morning stars sing together and angels shout for joy.", "Storm clouds weep", "Ocean vanishes"],
+        options: [
+          "Heavenly hosts observe in hushed reverence without speaking",
+          "Morning stars sing together and angels shout for joy",
+          "Dark ocean waves retreat behind the western horizon",
+          "Storm clouds weep silently over the unfinished mountains",
+        ],
         correctIndex: 1,
-        explanation: "Creation is celebrated as overflowing divine artistry.",
+        explanation: "Job 38:7 portrays creation as overflowing artistic joy—the morning stars singing together and the heavenly council shouting with delight.",
       },
     ],
     reflectionPrompt: "When pain refuses tidy answers, how does meeting a bigger God bring deeper rest than a neat formula?",
@@ -452,15 +532,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "How does Hebrews 2:8–9 re-read Psalm 8's promise that 'all things are placed under humanity's feet'?",
-        options: ["Saying it failed forever", "Pointing to Jesus—crowned with glory and honor after tasting death for everyone.", "Applying it to angels", "Deleting v. 6"],
+        options: [
+          "Claiming human stewardship failed permanently",
+          "Pointing to Jesus, crowned with glory after tasting death for all",
+          "Assigning humanity's royal role to angels",
+          "Limiting the psalm to Israel's past kings",
+        ],
         correctIndex: 1,
-        explanation: "Jesus restores humanity's true royal vocation.",
+        explanation: "Hebrews 2:8–9 acknowledges that we do not yet see everything subject to humanity—'but we see Jesus,' the true Human reclaiming the crown lost in Adam.",
       },
       {
         prompt: "When did Jesus quote Psalm 8:2 ('from the lips of children and infants')?",
-        options: ["Cleansing the Temple / Palm Sunday when kids cheered 'Hosanna!'", "In Egypt", "Before Pilate", "On Emmaus road"],
+        options: [
+          "When children praised Him inside the Temple after Palm Sunday",
+          "When defending the disciples for plucking grain on the Sabbath",
+          "When addressing the crowd gathered along the hillside in Galilee",
+          "When speaking before Pilate during His final morning trial",
+        ],
         correctIndex: 0,
-        explanation: "Unpolished joyful praise silences cynical religious critics.",
+        explanation: "In Matthew 21:16, Jesus cites Psalm 8:2 to defend children crying 'Hosanna!' in the Temple courts, silencing skeptical religious critics.",
       },
     ],
     reflectionPrompt: "Where do you tend to swing too far toward either *cosmic insignificance* or *proud self-importance*?",
@@ -503,15 +593,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What logical argument did Peter make from Psalm 16:10 at Pentecost (Acts 2:29–31)?",
-        options: ["David's tomb is still intact and decayed—so David foresaw the Messiah's resurrection.", "David never died", "The psalm was written in Rome", "Tombs didn't exist"],
+        options: [
+          "David's tomb still lay nearby, proving David foresaw Messiah's resurrection",
+          "David escaped physical death, modeling the future ascent of the faithful",
+          "The psalm belonged exclusively to post-exilic liturgical temple songs",
+          "The phrase 'Sheol' referred strictly to national exile rather than burial",
+        ],
         correctIndex: 0,
-        explanation: "Apostolic preaching interpreted the OT through Christ's empty tomb.",
+        explanation: "At Pentecost (Acts 2:29–31), Peter pointed directly to David's occupied tomb to prove Psalm 16:10 spoke ahead of Christ, whose body did not see decay.",
       },
       {
         prompt: "What does David declare in v. 11 awaits those in God's presence?",
-        options: ["Boredom", "Fullness of joy and eternal pleasures at His right hand", "Endless exams", "Quiet isolation"],
+        options: [
+          "Solitary calm sheltered from human fellowship forever",
+          "Fullness of joy and eternal pleasures at His right hand",
+          "Perpetual solemn fasting within the heavenly sanctuary",
+          "Quiet release from earthly memory without further delight",
+        ],
         correctIndex: 1,
-        explanation: "Holiness and overflowing joy live under the same roof.",
+        explanation: "Psalm 16:11 unites holiness and gladness: God's presence holds fullness of joy and pleasures forevermore.",
       },
     ],
     reflectionPrompt: "Is God currently your 'portion and cup' (v. 5)—or mostly a helper you call for other portions?",
@@ -554,15 +654,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which earlier Genesis promise reappears verbatim in Psalm 72:17?",
-        options: ["Babel's tower", "Genesis 12:3 ('All nations will be blessed through Him.')", "Noah's raven", "Cain's mark"],
+        options: [
+          "The scattering of human pride at Babel's unfinished tower",
+          "The promise that all nations will be blessed through Abraham's line",
+          "The Noahic pledge never to send another global flood",
+          "The covenant sign granting ownership of the hills of Hebron",
+        ],
         correctIndex: 1,
-        explanation: "The Davidic King is the vehicle carrying Abraham's blessing to the world.",
+        explanation: "Psalm 72:17 echoes Genesis 12:3 directly, showing that the righteous Davidic King is the appointed instrument carrying Abraham's blessing to every nation.",
       },
       {
         prompt: "What primary mark defines the true King's rule in Psalm 72:12–14?",
-        options: ["Hoarding gold", "Rescuing the needy, weak, and oppressed from violence", "Highest palace", "Heavy taxes"],
+        options: [
+          "Accumulating imperial tribute from distant coastal harbors",
+          "Rescuing the needy, weak, and oppressed from violence",
+          "Constructing monumental fortresses guarding Jerusalem's gates",
+          "Expanding royal treasuries through regulated border commerce",
+        ],
         correctIndex: 1,
-        explanation: "God's justice always champions the vulnerable.",
+        explanation: "God measures royal greatness not by monuments, but by compassionate justice—treating the blood of the poor as precious in His sight (Ps 72:12–14).",
       },
     ],
     reflectionPrompt: "How does Psalm 72 recalibrate what 'great leadership' looks like in church, home, or society?",
@@ -605,15 +715,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing moment in Jesus' final night featured Psalm 118 being sung aloud?",
-        options: ["At the end of the Last Supper before entering Gethsemane (Mark 14:26)", "Before Pilate", "During the Transfiguration", "In Bethlehem"],
+        options: [
+          "At the close of the Last Supper before entering Gethsemane",
+          "During Jesus' judicial interrogation before Pontius Pilate",
+          "While the disciples gathered on the mountain at Transfiguration",
+          "Outside the synagogue doors during His inaugural visit to Nazareth",
+        ],
         correctIndex: 0,
-        explanation: "Psalms 113–118 were traditionally sung at every Passover meal.",
+        explanation: "Psalms 113–118 (the Egyptian Hallel) closed every Passover meal. Mark 14:26 records that Jesus and His disciples sang this hymn immediately before walking out to Gethsemane.",
       },
       {
         prompt: "Which famous Palm Sunday cheer comes directly from Psalm 118:25?",
-        options: ["'Selah.'", "'Hosanna!' (*Hôšîʿāh nāʾ* — 'Save us now.')", "'Maranatha!'", "'Amen!'"],
+        options: [
+          "Hallelujah",
+          "Hosanna",
+          "Maranatha",
+          "Immanuel",
+        ],
         correctIndex: 1,
-        explanation: "The crowds welcomed Jesus with the royal gate-entry liturgy.",
+        explanation: "Hebrew *Hôšîʿāh nāʾ* ('LORD, save us now') entered Greek and English as 'Hosanna,' shouted by the crowds welcoming Jesus with royal gate-entry liturgy.",
       },
     ],
     reflectionPrompt: "How does singing Psalm 118:24 as a *resurrection* shout transform how you greet difficult mornings?",
@@ -659,15 +779,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which pre-Christian translation rendered Hebrew *ʿalmāh* (Isa 7:14) using Greek *parthenos* ('virgin')?",
-        options: ["The Latin Vulgate", "The Greek Septuagint (LXX, c. 250–150 BC)", "The King James Bible", "The Syriac Peshitta"],
+        options: [
+          "The Latin Vulgate translated by Jerome in Bethlehem",
+          "The Greek Septuagint produced before the time of Christ",
+          "The Targums paraphrased later inside Babylonian academies",
+          "The Syriac Peshitta circulated across early eastern churches",
+        ],
         correctIndex: 1,
-        explanation: "Pre-Christian Jewish scholars preserved the virgin-birth trajectory directly.",
+        explanation: "Pre-Christian Jewish translators of the Septuagint (LXX, c. 250–150 BC) rendered Hebrew *ʿalmāh* (Isa 7:14) as Greek *parthenos* ('virgin'), cited directly by Matthew 1:23.",
       },
       {
         prompt: "How does Matthew's Gospel frame its entire story around the name 'Immanuel'?",
-        options: ["Only in the middle", "Bookends: 'God with us' (1:23) and 'I am with you always' (28:20)", "Only in a footnote", "Never mentioned"],
+        options: [
+          "It mentions the title solely within a prophetic footnote on Isaiah",
+          "Bookends promise God with us at birth and always after rising",
+          "It restricts the promise to Israel's disciples during the Galilean tour",
+          "It introduces the name exclusively in the Passion Week narrative",
+        ],
         correctIndex: 1,
-        explanation: "Jesus' permanent presence is the heartbeat of the entire Gospel.",
+        explanation: "Matthew opens with 'Immanuel—God with us' (1:23) and closes with 'I am with you always' (28:20), making Christ's abiding presence the spine of the entire Gospel.",
       },
     ],
     reflectionPrompt: "What 'Assyria-like' backup plan do you reach for instead of resting firmly in *Immanuel*—God with us?",
@@ -710,15 +840,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial verse sits right *before* Isaiah 55:8 ('My thoughts are not your thoughts')?",
-        options: ["A battle curse", "Verse 7—promising God will 'freely/abundantly pardon' the repentant.", "A census", "A recipe"],
+        options: [
+          "A judgment oracle about approaching armies",
+          "A promise that God will abundantly pardon those who turn back to Him",
+          "A royal genealogy tracing David past exile",
+          "A call to rebuild the altar before favor",
+        ],
         correctIndex: 1,
-        explanation: "God's transcendence shines brightest in shockingly generous forgiveness.",
+        explanation: "Isaiah 55:8–9 immediately follows v. 7's call to return to God for abundant pardon: God's thoughts tower above ours precisely in astonishing generosity and eagerness to forgive.",
       },
       {
         prompt: "What everyday natural cycle illustrates the guaranteed effectiveness of God's Word (vv. 10–11)?",
-        options: ["Tides", "Rain and snow watering earth to produce seed and bread", "Volcanoes", "Comets"],
+        options: [
+          "Tidal currents shifting steadily along the Mediterranean shoreline",
+          "Rain and snow watering the earth to produce seed and bread",
+          "Seasonal winds guiding merchant fleets across the open sea",
+          "Morning dew vanishing swiftly over the dry Judean ridges",
+        ],
         correctIndex: 1,
-        explanation: "God's promises always bear real harvest in due time.",
+        explanation: "Like rain and snow that fulfill their mission before returning, God's spoken Word consistently accomplishes its saving purpose (Isa 55:10–11).",
       },
     ],
     reflectionPrompt: "Are you spending labor on 'what does not satisfy' (v. 2) while God's free table stands open?",
@@ -761,15 +901,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which pivotal New Testament church meeting quoted Amos 9:11–12 to welcome Gentiles freely?",
-        options: ["The Jerusalem Council (Acts 15:16–18)", "Pentecost", "Ephesus riot", "Malta landing"],
+        options: [
+          "The Jerusalem Council deciding Gentile inclusion",
+          "The Pentecost assembly gathered in the upper room",
+          "The elders' tribunal during Paul's trial in Ephesus",
+          "The synagogue debate held on Paul's visit to Antioch",
+        ],
         correctIndex: 0,
-        explanation: "James showed Amos always anticipated *nations* bearing God's Name.",
+        explanation: "In Acts 15:16–18, James quotes the Septuagint of Amos 9:11–12 to prove that God always planned to rebuild David's fallen tent so that the nations might bear His Name.",
       },
       {
         prompt: "What image of wild harvest blessing closes Amos 9:13?",
-        options: ["Empty barns", "'The plowman will overtake the reaper'—crops growing nonstop.", "Locust swarm", "Dry wells"],
+        options: [
+          "Stone granaries sealed tightly against seven coming lean years",
+          "The plowman overtaking the reaper amid nonstop abundance",
+          "Terraced hillsides cleared of brambles after the final storm",
+          "Deep desert springs filling cisterns carved beneath Jerusalem",
+        ],
         correctIndex: 1,
-        explanation: "God's restoration always outgrows human imagination.",
+        explanation: "Amos 9:13 pictures harvests piling up so abundantly that the plowman overtakes the reaper—prophetic shorthand for overflowing Kingdom restoration.",
       },
     ],
     reflectionPrompt: "Where in your story do you need to trust God's rebuilding hands with a 'fallen tent' season?",
@@ -814,15 +964,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What stunned first-century listeners about Jesus' repeated line 'But I say to you'?",
-        options: ["He quoted Greek poets", "Unlike rabbis citing tradition, Jesus spoke with direct personal divine authority", "He whispered", "He ignored Torah"],
+        options: [
+          "He abandoned Scripture for Greek proverbs",
+          "Unlike rabbis citing tradition, He spoke with direct divine authority",
+          "He posed as a minor legal commentator",
+          "He rejected Sinai's enduring moral intent",
+        ],
         correctIndex: 1,
-        explanation: "Only the Lawgiver Himself could unfold Torah's deepest heart intent.",
+        explanation: "First-century rabbis normally cited senior authorities. Speaking 'But I say to you' six times in Matthew 5 claimed direct personal legislative authority like a new Sinai.",
       },
       {
         prompt: "Which parallel verse in Luke clarifies 'be perfect' (Matt 5:48) as wholeness in love?",
-        options: ["Luke 6:36 ('Be merciful, just as your Father is merciful')", "Luke 1:1", "Luke 24:50", "Luke 2:1"],
+        options: [
+          "Be merciful, just as your Father is merciful",
+          "Blessed are you who weep now, for you will laugh",
+          "Treat others just as you want them to treat you",
+          "Seek first the kingdom and these will be added",
+        ],
         correctIndex: 0,
-        explanation: "Maturity shines brightest when we extend rain-and-sun grace to difficult people.",
+        explanation: "Luke 6:36 parallels Matthew 5:48 directly, clarifying Greek *teleios* ('complete/mature') as Father-like mercy extended generously even toward enemies.",
       },
     ],
     reflectionPrompt: "Which of the six heart checks (anger, lust, marriage loyalty, honest speech, retaliation, enemy love) speaks sharpest today?",
@@ -865,15 +1025,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What surprises *both* the righteous and the unrighteous when the King pronounces judgment?",
-        options: ["The weather", "Neither side realized they were encountering the King Himself in 'the least of these.'", "The location", "The time"],
+        options: [
+          "Both groups disputed the timing of the King's enthronement on Zion",
+          "Neither realized they encountered the King in the least of these",
+          "Only the goats remembered serving the poor without expecting reward",
+          "The righteous assumed mercy counted only when performed inside Jerusalem",
+        ],
         correctIndex: 1,
-        explanation: "Authentic mercy flows from transformed hearts—never mercenary scorekeeping.",
+        explanation: "Both the sheep and the goats express genuine surprise in Matthew 25:37–44: authentic mercy flows unselfconsciously from transformed hearts rather than mercenary scorekeeping.",
       },
       {
         prompt: "Which phrase in v. 34 confirms the sheep *inherit* a gift rather than buying a reward?",
-        options: ["'Pay your balance'", "'Take your inheritance, the kingdom prepared for you since creation.'", "'Work harder'", "'Show receipts'"],
+        options: [
+          "Present the record of faithful deeds completed during exile",
+          "Take your inheritance, the kingdom prepared since creation",
+          "Receive the wages rightly earned through tireless generosity",
+          "Collect the prize reserved strictly for Jerusalem's leaders",
+        ],
         correctIndex: 1,
-        explanation: "Grace gives the inheritance; compassionate deeds prove the family resemblance.",
+        explanation: "Matthew 25:34 speaks of inheriting a prepared kingdom—grace grants the inheritance, while compassionate love reveals the family resemblance.",
       },
     ],
     reflectionPrompt: "How might recognizing the King inside overlooked people reshape one errand or interaction this week?",
@@ -916,15 +1086,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What real-world Greco-Roman transaction informs the Greek noun *lytron* (G3083)?",
-        options: ["Buying grain", "Paying the price to ransom/liberate a slave or war captive", "Renting a chariot", "Electing a senator"],
+        options: [
+          "Securing civic citizenship rights inside a Roman colony",
+          "Paying the price to redeem a slave or war captive",
+          "Settling a seasonal lease for irrigated farmland",
+          "Funding the public repair of a city's outer walls",
+        ],
         correctIndex: 1,
-        explanation: "Jesus buys back captives by giving His own life *anti* ('in place of') many.",
+        explanation: "Greek *lytron* (Mark 10:45) was the ransom price liberating a captive. Paired with *anti* ('in place of'), it proclaims Christ's substitutionary redemption.",
       },
       {
         prompt: "Which Old Testament prophecy shapes Jesus' phrase 'a ransom for *many*'?",
-        options: ["Isaiah 53 (the Suffering Servant bearing the sin of many)", "Song of Solomon", "Obadiah 1", "Ezra 2"],
+        options: [
+          "Isaiah 53, depicting the Suffering Servant bearing the sin of many",
+          "Malachi 3, announcing the sudden cleansing of the inner sanctuary",
+          "Habakkuk 2, calling the righteous to endure faithfully amid delay",
+          "Joel 2, promising the outpouring of God's Spirit upon all people",
+        ],
         correctIndex: 0,
-        explanation: "Jesus viewed His own cross straight through Isaiah 53's substitutionary lens.",
+        explanation: "Jesus frames His own mission directly through Isaiah 53:10–12, where the Servant pours out His life to justify 'many.'",
       },
     ],
     reflectionPrompt: "Where do you feel the subtle pull to be *served* first—and how does Mark 10:45 flip greatness upside down?",
@@ -967,15 +1147,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Why did ancient listeners gasp when the father **ran** toward his returning son?",
-        options: ["He was late for market", "Elderly Middle Eastern patriarchs considered running undignified—he absorbed village shame to shelter his boy.", "He had no sandals", "He was chasing thieves"],
+        options: [
+          "Village elders expected patriarchs to stay hidden during family disputes",
+          "Elderly patriarchs deemed running undignified; he absorbed shame to shield him",
+          "Custom required the youngest servant to greet returning travelers first",
+          "Running down a public road signaled hostility toward the approaching guest",
+        ],
         correctIndex: 1,
-        explanation: "A striking portrait of God's eager, costly, grace-first welcome.",
+        explanation: "In Middle Eastern honor culture, a dignified father never ran in public. By sprinting barefoot toward his ragged son, the father absorbed village ridicule himself (Luke 15:20).",
       },
       {
         prompt: "Whom does the resentful elder brother directly mirror inside Luke 15:1–2's setting?",
-        options: ["Roman sailors", "Religious insiders muttering because Jesus ate with sinners", "Tax collectors", "Infants"],
+        options: [
+          "Tax collectors reluctant to abandon their lucrative Roman posts",
+          "Religious insiders muttering because Jesus welcomed sinners",
+          "Galilean fishermen puzzled by parables about estate stewardship",
+          "Gentile seekers hesitant to join synagogue Sabbath prayers",
+        ],
         correctIndex: 1,
-        explanation: "Resentful self-righteousness keeps people standing angrily outside the Father's feast.",
+        explanation: "Luke 15 opens with Pharisees and scribes grumbling over Jesus' table fellowship with sinners; the elder brother exposes how resentful self-righteousness keeps people outside the feast.",
       },
     ],
     reflectionPrompt: "Do you catch yourself drifting more like the *younger* brother or the *elder* brother—and how does the Father walk out to you?",
@@ -1018,15 +1208,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which four Old Testament sacrificial traditions converge in John 1:29's 'Lamb of God'?",
-        options: ["Four kings", "Moriah (Gen 22), Passover (Exo 12), daily Tamid sacrifices, and Isaiah 53", "Noah's doves", "Samson's foxes"],
+        options: [
+          "Sinai, Shiloh, Solomon's dedication, and the post-exilic wall",
+          "Moriah, Passover, daily Tamid sacrifices, and Isaiah 53",
+          "Eden, Noah's ark, Melchizedek's tithe, and Ezekiel's river",
+          "Carmel, Bethel, Josiah's reform, and the Day of Trumpets",
+        ],
         correctIndex: 1,
-        explanation: "Every altar shadow points unmistakably toward Jesus Christ.",
+        explanation: "John 1:29 gathers four Old Testament lamb traditions—Genesis 22 (Moriah), Exodus 12 (Passover), daily Temple *Tamid* lambs, and Isaiah 53's silent Servant—all fulfilled in Jesus.",
       },
       {
         prompt: "What scope surprises first-century ears in 'takes away the sin of the *world*'?",
-        options: ["Only Jerusalem", "Global—reaching beyond Israel to every nation on earth.", "Only angels", "Only priests"],
+        options: [
+          "It applies only to devout pilgrims dwelling inside Jerusalem",
+          "It reaches globally beyond Israel to every nation on earth",
+          "It addresses solely the ceremonial impurity of the priesthood",
+          "It anticipates a future era restricted to angelic redemption",
+        ],
         correctIndex: 1,
-        explanation: "Salvation sweeps straight across every border.",
+        explanation: "Greek *kosmos* expands the horizon far past a single nation's annual atonement: Christ lifts away the sin of the entire world (John 1:29).",
       },
     ],
     reflectionPrompt: "Pause and rest in the single imperative of John 1:29: *'Behold.'*—where do you need to look at Jesus before looking at yourself?",
@@ -1069,15 +1269,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What vital distinction does Greek *allos* (G243) capture in 'another Advocate'?",
-        options: ["A lesser replacement", "Another Advocate of the *exact same divine kind* as Jesus", "A temporary angel", "A human pastor"],
+        options: [
+          "A subordinate deputy serving until the apostles grew stronger",
+          "Another Advocate of the exact same divine kind as Jesus",
+          "An angelic messenger appointed temporarily to guard Jerusalem",
+          "A prophetic office passed down solely through ordained elders",
+        ],
         correctIndex: 1,
-        explanation: "The Holy Spirit brings Jesus' very own presence personally inside us.",
+        explanation: "Greek *allos* (distinct from *heteros*) means 'another of the same kind.' As Jesus is Advocate #1 (1 John 2:1), the Holy Spirit is His exact divine counterpart dwelling within believers (John 14:16).",
       },
       {
         prompt: "What comforting family promise does Jesus make in John 14:18?",
-        options: ["'Build tall walls'", "'I will not leave you as orphans; I will come to you.'", "'Travel alone'", "'Memorize Latin'"],
+        options: [
+          "I will shelter you behind fortified walls until Rome falls",
+          "I will not leave you as orphans; I will come to you",
+          "I will remove all earthly trials before the harvest ends",
+          "I will send written letters revealing every coming century",
+        ],
         correctIndex: 1,
-        explanation: "Christians never face a single valley abandoned.",
+        explanation: "Through the indwelling Spirit, Father, Son, and Spirit make their home with believers—ensuring no disciple ever walks abandoned (John 14:18, 23).",
       },
     ],
     reflectionPrompt: "How does viewing the Holy Spirit as an *advocate called right beside you* change how you pray before hard moments?",
@@ -1120,15 +1330,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What hopeful image does Paul use for creation's 'groaning' in Romans 8:22?",
-        options: ["A collapsing bridge", "The pains of childbirth leading to brand-new life.", "A volcano", "Winter frost"],
+        options: [
+          "An aging structure giving way slowly to permanent collapse",
+          "The pains of childbirth leading toward brand-new life",
+          "An endless cycle of decay offering no hope of renewal",
+          "A passing storm sweeping briefly over indifferent earth",
+        ],
         correctIndex: 1,
-        explanation: "Brokenness isn't the end—restored creation is being born.",
+        explanation: "Romans 8:22 compares creation's groaning not to a death rattle, but to birth pains anticipating liberated, renewed creation.",
       },
       {
         prompt: "According to Romans 8:28–29, what supreme 'good' is God working all things toward?",
-        options: ["Instant wealth", "Being conformed to the image of His Son (Christlikeness)", "Zero problems", "Political fame"],
+        options: [
+          "Uninterrupted earthly comfort free from difficult seasons",
+          "Being conformed to the image of His Son",
+          "Gradual exemption from physical weakness during this age",
+          "Immediate public vindication before skeptical neighbors",
+        ],
         correctIndex: 1,
-        explanation: "Every chapter becomes raw material shaped into Jesus' beauty.",
+        explanation: "Romans 8:28–29 defines the supreme good clearly: God shapes every circumstance—even hardship—toward Christlikeness.",
       },
     ],
     reflectionPrompt: "Read vv. 31–39 slowly: which fear on Paul's list (trouble, distress, future, failure) do you need 'more than conquerors' peace over?",
@@ -1171,15 +1391,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What real-world Corinthian dining injustice sparked Paul's sharp rebuke in 1 Cor 11:20–22?",
-        options: ["Using grape juice", "Wealthy elites feasting early and getting drunk while poor laborers went hungry.", "Singing too loudly", "Sitting on benches"],
+        options: [
+          "Disputes over whether bread should be baked with unleavened barley",
+          "Wealthy members feasting ahead while poorer believers went hungry",
+          "Arguments over seating elders beside the courtyard fountain instead",
+          "Confusion about translating Aramaic table prayers into local Greek",
+        ],
         correctIndex: 1,
-        explanation: "Class division contradicted the self-giving unity of Jesus' broken body.",
+        explanation: "Excavated villas reveal wealthy hosts feasting inside the plush *triclinium* while poorer laborers waited outside in the *atrium*, shattering the unity of the Lord's Table (1 Cor 11:20–22).",
       },
       {
         prompt: "Why is 1 Corinthians 11:23–25 prized historically by New Testament scholars?",
-        options: ["It is our earliest written account of the Last Supper (~AD 55)", "It was carved in gold", "It is in Latin", "It lists twelve names"],
+        options: [
+          "It is our earliest surviving written account of the Last Supper",
+          "It is the sole passage preserving the names of all twelve guests",
+          "It contains the first Latin translation of Jesus' table blessing",
+          "It records an independent decree signed by the elders of Rome",
+        ],
         correctIndex: 0,
-        explanation: "Paul passes on established eyewitness tradition circulating right after Calvary.",
+        explanation: "Written c. AD 55—barely twenty-five years after Calvary—Paul transmits established eyewitness tradition regarding the Lord's Supper.",
       },
     ],
     reflectionPrompt: "Who might feel pushed into the 'atrium' of loneliness in your community—and how can your table widen?",
@@ -1222,15 +1452,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What three historical conditions illustrate Paul's 'fullness of time' in the 1st-century Roman world?",
-        options: ["Airplanes, internet, Latin", "Pax Romana peace, paved Roman roads, and shared Koine Greek language", "Isolated islands only", "No synagogues"],
+        options: [
+          "Isolated island trade, regional dialects, and closed civic borders",
+          "Pax Romana peace, paved roads, and shared Koine Greek",
+          "Uniform imperial worship, Latin liturgy, and abolished synagogues",
+          "Uncontested Judean independence, temple taxes, and Hebrew scrolls",
+        ],
         correctIndex: 1,
-        explanation: "The Gospel swept an entire empire within one single generation.",
+        explanation: "Roman peace (*Pax Romana*), over 50,000 miles of paved roads, and the shared Koine Greek language created the ideal stage for the Gospel to spread across an empire within one generation (Gal 4:4).",
       },
       {
         prompt: "Where else in the Gospels do we hear the exact intimate Aramaic address 'Abba'?",
-        options: ["Jesus praying in Gethsemane (Mark 14:36)", "Herod's banquet", "Pilate's trial", "High priest's hall"],
+        options: [
+          "Jesus praying in Gethsemane before His arrest",
+          "John the Baptist preaching beside the Jordan ford",
+          "Peter speaking on the mountain at Transfiguration",
+          "Stephen testifying outside the walls of Jerusalem",
+        ],
         correctIndex: 0,
-        explanation: "The Spirit teaches adopted children to echo the Son's own trusting voice.",
+        explanation: "In Mark 14:36, Jesus prays 'Abba, Father' in Gethsemane; by the Spirit, adopted believers echo the Son's own trusting family cry (Gal 4:6).",
       },
     ],
     reflectionPrompt: "Do you approach God more like a nervous hired slave—or a secure adopted heir praying *Abba*?",
@@ -1273,15 +1513,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What is the job of apostles, prophets, evangelists, and pastor-teachers in Eph 4:12?",
-        options: ["Doing 100% of ministry alone", "Equipping God's people so *every* member builds up the Body", "Building towers", "Collecting dues"],
+        options: [
+          "Performing the entire public ministry while congregations observe",
+          "Equipping God's people so every member builds up the Body",
+          "Maintaining strict administrative oversight over regional finances",
+          "Preserving liturgical tradition by limiting service to ordained clergy",
+        ],
         correctIndex: 1,
-        explanation: "Every believer is a gifted minister, never merely an audience member.",
+        explanation: "Greek *katartismos* (used for mending fishing nets) describes leaders equipping the entire church so every believer actively serves and strengthens the Body (Eph 4:12).",
       },
       {
         prompt: "How does Ephesians 4:15 pair truth and love for healthy spiritual maturity?",
-        options: ["Truth replaces love", "Speaking the truth *in love* so we grow up into Christ", "Love avoids truth", "Keep both silent"],
+        options: [
+          "By stressing clear doctrine first while postponing relational warmth",
+          "By speaking the truth in love as we grow into Christ",
+          "By prioritizing gentle harmony even when core truth grows blurred",
+          "By confining firm correction exclusively to private written letters",
+        ],
         correctIndex: 1,
-        explanation: "Truth and tenderness grow together in Christ's image.",
+        explanation: "Truth without love bruises and love without truth drifts; mature believers hold both together to grow up into Christ (Eph 4:15).",
       },
     ],
     reflectionPrompt: "Where do you need to step from 'spectator pew' into using one gift Christ handed you?",
@@ -1324,15 +1574,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What triggered the Thessalonians' panic in 2 Thessalonians 2:2?",
-        options: ["A hurricane", "Rumor and even a forged letter claiming the Day of the Lord had already arrived", "Empty markets", "No ships"],
+        options: [
+          "A sudden regional famine disrupting grain shipments from Egypt",
+          "Rumor and a forged letter claiming the Day had already come",
+          "An imperial decree forcing believers to abandon Thessalonica",
+          "A dispute among elders over the date of the Passover fast",
+        ],
         correctIndex: 1,
-        explanation: "Healthy disciples test sensational claims calmly against taught Scripture.",
+        explanation: "False claims—including a forged letter purporting to come from Paul—shook the church into alarm until Paul steadied them with sound teaching (2 Thess 2:2).",
       },
       {
         prompt: "How effortlessly does v. 8 say the Lord Jesus will overthrow the lawless one?",
-        options: ["Ten-year siege", "With the breath of His mouth and splendor of His coming", "By human votes", "By silence"],
+        options: [
+          "After a prolonged cosmic stalemate lasting multiple generations",
+          "With the breath of His mouth and splendor of His coming",
+          "Through strategic resistance organized by faithful civic leaders",
+          "By withdrawing the Spirit until evil exhausts its own strength",
+        ],
         correctIndex: 1,
-        explanation: "Echoing Isaiah 11:4—good and evil are never equals.",
+        explanation: "Echoing Isaiah 11:4, 2 Thessalonians 2:8 affirms that evil is no equal match for Christ—one exhale and the splendor of His arrival end deception forever.",
       },
     ],
     reflectionPrompt: "Do end-times conversations leave you *anxious* or *encouraged and steadfast*—and how do vv. 16–17 test healthy teaching?",
@@ -1378,15 +1638,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What contrast sits between Abel's blood and Jesus' blood in Hebrews 12:24?",
-        options: ["Color difference", "Abel's cried for vengeance; Jesus' speaks a better word of mercy and forgiveness.", "Age only", "No contrast"],
+        options: [
+          "Abel's belonged to an older covenant while Jesus' inaugurated Sinai",
+          "Abel's cried for vengeance; Jesus' speaks mercy and forgiveness",
+          "Abel's remained silent in earth while Jesus' warned of coming exile",
+          "Abel's cleansed priests while Jesus' purified solely outward rites",
+        ],
         correctIndex: 1,
-        explanation: "Calvary turns courtroom demand into joyful adoption.",
+        explanation: "Whereas Abel's innocent blood demanded justice from the ground in Genesis 4, Jesus' sprinkled blood proclaims a better word—permanent pardon and peace (Heb 12:24).",
       },
       {
         prompt: "How does Hebrews 12:2 say exhausted believers endure the race ahead?",
-        options: ["Running backward", "Fixing our eyes on Jesus, the pioneer and perfecter of faith", "Comparing lanes", "Quitting early"],
+        options: [
+          "By measuring steady progress against the strongest runners nearby",
+          "By fixing their eyes on Jesus, pioneer and perfecter of faith",
+          "By withdrawing temporarily until every outward obstacle clears",
+          "By revisiting past achievements to rebuild fading determination",
+        ],
         correctIndex: 1,
-        explanation: "He endured the cross's shame because He already saw the joy of welcoming us.",
+        explanation: "Greek *archēgos* pictures Christ as the trailblazing pioneer who endured the cross for the joy set before Him, steadying every runner who keeps eyes fixed on Him (Heb 12:2).",
       },
     ],
     reflectionPrompt: "What 'weight' (not necessarily even sin—just slow clutter.) needs setting down so you run lighter this week?",
@@ -1429,15 +1699,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "Which two essential attitudes MUST accompany every reasoned defense (*apologia*) in 1 Pet 3:15?",
-        options: ["Volume and sarcasm", "Gentleness and respect", "Silence and hiding", "Speed and pride"],
+        options: [
+          "Rhetorical boldness and sharp irony",
+          "Gentleness and respect",
+          "Measured silence and strategic retreat",
+          "Unflinching urgency and civic prestige",
+        ],
         correctIndex: 1,
-        explanation: "Tone reveals whether Christ truly reigns as Lord in our hearts.",
+        explanation: "First Peter 3:15 governs apologetic tone as closely as content: a reasoned defense (*apologia*) must be offered with gentleness and respect, honoring Christ as Lord.",
       },
       {
         prompt: "Which Old Testament text declaring Yahweh holy does Peter apply directly to 'Christ as Lord'?",
-        options: ["Isaiah 8:12–13", "Judges 4", "Esther 9", "Genesis 11"],
+        options: [
+          "Isaiah 8",
+          "Judges 5",
+          "Haggai 2",
+          "Malachi 1",
+        ],
         correctIndex: 0,
-        explanation: "Powerful apostolic witness to Jesus' eternal deity.",
+        explanation: "Quoting Isaiah 8:12–13 ('regard the LORD of Hosts as holy') and seamlessly applying it to 'Christ as Lord' (1 Pet 3:14–15) offers powerful apostolic witness to Jesus' full deity.",
       },
     ],
     reflectionPrompt: "How can you shift one tough conversation this week from 'winning points' toward 'gentleness and respect'?",
@@ -1480,15 +1760,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What stunning visual reversal occurs between Revelation 5:5 and 5:6?",
-        options: ["A horse becomes a ship", "John *hears* about a conquering Lion, then turns and *sees* a slain yet standing Lamb.", "The scroll vanishes", "Seven stars fall"],
+        options: [
+          "A sealed scroll transforms suddenly into a blazing golden altar",
+          "John hears of a conquering Lion, yet turns to see a slain Lamb",
+          "Seven angels announce defeat, yet Rome bows willingly in peace",
+          "The throne stands empty until a mighty eagle carries in the crown",
+        ],
         correctIndex: 1,
-        explanation: "Jesus redefines victory forever as sacrificial, redeeming love.",
+        explanation: "Revelation 5:5–6 establishes the master key to the entire book: John hears about the Lion of Judah conquering, then sees a Lamb looking slain yet standing—victory achieved through sacrificial love.",
       },
       {
         prompt: "Why does Revelation 5:13 powerfully affirm Jesus' full equality with the Father?",
-        options: ["Every creature in heaven and earth worships 'Him who sits on the throne AND the Lamb' together.", "Angels bow to John", "Rome bows voluntarily", "It quotes Caesar"],
+        options: [
+          "Every creature worships Him on the throne and the Lamb together",
+          "The twenty-four elders replace heavenly hymns with civic acclamations",
+          "The sealed scroll passes exclusively into the keeping of angelic scribes",
+          "The nations honor the Lamb solely as the highest human prophet",
+        ],
         correctIndex: 0,
-        explanation: "Only God receives universal cosmic worship in Scripture.",
+        explanation: "In Scripture, universal cosmic worship belongs to God alone; uniting the One on the throne and the Lamb in identical praise affirms Christ's full deity (Rev 5:13).",
       },
     ],
     reflectionPrompt: "How does viewing *all* power through the lens of the **slain Lamb** reshape how Christians win victories today?",
@@ -1531,15 +1821,25 @@ export const ADVANCED_PART_4: Lesson[] = [
     quiz: [
       {
         prompt: "What parallel connects Revelation 7:4 & 7:9 directly back to Revelation 5:5–6?",
-        options: ["Both mention Rome", "John *hears* a symbolic number (144,000), then looks and *sees* an uncountable global multitude.", "Both happen underwater", "Neither has songs"],
+        options: [
+          "Both passages describe sealed scrolls opening over coastal islands",
+          "John hears a symbolic number, then sees an uncountable global multitude",
+          "Both visions conclude with silence spreading across the outer courts",
+          "Both scenes recount Rome surrendering before Israel's tribal armies",
+        ],
         correctIndex: 1,
-        explanation: "God's rescued army turns out to be a vast, multicultural joyful family.",
+        explanation: "Mirroring Revelation 5's Lion/Lamb twist, John hears a symbolic military census (144,000) in 7:4 and then turns to see an uncountable multitude from every nation in 7:9.",
       },
       {
         prompt: "Which Old Testament autumn harvest festival echoes in the palm branches and God's sheltering tent (v. 9, 15)?",
-        options: ["Feast of Tabernacles (Sukkot)", "Fast of Esther", "Hanukkah", "None"],
+        options: [
+          "Feast of Tabernacles",
+          "Day of Atonement",
+          "Trumpets Feast",
+          "Unleavened Bread",
+        ],
         correctIndex: 0,
-        explanation: "All of salvation history converges into God dwelling permanently with His redeemed.",
+        explanation: "Palm branches, white robes, and God's sheltering presence (*skēnōsei*) fulfill the Feast of Tabernacles (Sukkot, Lev 23)—God dwelling joyfully with His redeemed people forever.",
       },
     ],
     reflectionPrompt: "How does imagining heaven packed with *every tongue and culture* widen how we view church unity today?",

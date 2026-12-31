@@ -47,15 +47,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Paul call himself the 'worst/chief of sinners' shown mercy (1 Tim 1:16)?",
-        options: ["Self-hatred", "As a living prototype proving Christ's *unlimited patience* to everyone who would later believe.", "False modesty", "To retire"],
+        options: [
+          "Lingering despair that God could ever completely erase past guilt",
+          "As a living prototype displaying Christ's unlimited patience to future believers",
+          "False humility meant to silence rival elders inside Ephesus' growing house churches",
+          "Notice of retirement from further travel and writing",
+        ],
         correctIndex: 1,
-        explanation: "Every broken story becomes Exhibit A of Jesus' redeeming grace.",
+        explanation: "Greek hypotypōsis ('sample prototype', 1 Tim 1:16) turns Paul's past into Exhibit A proving nobody stands beyond Jesus' mercy.",
       },
       {
         prompt: "What literary form shines inside 1 Timothy 3:16?",
-        options: ["A travel log", "A six-line rhythmic early Christian confession/hymn of Christ.", "A tax ledger", "A genealogy"],
+        options: [
+          "A chronological travel journal mapping coastal harbor stops across the Aegean Sea",
+          "A six-line rhythmic early Christian confession celebrating Christ in couplets",
+          "A tax ledger tracking donations for widowed members",
+          "A genealogy tracing David's line through Zerubbabel",
+        ],
         correctIndex: 1,
-        explanation: "Incarnate in flesh, vindicated by the Spirit, proclaimed among nations, taken up in glory.",
+        explanation: "First Timothy 3:16 preserves three matched couplets (flesh/Spirit, angels/nations, world/glory)—vibrant poetic Christology in earliest house churches.",
       },
     ],
     reflectionPrompt: "How does viewing your past failures as 'Exhibit A of Christ's patience' disarm lingering shame?",
@@ -98,15 +108,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "How many sequential generations of discipleship appear right inside 2 Timothy 2:2?",
-        options: ["One", "Four: Paul → Timothy → reliable people → others they will teach.", "Twelve", "Two"],
+        options: [
+          "One, limiting all teaching authority exclusively to the apostle Paul",
+          "Four: Paul, Timothy, reliable believers, and others they will teach",
+          "Twelve, matching the original Galilean circle",
+          "Two, pairing Paul directly with Timothy alone",
+        ],
         correctIndex: 1,
-        explanation: "Every believer receives the Gospel specifically to pass it onward.",
+        explanation: "Second Timothy 2:2 traces four living generations—true discipleship multiplies forward rather than ending at one gifted leader.",
       },
       {
         prompt: "What crafting metaphor sits inside Greek *orthotomeō* ('correctly handles the word of truth', v. 15)?",
-        options: ["Boiling water", "Cutting straight seams/roads cleanly with skill and precision", "Casting bronze", "Weaving nets"],
+        options: [
+          "Boiling water carefully in clay jars",
+          "Cutting straight seams or roads cleanly with skill and precision",
+          "Casting molten bronze into decorative pillars framing a city's outer gate",
+          "Weaving sturdy fishing nets to withstand sudden overnight Mediterranean storms",
+        ],
         correctIndex: 1,
-        explanation: "Honest Bible interpretation handles the text faithfully—never forcing agendas.",
+        explanation: "Greek orthotomeō (2 Tim 2:15) reflects tentmaker precision—handling Scripture honestly without twisting text to suit personal agendas.",
       },
     ],
     reflectionPrompt: "Who stands one step *behind* you in the 4-generation chain whom you can invest in this month?",
@@ -149,15 +169,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What warm English word descends directly from Greek *philanthrōpia* ('love' in Titus 3:4)?",
-        options: ["Philosophy", "'Philanthropy' (active love and generosity toward humanity.)", "Pharaoh", "Phonetics"],
+        options: [
+          "Philosophy, valuing abstract speculation far above practical daily mercy and love",
+          "Philanthropy, expressing active love and generosity toward broken humanity",
+          "Pharaoh, symbolizing supreme rule over enslaved nations",
+          "Phonetics, emphasizing eloquence in Greek assemblies",
+        ],
         correctIndex: 1,
-        explanation: "God Himself is the ultimate Lover of Humanity.",
+        explanation: "Greek philanthrōpia (Titus 3:4) literally means 'love for humanity'—revealing God Himself as the ultimate Lover of Humanity.",
       },
       {
         prompt: "What other NT verse shares the rare renewal noun *palingenesia* ('rebirth')?",
-        options: ["Matthew 19:28 (the cosmic renewal of all things.)", "Acts 1:1", "Mark 2:1", "Jude 1:1"],
+        options: [
+          "Matthew 19:28, describing the cosmic renewal of all things",
+          "Acts 1:1, opening Luke's volume to Theophilus",
+          "Mark 2:1, noting Jesus' return to Capernaum",
+          "Jude 1:1, greeting saints kept safe in Christ",
+        ],
         correctIndex: 0,
-        explanation: "Your inner new birth is the preview trailer of restored creation.",
+        explanation: "Greek palingenesia appears only twice in the NT—personal rebirth (Titus 3:5) previews the cosmic rebirth of creation (Matt 19:28).",
       },
     ],
     reflectionPrompt: "How does keeping *'at one time we too..'* in view soften how you talk about people far from God?",
@@ -200,15 +230,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What lifelong human bondage does Hebrews 2:14–15 say Jesus broke by sharing our flesh and blood?",
-        options: ["Paying taxes", "Slavery to the fear of death.", "Hard labor", "Traveling"],
+        options: [
+          "Paying heavy taxes across Rome's provinces",
+          "Lifelong slavery to the fear of death gripping mortal humanity",
+          "Endless agricultural labor required across rocky Judean hillside terraces",
+          "Dangerous sea travel connecting coastal churches with Jerusalem's feasts",
+        ],
         correctIndex: 1,
-        explanation: "Because He conquered death from inside, death lost its terror.",
+        explanation: "By sharing our flesh and blood, Jesus entered death and broke its terror from the inside (Heb 2:14–15).",
       },
       {
         prompt: "What makes Jesus' intercession uniquely sympathetic during our temptations (v. 18)?",
-        options: ["He stayed insulated in heaven", "He Himself suffered real human temptation and is able to help those being tempted.", "He forgot pain", "Angels brief Him"],
+        options: [
+          "He stayed safely inside heaven watching all fragile human struggles from afar",
+          "He suffered real temptation Himself and helps those currently tempted",
+          "He erased memories of pain after rising alive",
+          "He relies on angel briefings to understand weakness",
+        ],
         correctIndex: 1,
-        explanation: "We pray to an Elder Brother who walked our exact dusty road.",
+        explanation: "We pray to an Elder Brother who walked our exact dusty road and knows temptation firsthand (Heb 2:18).",
       },
     ],
     reflectionPrompt: "Where do you secretly imagine Jesus might feel *embarrassed* of you—hearing v. 11 gently cancel that lie?",
@@ -251,15 +291,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What respectful metaphor elevates Jesus above Moses without belittling Moses (Heb 3:3–6)?",
-        options: ["Soldier vs. merchant", "Moses was a faithful *servant in* God's house; Jesus is the *Builder & Son over* God's house.", "Farmer vs. baker", "Old vs. tiny"],
+        options: [
+          "A loyal soldier beneath a merchant king",
+          "Moses served faithfully in the house; Jesus rules as Builder-Son",
+          "A weary tenant farmer paying harvest dues to a wealthy village baker",
+          "An aging scroll keeper gradually superseded by a younger temple scribe",
+        ],
         correctIndex: 1,
-        explanation: "Brilliant pastoral respect guiding Jewish believers cleanly to Christ.",
+        explanation: "Heb 3:3–6 honors Moses deeply (cf. Num 12:7) while exalting Jesus as the architect and Son over God's entire household.",
       },
       {
         prompt: "What practical daily safeguard does v. 13 prescribe against sin's deceitful hardening?",
-        options: ["Live completely alone", "Encourage one another *daily*.", "Fast weekly only", "Read newspapers"],
+        options: [
+          "Retreat alone to guard against bad company",
+          "Encourage one another daily while it is still called today",
+          "Observe strict weekly fasting alone without consulting any fellow believer",
+          "Monitor public civic rumors closely to avoid unexpected cultural friction",
+        ],
         correctIndex: 1,
-        explanation: "Honest friendship keeps hearts tender and alert.",
+        explanation: "Hearts harden slowly in isolation; Heb 3:13 prescribes honest daily community as the chief safeguard against drifting.",
       },
     ],
     reflectionPrompt: "Who can you send one simple *'encourage one another daily'* note to before tonight ends?",
@@ -302,15 +352,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What nautical image informs Greek *prodromos* ('forerunner', Heb 6:20)?",
-        options: ["A cargo box", "A harbor scout boat carrying the freighter's anchor cable safely ashore.", "A fishing pole", "A lighthouse roof"],
+        options: [
+          "A cedar crate guarding royal scrolls",
+          "A scout boat carrying the ship's anchor cable safely ashore",
+          "A weighted fishing line lowered quietly from a calm harbor pier",
+          "A stone lighthouse roof guiding merchant fleets through midnight coastal fog",
+        ],
         correctIndex: 1,
-        explanation: "Because Jesus already entered behind the veil, His people will surely follow.",
+        explanation: "Greek prodromos (Heb 6:20) evokes the forerunner pulling our rope behind heaven's veil—guaranteeing His people follow safely inside.",
       },
       {
         prompt: "What 'two unchangeable things' give refugees fierce encouragement in vv. 17–18?",
-        options: ["Sun and moon", "God's spoken Promise AND His sworn Oath—because it is impossible for God to lie.", "Two temples", "Two scrolls"],
+        options: [
+          "The rising sun and moon marking seasons",
+          "God's spoken promise and sworn oath, since He cannot lie",
+          "Two rebuilt stone sanctuaries standing permanently across Judah's ancient hills",
+          "Two unbroken parchment scrolls preserved inside Alexandria's great royal library",
+        ],
         correctIndex: 1,
-        explanation: "Total certainty grounded in God's own flawless truthfulness.",
+        explanation: "Heb 6:17–18 anchors fleeing refugees in double certainty: God cannot lie, and He swore by Himself.",
       },
     ],
     reflectionPrompt: "Where are you tying your anchor onto shifting moods instead of straight behind the veil onto Jesus?",
@@ -353,15 +413,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What does Hebrews 8:5 mean by calling the earthly sanctuary a 'copy and shadow'?",
-        options: ["It was evil", "It was a faithful scale preview pointing forward to the greater heavenly reality in Christ.", "It never existed", "It was Greek"],
+        options: [
+          "Sinai's rules were evil and uncommanded",
+          "It served as a scale preview pointing toward heavenly reality",
+          "That the wilderness tabernacle existed purely as a poetic literary fiction",
+          "That Jerusalem's liturgy copied older Greek architectural plans from Athens",
+        ],
         correctIndex: 1,
-        explanation: "Shadows always herald the real Person casting them.",
+        explanation: "Greek skia ('shadow', Heb 8:5) proves real sunlight stands behind it—an earthly blueprint heralding Christ Himself.",
       },
       {
         prompt: "Which Old Testament prophecy is quoted in full across Hebrews 8:8–12?",
-        options: ["Jeremiah 31:31–34 (the New Covenant promise)", "Psalm 23", "Obadiah 1", "Ruth 4"],
+        options: [
+          "Jeremiah 31:31–34, announcing the superior New Covenant promise",
+          "Psalm 23, celebrating God's care in dark valleys",
+          "Obadiah 1, judging Edom's cliffside betrayal",
+          "Ruth 4, recounting Boaz redeeming Naomi's field",
+        ],
         correctIndex: 0,
-        explanation: "The OT itself announced the need for a superior, heart-written covenant.",
+        explanation: "Heb 8:8–12 holds the longest continuous OT citation in the NT—proving Scripture itself foresaw a heart-written covenant.",
       },
     ],
     reflectionPrompt: "Where do you ever drift back toward hugging old *shadows* instead of resting inside the finished house of Christ?",
@@ -404,15 +474,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What vital contrast separates Old Testament priests from Jesus in Hebrews 10:11–12?",
-        options: ["Age difference", "OT priests kept *standing* repeating sacrifices; Jesus offered one sacrifice forever and *sat down.*", "Clothing colors", "Temple heights"],
+        options: [
+          "Old priests began young; Jesus waited until formal elder retirement age",
+          "Old priests stood repeating offerings; Jesus sacrificed once and sat down",
+          "Old priests wore linen; Jesus wore Roman crimson",
+          "Old priests served short shrines; Jesus built towers",
+        ],
         correctIndex: 1,
-        explanation: "Sitting down announces atonement is completely, eternally accomplished.",
+        explanation: "With zero chairs inside the sanctuary, Jesus sitting down (Heb 10:11–12) declares atonement completely finished forever.",
       },
       {
         prompt: "What three core Christian virtues drive the three 'Let us..' exhortations in vv. 22–24?",
-        options: ["Fear, pride, speed", "Draw near (faith), hold fast (hope), and spur one another on (love.)", "Silence, wealth, isolation", "None"],
+        options: [
+          "Cautious fear, guarded pride, and rushed efficiency in daily church ministry",
+          "Faith drawing near, hope holding fast, love spurring one another",
+          "Private silence, steady wealth, and leaving needy folks",
+          "Solemn fasting, strict isolation, and skipping church",
+        ],
         correctIndex: 1,
-        explanation: "Gospel access fuels faith, hope, and communal love.",
+        explanation: "Heb 10:22–24 turns wide-open sanctuary access straight into Paul's classic triad: faith, hope, and contagious love.",
       },
     ],
     reflectionPrompt: "Who in your church or circle needs you to gently *spur them on toward love and good deeds* this week?",
@@ -455,15 +535,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which Old Testament ritual pattern explains why Jesus suffered 'outside the city gate' (vv. 11–12)?",
-        options: ["Passover roasting", "The Yom Kippur sin-offering bodies burned *outside the camp* (Lev 16:27).", "Building tents", "Lighting menorahs"],
+        options: [
+          "Passing over lambs roasted inside homes",
+          "The Yom Kippur sin-offering bodies burned outside the camp",
+          "The wilderness tradition of pitching tribal tents facing the cloud",
+          "The evening priestly duty of trimming golden lampstand oil wicks",
+        ],
         correctIndex: 1,
-        explanation: "Leaving insider status to meet Jesus among outsiders marks true discipleship.",
+        explanation: "Echoing Lev 16:27, Heb 13:11–12 calls believers outside cozy insider walls to share Christ's reproach among outsiders.",
       },
       {
         prompt: "Which two ongoing 'sacrifices' delight God most according to Hebrews 13:15–16?",
-        options: ["Silver and goats", "Fruit of lips praising His Name AND doing good / sharing with others.", "Fasting daily", "Travel"],
+        options: [
+          "Fresh silver ingots and goats offered every new moon",
+          "Lips praising His Name alongside doing good and sharing generously",
+          "Private fasting paired with weekday vows of silence",
+          "Overseas pilgrimages funding grander marble altars",
+        ],
         correctIndex: 1,
-        explanation: "Word and deed rise together as fragrant worship.",
+        explanation: "In Heb 13:15–16, spoken praise and tangible sharing (koinōnia) rise together as fragrant New Covenant worship.",
       },
     ],
     reflectionPrompt: "What cozy 'inside-the-camp' comfort zone might Jesus be calling you gently outside of to stand beside someone excluded?",
@@ -509,15 +599,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What happens the instant a humble sinner draws near to God (James 4:8)?",
-        options: ["God checks resumes", "God draws near to them—and gives MORE grace to the humble.", "God closes the door", "Silent waiting"],
+        options: [
+          "God inspects resumes before prayer",
+          "God draws near and pours out more grace upon the humble",
+          "God keeps the door closed until seven days of fasting end",
+          "God responds with silent delay testing whether ambition turns cynical",
+        ],
         correctIndex: 1,
-        explanation: "Every humble step meets God's eager embrace.",
+        explanation: "Quoting Prov 3:34, Jas 4:6–8 promises every humble step forward meets God's eager, grace-pouring embrace.",
       },
       {
         prompt: "Which ordinary prophet does James 5:17 hold up proving *human* prayers genuinely work?",
-        options: ["Solomon", "Elijah—explicitly called 'a human being just like us.'", "Daniel", "David"],
+        options: [
+          "Solomon, whose wealth built the temple",
+          "Elijah, described plainly as a human being just like us",
+          "Daniel, whose visions unraveled future imperial kingdoms in Babylonian exile",
+          "David, whose poetic psalms anchored Israel's singing across every season",
+        ],
         correctIndex: 1,
-        explanation: "Prayer power comes from the listening God, never superhuman saints.",
+        explanation: "Jas 5:17 reminds us prayer works because God listens—not because the person praying is superhuman.",
       },
     ],
     reflectionPrompt: "Where do you hold a confident plan loosely enough to add honestly *'If it is the Lord's will'*?",
@@ -560,15 +660,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What ancient schoolroom object lies behind Greek *hypogrammos* ('example', v. 21)?",
-        options: ["A wooden bench", "A master's alphabet tracing copy-sheet guiding a student's hand stroke by stroke.", "A chalk bucket", "A bell"],
+        options: [
+          "A plain bench seating beginners near the doorway",
+          "A master's alphabet tracing sheet guiding each written letter stroke",
+          "A heavy chalk bucket resting beside the tutor's desk",
+          "A bronze bell signaling the close of daily lessons",
+        ],
         correctIndex: 1,
-        explanation: "Every step of Christ's gentle endurance becomes our living template.",
+        explanation: "Greek hypogrammos (1 Pet 2:21) means a tracing template—Jesus' gentle endurance under injustice becomes our pattern stroke by stroke.",
       },
       {
         prompt: "Which monumental Old Testament prophecy shapes virtually every line of vv. 22–25?",
-        options: ["Isaiah 53 (the Suffering Servant)", "Psalm 1", "Jonah 4", "Exodus 1"],
+        options: [
+          "Isaiah 53, portraying the silent, healing Suffering Servant",
+          "Psalm 1, contrasting rooted trees with blown chaff",
+          "Jonah 4, showing anger beneath a withered vine",
+          "Exodus 1, describing hardship under Egypt's king",
+        ],
         correctIndex: 0,
-        explanation: "Eyewitness Peter directly pairs Jesus' passion with Isaiah 53.",
+        explanation: "Eyewitness Peter weaves five distinct lines from Isaiah 53 straight into 1 Pet 2:22–25.",
       },
     ],
     reflectionPrompt: "When insulted unfairly, what changes if you *'entrust yourself to Him who judges justly'* instead of firing back?",
@@ -614,15 +724,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which vivid John 13 memory likely inspired Peter's verb 'clothe yourselves with humility' (5:5)?",
-        options: ["Feeding 5,000", "Jesus tying a servant's towel/apron around His waist to wash dirty feet.", "Walking on water", "Catching fish"],
+        options: [
+          "Jesus sharing loaves across Galilean hills",
+          "Jesus tying a servant's linen apron to wash His disciples' feet",
+          "Jesus calming the midnight storm while walking over Galilee's waves",
+          "Jesus directing exhausted fishermen to cast nets on the starboard side",
+        ],
         correctIndex: 1,
-        explanation: "True leadership always puts on the towel first.",
+        explanation: "Greek egkombōsasthe (1 Pet 5:5) describes tying on a white servant's apron—Peter never forgot John 13's basin and towel.",
       },
       {
         prompt: "What simple reason anchors 'Cast all your anxiety on Him' in 1 Peter 5:7?",
-        options: ["'Because worry is illegal'", "'Because He cares for you.'", "'Because life is short'", "'Because you are strong'"],
+        options: [
+          "Worry forfeits a believer's legal status",
+          "Because God personally cares for every burdened believer",
+          "Because human life ends quickly, making earthly duties fundamentally meaningless",
+          "Because self-reliant stoicism proves inner spiritual maturity before unbelievers",
+        ],
         correctIndex: 1,
-        explanation: "God's personal affection invites us to unload every heavy bag.",
+        explanation: "In 1 Pet 5:7, personal divine affection—not guilt—invites us to toss every heavy bag onto His caring shoulders.",
       },
     ],
     reflectionPrompt: "Which single heavy worry are you holding tightly that needs tossing straight onto Jesus today?",
@@ -665,15 +785,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What major eyewitness event does Peter explicitly recall proving he wasn't peddling myths (vv. 16–18)?",
-        options: ["The wedding at Cana", "The Transfiguration—hearing the Father's voice on the sacred mountain.", "Palm Sunday", "Walking to Emmaus"],
+        options: [
+          "The wedding at Cana turning water into choice wine",
+          "The Transfiguration, hearing the Father's voice atop the sacred mountain",
+          "Palm Sunday's colt ride descending past olive groves",
+          "The Emmaus road revealing Scripture's Messiah portrait",
+        ],
         correctIndex: 1,
-        explanation: "Apostolic faith stands solidly rooted in historical testimony.",
+        explanation: "Against 'cleverly devised myths' (mythoi), 2 Pet 1:16–18 grounds faith squarely in eyewitness testimony.",
       },
       {
         prompt: "What maritime image sits inside Greek *pheromenoi* ('carried along' by the Spirit, v. 21)?",
-        options: ["Dropping anchors", "Wind filling sails carrying a ship effortlessly forward.", "Rowing backwards", "Sinking"],
+        options: [
+          "Dropping anchors before nighttime storms",
+          "Wind filling ship sails to carry a vessel steadily forward",
+          "Rowing wooden oars fiercely backward against opposing Mediterranean currents",
+          "Bailing seawater swiftly from a fractured wooden hull near shore",
+        ],
         correctIndex: 1,
-        explanation: "God superintended human authors without erasing their unique voices.",
+        explanation: "Greek pheromenoi (2 Pet 1:21; cf. Acts 27:15) pictures God's Spirit filling Scripture's sails while honoring human authors' voices.",
       },
     ],
     reflectionPrompt: "How does knowing Christianity rests on *eyewitness history* rather than abstract myths strengthen confidence?",
@@ -719,15 +849,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Greek verb *homologeō* ('confess' in 1 John 1:9) literally mean?",
-        options: ["'Punish yourself twice'", "'To say the same thing / agree honestly with God.'", "'Hide carefully'", "'Whisper secrets'"],
+        options: [
+          "Inflicting self-punishment until guilt fades",
+          "To say the same thing and agree honestly with God",
+          "To conceal embarrassing failures carefully behind respectable outer religious habits",
+          "To whisper vague apologies privately while blaming difficult circumstances instead",
+        ],
         correctIndex: 1,
-        explanation: "Stepping out of hiding directly into God's cleansing light.",
+        explanation: "Greek homologeō (1 John 1:9) drops every mask—stepping directly out of hiding into God's cleansing light.",
       },
       {
         prompt: "Who stands beside the Father defending us whenever we stumble (1 John 2:1)?",
-        options: ["Moses", "Jesus Christ, the Righteous One—our Advocate (*Paraklētos*).", "An archangel", "Nobody"],
+        options: [
+          "Moses presenting Sinai tablets on high",
+          "Jesus Christ the Righteous One, standing as our Advocate",
+          "An unnamed archangel relaying daily penitent pleas from earthly altars",
+          "Nobody, leaving each fallen believer to rebuild fellowship strictly alone",
+        ],
         correctIndex: 1,
-        explanation: "Both the Spirit (John 14) and Jesus (1 John 2) serve as our loving Advocates.",
+        explanation: "First John 2:1 names Jesus our Paraklētos ('Advocate/Defender', G3875)—echoing the Spirit's comforting role in John 14.",
       },
     ],
     reflectionPrompt: "Where do you still try to polish a mask instead of enjoying the relief of *walking in the light* honestly?",
@@ -770,15 +910,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What exact distortion forced Jude to pivot from writing joyfully about 'common salvation'?",
-        options: ["Bad grammar", "False teachers perverting God's grace into a license for immorality and denying Jesus.", "Too many songs", "Roman taxes"],
+        options: [
+          "Grammar errors inside copied letters",
+          "False teachers twisting God's grace into license for immoral living",
+          "Excessive hymn singing disrupting orderly teaching inside house-church assemblies",
+          "Disputes over whether Diaspora Christians owed annual Roman poll taxes",
+        ],
         correctIndex: 1,
-        explanation: "Real grace produces humble love, never reckless self-indulgence.",
+        explanation: "Jude 1:4 warns against smooth insiders turning freedom into exploitation—true grace always yields humble, holy love.",
       },
       {
         prompt: "What does Jude 1:3 mean saying the faith was entrusted 'once for all'?",
-        options: ["Only for one town", "Delivered completely and permanently in the apostolic Gospel—no replacements needed.", "Forgotten soon", "Only for priests"],
+        options: [
+          "Limited solely to one coastal church",
+          "Delivered completely and permanently in the historic apostolic Gospel",
+          "Set aside gradually whenever fresh prophetic movements replaced older creeds",
+          "Entrusted exclusively to Jerusalem's ordained priesthood rather than ordinary saints",
+        ],
         correctIndex: 1,
-        explanation: "Our anchor stands rooted cleanly in historic apostolic truth.",
+        explanation: "Greek hapax ('once for all', Jude 1:3) anchors the church in unchanging apostolic truth—requiring no trendy upgrades.",
       },
     ],
     reflectionPrompt: "How can you protect core truth *firmly* while staying genuinely gentle toward people asking hard doubts?",
@@ -823,15 +973,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What vital thing had doctrinally sharp Ephesus tragically lost (Rev 2:4)?",
-        options: ["Its building", "Its first love (warm devotion to Christ and others.)", "Its scrolls", "Its money"],
+        options: [
+          "Its stone hall lost to rising taxes",
+          "Its first love, warm devotion toward Christ and one another",
+          "Its preserved parchment scrolls following a devastating regional library fire",
+          "Its charitable relief fund supporting poorer congregations throughout Asia Minor",
+        ],
         correctIndex: 1,
-        explanation: "Truth and love must always burn together.",
+        explanation: "Ephesus modeled sharp discernment yet dimmed its lampstand by losing warm agapē—truth and love must always burn together (Rev 2:4).",
       },
       {
         prompt: "Which striking irony does Jesus speak over crushed, impoverished Smyrna (v. 9)?",
-        options: ["'Move away'", "'I know your afflictions and poverty—yet you are rich.'", "'Hire soldiers'", "'Build bigger'"],
+        options: [
+          "Move west before imperial fines worsen",
+          "I know your poverty and affliction, yet you are rich",
+          "Hire local security guards to protect weekly evening worship gatherings",
+          "Construct larger marble halls honoring Smyrna's loyal civic guild patrons",
+        ],
         correctIndex: 1,
-        explanation: "Faithfulness under fire holds priceless eternal wealth.",
+        explanation: "Receiving zero rebuke (Rev 2:9), crushed Smyrna—whose name echoes fragrant myrrh—holds priceless wealth on heaven's ledger.",
       },
     ],
     reflectionPrompt: "Is your devotion right now running on *busy duty*—or warm, joyful *first love*?",
@@ -874,15 +1034,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What local monument/cult likely inspired calling Pergamum 'where Satan's throne is'?",
-        options: ["A bakery", "The towering Altar of Zeus and Asia's earliest Roman Imperial-cult temple.", "A wheat silo", "A harbor dock"],
+        options: [
+          "A bakery supplying Asia's harbor markets",
+          "The towering Altar of Zeus and an early imperial-cult temple",
+          "A massive grain silo owned exclusively by Roman provincial governors",
+          "A timber shipyard constructing patrol galleys along the Aegean coast",
+        ],
         correctIndex: 1,
-        explanation: "Historical context brings every phrase of Revelation 2–3 sharply into focus.",
+        explanation: "Pergamum's 1,000-foot acropolis housed Zeus's colossal altar and Asia's earliest temple to Augustus—vividly framing Rev 2:13.",
       },
       {
         prompt: "What economic dilemma pressured faithful Christians inside Thyatira?",
-        options: ["No water", "Powerful trade guilds requiring participation in idol-sacrifice banquets to stay employed.", "Snowstorms", "Pirates"],
+        options: [
+          "Summer droughts ruining dye workshops",
+          "Trade guilds demanding idol-banquet participation to keep earning a living",
+          "Unpredictable mountain snowstorms blocking winter trade caravans from Ephesus",
+          "Coastal pirates raiding merchant shipments carrying Thyatira's prized purple wool",
+        ],
         correctIndex: 1,
-        explanation: "Staying faithful sometimes touches real-world paychecks.",
+        explanation: "Refusing guild sacrifices in Thyatira risked a family's paycheck—yet Jesus encourages quiet endurance: hold fast until I come (Rev 2:25).",
       },
     ],
     reflectionPrompt: "Where do modern 'trade guilds' quietly nudge Christians toward little compromises to keep fitting in?",
@@ -925,15 +1095,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What real historical vulnerability echoed behind Jesus' warning 'Wake up.' to Sardis?",
-        options: ["Droughts", "Arrogant sleeping guards let enemies scale Sardis's 'invincible' cliffs twice.", "Floods", "Plague"],
+        options: [
+          "Multi-year droughts ruining northern vines",
+          "Complacent sleeping guards let enemies scale its cliffs twice historically",
+          "Catastrophic coastal floods submerging Sardis's outer mudbrick marketplace walls",
+          "Sudden epidemics thinning the city's watchmen across consecutive cold winters",
+        ],
         correctIndex: 1,
-        explanation: "Past reputation never substitutes for awake living faith today.",
+        explanation: "Cyrus (546 BC) and Antiochus (214 BC) exposed Sardis's arrogance—past reputation never substitutes for awake faith today (Rev 3:2–3).",
       },
       {
         prompt: "Why was becoming an immovable 'pillar' (v. 12) so comforting to citizens of Philadelphia?",
-        options: ["They loved marble", "Devastating earthquakes repeatedly forced them fleeing out into open fields.", "No trees", "Cold weather"],
+        options: [
+          "Quarry artisans prized carved marble pillars inside homes",
+          "Devastating earthquakes repeatedly drove terrified residents out into open fields",
+          "Timber shortages made wooden roofs rare in Lydia",
+          "Winter winds battered tents outside city walls",
+        ],
         correctIndex: 1,
-        explanation: "Jesus always tailors grace straight to His people's real-world ache.",
+        explanation: "After AD 17's quake, Jesus tailors comfort directly to Philadelphia's ache: an unshakeable pillar never fleeing again (Rev 3:12).",
       },
     ],
     reflectionPrompt: "Where do you feel 'little strength'—ready to step through an open door trusting Jesus' Key of David?",
@@ -976,15 +1156,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What real regional water-pipe context clarifies 'hot, cold, and lukewarm' in Rev 3:15–16?",
-        options: ["Tea brewing", "Hot healing springs (Hierapolis) AND cold refreshing water (Colossae) vs. nauseating tepid aqueduct water (Laodicea).", "Ice storms", "No water"],
+        options: [
+          "Steeping loose herbs in ceramic cups",
+          "Hot healing springs and cold snowmelt versus tepid aqueduct water",
+          "Sudden mountain hailstorms freezing stone fountains across the Lycus valley",
+          "Prolonged summer droughts leaving Laodicea entirely without running drinking supply",
+        ],
         correctIndex: 1,
-        explanation: "Self-sufficient smugness makes faith flat and unrefreshing to a thirsty world.",
+        explanation: "Both Hierapolis (hot healing) and Colossae (cold refreshing) were useful; Laodicea's mineral-laden tepid water mirrored useless self-sufficiency (Rev 3:15–16).",
       },
       {
         prompt: "Which three proud Laodicean industries did Jesus gently echo in v. 18?",
-        options: ["Fishing, shipping, timber", "Banking wealth (gold), glossy black wool (white clothes), and medical eye salve.", "Pottery, bread, iron", "None"],
+        options: [
+          "Coastal fishing fleets, Mediterranean cargo shipping, and highland cedar timber",
+          "Banking wealth, glossy black wool, and famous medical eye salve",
+          "Clay pottery kilns, daily barley baking, and iron sword smithing",
+          "Olive oil pressing, salt evaporation pans, and purple shellfish dyeing",
+        ],
         correctIndex: 1,
-        explanation: "Real riches always come freely from Jesus—never civic brag sheets.",
+        explanation: "In Rev 3:18, Jesus echoes all three civic boasts—offering true gold, white garments, and healing sight freely.",
       },
     ],
     reflectionPrompt: "Where has comfortable self-sufficiency made faith feel tepid—hearing Jesus gently knocking for fresh supper?",
@@ -1027,15 +1217,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which Old Testament prophet inspired Revelation 6's imagery of colored patrolling horsemen?",
-        options: ["Zechariah (chapters 1 & 6)", "Obadiah", "Jonah", "Haggai"],
+        options: [
+          "Zechariah, picturing colored patrolling horsemen across chapters one and six",
+          "Obadiah, judging Edom's alliance with Babylon",
+          "Jonah, showing mercy toward Nineveh's repentant crowds",
+          "Haggai, urging exiles to finish temple walls",
+        ],
         correctIndex: 0,
-        explanation: "Understanding OT echoes calms apocalyptic confusion instantly.",
+        explanation: "Recognizing OT echoes in Rev 6 turns movie-style panic back into clear prophetic insight about recurring imperial cycles.",
       },
       {
         prompt: "What vital comfort hides inside the repeated passive words 'was given' / 'was permitted' across the four seals?",
-        options: ["God lost the scroll", "War, famine, and death operate strictly under God's sovereign limits—never unchecked.", "No comfort", "Random fate"],
+        options: [
+          "That God momentarily misplaced authority after human rebellion accelerated worldwide",
+          "That war, famine, and death stay strictly under God's limits",
+          "That fallen empires operate autonomously until believers negotiate lasting peace",
+          "That random cosmic fate alone determines when severe historical crises strike",
+        ],
         correctIndex: 1,
-        explanation: "The slain Lamb remains completely in command of history.",
+        explanation: "Every horseman rides solely when the Lamb breaks a seal and heaven grants strict permission—evil never runs off the leash.",
       },
     ],
     reflectionPrompt: "How does knowing *the Lamb holds history's scroll* steady anxiety when global news feels dark?",
@@ -1078,15 +1278,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing scene unfolds immediately when the seventh seal opens (Rev 8:1–4)?",
-        options: ["Immediate total collapse", "Silence in heaven for half an hour as the prayers of God's people rise with incense.", "Seven battles", "A banquet"],
+        options: [
+          "Total collapse erasing every island and mountain",
+          "Half-hour silence while saints' prayers ascend with golden altar incense",
+          "Seven angel armies marching around a desert fort",
+          "A wedding feast ending history before trumpets sound",
+        ],
         correctIndex: 1,
-        explanation: "Every humble prayer genuinely matters in heaven's courtroom.",
+        explanation: "Rev 8:1–4 pauses heaven's roaring choir so every whispered prayer of suffering believers gets heard before the throne.",
       },
       {
         prompt: "What merciful purpose sits behind the trumpets affecting *one-third* rather than all of creation?",
-        options: ["Angels missed", "Gracious warning blasts giving humanity space to wake up and repent.", "Weak trumpets", "Half finished"],
+        options: [
+          "Because heavenly trumpeters missed their intended signals during cosmic upheaval",
+          "As merciful warnings giving stubborn humanity space to repent first",
+          "Because earlier brass instruments lacked enough strength to affect earth fully",
+          "Because John paused writing halfway through documenting the complete vision",
+        ],
         correctIndex: 1,
-        explanation: "Echoing Egypt's plagues—God always warns loudly before final judgment.",
+        explanation: "Escalating fractions (seals 1/4, trumpets 1/3) echo Egypt's plagues—God always sounds loud warnings before final judgment.",
       },
     ],
     reflectionPrompt: "Knowing *your* prayers blend into golden incense before the throne, how does that refresh a tired prayer life?",
@@ -1129,15 +1339,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Why does Revelation 11 echo *both* Elijah (stopping rain) and Moses (water to blood)?",
-        options: ["Random trivia", "Combining Law + Prophets + Zechariah 4 lampstands to picture fearless prophetic witness.", "To predict storms", "No reason"],
+        options: [
+          "To satisfy an arbitrary curiosity about contrasting Old Testament miracle stories",
+          "To blend Law, Prophets, and lampstands depicting fearless church witness",
+          "To predict literal seasonal drought cycles repeating across modern Judea",
+          "To suggest only two individual apostles will preach before the end",
+        ],
         correctIndex: 1,
-        explanation: "Every faithful church carries the bold testimony of Scripture.",
+        explanation: "Echoing Deut 19:15 and Zech 4, Rev 11's two witnesses portray the Spirit-empowered church proclaiming truth across hostile cities.",
       },
       {
         prompt: "Which iconic sentence from Handel's *Messiah* appears immediately at the seventh trumpet (11:15)?",
-        options: ["'Comfort my people'", "'The kingdom of the world has become the kingdom of our Lord and of His Messiah.'", "'O little town'", "'Lift up your heads'"],
+        options: [
+          "Comfort ye, comfort ye My people, announcing exile's end",
+          "The kingdom of the world has become our Lord's",
+          "O little town of Bethlehem, promising humble eternal origins",
+          "Lift up your heads, O gates, welcoming the victorious King",
+        ],
         correctIndex: 1,
-        explanation: "Christ's eternal reign swallows every fleeting empire forever.",
+        explanation: "Rev 11:15 (immortalized in Handel's Messiah) declares Christ's eternal reign swallows every fleeting empire forever.",
       },
     ],
     reflectionPrompt: "How does knowing *no one ends your witness before God finishes it* steady bold living today?",
@@ -1180,15 +1400,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "Which ancient Hebrew name adds up to *exactly 666* in gematria (with Latin spelling matching the variant *616*)?",
-        options: ["Augustus", "Nero Caesar (symbolizing beastly imperial persecution.)", "Julius", "Pontius Pilate"],
+        options: [
+          "Augustus, first emperor stabilizing sea trade routes",
+          "Nero Caesar, emblem of ruthless imperial persecution against the church",
+          "Julius Caesar, general crossing the Rubicon river",
+          "Pontius Pilate, prefect during Jesus' trial week",
+        ],
         correctIndex: 1,
-        explanation: "First-century readers decoded the emblem immediately—no barcode panic needed.",
+        explanation: "Hebrew gematria for Nero Caesar sums to 666 (and the early variant 616 matches Latin spelling)—no modern barcode panic needed.",
       },
       {
         prompt: "Which positive Old Testament practice (Deut 6:8) does the 'mark on forehead and hand' darkly counterfeit?",
-        options: ["Washing sheep", "Binding God's covenant Shema law onto forehead (mind) and hand (actions).", "Eating unleavened bread", "Blowing trumpets"],
+        options: [
+          "Washing sacrificial animals thoroughly inside the courtyard bronze basin",
+          "Binding God's Shema law upon forehead and hand in loyalty",
+          "Eating unleavened bread hastily on the night of Passover departure",
+          "Blowing ram's horns loudly from mountaintops to announce new moons",
+        ],
         correctIndex: 1,
-        explanation: "The real battle is always over whose kingdom owns our loyalties.",
+        explanation: "Rev 13 darkly parodies Deut 6:8—the mark confronts whose kingdom owns a believer's thoughts (forehead) and actions (hand).",
       },
     ],
     reflectionPrompt: "Do your daily thoughts ('forehead') and spending/actions ('hand') bear the joyful imprint of the Lamb?",
@@ -1231,15 +1461,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What rings out across the entire sky in Revelation 14:6 before any judgment announcement?",
-        options: ["Silence", "The eternal Gospel proclaimed to every nation, tribe, language, and people.", "A flood", "War drums"],
+        options: [
+          "An unbroken half-hour silence falling across the crystal sea below",
+          "The eternal Gospel proclaimed to every nation, tribe, and tongue",
+          "A rising flood sweeping swiftly across every unfortified coastal harbor",
+          "Continuous war drums summoning earth's kings into immediate open conflict",
+        ],
         correctIndex: 1,
-        explanation: "God's saving offer stretches wide right to history's final curtain.",
+        explanation: "Even before the final harvest sickle swings in Rev 14:6, mercy flies overhead calling all peoples to fear and worship God.",
       },
       {
         prompt: "How does Revelation 14:4 simply summarize authentic Christian discipleship?",
-        options: ["'Building stone towers'", "'They follow the Lamb wherever He goes.'", "'Debating calendars'", "'Hiding in caves'"],
+        options: [
+          "Constructing enduring stone sanctuaries across every major imperial capital city",
+          "They faithfully follow the Lamb wherever He chooses to go",
+          "Debating millennial calendar charts carefully until every minor detail aligns",
+          "Withdrawing permanently into isolated hillside caves away from broken cities",
+        ],
         correctIndex: 1,
-        explanation: "Simple, loyal closeness to Jesus defines the true overcomer.",
+        explanation: "Rev 14:4 distills overcomer discipleship into simple loyal closeness to Jesus—through both green pastures and Golgotha.",
       },
     ],
     reflectionPrompt: "Where do you sense Jesus gently calling you simply to *'follow the Lamb wherever He goes'* this week?",
@@ -1285,15 +1525,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What famous Old Testament battlefield valley gives *Har-Magedon* ('Armageddon') its name?",
-        options: ["Valley of Hebron", "Hill/Plain of Megiddo (Jezreel Valley—where God rescued Israel in Judges 4–7.)", "Sinai Gorge", "Euphrates Delta"],
+        options: [
+          "The valley of Hebron, where Abraham purchased Sarah's family burial cave",
+          "The hill of Megiddo, emblem of God's decisive deliverance",
+          "The rugged Sinai gorge where Israel pitched tents before receiving Torah",
+          "The marshy Euphrates delta nourishing ancient Babylonian agricultural canals",
+        ],
         correctIndex: 1,
-        explanation: "Megiddo always symbolized God triumphing decisively over proud odds.",
+        explanation: "Hebrew Har-Magedon evokes the Jezreel Valley (Judges 4–7), symbolizing God effortlessly defeating proud odds—capped by 'It is done' (Rev 16:17).",
       },
       {
         prompt: "What glorious double song erupts in Revelation 15:3 before the final bowls?",
-        options: ["Song of Saul & David", "The Song of Moses AND the Song of the Lamb.", "Song of Rome", "Song of Tyre"],
+        options: [
+          "The royal lament of Saul and Jonathan echoing across Gilboa",
+          "The Song of Moses united with the Song of the Lamb",
+          "The triumphal march of Rome celebrating legions returning from Judea",
+          "The merchant dirge of Tyre mourning lost Mediterranean cedar trade",
+        ],
         correctIndex: 1,
-        explanation: "Old Testament Exodus and New Testament Calvary unite as one single anthem.",
+        explanation: "Rev 15:3 fuses Exod 15's deliverance with Calvary into one eternal anthem praising God's just and true ways.",
       },
     ],
     reflectionPrompt: "How does singing Revelation 15:3–4 reshape anxious pop-culture images of the end of history?",
@@ -1336,15 +1586,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What heartbreaking final item (#28) closes Babylon's luxury shipping manifest in Rev 18:13?",
-        options: ["Diamonds", "Slaves—literally 'bodies and human souls.'", "Olive oil", "Iron shields"],
+        options: [
+          "Uncut river diamonds imported secretly from distant eastern mountain mines",
+          "Human slaves—literally listed as bodies and human souls",
+          "Pressed olive oil shipped in sealed clay amphorae toward Italy",
+          "Forged iron shields protecting merchant convoys across hostile sea lanes",
+        ],
         correctIndex: 1,
-        explanation: "Exposing the brutal moral cost hiding behind glittering imperial luxury.",
+        explanation: "Item #28 in Rev 18:13 exposes the brutal moral rot behind glittering imperial luxury—treating image-bearers as disposable cargo.",
       },
       {
         prompt: "What repeated warning underscores how fragile proud global economies really are (vv. 10, 17, 19)?",
-        options: ["'Lasts 10,000 years'", "'In one hour your doom has come!'", "'Too big to fail'", "'Rebuild fast'"],
+        options: [
+          "This glittering harbor network will surely endure ten thousand years",
+          "In one single hour your proud doom has finally arrived",
+          "Imperial shipping banks remain far too vast ever to collapse",
+          "Surviving guilds will rapidly rebuild taller ivory towers by autumn",
+        ],
         correctIndex: 1,
-        explanation: "True permanence sits exclusively inside God's unshakeable Kingdom.",
+        explanation: "Repeated three times (Rev 18:10, 17, 19), Babylon's sudden fall proves lasting permanence belongs exclusively to God's Kingdom.",
       },
     ],
     reflectionPrompt: "Where does modern consumer culture quietly tempt us to treat *things* as priceless and *people* as disposable?",
@@ -1387,15 +1647,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What makes the word 'Hallelujah!' unique in Revelation 19:1–6?",
-        options: ["It is Latin", "These are the *only four occurrences* of 'Hallelujah' in the entire New Testament.", "It is whispered", "Only angels say it"],
+        options: [
+          "It borrows a Latin phrase from Rome's senate",
+          "These are the only four occurrences in the entire New Testament",
+          "It is whispered softly behind sanctuary curtains",
+          "Only angels speak it, never redeemed humans",
+        ],
         correctIndex: 1,
-        explanation: "Saved specifically for Babylon's fall and the Lamb's wedding feast.",
+        explanation: "Hebrew Hallelujah ('Praise Yah') appears nowhere else in Matt–Jude—saved solely for Babylon's fall and the Lamb's wedding (Rev 19:1–6).",
       },
       {
         prompt: "What detail shows the white-horse Rider conquers by *truth* rather than physical steel?",
-        options: ["He wears bronze boots", "His only sword proceeds from His *mouth*—the spoken Word of God.", "He rides backward", "He hides"],
+        options: [
+          "He marches wearing polished bronze boots stamped with imperial eagles",
+          "His only sword proceeds from His mouth as God's Word",
+          "He rides backward intentionally avoiding direct gaze at opposing armies",
+          "He conceals Himself behind cloud cover while angels swing spears",
+        ],
         correctIndex: 1,
-        explanation: "Matching 2 Thess 2:8 and Isaiah 11:4 seamlessly.",
+        explanation: "Rev 19:15 echoes 2 Thess 2:8 and Isa 11:4—even returning in glory, Jesus conquers strictly by the sharp truth of His spoken Word.",
       },
     ],
     reflectionPrompt: "How does viewing eternity as a joyful *Wedding Invitation* shift how you anticipate Christ's return?",
@@ -1438,15 +1708,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What crucial core truth do all orthodox Christian views agree on in Revelation 20—regardless of millennial timing?",
-        options: ["Exact date of the end", "Satan is decisively defeated, final justice is flawlessly fair, and death itself is destroyed forever.", "Satan wins half", "Only Rome matters"],
+        options: [
+          "The exact date pinpointing when history concludes",
+          "Satan's defeat, fair final judgment, and death's permanent destruction",
+          "A stalemate splitting eternity between dark and light",
+          "Restricting redeemed life strictly to ancient Rome",
+        ],
         correctIndex: 1,
-        explanation: "Holding main things central keeps Revelation joyful instead of divisive.",
+        explanation: "Across pre-, a-, and post-millennial views, Christians unite firmly on Rev 20's core anchors: Christ's victory, just judgment, and the Book of Life.",
       },
       {
         prompt: "What extraordinary enemy is permanently destroyed in Revelation 20:14?",
-        options: ["Music", "Death and Hades themselves.", "Oceans of fish", "Human names"],
+        options: [
+          "All earthly music and artistry practiced before the new creation",
+          "Death and Hades themselves, cast permanently into judgment",
+          "The vast oceans teeming with living creatures crafted at creation",
+          "The recorded names of imperfect saints written inside heaven's scroll",
+        ],
         correctIndex: 1,
-        explanation: "Fulfilling 1 Corinthians 15:26 completely.",
+        explanation: "Rev 20:14 completes 1 Cor 15:26: 'The last enemy to be destroyed is death.'",
       },
     ],
     reflectionPrompt: "How does trusting Jesus to handle *final* fairness let you stop obsessing over settling every score yourself?",
@@ -1489,15 +1769,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing architectural realization shocks John in Revelation 21:22?",
-        options: ["The city has no streets", "There is no temple building—because God Almighty and the Lamb ARE its temple.", "Only clay roofs", "No gates"],
+        options: [
+          "The vast golden metropolis contains no paved walkways connecting neighborhoods",
+          "No temple stands inside, for God and the Lamb are its temple",
+          "Simple clay rooftops replace the gemstones promised in Isaiah's prophecies",
+          "All twelve exterior pearl gates stay permanently bolted after sunset",
+        ],
         correctIndex: 1,
-        explanation: "Direct unbroken fellowship fills every square inch of the city.",
+        explanation: "Rev 21:22 climaxes temple theology: the entire 1,400-mile cube city becomes the Holy of Holies with direct unbroken fellowship.",
       },
       {
         prompt: "Which two groups unite forever in the city's 12 gates and 12 foundations (vv. 12, 14)?",
-        options: ["Greece & Rome", "The 12 Tribes of Israel AND the 12 Apostles of the Lamb.", "Kings & merchants", "Angels only"],
+        options: [
+          "Classical Greece and imperial Rome joining beside the glassy sea",
+          "Israel's twelve tribes and the twelve apostles of the Lamb",
+          "Earth's wealthy kings beside redeemed merchants bearing luxury trade goods",
+          "Only heavenly angelic orders surrounding the outer jasper wall perimeter",
+        ],
         correctIndex: 1,
-        explanation: "One single redeemed family uniting Old and New Testaments forever.",
+        explanation: "Rev 21:12, 14 unite Old and New Testaments forever into one redeemed family of God.",
       },
     ],
     reflectionPrompt: "How does knowing *every good cultural treasure* enters the city (v. 24) dignify faithful creativity today?",
@@ -1543,15 +1833,25 @@ export const ADVANCED_PART_7: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing upgrade separates Revelation 21–22 from simply 'rewinding' back to Genesis 2?",
-        options: ["Zero trees", "It moves from an empty garden into a *glorified garden-city* bursting with every redeemed nation.", "Smaller space", "No river"],
+        options: [
+          "It removes every tree for a stark marble plaza",
+          "An empty garden blossoms into a garden-city filled with nations",
+          "It shrinks creation into a small guarded shrine",
+          "It dries Eden's river for permanent stillness",
+        ],
         correctIndex: 1,
-        explanation: "God never merely repairs—He glorifies far beyond the beginning.",
+        explanation: "God never merely repairs—He glorifies creation far beyond Genesis 2 into a vibrant, curse-free city of redeemed cultures (Rev 21–22).",
       },
       {
         prompt: "Which Genesis 1:26–28 human vocation is triumphantly restored in Revelation 22:5?",
-        options: ["Building mud bricks", "Reigning joyfully as God's image-bearing stewards forever and ever.", "Hiding behind trees", "None"],
+        options: [
+          "Molding kiln-baked mud bricks to rebuild towering monuments across Shinar",
+          "Reigning joyfully as God's image-bearing stewards forever and ever",
+          "Concealing shame quietly behind garden trees whenever God walks near",
+          "Offering daily animal sacrifices permanently outside an earthly golden curtain",
+        ],
         correctIndex: 1,
-        explanation: "The entire 66-book arc snaps shut in triumphant harmony.",
+        explanation: "Rev 22:5 snaps the 66-book arch shut cleanly: humanity is restored to Genesis 1:26–28's joyful royal calling face to face with God.",
       },
     ],
     reflectionPrompt: "After tracing this 180-lesson arch, what single thread across Genesis–Revelation amazes you most?",

@@ -44,15 +44,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What two offices does Melchizedek uniquely combine in Genesis 14?",
-        options: ["Farmer and soldier", "King of Salem and Priest of God Most High", "Prophet and scribe", "Judge and merchant"],
+        options: [
+          "Prophet and royal archive scribe",
+          "King of Salem and Priest of God Most High",
+          "Tribal judge and guardian of the well",
+          "Elder of Mamre and treaty mediator",
+        ],
         correctIndex: 1,
-        explanation: "Later Torah separated monarchy (Judah) and priesthood (Levi); Psalm 110 and Hebrews 7 reunite them in Christ.",
+        explanation: "Later Torah strictly separated kingship (Judah) from priesthood (Levi); Melchizedek unites both, anticipating the Messiah's eternal royal priesthood in Psalm 110:4 and Hebrews 7.",
       },
       {
         prompt: "Which elements does Melchizedek bring out to bless Abraham?",
-        options: ["Silver coins", "Bread and wine", "Bronze shields", "Oil lamps"],
+        options: [
+          "Incense and olive oil",
+          "Bread and wine",
+          "Salt and unleavened barley",
+          "Pomegranates and pure honey",
+        ],
         correctIndex: 1,
-        explanation: "A striking early typological echo of the Lord's Supper.",
+        explanation: "Genesis 14:18 records Melchizedek bringing bread and wine to bless Abraham, offering a striking early typological echo of the Lord's Supper.",
       },
     ],
     reflectionPrompt: "How does Abraham turning down Sodom's bribes echo trusting *El Elyon* as true provider?",
@@ -95,15 +105,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which tribe receives the lasting royal scepter in Jacob's blessing?",
-        options: ["Reuben", "Judah", "Naphtali", "Issachar"],
+        options: [
+          "Reuben",
+          "Judah",
+          "Levi",
+          "Joseph",
+        ],
         correctIndex: 1,
-        explanation: "Leading directly through King David to Jesus Christ, the Lion of the tribe of Judah.",
+        explanation: "Bypassing older brothers disqualified by grave sin, Jacob assigns the lasting royal scepter to Judah (Gen 49:10), tracing straight to David and Jesus, the Lion of Judah.",
       },
       {
         prompt: "What does tying a donkey's colt to a choice vine signify poetically?",
-        options: ["Famine", "Extraordinary messianic abundance and peace", "Ignorance of farming", "War preparation"],
+        options: [
+          "Severe drought forcing herds away from dry pastureland",
+          "Extraordinary messianic abundance and lasting peace",
+          "Royal judgment ending Israel's agricultural festivals",
+          "Hasty flight from approaching Mesopotamian invaders",
+        ],
         correctIndex: 1,
-        explanation: "No peasant would risk losing a prized grapevine unless wine overflowed like water.",
+        explanation: "In an agrarian world no farmer tied a grazing animal to a prized grapevine unless wine and Edenic abundance overflowed beyond scarcity.",
       },
     ],
     reflectionPrompt: "How does God redeeming flawed Judah encourage hope for messy family histories?",
@@ -146,15 +166,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which exact Exodus 24:8 phrase did Jesus repeat at the Last Supper?",
-        options: ["'Build twelve pillars'", "'The blood of the covenant'", "'Wait forty days'", "'Bring lapis lazuli'"],
+        options: [
+          "Raise twelve stones beside the altar",
+          "The blood of the covenant",
+          "Do not fear the thunder on the peak",
+          "Return to the camp after forty days",
+        ],
         correctIndex: 1,
-        explanation: "Jesus fulfills and renews Sinai's covenant ratification with His own blood and meal.",
+        explanation: "In Mark 14:24, Jesus echoes Exodus 24:8 verbatim at the Last Supper, inaugurating the New Covenant meal sealed with His own blood.",
       },
       {
         prompt: "What happens after the 74 leaders behold the God of Israel atop Sinai?",
-        options: ["They perish immediately", "They eat and drink a covenant meal safely in God's presence", "They flee to Egypt", "They build a tower"],
+        options: [
+          "They collapse in silence until Moses sprinkles fresh ash over them",
+          "They eat and drink a covenant meal safely in God's presence",
+          "They descend immediately to seal off the mountain behind stone walls",
+          "They receive new priestly garments woven inside the heavenly court",
+        ],
         correctIndex: 1,
-        explanation: "Atoning grace always aims at joyful table fellowship with God.",
+        explanation: "Following the blood oath, Moses, Aaron, Nadab, Abihu, and seventy elders dine safely in God's presence (Exod 24:9–11), showing atonement aims at joyful table fellowship.",
       },
     ],
     reflectionPrompt: "How does viewing Communion as a Sinai-style covenant meal deepen your reverence and joy?",
@@ -198,15 +228,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Hebrew word 'môʿădîm' (translated 'appointed feasts') literally convey?",
-        options: ["Tax deadlines", "Appointed meeting times / sacred rehearsals", "Fast days only", "Royal birthdays"],
+        options: [
+          "Solemn days of private mourning before the winter rains",
+          "Appointed meeting times and sacred rehearsals of redemption",
+          "Annual civic assemblies for recording tribal land titles",
+          "Optional regional celebrations commemorating harvest surpluses",
+        ],
         correctIndex: 1,
-        explanation: "Each festival rehearses both past deliverance and future messianic fulfillment.",
+        explanation: "Hebrew *môʿădîm* literally means 'appointed times'—scheduled covenant rehearsals in which Israel remembered past deliverance and anticipated messianic fulfillment.",
       },
       {
         prompt: "Which spring feast did Paul connect directly to Jesus' resurrection (1 Cor 15:20)?",
-        options: ["Firstfruits", "Trumpets", "Purim", "Hanukkah"],
+        options: [
+          "Firstfruits",
+          "Trumpets",
+          "Atonement",
+          "Booths",
+        ],
         correctIndex: 0,
-        explanation: "Christ is 'the firstfruits of those who have fallen asleep.'",
+        explanation: "Paul names the risen Christ 'the firstfruits of those who have fallen asleep' (1 Cor 15:20), fulfilling the spring barley sheaf offering fifty days before Pentecost.",
       },
     ],
     reflectionPrompt: "What rhythms of rest, gratitude, and remembrance keep your own calendar anchored in grace?",
@@ -249,15 +289,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which Gospel event echoes Deuteronomy 18:15's command 'Listen to Him.'?",
-        options: ["The Transfiguration (Matt 17:5)", "Jesus paying taxes", "Temptation in desert", "Entering Capernaum"],
+        options: [
+          "The Transfiguration on the mountain",
+          "The baptism of Jesus at the Jordan",
+          "The cleansing of the outer Temple court",
+          "The feeding of the multitude in Galilee",
+        ],
         correctIndex: 0,
-        explanation: "Moses and Elijah stand beside Jesus—then the Father points solely to the Son.",
+        explanation: "At the Transfiguration (Matt 17:5), Moses and Elijah appear beside Christ, and the Father echoes Deuteronomy 18:15 directly: 'Listen to Him.'",
       },
       {
         prompt: "How does Deuteronomy 18 contrast Israel's prophets with pagan divination?",
-        options: ["They used nicer incense", "Israel receives God's clear spoken Word directly from a raised-up mediator", "Both are identical", "Israel banned speaking"],
+        options: [
+          "Israel relied on refined temple omens overseen exclusively by Levitical scribes",
+          "Israel receives God's clear spoken Word through a raised-up mediator",
+          "Israel permitted divination during military crises but forbade it in peacetime",
+          "Israel replaced prophetic speech entirely with silent meditation on stone tablets",
+        ],
         correctIndex: 1,
-        explanation: "Covenant revelation replaces superstitious manipulation.",
+        explanation: "Unlike nations manipulating spirits through omens and mediums, Israel listens to clear covenant revelation delivered by prophets culminating in Christ (Deut 18:15–18; Acts 3:22).",
       },
     ],
     reflectionPrompt: "Where do modern voices try to replace simple, patient listening to Jesus' own words?",
@@ -300,15 +350,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What vital shift separates Deut 10:16 ('circumcise your hearts') from Deut 30:6?",
-        options: ["No shift", "In 30:6 God promises *He Himself* will circumcise their hearts", "30:6 cancels love", "10:16 is NT"],
+        options: [
+          "In 30:6 God promises He Himself will circumcise their hearts",
+          "Deuteronomy 30 shifts the duty onto Levitical priests",
+          "Deuteronomy 30 removes the command to love God",
+          "Deuteronomy 30 limits renewal to Moab's generation",
+        ],
         correctIndex: 1,
-        explanation: "The Torah itself anticipates New Covenant heart transformation by God's Spirit.",
+        explanation: "What Moses commanded in Deuteronomy 10:16, God promises to perform Himself in 30:6—anticipating New Covenant heart transformation by the Spirit.",
       },
       {
         prompt: "Which New Testament chapter directly quotes Deut 30:12–14 about the 'near word'?",
-        options: ["Romans 10", "Philemon 1", "Jude 1", "3 John 1"],
+        options: [
+          "Romans 10",
+          "Ephesians 4",
+          "Hebrews 11",
+          "James 2",
+        ],
         correctIndex: 0,
-        explanation: "Paul shows salvation by faith is not unreachable—it is right on our lips.",
+        explanation: "In Romans 10:6–8, Paul cites Deuteronomy 30:12–14 to show that the word of faith in Christ is not unreachable across sea or sky—it is near, in our mouth and heart.",
       },
     ],
     reflectionPrompt: "Why is 'choose life' (v. 19) rooted in God's empowering grace rather than anxious striving?",
@@ -351,15 +411,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What literary clue binds Psalms 1 and 2 together as the double introduction to the Psalter?",
-        options: ["Both open and close with 'Blessed'", "Both are written by Solomon", "Both are 5 verses long", "Both mention Egypt"],
+        options: [
+          "Psalm 1 opens and Psalm 2 closes with the declaration 'Blessed'",
+          "Both psalms share the exact same royal superscription naming Solomon",
+          "Both psalms alternate stanzas celebrating the construction of Zion's wall",
+          "Both psalms recount Israel's crossing of the Red Sea in parallel verses",
+        ],
         correctIndex: 0,
-        explanation: "True flourishing unites delight in God's Word with refuge in God's King.",
+        explanation: "The 'Blessed' framing creates a twin doorway to the Psalter: true flourishing unites delight in God's Word (Ps 1) with refuge in God's anointed King (Ps 2).",
       },
       {
         prompt: "Which word in Psalm 2:2 gives us the titles 'Messiah' and 'Christ'?",
-        options: ["Nations", "Anointed (Māšîaḥ / Christos)", "Scepter", "Refuge"],
+        options: [
+          "Ruler",
+          "Anointed",
+          "Heir",
+          "Refuge",
+        ],
         correctIndex: 1,
-        explanation: "David's royal song points straight toward Jesus' eternal kingship.",
+        explanation: "Hebrew *māšîaḥ* ('anointed') becomes Greek *christos* ('Christ'), establishing the royal title fulfilled in Jesus (Ps 2:2; Acts 4:25–27).",
       },
     ],
     reflectionPrompt: "What headlines tempt you to forget that heaven's King is completely unshaken?",
@@ -402,15 +472,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What happens in Jewish oral tradition when Jesus quotes the opening line of Psalm 22 from the cross?",
-        options: ["It ends only in despair", "Quoting line 1 points listeners to the entire psalm—including its global victory ending", "Nobody recognized it", "It quotes Moses"],
+        options: [
+          "Listeners recognized only a lament of defeat ending in unbroken silence",
+          "Quoting the opening line invokes the whole psalm through its victory ending",
+          "The quotation signaled a break from Israel's liturgical hymn tradition",
+          "The citation applied strictly to the temporary exile of David's dynasty",
+        ],
         correctIndex: 1,
-        explanation: "Psalm 22 progresses from agony directly to worldwide resurrection praise.",
+        explanation: "In oral Jewish culture without chapter or verse numbers, citing line 1 summoned the entire psalm—moving from agony directly into global worship and vindication (Ps 22:22–31).",
       },
       {
         prompt: "Which final line of Psalm 22:31 strongly echoes 'It is finished.' (John 19:30)?",
-        options: ["'He has done it.'", "'Build the wall.'", "'Go to sleep.'", "'Count the stars.'"],
+        options: [
+          "He has done it",
+          "Remember the covenant",
+          "Lift up the gates",
+          "Be still and know",
+        ],
         correctIndex: 0,
-        explanation: "The story closes in accomplished deliverance proclaimed to unborn generations.",
+        explanation: "Psalm 22 closes with Hebrew *kî ʿāśāh* ('He has done it'), powerfully anticipating Christ's triumphant cry *tetelestai* ('It is finished') in John 19:30.",
       },
     ],
     reflectionPrompt: "How does reading all 31 verses of Psalm 22 deepen how you hear Jesus' cry from Calvary?",
@@ -453,15 +533,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What distinction makes Psalm 110 the most frequently quoted OT chapter in the New Testament?",
-        options: ["It predicts rain", "It depicts David's 'Lord' enthroned at God's right hand as eternal Priest-King", "It lists twelve tribes", "It explains cooking laws"],
+        options: [
+          "It outlines the exact timetable for rebuilding Jerusalem's second wall",
+          "It portrays David's Lord enthroned at God's right hand as Priest-King",
+          "It restricts royal succession strictly to the Aaronic branch of Levi",
+          "It summarizes the judicial penalties enacted across the Sinai wilderness",
+        ],
         correctIndex: 1,
-        explanation: "Every major NT author turns here to proclaim Jesus' ascension and intercession.",
+        explanation: "Quoted or echoed over 25 times in the NT, Psalm 110 unites two titles—YHWH speaking to David's *ʾĂdōnî* ('my Lord')—and pairs royal enthronement (v. 1) with eternal Melchizedekian priesthood (v. 4).",
       },
       {
         prompt: "How did Jesus use Psalm 110:1 to challenge the Pharisees (Mark 12:35–37)?",
-        options: ["Asking why David calls his own descendant 'my Lord'", "Asking about coins", "Asking about Jonah", "Asking about ships"],
+        options: [
+          "By asking why David calls his own descendant my Lord",
+          "By questioning whether David composed songs for the Temple",
+          "By contrasting Jerusalem's throne with the kings of Persia",
+          "By asking why priests remained excluded from royal councils",
+        ],
         correctIndex: 0,
-        explanation: "The Messiah is far more than a mere political grandson of David.",
+        explanation: "Jesus used David's Spirit-inspired address to show that the promised Messiah is far greater than a merely human political heir of David.",
       },
     ],
     reflectionPrompt: "How does knowing the reigning King is also your sympathetic Priest calm anxiety today?",
@@ -504,15 +594,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which Gospel city fulfilled Isaiah 9:1–2 by becoming Jesus' home ministry base?",
-        options: ["Capernaum (in Zebulun & Naphtali / Galilee)", "Damascus", "Babylon", "Athens"],
+        options: [
+          "Capernaum in the region of Galilee",
+          "Samaria beside the ridge of Gerizim",
+          "Hebron within the southern hill country",
+          "Jericho overlooking the lower Jordan ford",
+        ],
         correctIndex: 0,
-        explanation: "Matthew 4 cites Isaiah 9 directly as Jesus moves His headquarters to Galilee.",
+        explanation: "Matthew 4:13–16 cites Isaiah 9:1–2 directly as Jesus makes Capernaum—on the border of ancient Zebulun and Naphtali—the base of His public ministry.",
       },
       {
         prompt: "What guarantees that the Prince of Peace's government will never end (v. 7)?",
-        options: ["Human alliances", "The zeal of the LORD of Hosts", "Iron fortresses", "Gold mines"],
+        options: [
+          "Permanent alliances formed among the neighboring kingdoms",
+          "The zeal of the LORD of Hosts",
+          "The wisdom of an unbroken council of Judean elders",
+          "The fortified citadels built along the northern highway",
+        ],
         correctIndex: 1,
-        explanation: "God's passionate commitment guarantees completion.",
+        explanation: "Isaiah 9:7 anchors the endless expansion of Messiah's peace not in human policy, but in the passionate covenant commitment of the LORD of Hosts.",
       },
     ],
     reflectionPrompt: "What 'Galilee of shadow' in your story needs Jesus' dawn to shine first?",
@@ -555,15 +655,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What makes the growing depth of Ezekiel's temple river miraculous?",
-        options: ["It flows uphill", "It deepens ankle → knee → waist → swim-deep with zero feeder streams", "It freezes in July", "It turns to oil"],
+        options: [
+          "It reverses direction seasonally to carry snowmelt from the coastal plain",
+          "It deepens progressively to a swim-deep river without any feeder streams",
+          "It remains strictly confined inside the inner stone courts of Jerusalem",
+          "It divides into four separate canals watering the northern hill tribes",
+        ],
         correctIndex: 1,
-        explanation: "God's grace multiplies supernaturally from His own dwelling place.",
+        explanation: "Measured every 1,000 cubits (~1,500 ft) east with zero tributaries, the trickle becomes ankle-deep, knee-deep, waist-deep, and uncrossable—portraying supernaturally multiplying grace (Ezek 47:3–5).",
       },
       {
         prompt: "Which two New Testament passages directly echo Ezekiel 47's healing river?",
-        options: ["John 7:38 & Revelation 22:1–2", "Philemon & Jude", "Acts 1 & Romans 13", "Mark 1 & Luke 2"],
+        options: [
+          "John 7:38 and Revelation 22:1–2",
+          "Romans 8:18 and Galatians 4:4",
+          "Acts 2:1 and Hebrews 4:9",
+          "Mark 1:15 and Luke 2:14",
+        ],
         correctIndex: 0,
-        explanation: "Jesus is the living Temple, and New Jerusalem completes Eden's river forever.",
+        explanation: "Jesus invokes rivers of living water flowing from the true Temple (John 7:38), and Revelation 22:1–2 completes the vision with the throne-river and trees healing the nations.",
       },
     ],
     reflectionPrompt: "Where in your life do you feel 'ankle-deep' while God invites you to swim in His healing grace?",
@@ -606,15 +716,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What prompted Daniel to drop to his knees in prayer in Daniel 9?",
-        options: ["A dream of horses", "Studying Jeremiah's 70-year promise and realizing the time was near", "A letter from Egypt", "Fear of lions"],
+        options: [
+          "An alarming court decree banning prayer across the Persian provinces",
+          "Studying Jeremiah's seventy-year promise and seeing the time was near",
+          "A warning vision announcing the immediate collapse of the second wall",
+          "Reports from Jerusalem claiming the sacred vessels had been destroyed",
+        ],
         correctIndex: 1,
-        explanation: "Careful Bible reading fuels bold, expectant prayer.",
+        explanation: "Rather than assuming a divine promise made prayer unnecessary, Daniel studied Jeremiah 25:11 and 29:10 and let Scripture ignite urgent, humble intercession (Dan 9:2–3).",
       },
       {
         prompt: "On what basis does Daniel ask God to restore Jerusalem in v. 18?",
-        options: ["Israel's moral superiority", "God's great mercy—not human righteousness", "Military strength", "Temple gold"],
+        options: [
+          "Israel's recovered faithfulness during decades in Babylon",
+          "God's great mercy rather than human righteousness",
+          "The diplomatic loyalty of Persia's newly crowned king",
+          "The preserved sacrificial merit of the former priesthood",
+        ],
         correctIndex: 1,
-        explanation: "Grace is always the only solid ground beneath bold intercession.",
+        explanation: "Daniel 9:18 explicitly grounds bold intercession not in Israel's merit, but solely in God's abundant mercy and the honor of His Name.",
       },
     ],
     reflectionPrompt: "How does saying 'we' instead of 'they' reshape how you pray for a struggling church or nation?",
@@ -659,15 +779,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What line from Isaiah 61:2 did Jesus conspicuously stop *before* reading?",
-        options: ["'Good news to the poor'", "'And the day of vengeance of our God'", "'Sight to the blind'", "'Year of favor'"],
+        options: [
+          "To proclaim good news to the poor",
+          "And the day of vengeance of our God",
+          "To proclaim freedom for the prisoners",
+          "To proclaim the year of the Lord's favor",
+        ],
         correctIndex: 1,
-        explanation: "He came first to open the wide door of grace before final judgment.",
+        explanation: "Stopping mid-sentence in Isaiah 61:2 separates the open era of Jubilee grace (Jesus' first coming) from the future day of vengeance at His final return.",
       },
       {
         prompt: "What instantly turned Nazareth's praise into murderous fury?",
-        options: ["Jesus forgot a verse", "He highlighted God's past mercy to Gentile outsiders (Zarephath & Naaman)", "He left too early", "He raised taxes"],
+        options: [
+          "He declared the synagogue elders disqualified from teaching Torah",
+          "He highlighted God's past mercy to Gentile outsiders",
+          "He refused to recite the closing benediction of the prophet Isaiah",
+          "He announced an immediate political revolt against Herod Antipas",
+        ],
         correctIndex: 1,
-        explanation: "Exclusive nationalism always collides with God's global mercy.",
+        explanation: "When Jesus reminded His hometown that Elijah and Elisha blessed Gentile outsiders—the widow of Zarephath and Naaman of Syria—exclusivist pride erupted in rage (Luke 4:25–29).",
       },
     ],
     reflectionPrompt: "Who are the 'unexpected outsiders' God delights to reach through your life today?",
@@ -710,15 +840,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What stood directly behind Jesus at Caesarea Philippi when He spoke of 'the gates of Hades'?",
-        options: ["A massive cliff wall housing pagan shrines to Pan & Caesar around a dark cavern", "The Jerusalem Temple", "The Red Sea", "Solomon's palace"],
+        options: [
+          "A towering cliff housing pagan shrines to Pan and Caesar",
+          "The outer terrace flanking the Jerusalem Temple treasury",
+          "A fortified Roman barracks overlooking the Sea of Galilee",
+          "The ancient stone gate leading toward the valley of Jezreel",
+        ],
         correctIndex: 0,
-        explanation: "Location transforms metaphor into a remarkable showdown of true Lordship.",
+        explanation: "Jesus posed 'Who do you say I am?' before a massive limestone cliff housing shrines to Pan and Caesar around a dark cavern nicknamed 'the gates of Hades,' dramatizing true Lordship.",
       },
       {
         prompt: "In ancient warfare, are 'gates' primarily offensive weapons or defensive barriers?",
-        options: ["Defensive barriers—meaning death's fortress cannot resist Christ's advance", "Catapults", "Ships", "Chariots"],
+        options: [
+          "Defensive barriers that cannot withstand Christ's advance",
+          "Mobile siege engines used to breach outer fortress walls",
+          "Offensive vanguard banners carried ahead of advancing cavalry",
+          "Temporary border markers separating rival provincial districts",
+        ],
         correctIndex: 0,
-        explanation: "The church advances courageously with resurrection life.",
+        explanation: "Gates do not march out to attack; they defend a stronghold. Matthew 16:18 promises that the fortress of death cannot hold out against the advancing church built by Christ.",
       },
     ],
     reflectionPrompt: "Where do you feel tempted like Peter to applaud the crown while dodging the daily cross?",
@@ -761,15 +901,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "How does Acts 1:8 structure the entire book of Acts?",
-        options: ["Random diaries", "Expanding geographic rings: Jerusalem → Judea/Samaria → ends of the earth", "Alphabetical cities", "Strictly temple rules"],
+        options: [
+          "As unrelated journal entries arranged loosely around key feast days",
+          "In expanding rings from Jerusalem through Judea and Samaria to Rome",
+          "According to the alphabetical order of the Mediterranean provinces",
+          "Around alternating speeches delivered solely inside the Temple courts",
+        ],
         correctIndex: 1,
-        explanation: "Every chapter traces the unstoppable outward ripple of the Gospel.",
+        explanation: "Acts 1:8 forms the geographic table of contents of Luke's entire volume: Jerusalem (chs. 1–7), Judea and Samaria (chs. 8–12), and the ends of the earth reaching Rome (chs. 13–28).",
       },
       {
         prompt: "What does Jesus redirect the disciples from in Acts 1:6–8?",
-        options: ["Speculating about exact political timing → receiving power to be His witnesses", "Eating lunch", "Singing psalms", "Writing letters"],
+        options: [
+          "From political date-setting toward Spirit-empowered witness",
+          "From public preaching toward private study inside Jerusalem",
+          "From Gentile outreach toward rebuilding the Galilean synagogues",
+          "From corporate prayer toward negotiating with Roman officials",
+        ],
         correctIndex: 0,
-        explanation: "Mission replaces anxious date-setting.",
+        explanation: "When the disciples ask for a national restoration timetable, Jesus redirects them to receive power (*dynamis*) to serve as His witnesses across every border.",
       },
     ],
     reflectionPrompt: "Who represents your own 'Jerusalem' (close neighbors) and 'Samaria' (cross-cultural bridges) today?",
@@ -812,15 +962,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "In what exact order does Paul teach spiritual growth in Romans 6:6–13?",
-        options: ["Offer → hope → guess", "Know who you are in Christ → count/reckon it true → offer your body to God", "Hide → earn → boast", "Fear → obey → love"],
+        options: [
+          "Offer, prove obedience, then hope for assurance",
+          "Know your identity, reckon it true, then offer yourself to God",
+          "Suppress desire, keep rules, then earn freedom",
+          "Avoid conflict, imitate customs, await renewal",
+        ],
         correctIndex: 1,
-        explanation: "Identity in union with Christ fuels joyful, free obedience.",
+        explanation: "Romans 6:6–13 follows a grace-first pattern: know what union with Christ accomplished, count it true by faith, and then offer your body to God from a place of freedom.",
       },
       {
         prompt: "Why does Paul say sin will no longer be our master in Romans 6:14?",
-        options: ["Because we try harder alone", "Because we are 'not under law, but under grace'", "Because rules vanished", "Because temptation stops"],
+        options: [
+          "Because disciplined willpower gradually silences every inward desire",
+          "Because believers stand under grace rather than under law",
+          "Because the moral expectations of holiness ended at baptism",
+          "Because earthly temptation stops affecting the renewed believer",
+        ],
         correctIndex: 1,
-        explanation: "Grace both forgives and empowers liberation.",
+        explanation: "Law diagnoses slavery without supplying power to escape it; grace breaks sin's legal tyranny and empowers joyful obedience.",
       },
     ],
     reflectionPrompt: "Where are you fighting old habits as if sin were still your legal owner rather than a defeated tyrant?",
@@ -866,15 +1026,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What dramatic word-count shift marks the turn from Romans 7:14–25 into Romans 8?",
-        options: ["Law drops to zero words", "Repeated 'I/me' self-effort gives way to the Holy Spirit taking center stage", "Paul stops mentioning Jesus", "Rome vanishes"],
+        options: [
+          "References to the Mosaic Law drop out entirely after the opening verse",
+          "Repeated self-effort language yields to the Holy Spirit taking center stage",
+          "Paul shifts from personal testimony into a civic appeal to Roman elders",
+          "Discussion of the resurrection pauses until the final chapters of the letter",
+        ],
         correctIndex: 1,
-        explanation: "Self-reliance exhausts the soul; the Spirit sets it free.",
+        explanation: "In Romans 7, 'I/me/my' dominates roughly forty times while the Spirit appears only once; in Romans 8, the Spirit bursts forward roughly twenty times as the source of life and freedom.",
       },
       {
         prompt: "What does the Greek legal term 'katakrima' in Romans 8:1 declare gone forever?",
-        options: ["Painful memories", "Condemnation / penal verdict for sin", "Temptation", "Earthly work"],
+        options: [
+          "All memory of past mistakes during the present earthly pilgrimage",
+          "Condemnation and the final penal verdict for sin",
+          "Every experience of inward grief or spiritual conflict before heaven",
+          "The ongoing call to walk according to the Spirit's righteous leading",
+        ],
         correctIndex: 1,
-        explanation: "In Christ, the verdict is settled permanently.",
+        explanation: "Greek *katakrima* denotes a binding penal sentence carried out upon a guilty defendant; in Christ Jesus, zero condemning verdict remains (Rom 8:1).",
       },
     ],
     reflectionPrompt: "Where do you sense yourself living in Romans 7 willpower instead of resting in Romans 8:1?",
@@ -917,15 +1087,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Why did Paul call a crucified Messiah a 'stumbling block to Jews and foolishness to Greeks'?",
-        options: ["Nobody knew what wood was", "Jews expected triumphant royal power; Greeks prized philosophical dignity—crucifixion mocked both", "It wasn't preached publicly", "Only sailors understood it"],
+        options: [
+          "First-century audiences assumed the cross was strictly a Galilean metaphor",
+          "Jews sought triumphant power and Greeks prized eloquence, both offended by a cross",
+          "Apostles preached the message privately inside closed household assemblies",
+          "Roman law prohibited mentioning capital punishment inside civic forums",
+        ],
         correctIndex: 1,
-        explanation: "The cross radically dismantles every human ladder of pride.",
+        explanation: "In the ancient world, crucifixion was the degrading execution reserved for rebel slaves. A crucified Messiah shattered both Jewish messianic triumphalism (*skandalon*) and Greek pride in wisdom (*mōria*).",
       },
       {
         prompt: "What archaeological artifact illustrates early pagan mockery of the cross?",
-        options: ["Alexamenos graffito in Rome", "Cyrus Cylinder", "Tel Dan Stele", "Dead Sea Isaiah Scroll"],
+        options: [
+          "The Alexamenos graffito found in Rome",
+          "The Cyrus Cylinder from Babylon",
+          "The Tel Dan Stele from northern Israel",
+          "The Great Isaiah Scroll from Qumran",
+        ],
         correctIndex: 0,
-        explanation: "It vividly confirms the offense—and courage—of early believers.",
+        explanation: "Carved on Rome's Palatine Hill (c. AD 200), the Alexamenos graffito mocks a Christian worshiping a crucified figure, vividly illustrating how scandalous the cross appeared to pagan society.",
       },
     ],
     reflectionPrompt: "Where do cultural ideals of status still tempt us to sanitize or soften the scandal of the cross?",
@@ -968,15 +1148,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Why does God intentionally place His Gospel treasure inside cheap 'jars of clay'?",
-        options: ["To prove the all-surpassing power belongs to God, not us", "He ran out of gold", "To hide the light", "By accident"],
+        options: [
+          "To show that the all-surpassing power belongs to God, not us",
+          "To imply that physical weakness diminishes the honor of Gospel service",
+          "To conceal the truth from hostile civic officials until later centuries",
+          "To mirror the ascetic ideal of despising ordinary material creation",
+        ],
         correctIndex: 0,
-        explanation: "Fragility redirects every ounce of applause straight to Jesus.",
+        explanation: "Disposable clay pots (*ostrakinos*) underscore that the radiant power of the Gospel originates in God rather than polished human strength (2 Cor 4:7).",
       },
       {
         prompt: "Which Old Testament event does 2 Corinthians 4:6 echo directly?",
-        options: ["Genesis 1:3 ('Let light shine out of darkness')", "The tower of Babel", "Noah's raven", "Solomon's fleet"],
+        options: [
+          "God speaking light out of darkness at creation",
+          "God confounding human pride at the tower of Babel",
+          "God guiding Noah's ark safely above the floodwaters",
+          "God filling Solomon's Temple with a shining cloud",
+        ],
         correctIndex: 0,
-        explanation: "Conversion is literally a fresh New-Creation miracle.",
+        explanation: "Paul links Genesis 1:3 directly to conversion: the Creator who spoke physical light into darkness shines His light into human hearts to reveal Christ's glory.",
       },
     ],
     reflectionPrompt: "How might God want to shine right through a 'crack' you've been trying to hide?",
@@ -1019,15 +1209,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What remarkable literary feature characterizes Ephesians 1:3–14 in original Greek?",
-        options: ["It is a single soaring 200+ word sentence of praise", "It is an alphabetical poem", "It has no verbs", "It is written in Aramaic"],
+        options: [
+          "It forms a single unbroken sentence of praise exceeding two hundred words",
+          "It follows a strict Hebrew acrostic pattern using the alphabet",
+          "It omits all verbs in order to imitate ancient Roman inscriptions",
+          "It alternates between Aramaic prayers and Greek historical prose",
+        ],
         correctIndex: 0,
-        explanation: "English translators add periods purely to help readers breathe.",
+        explanation: "In Greek, Ephesians 1:3–14 flows as one continuous 200+ word eulogy (exact count varies slightly by edition) celebrating the Father, Son, and Spirit.",
       },
       {
         prompt: "What does Greek 'arrabōn' ('guarantee / deposit') signify about the Holy Spirit?",
-        options: ["A temporary loan", "A binding down payment guaranteeing full future inheritance", "A fine", "A symbol only"],
+        options: [
+          "A provisional loan withdrawn whenever believers stumble in weakness",
+          "A binding down payment guaranteeing the full future inheritance",
+          "A symbolic certificate replacing actual participation in Christ",
+          "An optional endowment granted exclusively to mature church elders",
+        ],
         correctIndex: 1,
-        explanation: "In Paul's day it meant a legal earnest-deposit; modern Greek later adopted the word for an engagement ring.",
+        explanation: "Greek *arrabōn* denotes a legal earnest-deposit obligating full completion of the purchase—a term that later evolved into the modern Greek word for an engagement ring.",
       },
     ],
     reflectionPrompt: "Read vv. 3–14 aloud and underline every occurrence of 'in Christ / in Him.' How does that anchor identity?",
@@ -1070,15 +1270,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What everyday Roman legal document lies behind 'record of debt' (*cheirographon*) in v. 14?",
-        options: ["A handwritten signed IOU", "A wedding invite", "A city map", "A library card"],
+        options: [
+          "A handwritten signed certificate of debt",
+          "A civic census scroll listing free citizens",
+          "A formal marriage contract between households",
+          "A magistrate's decree announcing public games",
+        ],
         correctIndex: 0,
-        explanation: "Jesus completely erased the legal claim standing against us.",
+        explanation: "Greek *cheirographon* referred to a handwritten IOU acknowledging debt. In Colossians 2:14, Christ cancels the record standing against us and nails it to the cross.",
       },
       {
         prompt: "What military spectacle does Paul invert in Colossians 2:15?",
-        options: ["A Roman triumphal victory parade—here starring the *cross* as Christ's trophy", "A naval blockade", "A chariot accident", "A border treaty"],
+        options: [
+          "A Roman triumphal parade, showing the cross as Christ's victory",
+          "A drawn-out naval siege sealing off an enemy Mediterranean port",
+          "A ceremonial truce dividing disputed provinces between two kings",
+          "A private senate oath rewarding soldiers after border skirmishes",
+        ],
         correctIndex: 0,
-        explanation: "Calvary publicly disarmed dark powers in Christ's victory.",
+        explanation: "Greek *thriambeuō* evokes a Roman general's public triumph; what looked like shameful execution was Christ disarming and leading dark powers in defeat.",
       },
     ],
     reflectionPrompt: "Where are you tempted to add extra 'rules or rituals' as if Jesus' fullness needed patching?",
@@ -1121,15 +1331,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What reason does 2 Peter 3:9 give for the Lord's apparent 'slowness' in returning?",
-        options: ["He lost track of time", "He is patient, not wanting anyone to perish, giving space for repentance", "He changed His mind", "He forgot His promise"],
+        options: [
+          "God remains uncertain regarding the exact hour of final judgment",
+          "He is patient, not wanting anyone to perish, allowing time to repent",
+          "The apostles misread the original covenant promise about the return",
+          "Creation must achieve moral perfection before Christ appears again",
+        ],
         correctIndex: 1,
-        explanation: "Every extra sunrise represents wide-open saving patience.",
+        explanation: "Twice in 2 Peter 3 (vv. 9, 15), Peter reframes the seeming delay not as neglect, but as saving patience holding the door of repentance wide open.",
       },
       {
         prompt: "What does Peter say characterizes the promised new heavens and new earth (v. 13)?",
-        options: ["'The home of righteousness'", "Endless fog", "An empty void", "Another flood"],
+        options: [
+          "The home of righteousness",
+          "A realm beyond physical earth",
+          "A refuge before another flood",
+          "A quiet void awaiting angels",
+        ],
         correctIndex: 0,
-        explanation: "God's renewal rescues creation into lasting justice and peace.",
+        explanation: "Rather than erasing creation into nothing, God refines and restores it as 'the home of righteousness' (2 Pet 3:13).",
       },
     ],
     reflectionPrompt: "How does viewing God's patience as *salvation* change how you pray for people far from faith?",
@@ -1172,15 +1392,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Greek word 'potapēn' in 1 John 3:1 literally marvel at?",
-        options: ["'How expensive?'", "'From what other world/country is such astonishing love?'", "'How old?'", "'How quiet?'"],
+        options: [
+          "How steeply priced was this gift for the covenant household",
+          "From what other world or country does such astonishing love come",
+          "How many generations have waited for this promised renewal",
+          "How strictly guarded must this blessing remain among believers",
+        ],
         correctIndex: 1,
-        explanation: "It is amazed wonder at God's unearthly adopting love.",
+        explanation: "Greek *potapēn* (1 John 3:1) expresses amazed wonder—literally asking from what foreign realm God's adopting love comes, echoing the disciples' awe in Matthew 8:27.",
       },
       {
         prompt: "How does 1 John 3:16–18 define genuine Christian love?",
-        options: ["Warm feelings alone", "Action and truth—sacrificial generosity modeled on Christ's cross", "Private journals only", "Memorizing slogans"],
+        options: [
+          "Private inward sympathy expressed without disturbing personal comfort",
+          "Action and truth, modeled on Christ's sacrificial self-giving",
+          "Accurate doctrinal confession detached from tangible neighbor care",
+          "Formal public charity offered strictly to gain community respect",
+        ],
         correctIndex: 1,
-        explanation: "Real love always leaves fingerprints on tangible human need.",
+        explanation: "Mirroring John 3:16, 1 John 3:16–18 insists that authentic love moves past words and speech into concrete sacrificial care.",
       },
     ],
     reflectionPrompt: "Where can your love move this week from 'words and speech' into concrete 'action and truth'?",
@@ -1223,15 +1453,25 @@ export const ADVANCED_PART_3: Lesson[] = [
     quiz: [
       {
         prompt: "Which massive Exodus 33:20 limitation is triumphantly reversed in Revelation 22:4?",
-        options: ["Eating manna", "'No one can see My face and live' → 'They will see His face.'", "Crossing the Jordan", "Playing trumpets"],
+        options: [
+          "No one could eat manna forever yields to endless feasting in Egypt",
+          "No one can see God's face and live yields to seeing His face directly",
+          "No outsider could cross the Jordan yields to annual pilgrimages",
+          "No priest could enter weekly yields to perpetual temple sacrifice",
+        ],
         correctIndex: 1,
-        explanation: "Every veil and barrier between Creator and redeemed humanity is gone forever.",
+        explanation: "Revelation 22:4 triumphantly reverses Exodus 33:20: the curse is gone, the veil is lifted, and redeemed humanity beholds God's face directly.",
       },
       {
         prompt: "What note does the entire 66-book Bible close on in Revelation 22:21?",
-        options: ["A harsh warning only", "'The grace of the Lord Jesus be with all. Amen!'", "Silence", "A list of laws"],
+        options: [
+          "A solemn final warning barring outsiders from approaching the throne",
+          "A benediction proclaiming the grace of the Lord Jesus for all",
+          "A closing liturgical checklist summarizing the covenant ordinances",
+          "A prophetic timeline estimating the remaining years of the age",
+        ],
         correctIndex: 1,
-        explanation: "From Genesis to Revelation, grace has the very last word.",
+        explanation: "Scripture closes with 'The grace of the Lord Jesus be with all. Amen' (Rev 22:21)—giving grace the very last word from Genesis to Revelation.",
       },
     ],
     reflectionPrompt: "Tracing Genesis 1–3 side by side with Revelation 22, which restored gift fills you with the deepest hope?",

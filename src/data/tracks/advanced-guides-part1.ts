@@ -83,14 +83,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader insists Genesis 1:14 teaches astrology because God created the sun, moon, and stars as 'signs.' How does immediate context correct this reading?",
       options: [
-        "Genesis 1:14 pairs 'signs' with mōʿăḏîm (appointed worship seasons), demoting the luminaries to timekeeping lamps rather than deities ruling human fate.",
-        "The word 'signs' refers exclusively to apocalyptic eclipses described in the Book of Revelation and carries no agricultural meaning in Torah.",
-        "Genesis 1 originally condemned sun and moon worship only after Israel returned from the Babylonian exile during the Persian period.",
-        "Ancient readers lacked lunar calendars, so 'seasons' simply meant random weather shifts unrelated to Israel's liturgical feast cycle.",
+        "It pairs signs with appointed worship seasons, treating the luminaries strictly as timekeepers rather than deities ruling human fate.",
+        "It reserves the term signs strictly for rare eclipses announcing royal transitions, leaving ordinary feasts to lunar custom.",
+        "It adapts earlier Mesopotamian star lore temporarily so Israelites can mark harvest times before later prophets ban calendars.",
+        "It describes the luminaries as celestial messengers whose fixed orbits symbolically anticipate the twelve tribal banners.",
       ],
       correctIndex: 0,
       explanation:
-        "Reading Genesis 1 within its Pentateuchal context shows luminaries aren't named 'sun' and 'moon' (avoiding deity names Shamash/Sin) and serve God's mōʿăḏîm calendar—never as cosmic arbiters of destiny (cf. Deut 4:19).",
+        
+        "Reading Genesis 1 within its Pentateuchal context shows luminaries aren't named 'sun' and 'moon' (avoiding deity names Shamash/Sin) and serve God's mōʿăḏîm (appointed worship seasons) calendar—never as cosmic arbiters of destiny (cf. Deut 4:19).",
       kind: "hermeneutics",
       connectionRef: "Deut 4:19",
     },
@@ -173,14 +174,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A commentator treats Genesis 3:15 as nothing more than an explanation for why humans dislike snakes. What canonical clue signals a deeper redemptive promise?",
       options: [
-        "Hebrew syntax in 3:15 uses a rare Babylonian loanword that exclusively denotes military empires rather than biological reptiles.",
-        "The shift from collective hostility to a singular masculine pronoun ('He' shall crush your head) frames an ongoing moral conflict traced throughout Genesis's genealogies and fulfilled in Christ.",
-        "Genesis 3:21 requires Adam and Eve to sacrifice snakes annually, confirming the serpent stands for sacrificial guilt rather than evil.",
-        "The cherubim stationed in 3:24 appear only in Ezekiel's visions, so 3:15 must have been intended solely for exilic readers.",
+        "The Hebrew parallelism keeps the struggle purely metaphorical, describing humanity's enduring caution around dangerous wilderness creatures.",
+        "The shift to a singular masculine pronoun frames an ongoing conflict traced through the genealogies and fulfilled in Christ.",
+        "The surrounding verse makes the enmity strictly about Adam and Eve's lifelong exclusion from Eden rather than future descendants.",
+        "The wording anticipates Israel's later conflicts with Canaanite neighbors whose royal banners routinely featured serpent imagery.",
       ],
       correctIndex: 1,
       explanation:
-        "While biological imagery is vivid, Moses structures Genesis around the 'seed' (zeraʿ) line—tracing enmity from Abel and Seth down to Judah and David—which Romans 16:20 and Revelation 12:9 explicitly link to Satan's defeat in Christ.",
+        
+        "While biological imagery is vivid, Moses structures Genesis around the 'seed' (zeraʿ) line—tracing enmity from Abel and Seth down to Judah and David—with the shift to a singular masculine pronoun ('He' shall crush your head) culminating in Romans 16:20 and Revelation 12:9.",
       kind: "hermeneutics",
       connectionRef: "Rom 16:20",
     },
@@ -254,14 +256,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches that Genesis 4 proves God simply prefers meat offerings over grain offerings and rejects vegetarian worship. Why does that misread the text?",
       options: [
-        "Genesis 4:3–5 never mentions grain; Cain actually offered bruised livestock that failed Leviticus's blemish requirements.",
-        "Ancient Near Eastern farmers were forbidden from entering temples during harvest season, explaining God's refusal of crops.",
-        "God accepts Abel and his offering together—and Leviticus 2 later commands grain offerings—pointing to the worshipper's faith and heart posture (cf. Heb 11:4).",
-        "Abel's name literally means 'altar,' signaling that his death was required before grain could ever be sanctified.",
+        "The narrative leaves the motive unspoken on purpose, emphasizing God's freedom to choose one brother over the other without reason.",
+        "Ancient covenant meals required shedding blood at every altar, making unbloodied grain unacceptable before Sinai regulated it.",
+        "God accepts Abel and his offering together, and later Torah commands grain offerings, pointing to the worshipper's faith and heart.",
+        "Abel brought the firstborn portion from his flock while Cain waited too long after harvest, making the delay the sole offense.",
       ],
       correctIndex: 2,
       explanation:
-        "Notice the careful wording: 'the LORD had regard for Abel and for his offering' (4:4). Later Torah warmly embraces grain offerings (Lev 2), showing the issue was Cain's resentful heart—not botany.",
+        
+        "Notice the careful wording: 'the LORD had regard for Abel and for his offering' (Gen 4:4). Later Torah warmly embraces grain offerings (Lev 2), showing the issue was Cain's resentful heart and lack of faith (cf. Heb 11:4)—not botany or meat versus crops.",
       kind: "hermeneutics",
       connectionRef: "Lev 2:1–2",
     },
@@ -335,14 +338,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A sermon claims Genesis 9:13 means the rainbow is solely a reminder for humans to behave better so God will not flood the earth again. How does the grammar of 9:15–16 correct that?",
       options: [
-        "Genesis 9:16 applies the rainbow only to Israel's twelve tribes rather than to Noah's broader post-flood descendants.",
-        "Hebrew syntax in 9:15 actually commands Noah to sacrifice a lamb every time a rainbow appears to renew the peace.",
-        "The promise in 9:11 expires once human populations exceed the carrying capacity of the Mesopotamian plain.",
-        "God explicitly makes the covenant unconditional and says 'I will see it and remember'—the bow signs His own self-binding mercy, not human merit.",
+        "The bow reminds creation of the boundary between ordered land and chaotic waters, warning humanity to keep moral watch.",
+        "The text ties the sign to Noah's ongoing stewardship of the animals, implying future mercy depends on preserving creation.",
+        "The promise functions as a conditional truce requiring each generation to renew the altar sacrifice instituted in chapter eight.",
+        "God makes the covenant unconditional and pledges to remember it Himself, signing His own self-binding mercy rather than human merit.",
       ],
       correctIndex: 3,
       explanation:
-        "Genesis 9 is a unilateral creation charter: zero conditions are attached to preserving the earth from another global flood. God pledges His own memory to reassure anxious creatures.",
+        
+        "Genesis 9:15–16 records God saying 'I will see it and remember'—making it a unilateral creation charter with zero conditions attached to preserving the earth from another global flood. God pledges His own memory to reassure anxious creatures.",
       kind: "hermeneutics",
       connectionRef: "Isa 54:9",
     },
@@ -407,14 +411,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone reads Genesis 11:6–8 as proof that God fears human technology and opposes scientific cooperation. What literary detail exposes that misread?",
       options: [
-        "God specifically condemned the chemical formula of bitumen because it polluted the Tigris and Euphrates rivers.",
-        "Verse 4 reveals the builders' real sin was defying God's mandate to fill the earth in order to consolidate prideful control and 'make a name' for themselves.",
-        "The narrative celebrates brickmaking in Genesis 10 as a lost craft that Israel was supposed to recreate in Solomon's temple.",
-        "Babel's scattering only affected farmers while engineers retained one shared scientific language.",
+        "The narrator critiques urban life in general, implying faithful covenant families should remain nomadic herdsmen like the patriarchs.",
+        "Verse 4 exposes the builders' prideful refusal to fill the earth, choosing centralized control to make a name for themselves.",
+        "The chapter warns mainly against building tall sanctuaries without waiting for explicit architectural blueprints from God.",
+        "The scattering serves purely to explain linguistic diversity in Mesopotamia rather than to pass moral judgment on the builders.",
       ],
       correctIndex: 1,
       explanation:
-        "Genre and narrative placement matter: Genesis 11 follows Genesis 10's Table of Nations and sets up 12:2's grace-given name. The issue isn't masonry or science—it's autonomous empire refusing God's command to disperse.",
+        
+        "Genre and narrative placement matter: Genesis 11 follows Genesis 10's Table of Nations and sets up 12:2's grace-given name. The issue isn't masonry or science—it's autonomous empire refusing God's command to disperse and attempting to 'make a name' apart from Him.",
       kind: "hermeneutics",
       connectionRef: "Gen 12:2",
     },
@@ -479,14 +484,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Many readers treat Genesis 12:2 ('I will bless you') as a promise of private comfort and material hoarding. What grammatical link in the same verse challenges that?",
       options: [
-        "The imperative 'and be a blessing' makes Abram's blessing instrumental—given as a conduit to reach 'all the families of the earth' (v. 3).",
-        "Hebrew blessings in Genesis applied exclusively to priests and excluded merchants or pastoral nomads like Abram.",
-        "Verse 7 cancels verse 3 by narrowing the covenant permanently to physical geography without regard to surrounding nations.",
-        "The word 'great' refers solely to land acreage rather than relational influence among diverse peoples.",
+        "The command to be a blessing makes Abram's favor instrumental, given as a conduit reaching every family on earth.",
+        "The promise refers mainly to Abram's material wealth serving as visible proof of divine favor to neighboring tribes.",
+        "The wording limits blessing to physical heirs while offering surrounding peoples only peaceful trade alliances.",
+        "The clause describes a future reward granted after Abram's family settles safely inside Canaan and builds an altar.",
       ],
       correctIndex: 0,
       explanation:
-        "Election in Scripture is never favoritism for hoarding; it is missionary vocation. Paul builds his entire Gentile-inclusion argument in Galatians 3:8 directly on this 'to all nations' hinge.",
+        
+        "Election in Scripture is never favoritism for hoarding; it is missionary vocation. The imperative 'and be a blessing' connects directly to 'all the families of the earth' (Gen 12:3), forming the hinge Paul uses in Galatians 3:8.",
       kind: "hermeneutics",
       connectionRef: "Gal 3:8",
     },
@@ -551,14 +557,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers conclude from Hebrews 7:3 ('without father or mother, without genealogy') that Melchizedek was literally a non-human angel with no earthly birth. How does Genesis 14 discipline that reading?",
       options: [
-        "Genesis 14 says Melchizedek vanished in a pillar of cloud immediately after eating, confirming angelic identity.",
-        "Hebrew narrative uses 'king of Salem' solely as an idiom for invisible heavenly beings who visit patriarchs.",
-        "Second Temple inscriptions at Urusalim explicitly forbid mortals from ever offering bread or wine outside temples.",
-        "Genesis 14 presents him as a real Canaanite priest-king of Salem; Hebrews 7 uses the deliberate *literary silence* of Genesis (no recorded parents or death) as a typological pointer to Christ's eternal priesthood.",
+        "Genesis 14 portrays him as a mysterious heavenly figure whose brief appearance previews later angelic visitors in chapter eighteen.",
+        "Genesis 14 uses Salem as a symbolic name for an eternal sanctuary rather than a literal city in the Canaanite hill country.",
+        "Genesis 14 omits his lineage simply because scribes lost the older tribal records before compiling the patriarchal narratives.",
+        "Genesis 14 depicts a real human priest-king of Salem, and Hebrews reads that deliberate silence as a typological pointer.",
       ],
       correctIndex: 3,
       explanation:
-        "In a book overflowing with genealogies, omitting Melchizedek's parentage is stunning. Sound hermeneutics distinguishes historical reality (an actual human priest-king) from Hebrews' inspired typological reading of the narrative's silence.",
+        
+        "In a book overflowing with genealogies, omitting Melchizedek's parentage and death is striking. Sound hermeneutics distinguishes historical reality (an actual human priest-king of Salem) from Hebrews 7's inspired typological reading of Genesis's deliberate literary silence pointing to Christ's eternal priesthood.",
       kind: "hermeneutics",
       connectionRef: "Heb 7:3",
     },
@@ -632,14 +639,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Someone argues that Genesis 15 proves God approves of conquering innocent populations arbitrarily because He promises Canaan to Abram's heirs. Which verse inside this exact passage refutes that?",
       options: [
-        "Verse 10 explains that birds of prey signaled the immediate moral collapse of Canaanite agriculture before Abram even arrived.",
-        "Verse 18 narrows the borders exclusively to uninhabited desert plains so no existing nations would ever be displaced.",
-        "Verse 16 explicitly delays Israel's possession for four generations because 'the iniquity of the Amorites is not yet complete,' demonstrating God's measured, patient justice.",
-        "Verse 12 shows Abram woke up and negotiated a peaceful land purchase agreement with every Amorite city-king listed.",
+        "Verse 14 explains that Abram's heirs must first endure Egyptian hardship so they will appreciate the gift of the land.",
+        "Verse 18 frames the land grant strictly around existing borders among kin nations rather than displacing innocent populations.",
+        "Verse 16 delays possession four generations until Amorite iniquity matures, revealing God's patient and measured justice.",
+        "Verse 12 presents the prophecy as a symbolic dream of future stability rather than a literal judgment on local city-states.",
       ],
       correctIndex: 2,
       explanation:
-        "Ignoring Genesis 15:16 flattens the moral timeline of Scripture. God waits over four centuries—neither ignoring injustice nor acting rashly—before judicial judgment arrives.",
+        
+        "Ignoring Genesis 15:16 ('the iniquity of the Amorites is not yet complete') flattens the moral timeline of Scripture. God waits over four centuries—neither ignoring injustice nor acting rashly—before judicial judgment arrives.",
       kind: "hermeneutics",
       connectionRef: "Jer 34:18",
     },
@@ -713,14 +721,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A Bible study teaches that Abraham 'talked a reluctant, harsh God into being merciful' in Genesis 18. Why does the narrative actually reveal the exact opposite?",
       options: [
-        "God Himself initiated the conversation in v. 17 to draw Abraham into compassionate prayer, and God said yes to every single reduction until *Abraham* stopped asking at ten.",
-        "The Hebrew word for 'sparing' really means delaying destruction by twenty-four hours so Lot could pack extra livestock.",
-        "God never actually heard Abraham's final two requests because the angels departed early toward Sodom in v. 22.",
-        "Abraham was actually pleading on behalf of the city's livestock rather than its righteous human citizens.",
+        "God initiates the dialogue in verse 17 and agrees to every single reduction until Abraham himself stops asking at ten.",
+        "God grants Abraham's bargaining reluctantly as a concession to hospitality while preserving His fixed verdict on Sodom.",
+        "God tests Abraham to see if he will defend Lot firmly without compromising divine justice for Sodom.",
+        "God responds mainly to the angels' favorable report rather than to Abraham's persistent intercession.",
       ],
       correctIndex: 0,
       explanation:
-        "Genesis 18:17–33 unveils a God far more eager to spare than we imagine—training Abraham to share His own judicial heart. God's yes outlasted Abraham's boldness.",
+        
+        "Genesis 18:17–33 unveils a God far more eager to spare than we imagine—initiating the conversation to train Abraham in sharing His own judicial heart. God's yes outlasted Abraham's boldness, stopping only when Abraham stopped at ten.",
       kind: "hermeneutics",
       connectionRef: "Jas 2:23",
     },
@@ -794,14 +803,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Critics sometimes claim Genesis 22 endorses blind, unreasoning cruelty. What detail in the opening sentence and in v. 5 provides the essential hermeneutical key?",
       options: [
-        "Abraham secretly planned to sacrifice a wild goat from the start and only played along to impress his two young servants.",
-        "Verse 1 flags the scene explicitly for the reader as a 'test' (not a perpetual command), and Abraham's promise 'we will return' (v. 5) reflects trust in God's covenant fidelity—even resurrection (Heb 11:19).",
-        "Isaac was unaware of the covenant promise, so the test evaluated solely whether Sarah would protest the three-day trip.",
-        "In Mesopotamian law, testing a father's loyalty automatically freed the son from every later inheritance obligation.",
+        "Abraham speaks carefully to calm the young servants while hiding the tragic command until he learns God's purpose.",
+        "Verse 1 flags the event as a singular test, and Abraham's words in verse 5 voice trust in covenant fidelity.",
+        "The scene echoes royal customs where parents dedicate a firstborn symbolically before redeeming them with stock.",
+        "Isaac's quiet obedience forms the real focus of the scene, showing how covenant children submit to parental trust.",
       ],
       correctIndex: 1,
       explanation:
-        "Reading narrative clues carefully matters: the narrator signals 'God tested Abraham' upfront so readers never mistake a singular redemptive test for a moral norm—and God halts the act explicitly because He provides the substitute.",
+        
+        "Reading narrative clues carefully matters: the narrator signals 'God tested Abraham' upfront (Gen 22:1) so readers never mistake a singular redemptive test for a moral norm—and Abraham's promise 'we will return' (v. 5) reflects trust in God's covenant fidelity, even resurrection (Heb 11:19).",
       kind: "hermeneutics",
       connectionRef: "Heb 11:19",
     },
@@ -875,14 +885,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A devotional turns Jacob's ladder into a moral checklist ('each rung is a spiritual discipline we must climb to earn God's presence'). How does Genesis 28:13–15 overturn that allegory?",
       options: [
-        "Jacob actually climbed halfway up the stairway during the dream before God rewarded him with the Abrahamic blessing.",
-        "The angels descend before ascending, proving humans must wait for prophets to build the lower rungs manually.",
-        "Jacob never climbs a single step—he stays asleep on a rock while YHWH freely initiates the vision and gives unconditional 'I will' promises.",
-        "The stone pillow was originally carved with ten commandments summarizing the virtues needed to enter Bethel.",
+        "The stairway illustrates the gradual maturity required as a young patriarch grows from deception into steady covenant obedience.",
+        "The descending and ascending angels show that prayers must rise through faithful worship before God sends His reassuring promises.",
+        "Jacob sleeps passively on a stone while God freely initiates the vision and delivers unconditional promises of His presence.",
+        "The vision marks Bethel as the only sacred threshold where Israel's later priests may bring vows during seasons of exile.",
       ],
       correctIndex: 2,
       explanation:
-        "Moralizing narratives into self-improvement ladders flips grace upside down. Notice the grammar: Jacob is fleeing Esau, and God declares 'I am with you' before Jacob makes a single vow.",
+        
+        "Moralizing narratives into self-improvement ladders flips grace upside down. Notice the grammar of Genesis 28:13–15: Jacob is fleeing Esau and never climbs a single step—God declares 'I am with you' and gives unconditional 'I will' promises before Jacob makes a single vow.",
       kind: "hermeneutics",
       connectionRef: "John 1:51",
     },
@@ -947,14 +958,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Someone teaches from Genesis 32:28 ('you have striven and prevailed') that stubbornly demanding your own way forces God to grant whatever you ask. What prophetic commentary corrects this?",
       options: [
-        "Genesis 32:31 records that Jacob refused to meet Esau afterwards, proving his prayer failed to transform his courage.",
-        "The Hebrew word for 'prevail' applies solely to literal athletic wrestling matches held during Canaanite harvest festivals.",
-        "Moses omitted the prayer itself because ancient scribes considered weeping beneath the dignity of a tribal patriarch.",
-        "Hosea 12:4 clarifies Jacob 'prevailed' by weeping and seeking favor—and Jacob's dislocated hip proves he clung in helpless surrender, not self-willed mastery.",
+        "The text portrays stubborn persistence as a commendable trait that distinguishes Israel's patriarchs from more timid neighboring ancestors.",
+        "The night struggle functions primarily as a dream-like allegory of Jacob's inner guilt over deceiving Isaac and fleeing Esau.",
+        "The new name celebrates Jacob's physical endurance until daybreak, showing God prizes bold determination over cautious reverence.",
+        "Hosea clarifies Jacob prevailed by weeping and pleading for favor, and his dislocated hip shows clinging surrender rather than forceful mastery.",
       ],
       correctIndex: 3,
       explanation:
-        "Comparing Scripture with Scripture guards against triumphalist misreadings. A single touch disables Jacob's strength; true prevailing in prayer is broken clinging until blessing dawns.",
+        
+        "Comparing Scripture with Scripture guards against triumphalist misreadings. Hosea 12:4 clarifies that Jacob 'prevailed' by weeping and seeking favor, and his dislocated hip confirms he clung in helpless surrender until blessing dawned.",
       kind: "hermeneutics",
       connectionRef: "Hos 12:4",
     },
@@ -1028,14 +1040,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Many readers wonder why Genesis suddenly pauses the Joseph story to devote 17 verses—the longest speech in Genesis—to Judah. What literary purpose anchors this placement?",
       options: [
-        "It demonstrates the moral transformation that heals Jacob's fractured family and prepares readers for why the royal messianic scepter goes to Judah (Gen 49:10) rather than Joseph.",
-        "Moses inserted Judah's speech later solely to justify tax exemptions given to Judah's tribe during the wilderness journey.",
-        "Joseph actually lacked legal authority in Egypt, so Judah needed a formal rhetorical appeal to release all eleven brothers.",
-        "Hebrew narrative required the oldest living son present in court to deliver the longest closing argument automatically.",
+        "It marks the moral shift healing Jacob's fractured family and prepares readers for why royal leadership passes to Judah.",
+        "It highlights Jacob's advanced age so readers sympathize with Benjamin's vulnerability before Joseph finally ends the test.",
+        "It provides a formal courtroom defense arguing that Egyptian grain tariffs applied unfairly against the visiting brothers.",
+        "It slows the narrative pacing deliberately to emphasize Joseph's restraint before revealing his true identity to the family.",
       ],
       correctIndex: 0,
       explanation:
-        "Recognizing structural architecture unlocks Genesis: the Joseph cycle isn't just about Joseph—it resolves the brotherhood crisis and traces the worthy line of Messiah through Judah's repentance.",
+        
+        "Recognizing structural architecture unlocks Genesis: the Joseph cycle isn't just about Joseph—Judah's sacrificial appeal resolves the brotherhood crisis and prepares why the royal messianic scepter goes to Judah (Gen 49:10) rather than Joseph.",
       kind: "hermeneutics",
       connectionRef: "Gen 37:26–27",
     },
@@ -1100,14 +1113,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A literalist insists Genesis 49:11 means the Messiah will literally do laundry in grape juice and waste expensive grapevines on donkeys. How does Hebrew poetry guide us?",
       options: [
-        "Early Hebrew vintners used fermented wine exclusively as detergent because clean well water was unavailable in Canaan.",
-        "Poetic hyperbole depicts overwhelming messianic abundance and shalom—an Edenic reign so rich that even ordinary life overflows with joy.",
-        "Genesis 49:11 actually warns Judah against drunkenness during royal coronation feasts in Jerusalem.",
-        "Linking a donkey to a vine was a legal boundary marker signifying total transfer of orchard ownership to Levi.",
+        "The imagery reflects standard courtly praise spoken over every eldest tribe in Israel without carrying royal or messianic weight.",
+        "Poetic hyperbole depicts overwhelming messianic abundance and peace, an Edenic reign so rich that ordinary life overflows with joy.",
+        "The verse warns future kings against extravagant luxury, hinting that prosperous vineyards could tempt Judah toward excess.",
+        "The wording describes a seasonal harvest festival in Hebron where abundant grapes temporarily depressed ordinary village prices.",
       ],
       correctIndex: 1,
       explanation:
-        "Genre awareness is essential in Genesis 49: Jacob's blessings are elevated Hebrew poetry. Tying a colt to a prized vine paints unimaginable prosperity—the opposite of scarcity and curse.",
+        
+        "Genre awareness is essential in Genesis 49: Jacob's blessings are elevated Hebrew poetry. Tying a colt to a prized vine and washing robes in wine paint unimaginable abundance and shalom—the opposite of scarcity and curse.",
       kind: "hermeneutics",
       connectionRef: "Zech 9:9",
     },
@@ -1181,14 +1195,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Some readers portray Satan in Job 1 as an equal rival god acting independently of YHWH's sovereignty. What details inside Job 1:6–12 refute that dualism?",
       options: [
-        "The title 'sons of God' refers solely to mortal prophets traveling to Jerusalem to present annual harvest reports.",
-        "Job secretly prayed for the Accuser's appearance, proving human permission was required before any loss could occur.",
-        "Ha-śāṭān must appear before YHWH, cannot touch anything outside explicit divine permission ('only do not stretch out your hand'), and remains strictly leashed.",
-        "The whirlwind in chapter 1 destroys the heavenly council permanently so no further accusations can ever be spoken.",
+        "The heavenly council scene functions as ancient poetic staging rather than a description of actual spiritual accountability before God.",
+        "The Accuser acts on his own initiative to seize Job's wealth, forcing God to respond afterward to restore balance.",
+        "The Accuser must appear before God, acts only within explicit divine limits, and remains strictly subordinate throughout the scene.",
+        "The opening chapters depict a temporary stalemate between blessing and suffering that God resolves only inside the whirlwind speeches.",
       ],
       correctIndex: 2,
       explanation:
-        "Biblical theology never teaches symmetrical dualism (good god vs. equal evil god). In Job's courtroom scene, the Accuser is a subordinate prosecutor bound firmly within God's moral limits.",
+        
+        "Biblical theology never teaches symmetrical dualism (good god vs. equal evil god). In Job's courtroom scene, ha-śāṭān must appear before YHWH and cannot touch anything outside explicit divine permission ('only do not stretch out your hand', Job 1:12).",
       kind: "hermeneutics",
       connectionRef: "Jas 5:11",
     },
@@ -1253,14 +1268,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A study note assumes Job 19:25 uses the exact fully-developed New Testament systematic theology of Jesus' incarnation and empty tomb. What more disciplined reading respects progressive revelation?",
       options: [
-        "Job's text proves Hebrew poets in Uz possessed written copies of the Gospels centuries prior to Bethlehem.",
-        "The word gōʾēl in Job refers strictly to a bronze statue carved beside tombs to ward off grave robbers.",
-        "Job 19:25 originally celebrated Job's three friends finally realizing they owed him financial restitution.",
-        "Within his own suffering, Job cries out for a faithful legal Vindicator/Redeemer who outlives decay; the New Testament later fills that open-ended longing completely in the risen Christ.",
+        "The verse expresses purely poetic confidence that Job will recover his lost health and win public acquittal from his friends.",
+        "The passage reveals Job already held explicit New Testament doctrine concerning the Messiah's incarnation and empty tomb.",
+        "The Hebrew term refers strictly to a living human relative who will avenge Job's reputation after his burial in Uz.",
+        "Job cries out for a faithful legal Vindicator outliving decay, a longing the New Testament later fills completely in Christ.",
       ],
       correctIndex: 3,
       explanation:
-        "Progressive revelation honors both horizons: don't deny the authentic hope breaking out in Job's own voice, and don't anachronistically cram later explicit detail backward without tracing the canonical arc.",
+        
+        "Progressive revelation honors both horizons: don't deny the authentic hope breaking out in Job's own voice (a living gōʾēl, Vindicator/Redeemer, who outlives decay), and don't anachronistically cram later explicit NT detail backward without tracing the canonical arc.",
       kind: "hermeneutics",
       connectionRef: "Ruth 4:14",
     },
@@ -1334,14 +1350,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A reader treats Job 28 as a harsh anti-science poem forbidding humans from mining minerals or studying nature. How do verses 1–28 nuance that claim?",
       options: [
-        "The poem marvels admiringly at human mining skill (vv. 1–11) to establish a 'how much more' contrast: technical genius is impressive, yet it cannot dig up God's transcendent moral wisdom.",
-        "Hebrew wisdom literature explicitly outlawed iron and copper tools outside the construction of Solomon's Temple.",
-        "The word 'fear' in v. 28 describes terror that forces humans to seal up underground caves and abandon exploration.",
-        "Job 28 argues that sapphire and gold literally lose monetary value once the Mosaic law takes effect.",
+        "It praises human mining skill first to sharpen the contrast that technical genius cannot unearth God's transcendent moral wisdom.",
+        "It critiques ancient metallurgy as an act of arrogance, suggesting hidden minerals belonged untouched beneath the soil.",
+        "It teaches wisdom lies hidden deep in creation and yields only to scholars who decode natural patterns carefully.",
+        "It uses mining purely as a warning against wealth accumulation, urging readers to seek modest village contentment instead.",
       ],
       correctIndex: 0,
       explanation:
-        "Recognizing the poem's literary foil keeps us from false dichotomies. Scripture affirms legitimate technical inquiry while humbly distinguishing earthly know-how from God's sovereign wisdom.",
+        
+        "Recognizing the poem's literary foil (Job 28:1–11) keeps us from false dichotomies. Scripture admires legitimate technical inquiry while humbly distinguishing earthly know-how from God's sovereign wisdom.",
       kind: "hermeneutics",
       connectionRef: "Prov 9:10",
     },
@@ -1424,14 +1441,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone concludes from Job 38 that God simply bullied Job with cosmic power to silence honest questions about pain. What decisive clue in Job 42:7 disproves that?",
       options: [
-        "In Job 42:7, God commands Job to burn his earlier lament scrolls so future generations will never ask 'why.'",
-        "God warmly affirms Job spoke what is right compared to his three glib friends—proving honest awe-seeking lament is welcomed while simplistic formulaic dogma is rebuked.",
-        "The whirlwind speeches reveal that Job's children were never truly lost, rendering Job's prior grief unnecessary.",
-        "Pleiades and Orion are cited solely as punishments warning mortals never to study astronomy after suffering.",
+        "The whirlwind speeches show that human suffering has no moral meaning, leaving silence as the only respectful posture before God.",
+        "God affirms Job spoke rightly compared to his glib friends, welcoming honest lament while rebuking neat formulaic dogma.",
+        "God accepts Job's friends' theology in principle while gently softening its tone because Job endured unusually severe personal losses.",
+        "Job's final repentance confirms that questioning God's justice during extreme grief is always a breach of reverent faith.",
       ],
       correctIndex: 1,
       explanation:
-        "Never read Job 38 severed from Job 42:7! God rebukes the friends' neat 'you earned it' theology while honoring Job's raw, honest turning toward the living God Himself.",
+        
+        "Never read Job 38 severed from Job 42:7. God rebukes the three friends' neat 'you earned it' theology while warmly honoring Job's raw, honest turning toward the living God Himself.",
       kind: "hermeneutics",
       connectionRef: "Job 42:7",
     },
@@ -1496,14 +1514,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers overlook the rare Hebrew word tēḇāh ('ark/basket') in Exodus 2:3 as a mere mundane container label. What intertextual clue shows Moses meant far more?",
       options: [
-        "Every reed basket along the Egyptian delta used pitch-coated acacia boards copied from Solomon's temple porch.",
-        "Hebrew poets used tēḇāh as the ordinary market word for grain sacks, confirming zero link to primeval narratives.",
-        "Outside Exodus 2, tēḇāh appears *exclusively* in Genesis 6–9 for Noah's ark—deliberately casting Moses' rescue as a New Creation deliverance from death waters.",
-        "Pharaoh's daughter specifically named the reed basket after the Canaanite storm god to appease Nile fishermen.",
+        "The term reflects an ordinary Egyptian loanword for river craft, adding local cultural flavor without echoing earlier Hebrew chapters.",
+        "The word signals that Moses' parents built a sealed chest solely to keep valuables dry alongside the infant during travel.",
+        "Outside Exodus 2 it names Noah's ark exclusively, casting Moses' rescue as a new creation deliverance from death waters.",
+        "The rarity of the term simply reflects dialect variation between northern and southern scribes during the compilation of the Pentateuch.",
       ],
       correctIndex: 2,
       explanation:
-        "Spotting rare lexical echoes (only Genesis 6–9 and Exodus 2!) unlocks the author's theology: the God who saved humanity in Noah's ark is restarting the story again inside Egypt.",
+        
+        "Spotting rare lexical echoes unlocks the author's theology: tēḇāh appears exclusively in Genesis 6–9 (Noah's ark) and Exodus 2:3 (Moses' basket), presenting Moses' rescue as a New Creation deliverance from death waters.",
       kind: "hermeneutics",
       connectionRef: "Gen 6:14",
     },
@@ -1586,14 +1605,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A preacher reads Exodus 3:12 ('I will be with you') as a promise that faithful leaders will never feel fearful, inadequate, or face resistance. How does Exodus 4 refute that?",
       options: [
-        "God promised Pharaoh would kneel immediately upon seeing Moses' staff, eliminating every wilderness struggle.",
-        "Aaron was appointed strictly to handle Egyptian tax law while Moses preached unopposed inside Goshen.",
-        "Exodus 4:1–17 proves God rejects anyone who pauses to ask a single honest question about their calling.",
-        "Moses continues raising reluctant objections across two chapters, and God does not flatter Moses' self-esteem—He supplies concrete signs and Aaron while anchoring courage strictly in His own presence.",
+        "God withdraws the promise of presence temporarily whenever Moses questions His plan, restoring it only after Aaron volunteers to assist.",
+        "The phrase applies strictly to Moses' initial walk back into Egypt rather than guaranteeing endurance through the later desert rebellion.",
+        "Exodus 4 frames Moses' reluctance as admirable humility, showing leaders should repeatedly decline responsibility until God insists three times.",
+        "Moses raises reluctant objections across two chapters, and God supplies signs and Aaron while anchoring courage in His presence.",
       ],
       correctIndex: 3,
       explanation:
-        "Reading chapters 3–4 together protects against superficial triumphalism. God's call does not cure insecurity through flattery; it supplies patient companionship and sufficient grace for weak servants.",
+        
+        "Reading Exodus 3–4 together protects against superficial triumphalism. God doesn't flatter Moses' self-esteem or cancel fear instantaneously; He supplies concrete signs, patient companionship, and sufficient grace for weak servants.",
       kind: "hermeneutics",
       connectionRef: "John 8:58",
     },
@@ -1658,14 +1678,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone dismisses the plague narrative as arbitrary violence solely against ordinary Egyptians, ignoring any theological aim toward Egypt itself. Which textual details balance that view?",
       options: [
-        "Exodus 12:12 explicitly targets Egypt's false gods, Exodus 7:5 states the goal is that 'the Egyptians will know that I am the LORD,' and 12:38 records a 'mixed multitude' walking out free alongside Israel.",
-        "Every plague actually spared Egypt's farmland completely while striking only Pharaoh's personal garden courtyard.",
-        "Moses ordered the Egyptians to build the Tabernacle immediately after the darkness lifted.",
-        "The plague of darkness lasted only three minutes inside Heliopolis, proving it was purely a natural solar eclipse.",
+        "The text targets Egypt's false gods, aims for Egyptians to know God, and records a mixed multitude walking out free with Israel.",
+        "The narrative portrays the plagues solely as a private message for Israel, assuming Egyptians could not grasp covenant truth.",
+        "The stories focus entirely on compensating Israel for decades of forced labor without intending any wider witness to nations.",
+        "The judgments fall indiscriminately without addressing idolatry, reflecting ordinary wartime chronicles across the ancient world.",
       ],
       correctIndex: 0,
       explanation:
-        "Reading Exodus 10 alongside 12:12 and 12:38 shows judgment on tyranny was simultaneously missionary revelation—inviting Egyptians to abandon powerless idols and walk free under YHWH.",
+        
+        "Exodus 12:12 explicitly targets Egypt's false gods, Exodus 7:5 states the goal is that 'the Egyptians will know that I am the LORD,' and 12:38 records a 'mixed multitude' walking out free alongside Israel.",
       kind: "hermeneutics",
       connectionRef: "Exod 7:5",
     },
@@ -1748,14 +1769,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A commentator reads Exodus 16:23 as proof that Sabbath keeping began only as a harsh legal penalty carved onto stone tablets at Sinai. What chronological detail corrects that?",
       options: [
-        "Egypt's brickmakers invented the seventh-day rest cycle, which Moses later banned once Israel crossed the Jordan.",
-        "Exodus 16 takes place weeks *before* Sinai (Exodus 19–20), showing Sabbath rest is rooted in Creation grace (Gen 2:2–3) and daily trust rather than mere legal burden.",
-        "Double manna actually spoiled faster on Day 6 than on weekdays, proving Sabbath rest was optional until Joshua arrived.",
-        "Verse 31 assigns Sabbath rest solely to priests carrying the jar of manna inside the camp.",
+        "The manna rule served only as a temporary camp rationing schedule before Sinai established genuine Sabbath worship regulations.",
+        "Exodus 16 happens weeks before Sinai, rooting Sabbath rest in creation grace and daily trust rather than legal burden.",
+        "Moses retroactively placed the manna story into chapter sixteen to defend a much later seventh-day custom among exilic returnees.",
+        "The seventh-day pause applied primarily to gathering logistics inside the wilderness camp rather than anticipating the later moral command.",
       ],
       correctIndex: 1,
       explanation:
-        "Following the canonical timeline reveals crucial theology: Israel practices Sabbath rest in Exodus 16 *before* receiving the Ten Commandments—grounding rest as gift before law.",
+        
+        "Following the canonical timeline reveals crucial theology: Israel practices Sabbath rest in Exodus 16 *before* receiving the Ten Commandments at Sinai (Exod 19–20)—grounding rest as creation gift (Gen 2:2–3) before law.",
       kind: "hermeneutics",
       connectionRef: "John 6:31–35",
     },
@@ -1829,14 +1851,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches that the Lord's Supper invented an entirely brand-new symbol ('blood of the covenant') disconnected from the Old Testament. Which verse proves Jesus intentionally fulfilled Sinai?",
       options: [
-        "Leviticus 17:14 commands worshippers to drink literal goat blood every Passover inside Jerusalem.",
-        "Genesis 14:22 records Melchizedek inventing the exact phrase 'blood of the covenant' during Sodom's war.",
-        "Jesus quotes Moses' exact words from Exodus 24:8 ('the blood of the covenant') at the Last Supper, unveiling His cross as the ultimate covenant ratification meal.",
-        "Exodus 24:11 forbade Israel's elders from eating bread while looking upward toward the cloud.",
+        "Jesus adapts an everyday first-century banquet blessing, attaching a new sacrificial meaning apart from Mosaic rites.",
+        "The phrase echoes Solomon's temple dedication feast rather than Israel's earlier covenant meal shared with the elders.",
+        "Jesus quotes Moses' exact Sinai words from Exodus 24, unveiling His cross as the ultimate covenant ratification meal.",
+        "The Last Supper borrows from Zechariah's shepherd imagery while leaving the blood-sprinkling ritual of Exodus behind.",
       ],
       correctIndex: 2,
       explanation:
-        "Every word at the Last Supper rings with Sinai echoes. Jesus steps into Moses' covenant-ratifying moment and supersedes animal blood with His own once-for-all sacrifice.",
+        
+        "Every word at the Last Supper rings with Sinai echoes. Jesus quotes Moses' exact words from Exodus 24:8 ('the blood of the covenant'), superseding animal blood with His own once-for-all sacrifice.",
       kind: "hermeneutics",
       connectionRef: "Mark 14:24",
     },
@@ -1910,14 +1933,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A reader concludes from Exodus 32:10 ('leave Me alone') that God truly lost His temper and needed Moses to convince Him to care about Abraham's promises. What literary cue exposes the deeper purpose?",
       options: [
-        "Moses lied to God about the patriarchs' names in v. 13, buying extra time to hide the broken calf.",
-        "The phrase 'leave Me alone' in Hebrew is a routine greeting exchanged before drafting legal decrees.",
-        "God genuinely forgot His promise to Abraham until Moses read aloud from the original clay deed.",
-        "God deliberately warned Moses *before* acting—inviting the mediator into the breach (cf. Ps 106:23) to reveal Moses' sacrificial heart mirroring Christ.",
+        "Moses' swift rhetorical appeal alters God's fixed plan, showing human persuasion sometimes bends divine justice toward unexpected mercy.",
+        "The verse preserves an early theological tradition in which God acted impulsively before later biblical books refined His patience.",
+        "The wording simply records Moses' internal anxiety, imagining God would destroy the camp unless someone offered a compelling defense.",
+        "God warns Moses before acting, inviting the mediator into the breach to reveal Moses' sacrificial heart mirroring Christ.",
       ],
       correctIndex: 3,
       explanation:
-        "Notice God asks permission ('leave Me alone')—the Almighty obviously needs no mortal's permission! The invitation draws out Moses' Christ-like intercession (v. 32) and demonstrates God's covenant mercy.",
+        
+        "Notice God asks permission ('leave Me alone', Exod 32:10)—the Almighty obviously needs no mortal's permission. The invitation draws out Moses' Christ-like intercession (cf. Ps 106:23; Exod 32:32) and demonstrates God's covenant mercy.",
       kind: "hermeneutics",
       connectionRef: "Psa 106:23",
     },
@@ -1982,14 +2006,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches that Moses' request 'Show me Your glory' proves true glory is purely blinding light unrelated to God's ethical character. What lexical link in 33:18–19 corrects that?",
       options: [
-        "God answers Moses' request for *glory* (kāḇôḏ) directly with *goodness* (ṭûḇ) and His proclaimed compassionate *Name* (expanded in 34:6–7).",
-        "Hebrew syntax in 33:19 treats 'goodness' strictly as an idiom for gold armor worn by Sinai's angels.",
-        "Verse 22 proves God declined Moses' prayer completely and gave him only an empty rock shelter.",
-        "Moses asked for glory solely to prove to Aaron that Canaan's weather would stay mild.",
+        "God answers the plea for glory directly with His own goodness and proclaimed compassionate Name unfolded throughout chapter thirty-four.",
+        "God declines the request for glory altogether, substituting a brief ethical lecture because mortals cannot endure visible holiness.",
+        "The passage keeps glory strictly tied to dazzling cloud fire while treating goodness as a separate promise for Canaan.",
+        "Moses asks for glory mainly to receive visible royal splendor confirming his leadership authority over the shaken camp.",
       ],
       correctIndex: 0,
       explanation:
-        "Always watch how Scripture defines its own vocabulary! Exodus 33:18–19 leads directly into 34:6–7, anchoring glory unmistakably in God's ethical goodness and covenant mercy.",
+        
+        "Always watch how Scripture defines its own vocabulary. Exodus 33:18–19 answers Moses' plea for glory (kāḇôḏ) directly with goodness (ṭûḇ), leading straight into 34:6–7's proclamation of God's compassionate Name.",
       kind: "hermeneutics",
       connectionRef: "John 1:14",
     },
@@ -2054,14 +2079,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Many readers skip Leviticus 1–5 assuming the entire sacrificial system existed solely as anxious punishment. Which feature of the Peace Offering (Lev 3) overturns that view?",
       options: [
-        "Only wealthy kings were permitted to bring Peace Offerings once per decade during drought.",
-        "Peace Offerings strictly required fasting for seven consecutive days afterward with zero communal eating.",
-        "Peace Offerings were never accepted inside the Tent of Meeting until Israel entered Jerusalem.",
-        "It celebrated *already-restored* harmony—sharing a joyous meal with God, priest, and worshipper together—showing sacrifice aimed at warm fellowship.",
+        "It provided an optional thanksgiving meal reserved for festive pilgrimages after Israel settled permanently inside Canaan.",
+        "It served as a solemn penalty offering substituting communal meat whenever someone could not afford a burnt sacrifice.",
+        "It mirrored neighboring temple feasts aimed at calming unpredictable spirits before families began an annual planting season.",
+        "It celebrated already-restored harmony through a shared meal with God, priest, and worshipper, pointing toward warm fellowship.",
       ],
       correctIndex: 3,
       explanation:
-        "Don't collapse all five offerings into one note! Alongside cleansing offerings (sin/guilt), the burnt, grain, and peace offerings express gratitude, total devotion, and joyful table peace.",
+        
+        "Don't collapse all five offerings into one note. Alongside cleansing offerings (sin/guilt), the Peace Offering (Lev 3) celebrated already-restored harmony—sharing a joyous table meal with God, priest, and worshipper together.",
       kind: "hermeneutics",
       connectionRef: "Heb 10:14",
     },
@@ -2126,14 +2152,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone argues Leviticus 10 proves God loves harsh micro-management and immediately strikes down every honest accidental mistake in worship. What surrounding context guards against that distortion?",
       options: [
-        "Leviticus 10:12–20 explicitly confirms that priests who skipped burnt offerings intentionally faced zero correction.",
-        "Hebrew narrative uses 'unauthorized fire' purely as a poetic metaphor for burning damp cedar branches outdoors.",
-        "The sudden death occurs at a unique redemptive *launch* (like Ananias and Sapphira in Acts 5), and Moses had just spent chapters giving merciful cleansing provisions for *unintentional* sins (Lev 4–5).",
-        "Aaron was punished immediately in v. 3 for asking Moses to postpone the afternoon meal until sunset.",
+        "The incident reflects early tabernacle anxiety, emphasizing that minor procedural slips always carried severe penalties prior to the prophets.",
+        "The judgment targets Aaron indirectly for failing to train his sons, leaving their actual offering largely beside the main point.",
+        "The judgment marks a unique sanctuary launch, contrasting sharply with earlier merciful provisions made for unintentional sins.",
+        "The passage treats unauthorized fire as a poetic metaphor for priestly ambition rather than an actual historical transgression.",
       ],
       correctIndex: 2,
       explanation:
-        "Compare the whole book: Leviticus overflows with gentle remedies for accidental failure. Just as in Acts 5, willful disregard by leaders at a sanctuary launch receives a solemn, singular boundary marker.",
+        
+        "Compare the whole book: Leviticus 4–5 overflows with gentle remedies for unintentional failure. Just like Ananias and Sapphira in Acts 5, willful disregard by leaders at a unique redemptive launch receives a solemn, singular boundary marker.",
       kind: "hermeneutics",
       connectionRef: "Acts 5:1–11",
     },
@@ -2207,14 +2234,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers split the two goats of Yom Kippur into two rival sacrifices—one offered to God, and the other offered as a bribe to placate Satan ('Azazel'). How does Leviticus 16 refute that?",
       options: [
-        "Hebrew grammar in 16:8 assigns the second goat strictly to Egyptian desert traders arriving yearly at camp.",
-        "Verse 20 explicitly explains the live goat is driven out *only* after sanctuary atonement is finished—it is never slain as a sacrifice; it visually carries *already-atoned* sins far out of camp.",
-        "Verse 7 proves Israel routinely sacrificed three identical goats if the morning lot landed on a leap year.",
-        "High priests in Leviticus wore golden bells specifically to summon desert spirits during the afternoon release.",
+        "The ritual treats the second goat as a separate sin payment offered outside camp to balance the altar's blood.",
+        "The live goat is expelled after sanctuary atonement finishes, never slain, visually bearing already-atoned sins far away.",
+        "The casting of lots simply rotates sacrificial animals fairly so priests avoid choosing the same goat for temple blood.",
+        "The desert dismissal mirrors ancient purification rites designed to appease wilderness spirits beyond the borders of Israel's camp.",
       ],
       correctIndex: 1,
       explanation:
-        "Notice the ritual logic: *both* goats together form 'one sin offering' (v. 5). Blood cleanses inside (propitiation); the live goat leaves unslain (expiation). Nothing is ever offered to Satan.",
+        
+        "Notice the ritual logic of Leviticus 16: both goats together form 'one sin offering' (v. 5). Verse 20 explains the live goat is driven out *only* after sanctuary atonement is finished—never slain, never offered to Satan—visually carrying already-atoned sins away (expiation).",
       kind: "hermeneutics",
       connectionRef: "Heb 9:12",
     },
@@ -2293,14 +2321,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A teacher insists Leviticus 23's feasts are merely obsolete cultural nostalgia with zero connection to New Testament theology. Which apostolic passage explicitly corrects that?",
       options: [
-        "Colossians 2:16–17 calls the appointed feasts 'a shadow of the things to come, whose substance belongs to Christ'—echoing Paul's link of Christ as Passover (1 Cor 5:7) and Firstfruits (1 Cor 15:20).",
-        "Galatians 5:1 claims the Feast of Weeks originated only after Rome conquered Judea in 63 BC.",
-        "Hebrews 4:9 states Sabbath rest ended permanently the day Solomon finished building the bronze altar.",
-        "Leviticus 23:2 forbids foreigners or future generations from learning what the seven feasts signify.",
+        "Colossians 2 calls the feasts prophetic shadows pointing forward to things to come, whose true substance belongs to Christ.",
+        "Acts 2 retains the feast calendar purely as a cultural convenience for travel without connecting any timing directly to Jesus.",
+        "Hebrews 9 treats Israel's seasonal festivals as obsolete political holidays severed from enduring tabernacle patterns.",
+        "Galatians 4 urges believers to skip reading Leviticus altogether because ancient calendar rhythms cloud gospel clarity.",
       ],
       correctIndex: 0,
       explanation:
-        "Notice the balanced New Testament lens: Christians aren't placed back under shadow obligations, yet the shadows cast priceless light on the Substance—Jesus Christ across His first and second comings.",
+        
+        "Colossians 2:16–17 calls the appointed feasts 'a shadow of the things to come, whose substance belongs to Christ'—echoing Paul's link of Christ as Passover (1 Cor 5:7) and Firstfruits (1 Cor 15:20). Christians aren't back under shadow obligations, yet the shadows illuminate the Substance.",
       kind: "hermeneutics",
       connectionRef: "Col 2:16–17",
     },
@@ -2365,14 +2394,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes Leviticus 26:3–10 to claim individual Christians who obey God carefully will never face illness, poverty, or hardship. What covenant-context check fixes this?",
       options: [
-        "Hebrew verbs in Leviticus 26:3–10 use future tense exclusively for angelic farmers inside the New Jerusalem.",
-        "Leviticus 26 sets national Old Covenant terms for Israel inside the Promised Land—and Scripture explicitly warns against collapsing those national land-terms onto every individual's earthly life (cf. Job, John 9:2–3).",
-        "Leviticus 26:4 proves Canaanite rain cycles were unaffected by Israel's moral loyalty or covenant idolatry.",
-        "Verse 12 limits God's presence solely to kings who defeated five neighboring armies in a single season.",
+        "The chapter applies exclusively to priests serving in the sanctuary, offering no guidance for ordinary household faithfulness or farming.",
+        "It sets national Old Covenant land terms for Israel, which Scripture resists collapsing onto every individual believer's earthly life.",
+        "The blessings speak strictly in spiritual metaphors for inner peace, never addressing physical rain, harvests, or military security.",
+        "The promises remain unconditionally guaranteed for faithful individuals today unless secret disobedience breaks the household's covenant standing.",
       ],
       correctIndex: 1,
       explanation:
-        "Distinguishing covenant eras protects pastoral wisdom. Leviticus 26 addresses national Israel under Sinai's land charter—never turning individual New Covenant suffering into proof of secret sin.",
+        
+        "Distinguishing covenant eras protects pastoral wisdom. Leviticus 26 addresses national Israel under Sinai's land charter—and Scripture explicitly warns against collapsing those national land-terms onto every individual's earthly life (cf. Job, John 9:2–3).",
       kind: "hermeneutics",
       connectionRef: "2 Cor 6:16",
     },
@@ -2437,14 +2467,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A reader treats Numbers 6:24–26 like a guaranteed magical incantation whose exact spoken syllables force God to bless any listener automatically. What verse inside this unit corrects that?",
       options: [
-        "Only Nazirites who grew hair past their waist for seven years could legally hear Aaron's three lines spoken.",
-        "The Ketef Hinnom scrolls proved Jerusalem's priests substituted Baal's title whenever drought struck Judah.",
-        "Verse 27 carefully separates the priest's voice from the divine Giver ('So they shall put My name on them, and *I* will bless them')—grace flows solely from YHWH's covenant heart.",
-        "Hebrew syntax in v. 25 makes God's 'shining face' a warning of scorching desert judgment against idolaters.",
+        "The blessing works mainly as poetic encouragement for anxious travelers without claiming to invoke God's active covenant protection.",
+        "The priests hold delegated authority to confer favor themselves once the exact wording is recited over bowed worshippers.",
+        "Verse 27 separates the priest's voice from the divine Giver, grounding blessing solely in God's own covenant heart.",
+        "The threefold rhythm mirrors ancient temple incantations designed to ensure predictable rains and harvests after seasonal offerings.",
       ],
       correctIndex: 2,
       explanation:
-        "Liturgical words are never magical levers! Priests serve purely as obedient heralds declaring God's gracious character; YHWH alone retains sovereign freedom to confer šālôm.",
+        
+        "Liturgical words are never magical levers. Numbers 6:27 says, 'So they shall put My name on them, and *I* will bless them'—priests serve purely as obedient heralds, while YHWH alone retains sovereign freedom to confer šālôm.",
       kind: "hermeneutics",
       connectionRef: "Psa 67:1–2",
     },
@@ -2518,14 +2549,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches from Numbers 11:17 ('I will take some of the Spirit that is on you') that Moses permanently lost spiritual power so the seventy elders could function. Why does that misread the imagery?",
       options: [
-        "Only Eldad and Medad kept the Spirit permanently because they stayed safely away from the smoky cloud.",
-        "Moses surrendered his prophetic gift solely as a penalty for questioning God's ability to supply meat in v. 21.",
-        "The Spirit moved solely onto the tent poles rather than empowering individual human hearts and voices.",
-        "Just as lighting seventy candles from one torch leaves the first flame full, sharing the Spirit lightened Moses' *administrative burden* without diminishing God's infinite presence on him.",
+        "The elders receive only a smaller administrative portion of grace while Moses remains permanently unable to prophesy beside them.",
+        "The narrative deliberately reduces Moses' stature to teach that Israel should rely on councils rather than individual prophets.",
+        "The Spirit transfers temporarily onto the seventy during the camp crisis and returns completely to Moses afterward.",
+        "Like lighting many candles from one torch, sharing the Spirit eased Moses' burden without diminishing God's presence on him.",
       ],
       correctIndex: 3,
       explanation:
-        "Numbers 11 depicts multiplication, never zero-sum rationing! Moses continues speaking with God face-to-face throughout Numbers and Deuteronomy—now supported rather than crushed alone.",
+        
+        "Numbers 11 depicts multiplication, never zero-sum rationing. Sharing the Spirit lightened Moses' administrative burden without diminishing God's infinite presence on him—he keeps speaking with God face-to-face throughout Numbers and Deuteronomy.",
       kind: "hermeneutics",
       connectionRef: "Acts 2:17",
     },
@@ -2590,14 +2622,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A reader argues Numbers 14:23 (the wilderness generation missing Canaan) proves God never actually meant 'I have forgiven them' in v. 20. How do both verses harmonize accurately?",
       options: [
-        "Forgiveness spares Israel from immediate covenant annihilation and preserves the nation's calling (v. 20), while merciful discipline still honors real consequences (v. 23)—just as v. 18's Exod 34:7 balance states.",
-        "Hebrew narrative places v. 20 solely as a polite diplomatic formula with zero real covenant force.",
-        "God changed His mind again overnight after Caleb objected to traveling with the unbelieving tribes.",
-        "Only Joshua's household received full pardon while every other family faced eternal exile from God's presence.",
+        "Forgiveness spares Israel from immediate annihilation and preserves their calling, while discipline still honors real consequences.",
+        "God grants temporary pardon in verse 20 solely to calm Moses, intending to withdraw mercy once the camp marches.",
+        "Verse 20 refers only to the younger generation while leaving the older adults entirely outside any genuine covenant mercy.",
+        "Forgiveness cancels moral accountability entirely, meaning the forty-year delay reflects Israel's military hesitation rather than divine discipline.",
       ],
       correctIndex: 0,
       explanation:
-        "Notice how Exodus 34:6–7 holds *both* mercy and justice together seamlessly! Pardon removes final condemnation, yet God's fatherly discipline remains completely compatible with genuine forgiveness.",
+        
+        "Notice how Exodus 34:6–7 (echoed in Num 14:18) holds *both* mercy and justice together seamlessly. Pardon (v. 20) removes final condemnation and preserves the nation's calling, yet fatherly discipline (v. 23) remains completely compatible with genuine forgiveness.",
       kind: "hermeneutics",
       connectionRef: "Hab 2:14",
     },
@@ -2662,14 +2695,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone concludes Moses was barred from Canaan strictly over a tiny technicality ('hitting instead of talking'), ignoring the heart and leadership stakes. Which clues inside Numbers 20:10–12 deepen the picture?",
       options: [
-        "Moses forgot Aaron's silver censer inside Miriam's burial tent, accidentally triggering ritual impurity.",
-        "Moses distorted God's glory ('Must *we* bring water?') and publicly misrepresented God's holy, compassionate heart in front of the whole congregation—echoing James 3:1's higher accountability for leaders.",
-        "The limestone rock at Kadesh actually cracked open naturally without divine action during the heavy strike.",
-        "Joshua secretly asked God to disqualify Moses early so the younger generation could cross Jordan immediately.",
+        "Moses struck the stone primarily out of physical exhaustion, making the penalty a warning against neglecting rest in leadership.",
+        "Moses blurred God's glory and misrepresented His holy, compassionate heart publicly, reflecting the higher accountability leaders carry.",
+        "The error lay strictly in deviating from spoken ritual procedure because exact phrasing guarded the camp from superstition.",
+        "God withheld Canaan chiefly to make room early for Joshua's younger generation rather than addressing Moses' words at Kadesh.",
       ],
       correctIndex: 1,
       explanation:
-        "Numbers 20:12 zeroes in on unbelief and failing 'to uphold Me as holy in the sight of the Israelites.' Leaders carry weighty stewardship for how accurately they portray God's heart—even after intense grief.",
+        
+        "Numbers 20:12 zeroes in on unbelief and failing 'to uphold Me as holy in the sight of the Israelites.' By shouting 'Must *we* bring water?' Moses distorted God's glory and compassionate heart before the congregation—echoing James 3:1's higher accountability for leaders.",
       kind: "hermeneutics",
       connectionRef: "1 Cor 10:4",
     },
@@ -2734,14 +2768,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Someone argues Numbers 24:17 couldn't point past King David because Balaam mentions defeating Moab and Edom. What poetic temporal markers inside v. 17 invite a dual/eschatological horizon?",
       options: [
-        "Balaam specifically mentions Bethlehem's census decree alongside Moabite trade tolls in the same line.",
-        "Hebrew poets restricted the word 'star' exclusively to literal bronze spears carried by Saul's army.",
-        "'I see Him, *but not now*; I behold Him, *but not near*' opens a horizon stretching past David's partial victories to the ultimate royal Star fulfilled in Christ (Rev 22:16).",
-        "The Deir Alla plaster text proves Balaam revoked all four biblical oracles once he returned to Mesopotamia.",
+        "The mention of Moab and Edom restricts the entire oracle to David's border campaigns without leaving room for later kings.",
+        "The poetic imagery uses star and scepter strictly as courtly compliments flattering whatever king holds Jerusalem in Balaam's era.",
+        "The words not now and not near stretch the horizon past David toward the ultimate royal Star fulfilled in Christ.",
+        "The oracle describes a series of righteous priests who would preserve Israel's purity rather than a coming Davidic monarch.",
       ],
       correctIndex: 2,
       explanation:
-        "Classic prophetic perspective stacks near peaks (David) in front of the distant towering peak (Messiah). Recognizing both horizons guards against flattening messianic hope into ancient politics.",
+        
+        "Classic prophetic perspective stacks near peaks (David) in front of the distant towering peak (Messiah). Balaam's phrasing—'I see Him, *but not now*; I behold Him, *but not near*'—opens a horizon fulfilled in Revelation 22:16.",
       kind: "hermeneutics",
       connectionRef: "Rev 22:16",
     },
@@ -2824,14 +2859,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: In Matthew 4:6, Satan cites Psalm 91:11–12 accurately word-for-word to urge Jesus to jump from the Temple. Why is Satan's hermeneutic dead wrong?",
       options: [
-        "Hebrew manuscripts of Psalm 91 originally addressed angelic protection strictly to soldiers fighting in open deserts.",
-        "Psalm 91's opening verse guarantees absolute immunity from all physical death for every believer across history.",
-        "Satan actually fabricated the verse himself because Psalm 91 was never included in Second Temple synagogues.",
-        "He yanks a promise of faithful protection *on God's appointed path* out of whole-Scripture context to tempt reckless presumption—refuted by Jesus citing Deut 6:16 ('Do not test the Lord').",
+        "He cites a psalm addressed only to temple priests, leaving ordinary worshippers outside its promises of angelic care.",
+        "He leans on an imprecise Greek paraphrase that exaggerates angelic intervention far beyond what the Hebrew psalm promised.",
+        "He misreads poetic battle imagery literally, forgetting that psalmists never expect God to protect His faithful people physically.",
+        "He wrenches a promise for God's path out of canonical context to tempt presumption, overlooking the command against testing God.",
       ],
       correctIndex: 3,
       explanation:
-        "Accurate quotation without canonical context creates lethal distortion! Whole-Bible hermeneutics always reads one promise in harmony with the rest of God's revealed word.",
+        
+        "Accurate quotation without canonical context creates lethal distortion. Satan pulls Psalm 91:11–12 away from its condition of trusting God on His appointed path; Jesus restores balance by citing Deuteronomy 6:16 ('Do not test the Lord').",
       kind: "hermeneutics",
       connectionRef: "Matt 4:5–7",
     },
@@ -2905,14 +2941,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: A commentator treats Israel's covenant laws in Deuteronomy 4 solely as bizarre isolationist rules designed to hide Israel away from the nations. Which verses directly refute that?",
       options: [
-        "Verses 6–8 declare Israel's laws were public *wisdom and understanding* making surrounding nations marvel: 'What great nation has a god so near… and laws so righteous?'",
-        "Verse 2 forbids translating Torah into foreign languages so outsiders could never learn Israel's ethics.",
-        "Verse 19 encourages Israel to adopt Babylonian star-charts exclusively inside the outer courtyard.",
-        "Verse 20 explains Egypt's iron furnace taught Israel to build stone forts cutting off all foreign travelers.",
+        "Verses 6 through 8 frame Israel's laws as public wisdom drawing watching nations to marvel at God's nearness and justice.",
+        "The chapter encourages Israel to conceal Torah customs quietly so neighboring kingdoms cannot dilute pure worship with foreign questions.",
+        "The statutes aim strictly at preserving ancient tribal identity after exile rather than commending God's righteousness to outsiders.",
+        "Deuteronomy reserves admiration of the laws solely for Israel's own children while assuming surrounding empires remain entirely indifferent.",
       ],
       correctIndex: 0,
       explanation:
-        "Holiness in Deuteronomy was profoundly *attractional*, never insular. Visible justice paired with intimate prayer served as Israel's God-ordained apologetic to the watching world.",
+        
+        "Holiness in Deuteronomy 4:6–8 was profoundly *attractional*, never insular. Public wisdom, visible justice, and intimate prayer served as Israel's God-ordained apologetic prompting nations to marvel: 'What great nation has a god so near… and laws so righteous?'",
       kind: "hermeneutics",
       connectionRef: "Col 1:15",
     },
@@ -2986,14 +3023,15 @@ export const ADVANCED_GUIDES_PART_1: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes Deuteronomy 8:18 ('He gives you the power to produce wealth') purely as a personal prosperity promise guaranteeing riches, divorcing it from its surrounding paragraph. How does context restore balance?",
       options: [
-        "Verse 14 explains that wealth was intended solely to fund bronze trade routes across the Sinai desert.",
-        "Deuteronomy 8:11–18 is actually a *warning against pride and forgetting God*—reminding Israel not to boast in self-sufficiency and to honor the covenant Lord who gave them every gift.",
-        "Moses inserted verse 18 as a blessing strictly for Levites unable to inherit agricultural farmland.",
-        "Hebrew syntax in verse 17 praises self-made builders whenever they share a tenth with Egypt.",
+        "The paragraph urges readers to reject material abundance entirely because wealth erodes gratitude and covenant loyalty.",
+        "Verses 11 through 18 warn against pride and forgetting God, calling Israel to honor the covenant Giver behind every gift.",
+        "The verse guarantees rising prosperity only for leaders who tithe diligently from agricultural harvests inside the land.",
+        "Moses celebrates Israel's skill in trade while crediting God mainly with keeping foreign borders peaceful enough to trade.",
       ],
       correctIndex: 1,
       explanation:
-        "Yanking verse 18 out of verses 11–20 flips a warning into a boast! Moses doesn't condemn honest prosperity—he condemns spiritual amnesia that forgets the Giver inside the gift.",
+        
+        "Yanking Deuteronomy 8:18 out of verses 11–20 flips a warning into a boast. Moses doesn't condemn honest prosperity—he condemns spiritual amnesia and self-sufficiency that forgets the covenant Lord who gave every gift.",
       kind: "hermeneutics",
       connectionRef: "Matt 4:4",
     },

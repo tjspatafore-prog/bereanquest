@@ -44,15 +44,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What role did an ancient Israelite *gōʾēl* ('Redeemer', Job 19:25) fulfill?",
-        options: ["A foreign banker", "A close family defender legally stepping in to rescue and vindicate a vulnerable relative", "A tax assessor", "A palace guard"],
+        options: ["A covenant priest appointed to offer guilt sacrifices on behalf of bereaved families", "A close kinsman legally obligated to rescue and vindicate a vulnerable relative", "A royal scribe commissioned to preserve legal decrees in monumental stone", "A wisdom sage authorized to arbitrate disputes between accusing friends"],
         correctIndex: 1,
-        explanation: "Job trusts God—not cold fate—to step up as his personal family vindicator.",
+        explanation: "An ancient Israelite *gōʾēl* (kinsman-redeemer) defended impoverished or wronged family members. Job trusts God—not cold fate—to step into court as his personal vindicator.",
       },
       {
         prompt: "What longing crowns Job's cry in Job 19:27?",
-        options: ["Bigger barns", "Personally seeing God with his own eyes—not as a stranger.", "Defeating Uz", "Forgetting his family"],
+        options: ["Receiving a double portion of flocks and vineyards as public proof of innocence", "Personally seeing God with his own eyes rather than confronting a stranger", "Securing a lasting victory over the raiders who destroyed his household", "Restoring his former standing as the most honored elder among his peers"],
         correctIndex: 1,
-        explanation: "Even stripped of everything else, Job craves face-to-face fellowship with God.",
+        explanation: "Even stripped of wealth, family, and reputation, Job's crowning longing in Job 19:27 is face-to-face fellowship with God.",
       },
     ],
     reflectionPrompt: "When grief strips shallow comforts away, how does 'my Redeemer lives' anchor hope past today's pain?",
@@ -95,15 +95,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What contrast drives the entire poem of Job 28?",
-        options: ["Farmers vs. kings", "Human engineering can tunnel deep for gold/gems, yet CANNOT dig up God's cosmic wisdom", "Cities vs. ships", "North vs. south"],
+        options: ["Agrarian wisdom learned through patience outranks restless ambition in royal courts", "Human skill mines hidden metals and gems yet cannot dig up God's cosmic wisdom", "Ancient desert trade routes spread wealth more reliably than coastal fleets", "The oldest tribal traditions preserve truth more securely than younger kings"],
         correctIndex: 1,
-        explanation: "Technical brilliance never substitutes for humble moral and spiritual wisdom.",
+        explanation: "Job 28 marvels at deep-shaft engineering while insisting that technical brilliance never substitutes for humble moral and spiritual wisdom.",
       },
       {
         prompt: "How does Job 28:28 define *human* wisdom practically?",
-        options: ["Memorizing astronomy", "The fear of the LORD and turning away from evil", "Collecting sapphires", "Winning debates"],
+        options: ["Mastering secret rhythms of stars and seasons across creation", "Reverent fear of the Lord and turning decisively away from evil", "Accumulating rare wisdom scrolls and gems through disciplined trade", "Prevailing in debate by defending God's justice without hesitation"],
         correctIndex: 1,
-        explanation: "Wisdom is reverent trust translated into ethical daily choices.",
+        explanation: "In Job 28:28, human wisdom is not esoteric insight or IQ, but reverent trust translated into ethical daily choices.",
       },
     ],
     reflectionPrompt: "In an age overflowing with information, how can you intentionally guard quiet awe and moral simplicity?",
@@ -146,15 +146,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What shift in divine names highlights the two halves of Psalm 19 (vv. 1–6 vs. vv. 7–14)?",
-        options: ["Adonai to Baal", "General Creator *El* (1×) for the skies shifts to covenant *YHWH* (7×) for Scripture.", "No shift", "Greek to Latin"],
+        options: ["The title Adonai for creation shifts to Canaanite Elyon for Zion", "Creator El for the skies shifts to covenant YHWH for Scripture", "Israel's desert title Shaddai shifts to temple title Lord of Hosts", "Hebrew titles for heaven shift to Greek titles describing the soul"],
         correctIndex: 1,
-        explanation: "Stars display power; Scripture unveils God's personal name and saving heart.",
+        explanation: "Psalm 19 uses *El* (1×) when celebrating wordless creation in vv. 1–6, then switches to the personal covenant name *YHWH* (7×) for Torah in vv. 7–14.",
       },
       {
         prompt: "How does Psalm 19 subtly counter neighboring pagan sun-worship?",
-        options: ["Ignoring sunrise", "Treating the sun not as a god, but as a joyful creature running in the tent *YHWH* pitched for it.", "Barring daylight", "Naming it Marduk"],
+        options: ["Omitting sunrise so worshippers fix their eyes only on Scripture", "Depicting the sun as a joyful creature running inside YHWH's pitched sky-tent", "Commanding Israel to darken lamps whenever the midday sun stands high", "Reassigning solar cycles to angels enforcing monthly festival calendars"],
         correctIndex: 1,
-        explanation: "Psalm 19 strips divinity from created things and gives all glory to the Maker.",
+        explanation: "Where neighboring cultures worshiped *Shamash* or *Ra*, Psalm 19 demotes the sun to an obedient runner inside the Creator's sky-tent.",
       },
     ],
     reflectionPrompt: "Do you balance enjoying *God's skies* with daily savoring *God's scroll*—letting both shape v. 14's prayer?",
@@ -197,15 +197,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "How do Psalms 22, 23, and 24 fit together as a canonical messianic progression?",
-        options: ["Three exile songs", "22 = Cross/Suffering · 23 = Shepherding/Provision · 24 = Ascension/King of Glory.", "Three kings' birthdays", "Unrelated"],
+        options: ["Three exile laments moving from Babylon to Zion's rebuilding", "Cross and suffering, shepherding care, and ascension in glory", "Royal coronation songs honoring Saul, David, and Solomon's temple", "Three unrelated psalms grouped because each mentions sacred mountains"],
         correctIndex: 1,
-        explanation: "The Shepherd who died in Ps 22 enters glory as reigning King in Ps 24.",
+        explanation: "Read together as a messianic trilogy, Psalm 22 portrays the Cross, Psalm 23 the Guiding Shepherd, and Psalm 24 the reigning King of Glory.",
       },
       {
         prompt: "What qualifications answer 'Who may ascend the hill of the LORD?' in Psalm 24:4?",
-        options: ["Wealth and royal blood", "Clean hands (outward conduct) and a pure heart (inward truth)", "Seven oxen", "Military rank"],
+        options: ["Descent from Aaron's line paired with lifelong choir service", "Clean hands in outward conduct and a pure heart in inward truthfulness", "Generous pilgrimage offerings symbolizing surrender of family wealth", "Loyalty to Jerusalem shown through service in David's royal army"],
         correctIndex: 1,
-        explanation: "God treasures integral character aligned with sincere devotion.",
+        explanation: "In Psalm 24:4, moral integrity and sincere inner devotion—rather than ritual pedigree or wealth—mark true worshippers ascending Zion.",
       },
     ],
     reflectionPrompt: "Where do you invite the King of Glory to 'lift the ancient doors' of closed-off areas in your life?",
@@ -251,15 +251,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What structural clue proves Psalms 42 and 43 originally functioned as one single poem?",
-        options: ["Both mention David", "An identical three-time refrain ('Why, my soul, are you downcast? Put your hope in God.') uniting 42:5, 42:11, and 43:5", "Both are 5 verses long", "Both lack titles"],
+        options: ["Both bear Davidic superscriptions tying them to the exact same exile in Philistia", "One identical refrain asking why the soul is downcast anchors both psalms together", "Both follow an unbroken alphabetic acrostic that breaks off at the end of Psalm 42", "Both recite identical historical lists of kings who defended Jerusalem's sanctuary"],
         correctIndex: 1,
-        explanation: "Ps 43 also lacks a separate Hebrew superscription—continuing the exact exile prayer.",
+        explanation: "An identical three-time refrain ('Why, my soul, are you downcast? Put your hope in God.') unites Ps 42:5, 42:11, and 43:5, and Ps 43 lacks a separate Hebrew superscription.",
       },
       {
         prompt: "What practical habit does the songwriter model when crushed by grief and distance from worship?",
-        options: ["Ignoring God silently", "Talking honestly *to* his own soul, reminding it to hope in God's faithful presence.", "Seeking idols", "Denying pain exists"],
+        options: ["Withdrawing from prayer until mournful emotions naturally subside", "Speaking truth directly to his own soul, urging it to hope in God", "Treating past worship memories as illusions that deepen isolation", "Focusing on stoic endurance so tears never interrupt temple worship"],
         correctIndex: 1,
-        explanation: "Don't only listen to your feelings—lovingly preach God's truth back to them.",
+        explanation: "Rather than only listening to downcast feelings, the psalmist models lament that lovingly preaches God's faithful character back to the soul.",
       },
     ],
     reflectionPrompt: "What true sentence from Scripture can you gently speak *to* your soul when discouragement speaks loudly?",
@@ -302,15 +302,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Why is David's choice of the Hebrew verb *bārāʾ* ('create', Ps 51:10) so striking?",
-        options: ["It means 'repair with stone'", "In the OT, *bārāʾ* is *exclusively God's creation-from-nothing verb* (Gen 1:1)—admitting David needs total recreation.", "It means 'buy'", "It refers only to music"],
+        options: ["Chiseling damaged stonework back into its former royal beauty", "Reserved solely for God's creation from nothing, as in Genesis", "A sacrificial verb for cleansing blood poured beside the altar", "Musical composition used when Levites repaired neglected liturgy songs"],
         correctIndex: 1,
-        explanation: "Self-improvement can't wipe out sin; only the Creator makes a clean heart.",
+        explanation: "In the Old Testament, *bārāʾ* ('create', Gen 1:1) takes God alone as its subject. David admits moral self-repair fails—he needs brand-new creative power.",
       },
       {
         prompt: "What does Psalm 51:17 declare is the sacrifice God 'will not despise'?",
-        options: ["A thousand goats", "A broken and contrite heart", "Bronze altars", "Fasting 40 days"],
+        options: ["Unblemished burnt offerings presented publicly at the sanctuary gate", "A spirit broken in honest humility and a contrite, repentant heart", "Extended vows of solitary silence proving sorrow through deprivation", "Gold vessels dedicated to replace furniture defiled in disobedience"],
         correctIndex: 1,
-        explanation: "Honest humility opens wide the door to restorative grace.",
+        explanation: "Psalm 51:17 teaches that while ritual sacrifices have their place, God never despises genuine repentance and humble dependence on mercy.",
       },
     ],
     reflectionPrompt: "Where do you try to 'patch' an area by willpower instead of asking God to *bārāʾ*—create anew?",
@@ -353,15 +353,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Which vulnerable groups are immediately highlighted as champions of the Divine Warrior in Psalm 68:5–6?",
-        options: ["Charioteers and nobles", "Orphans, widows, the lonely, and prisoners", "Tax collectors only", "Merchants"],
+        options: ["Seasoned charioteers, royal nobles, and scribes who secured Israel's borders", "Orphans, widows, the lonely, and prisoners needing deliverance and belonging", "Levitical gatekeepers, temple singers, and elders who guarded the Ark's march", "Wealthy merchants whose caravans funded the solemn procession up to Mount Zion"],
         correctIndex: 1,
-        explanation: "God's mighty power always moves *toward* the unprotected.",
+        explanation: "Psalm 68:5–6 puts the vulnerable at the front of the Divine Warrior's parade—proving God's mighty power always moves toward the unprotected.",
       },
       {
         prompt: "How does Paul apply Psalm 68:18 in Ephesians 4:8?",
-        options: ["Describing Babel", "Celebrating Christ's victorious ascension pouring spiritual gifts onto His church.", "Condemning choirs", "Talking about Solomon's tax"],
+        options: ["To foreshadow Israel's eventual return from Babylon under Cyrus' royal decree", "To celebrate Christ's victorious ascension pouring spiritual gifts onto his church", "To warn Corinthian believers against turning temple songs into proud competition", "To trace how Solomon's tribute taxes financed the original construction of Zion"],
         correctIndex: 1,
-        explanation: "The ascended King shares His victory spoils with His entire community.",
+        explanation: "In Ephesians 4:8, Paul reshapes Psalm 68:18's triumph march so the ascended King distributes spiritual gifts as victory spoils to his entire community.",
       },
     ],
     reflectionPrompt: "What burden are you still trying to haul solo today instead of handing to the God of v. 19?",
@@ -404,15 +404,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What happens when determined pilgrims walk through the dry 'Valley of Baca' (Ps 84:6)?",
-        options: ["They turn back", "They make it a place of springs—faith turning weeping trails into refreshment.", "They abandon Zion", "They dig gold"],
+        options: ["They detour along the coast to avoid sorrow in inland ravines", "They turn it into a place of springs through determined, Godward pilgrimage", "They suspend festival vows until autumn rains ease the travel", "They camp indefinitely in the desert instead of climbing to Zion"],
         correctIndex: 1,
-        explanation: "Hearts fixed on God transform bitter seasons into living water for others.",
+        explanation: "In Psalm 84:6, hearts set on God transform bitter, arid seasons into oasis pools of refreshment for fellow travelers following behind.",
       },
       {
         prompt: "What double image describes God in Psalm 84:11?",
-        options: ["Sword and chariot", "A *sun* (warmth/life) and *shield* (protection)", "Wall and tower", "River and oak"],
+        options: ["A drawn sword representing judgment and a chariot symbolizing royal conquest", "A life-giving sun providing warmth and a shield offering steady protection", "A fortified border wall and a high stone watchtower guarding Zion's approaches", "A deep flowing river and an evergreen oak symbolizing enduring priestly fruit"],
         correctIndex: 1,
-        explanation: "Both thriving joy and unshakeable safety come from His presence.",
+        explanation: "Psalm 84:11 pairs 'sun and shield'—showing that both thriving joy and unshakeable safety flow from God's generous presence.",
       },
     ],
     reflectionPrompt: "Do you feel more like a tiny sparrow longing for rest today—and how does v. 3 welcome you right beside the altar?",
@@ -458,15 +458,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Why is it editorially brilliant that Book IV opens with Moses' Psalm 90 right after Psalm 89's crisis?",
-        options: ["By accident", "After David's kingdom fell, Moses reminds Israel that *God Himself*—not a stone palace—was always their true home.", "Moses built the temple", "To skip history"],
+        options: ["Compilers grouped older scrolls randomly without tracking any theological narrative arc", "It reminds shattered exiles that God himself, not a palace, was always their home", "It implies David's covenant promises were canceled and replaced by Sinai's old curse", "It shifts attention away from national lament toward private temple sacrifice rituals"],
         correctIndex: 1,
-        explanation: "The Psalter is intentionally arranged to heal grief and re-anchor faith.",
+        explanation: "Right after Psalm 89 mourns the fallen Davidic crown, Book IV opens with Moses' ancient prayer (Ps 90) anchoring Israel in the eternal God who predated king and temple alike.",
       },
       {
         prompt: "How did Satan misuse Psalm 91:11–12 in Matthew 4:6?",
-        options: ["He read it backwards", "He ripped a promise of protection out of context to tempt Jesus into a reckless test of God", "He changed the numbers", "He forgot Moses"],
+        options: ["A different psalm falsely attributed to Moses during temptation", "He pulled a promise out of context to tempt a reckless test of God", "Denying angels guard believers during genuine trials and danger", "Arguing temple leaps verified messianic descent from King David"],
         correctIndex: 1,
-        explanation: "Healthy hermeneutics always reads one promise alongside the whole counsel of Scripture.",
+        explanation: "Satan tore Psalm 91:11–12 away from humble trust along God's path. Jesus defeated proof-texting with the whole counsel of Scripture (Deut 6:16).",
       },
     ],
     reflectionPrompt: "If you saw your years as brief yet cherished (Ps 90:12), what one distraction would drop off your week?",
@@ -509,15 +509,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "How does Psalm 104:26 playfully overturn Canaanite fear of the sea-monster Leviathan?",
-        options: ["Denying oceans exist", "Describing Leviathan simply as a creature YHWH formed *to frolic/play* in the sea.", "Worshipping Leviathan", "Calling Baal for help"],
+        options: ["By insisting that deep oceans are mere illusions lacking real substance or danger", "By calling Leviathan a creature YHWH formed to frolic playfully in the sea", "By portraying the monster as an equal rival temporarily imprisoned beneath Zion", "By summoning a covenant storm god to defend sailors against Leviathan's rage"],
         correctIndex: 1,
-        explanation: "Where pagan myths saw terror, Israel saw a generous Sovereign smiling over creation.",
+        explanation: "Where Canaanite myth trembled before a seven-headed chaos monster, Psalm 104:26 pictures Leviathan splashing joyfully inside God's ocean.",
       },
       {
         prompt: "How do Psalms 103 and 104 complement each other as a matched pair?",
-        options: ["One is Greek", "Both share the exact 'Praise the LORD, my soul' bookends—pairing Redemption (103) with Creation (104).", "Both mourn exile", "No connection"],
+        options: ["Psalm 103 was preserved in Aramaic while Psalm 104 adapted an Egyptian temple chant", "Matching opening and closing calls unite mercy in 103 with creation in 104", "Both mourn the destruction of Solomon's temple while promising a return from Babylon", "They share identical royal superscriptions linking them to Solomon's dedication feast"],
         correctIndex: 1,
-        explanation: "The God who forgives your sins is the exact same Artist powering every sunrise.",
+        explanation: "Both psalms share the exact bookends 'Praise the LORD, my soul'—pairing redemption and forgiveness (Ps 103) seamlessly with daily creation care (Ps 104).",
       },
     ],
     reflectionPrompt: "What small corner of creation—birdsong, rain, light—can spark conscious gratitude in your day today?",
@@ -564,15 +564,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What repeated assurance runs six times through Psalm 121?",
-        options: ["You will never trip", "God faithfully *keeps/watches over* His people—never slumbering or sleeping.", "Build bigger camps", "Walk only at noon"],
+        options: ["Pilgrims walking briskly during daylight hours will never stumble over hillside rocks", "God faithfully keeps and watches over his people without ever slumbering or sleeping", "Armed Levitical escorts accompany every caravan to shield families from bandits", "Worshippers who build secure camps outside Jericho escape all desert weather"],
         correctIndex: 1,
-        explanation: "Every coming and going rests beneath sleepless covenant vigilance.",
+        explanation: "Hebrew *šōmēr* ('keeps/watches') echoes six times through Psalm 121, grounding every coming and going in sleepless covenant vigilance.",
       },
       {
         prompt: "What agricultural image in Psalm 126:5–6 comforts weary believers waiting for renewal?",
-        options: ["Cutting down oaks", "Those who sow in tears *will* reap with shouts of joy, carrying home sheaves.", "Draining cisterns", "Storing salt"],
+        options: ["Clearing barren cedar slopes to signal a permanent break with Israel's former exile", "Sowing seed in tears and returning home bearing sheaves with shouts of joy", "Refilling ancient stone cisterns before the spring harvest winds dry the hillsides", "Scattering salt along plowed furrows to commemorate judgment against hostile empires"],
         correctIndex: 1,
-        explanation: "Painful faithfulness is never wasted—it is seed planted toward harvest.",
+        explanation: "Psalm 126:5–6 assures weary believers that faithful endurance in grief is never wasted—it is seed planted toward a joyful harvest.",
       },
     ],
     reflectionPrompt: "Where are you currently 'sowing in tears' while trusting God for Psalm 126's joyful sheaves?",
@@ -618,15 +618,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Which classic Old Testament revelation of God's character sits right at the heart of Psalm 145:8?",
-        options: ["The flood covenant", "Exodus 34:6 ('gracious and compassionate, slow to anger and rich in love').", "The Babel story", "Jericho's battle"],
+        options: ["The rainbow covenant swearing that floodwaters will never again drown the earth", "The Exodus 34:6 confession of grace, compassion, patience, and steadfast love", "The solemn oath sworn to Abraham after the testing on Mount Moriah concluded", "The declaration from Sinai condemning idolatry across three and four generations"],
         correctIndex: 1,
-        explanation: "God's compassionate character stays the unchanging anchor from Moses through the Psalms.",
+        explanation: "Psalm 145:8 quotes Exodus 34:6 directly—'gracious and compassionate, slow to anger and rich in love'—showing God's unchanging heart across Scripture.",
       },
       {
         prompt: "What Genesis 2:7 theme echoes in the Psalter's very last command (Psalm 150:6)?",
-        options: ["Naming animals", "Let everything that has *breath* (*nǝšāmāh*) praise the LORD—returning God's gift as worship.", "Planting trees", "Resting on Day 7"],
+        options: ["Adam's priestly calling to name creatures walking through Eden", "Calling everything that has breath to return God's gift in joyful praise", "Establishing quiet sabbath rest as the sole goal of liturgy", "Planting fruit trees around the sanctuary echoing Eden's gate"],
         correctIndex: 1,
-        explanation: "Life begins with God's breath and climaxes in joyful praise.",
+        explanation: "Psalm 150:6 echoes *nǝšāmāh* ('breath') from Genesis 2:7—life that began with God's breath reaches its true climax in cosmic *Hallelujah* praise.",
       },
     ],
     reflectionPrompt: "How can your *honest lament* this season still travel steadily along the Psalter's road toward joyful praise?",
@@ -672,15 +672,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What haunting detail connects Lady Wisdom (Prov 9:4) and Dame Folly (Prov 9:16)?",
-        options: ["Both sell gold", "Both stand on the city heights shouting the *exact same* invitation—forcing listeners to weigh each table's fruit.", "Both flee Jerusalem", "Neither offers food"],
+        options: ["Both appeal exclusively to wealthy nobles able to fund seven-pillar banquet halls", "Both utter the exact same opening invitation, forcing discernment of each table's fruit", "Both urge naive listeners to retreat far outside the city to avoid moral temptation", "Both reject ceremonial wine and meat so seekers practice austere fasting instead"],
         correctIndex: 1,
-        explanation: "Counterfeit voices mimic truth closely; wise hearts look *behind* the marketing pitch.",
+        explanation: "Proverbs 9:4 and 9:16 sound identical word for word—warning that counterfeits mimic truth's pitch, so wise hearts inspect where the door actually leads.",
       },
       {
         prompt: "Where does Wisdom publicly call out according to Proverbs 1:20–21?",
-        options: ["Hidden caves", "Busy streets, market plazas, and noisy city gates—everyday public life.", "Only royal palaces", "Remote islands"],
+        options: ["Inside secluded desert sanctuaries reserved for scribes studying ancient law", "In busy streets, market plazas, and noisy city gates across everyday public life", "Exclusively within royal palace courts where diplomats negotiate state treaties", "Only behind closed family courtyards during evening recitation of parental advice"],
         correctIndex: 1,
-        explanation: "Biblical wisdom is aggressively practical and open to everyone willing to listen.",
+        explanation: "Proverbs 1:20–21 shows biblical wisdom speaking loudly inside commerce, civic life, and friendships—open to anyone willing to listen.",
       },
     ],
     reflectionPrompt: "What shiny 'stolen water' shortcut recently promised quick sweetness—and how does Wisdom's table compare?",
@@ -726,15 +726,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What gift placed inside the human heart explains why earthly things never fully satisfy (Eccl 3:11)?",
-        options: ["Pride", "Eternity (*ʿōlām*)—yet without being able to grasp God's entire timeline from start to finish.", "Greed", "Fear of rain"],
+        options: ["An appetite for royal glory driving kings to build monuments", "A deep sense of eternity without full control over God's whole timeline", "A lingering curse of envy causing neighbors to resent daily work", "Anxiety that seasonal rains might vanish before the grain harvest"],
         correctIndex: 1,
-        explanation: "Infinite longing proves finite things were never meant to replace God.",
+        explanation: "Ecclesiastes 3:11 explains human restlessness: God placed eternity (*ʿōlām*) in our hearts, so temporary achievements can never replace the Eternal One.",
       },
       {
         prompt: "What posture does Ecclesiastes 5:1–2 urge when entering the house of God?",
-        options: ["Loud boasting", "Going near *to listen* with reverence and few, honest words", "Bargaining vows", "Making quick speeches"],
+        options: ["Multiplying loud confessions so neighboring worshippers witness sincere remorse", "Drawing near to listen with quiet reverence and carefully measured, honest words", "Sealing hurried conditional vows promising riches once unanswered prayers conclude", "Reciting lengthy philosophical defenses explaining why every hard season occurred"],
         correctIndex: 1,
-        explanation: "Reverent silence rescues prayer from shallow noise.",
+        explanation: "Ecclesiastes 5:1–2 warns against careless religious noise, calling worshippers to humble listening before the God in heaven.",
       },
     ],
     reflectionPrompt: "Which season in Ecclesiastes 3 are you living through right now—and how can you receive it as trust rather than fighting the clock?",
@@ -780,15 +780,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What unique divine reference lights up the climax of Song of Songs in 8:6?",
-        options: ["Mount Sinai", "Calling faithful love *'a mighty flame'* (Hebrew *šalhēḇeṯ-yāh*, literally 'flame of YAH/YHWH'.)", "The flood", "King David's crown"],
+        options: ["The thunderous Sinai covenant where God sealed Israel's loyalty with smoke and fire", "Calling covenant love a mighty flame that echoes God's own sacred name", "The purifying waters of the flood symbolizing devotion that washes away past shame", "King David's anointing horn pointing toward a royal dynasty enduring without end"],
         correctIndex: 1,
-        explanation: "True, enduring covenant love originates in God's own fiery heart.",
+        explanation: "Song 8:6 flashes the book's sole explicit divine-name echo: *šalhēḇeṯ-yāh* ('a flame of YAH'), tracing faithful human love straight back to God's heart.",
       },
       {
         prompt: "What two things does Song of Songs 8:7 insist can never stop or buy real love?",
-        options: ["Winter or armor", "Many waters/rivers (cannot quench it) and all the wealth of a house (cannot purchase it).", "Hills or vineyards", "Kings or priests"],
+        options: ["Harsh winter rains withering vines and armor worn by jealous kings", "Flooding waters that cannot quench it and great wealth that cannot buy it", "Fortified hillside vineyards and priests administering royal marriage vows", "Imperial decrees forbidding marriage unions and treaties disrupting families"],
         correctIndex: 1,
-        explanation: "Genuine devotion isn't fragile or transactional—it outlasts floods and bribes.",
+        explanation: "Song 8:7 insists genuine covenant love is neither fragile nor transactional—floods cannot drown it, and bribes are utterly scorned.",
       },
     ],
     reflectionPrompt: "How does knowing God's covenant love for you is *unpurchasable and stronger than death* quiet fears of rejection?",
@@ -836,15 +836,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "Why did God say He was weary of Judah's sacrifices and festivals in Isaiah 1:11–15?",
-        options: ["The songs were off-key", "Their hands were full of injustice against orphans and widows right beside their religious rituals", "Temple lamps broke", "No wine arrived"],
+        options: ["Levitical choirs neglected the ancient melodies appointed for the autumn festivals", "Hands stained by injustice against orphans and widows undermined every religious ritual", "Priests imported foreign incense recipes that violated Sinai's sanctuary standards", "Wealthy families refused to travel beyond their village shrines on holy feast days"],
         correctIndex: 1,
-        explanation: "Sunday songs never bribe God into ignoring Monday oppression.",
+        explanation: "In Isaiah 1:11–15, God rejects liturgy divorced from ethics—worship never bribes him into ignoring oppression outside the temple gates.",
       },
       {
         prompt: "Which striking poetic wordplay powers Isaiah 5:7's indictment of Judah?",
-        options: ["Sun vs. moon", "Looking for justice (*mišpāṭ*) but finding bloodshed (*miśpāḥ*); righteousness (*ṣǝḏāqāh*) but cries (*ṣǝʿāqāh*).", "Gold vs. bronze", "East vs. west"],
+        options: ["Contrasting brilliant midday sunlight with the pale darkness of Judah's coming exile", "Seeking justice yet finding bloodshed, and righteousness yet hearing cries of distress", "Weighing pure refined gold against hollow bronze idols forged by neighboring nations", "Tracing God's mercy from the eastern sunrise straight toward western coastal islands"],
         correctIndex: 1,
-        explanation: "God poured tender care into His vineyard—yet got bitter fruit instead of justice.",
+        explanation: "Isaiah 5:7 uses biting Hebrew sound-play: *mišpāṭ* (justice) vs. *miśpāḥ* (bloodshed), and *ṣǝḏāqāh* (righteousness) vs. *ṣǝʿāqāh* (cries of distress).",
       },
     ],
     reflectionPrompt: "Where do you sense God pairing *joyful worship* directly with defending someone vulnerable this week?",
@@ -887,15 +887,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What political crisis sets the opening timestamp of Isaiah 6:1?",
-        options: ["Nebuchadnezzar's siege", "The death of King Uzziah after 52 years on the throne—shaking national security", "Solomon's coronation", "David's flight"],
+        options: ["Babylon's armies first breaching the outer walls during Jerusalem's final siege", "King Uzziah's death after fifty-two stable years, shaking Judah's sense of security", "Solomon's lavish dedication ceremony elevating Judah above neighboring empires", "David's desperate flight across the Jordan River during Absalom's sudden rebellion"],
         correctIndex: 1,
-        explanation: "When earthly pillars wobble, God reminds us His throne hasn't moved an inch.",
+        explanation: "Isaiah 6:1 is dated to the year Uzziah died (740 BC)—when earth's throne emptied, God unveiled his unshakeable throne filling the temple.",
       },
       {
         prompt: "What remarkable New Testament insight does John 12:41 reveal about Isaiah 6?",
-        options: ["Isaiah dreamed of Moses", "Isaiah actually saw *Jesus' glory* seated on that heavenly throne.", "It was only a temple lamp", "Uzziah returned"],
+        options: ["Isaiah beheld a brief apparition of Moses receiving the renewed Sinai covenant", "Isaiah saw the glory of Jesus seated on that heavenly throne and spoke of him", "The seraphim were symbolic lamps representing the burning golden menorah inside Zion", "The throne vision foretold Uzziah's righteous grandson restoring Judah's fallen altar"],
         correctIndex: 1,
-        explanation: "One of the sharpest proofs of Jesus' full deity in the Gospel of John.",
+        explanation: "John 12:41 explicitly identifies the thrice-holy King Isaiah saw in Isaiah 6 as Jesus—one of the boldest New Testament witnesses to Christ's full deity.",
       },
     ],
     reflectionPrompt: "What earthly 'Uzziah' pillar shaking around you today is pushing your eyes upward to the unshakeable King?",
@@ -941,15 +941,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What gentle promise defines the Servant's ministry toward weak people in Isaiah 42:3 (quoted in Matt 12:20)?",
-        options: ["He silences the weak", "A bruised reed He will not break, and a smoldering wick He will not snuff out.", "He favors only kings", "He leaves coastlands behind"],
+        options: ["He commands exhausted exiles to remain silent until imperial power collapses", "He will neither break a bruised reed nor snuff out a smoldering wick", "He elevates only decisive kings capable of imposing justice swiftly over rivals", "He concentrates mercy inside Jerusalem while leaving distant coastlands to wait"],
         correctIndex: 1,
-        explanation: "Strength under loving control protects the fragile until justice triumphs.",
+        explanation: "Quoted directly of Jesus in Matthew 12:20, Isaiah 42:3 unveils strength under tender control—protecting fragile faith until justice prevails.",
       },
       {
         prompt: "Why does God call rescuing the tribes of Israel alone 'too small a thing' in Isaiah 49:6?",
-        options: ["Israel was unimportant", "Because God's saving ambition stretches all the way to the nations at the ends of the earth.", "Babylon refused", "It was too hard"],
+        options: ["Israel had forfeited every covenant promise and could no longer serve God's purpose", "God's saving mission reaches past Israel to enlighten nations across the entire earth", "Assyria and Babylon refused to negotiate peaceful repatriation for scattered captives", "Rebuilding Jerusalem's ruined walls alone required more strength than one servant held"],
         correctIndex: 1,
-        explanation: "From Genesis 12:3 straight through Acts 13:47, Israel's mission blesses *all* peoples.",
+        explanation: "In Isaiah 49:6—later quoted as the church's mission charter in Acts 13:47—God reveals his plan always aimed to bless all peoples from Genesis 12:3 onward.",
       },
     ],
     reflectionPrompt: "Who near you right now feels like a 'bruised reed' needing Jesus' patient gentleness instead of impatience?",
@@ -995,15 +995,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What daily rhythm sustains the Suffering Servant's strength to comfort the weary in Isaiah 50:4?",
-        options: ["Political rallies", "The Sovereign LORD waking His ear *morning by morning* to listen like a taught disciple.", "Royal armor", "Secret gold"],
+        options: ["Shrewd diplomatic alliances formed quietly with exiles inside Babylon's courts", "God waking his ear each morning to listen closely like a taught disciple", "Royal armor preserved from David's storehouse to shield him during public trials", "Hidden reserves of temple silver funding networks that comforted oppressed households"],
         correctIndex: 1,
-        explanation: "Listening communion fuels fearless obedience even when opposition hits.",
+        explanation: "Isaiah 50:4 grounds fearless endurance in daily listening communion—giving the Servant a sustaining word for the weary even when facing opposition.",
       },
       {
         prompt: "Which Genesis promise does Isaiah 54:9 invoke to guarantee God's lasting covenant of peace?",
-        options: ["Babel's tower", "God's oath to Noah never again to cover the earth with floodwaters.", "Egypt's plagues", "Lot's flight"],
+        options: ["The vow to scatter proud nations away from Babel's unfinished brick tower", "The oath to Noah promising never again to flood the earth with judgment", "The covenant promise shielding Goshen while plagues struck Egypt's royal houses", "The merciful promise sparing Lot's family before fire fell upon Sodom's plain"],
         correctIndex: 1,
-        explanation: "Just as the rainbow endures, so does God's peace won by Isaiah 53's Servant.",
+        explanation: "Just as Noah's rainbow seals God's enduring patience, Isaiah 54:9 invokes that oath to guarantee the unshakeable covenant of peace secured by the Servant.",
       },
     ],
     reflectionPrompt: "Do you begin noisy mornings giving God a '50:4 ear' before diving into demands and screens?",
@@ -1049,15 +1049,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "How does Isaiah 65:21–22 directly reverse the covenant curses of Deuteronomy 28:30?",
-        options: ["No cities exist", "Instead of strangers seizing their homes and vineyards, God's people will fully enjoy what their hands build and plant.", "Everyone stops working", "Gold rains down"],
+        options: ["Cities and farming disappear entirely for effortless stillness", "People live in houses they build and enjoy their own vineyards", "Physical labor ceases as angels supply bread around Zion's gates", "Jewels replace harvests so scarcity never tempts communities to envy"],
         correctIndex: 1,
-        explanation: "New Creation restores fruitful, joyful, secure human labor.",
+        explanation: "Deuteronomy 28:30 warned exiles that strangers would seize their homes and vineyards; Isaiah 65:21–22 promises curse-free, joyful, embodied labor restored.",
       },
       {
         prompt: "Which radical inclusion appears in Isaiah 66:18–21?",
-        options: ["Closing Zion forever", "People of *all nations and tongues* gathered to behold God's glory—and some selected as priests.", "Barring sailors", "Hiding the scroll"],
+        options: ["Sealing Zion's gates permanently so only native-born descendants approach the altar", "Gathering all nations and tongues to see God's glory, even serving as priests", "Excluding maritime empires whose trade networks corrupted ancient coastal sanctuaries", "Concealing the covenant scroll from outsiders who previously ridiculed Judah's faith"],
         correctIndex: 1,
-        explanation: "God's heart always stretched far beyond one border to embrace the entire human family.",
+        explanation: "Isaiah 66:18–21 shatters every insider wall, foreseeing a multi-ethnic worship community—a vision echoed in 1 Peter 2:9's global royal priesthood.",
       },
     ],
     reflectionPrompt: "How does Isaiah 65's *physical, joyful, curse-free* New Earth reshape what you look forward to in eternity?",
@@ -1103,15 +1103,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What Hebrew wordplay ties the almond branch (*šāqēḏ*) to God's promise in Jeremiah 1:11–12?",
-        options: ["It tastes sweet", "It sounds just like *šōqēḏ* ('watching')—signaling God actively watches over His Word to fulfill it.", "It grows near Egypt", "It burns fast"],
+        options: ["Its bitter bark warns stubborn rulers that judgment arrives without warning", "It echoes the Hebrew word for watching, signaling God oversees his promise", "Its deep roots near Egyptian trade routes forecast alliances against Babylon", "Its dry branches burn rapidly like the wooden idols Judah refused to destroy"],
         correctIndex: 1,
-        explanation: "God's promises never drift off to sleep—they bloom right on schedule.",
+        explanation: "In Jeremiah 1:11–12, the early-blooming almond (*šāqēḏ*) puns on *šōqēḏ* ('watching')—assuring the hesitant prophet that God actively fulfills his Word.",
       },
       {
         prompt: "What comforting truth about divine warning does the Potter's wheel illustrate in Jeremiah 18:7–8?",
-        options: ["Fate can never change", "If a warned nation turns from evil, God gladly reshapes His plan from disaster to mercy.", "Only clay pots survive", "God abandons Judah"],
+        options: ["Once a decree of judgment is announced, divine sovereignty forbids any reversal", "When a warned nation turns from evil, God relents and reshapes disaster into mercy", "Only flawless clay vessels survive exile while flawed tribes are permanently discarded", "Judah's repeated rebellion proves God abandoned his covenant patience long ago"],
         correctIndex: 1,
-        explanation: "Prophetic warnings are always invitations to repent and be reshaped.",
+        explanation: "Jeremiah 18:7–8 reveals that prophetic warnings are never fatalistic threats—they invite repentance so the Master Potter can reshape marred clay.",
       },
     ],
     reflectionPrompt: "Where do you need to yield more softly to the Potter's hands instead of stiffening into cracked clay?",
@@ -1157,15 +1157,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What ironic connection links Judah's last king Zedekiah to Jeremiah 23:6?",
-        options: ["They had different fathers", "Zedekiah's name meant 'YHWH is my righteousness,' yet he failed—highlighting the coming *true* King 'The LORD Our Righteousness.'", "Zedekiah rebuilt Babylon", "No link"],
+        options: ["Both stemmed from rival northern dynasties contesting legitimacy over Jerusalem", "His name proclaimed YHWH's righteousness, yet his failure spotlighted the coming King", "He personally rebuilt Babylon's exile settlements while abandoning temple worship", "No deliberate echo links Judah's final ruler to the royal Branch prophecy"],
         correctIndex: 1,
-        explanation: "Every failed earthly king whets Israel's appetite for Jesus.",
+        explanation: "Zedekiah (*Ṣiḏqî-yāhû*, 'YHWH is my righteousness') proved spineless—making Jeremiah 23:6's true King, 'The LORD Our Righteousness,' shine sharply by contrast.",
       },
       {
         prompt: "How does Jeremiah 33:16 breathtakingly expand the title of Jeremiah 23:6?",
-        options: ["By revoking it", "Giving that exact royal name ('The LORD Our Righteousness') to the *redeemed city/people* too.", "Naming Cyrus", "Limiting it to priests"],
+        options: ["By revoking the royal promise after Judah ignored repeated prophetic warnings", "By applying that exact righteousness title to the redeemed city and people", "By transferring the messianic title temporarily to the Persian conqueror Cyrus", "By restricting that covenant identity exclusively to Aaron's faithful priestly line"],
         correctIndex: 1,
-        explanation: "In Christ, His spotless righteousness becomes our very identity.",
+        explanation: "Jeremiah 33:16 echoes 23:6 so both King and redeemed people bear the name 'The LORD Our Righteousness'—anticipating Christ's righteousness shared with believers.",
       },
     ],
     reflectionPrompt: "How does wearing *'the LORD our righteousness'* instead of *'my own perfection'* lift heavy guilt off your shoulders?",
@@ -1208,15 +1208,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What poetic structure houses the declaration 'Great is Your faithfulness' in Lamentations 3?",
-        options: ["A prose letter", "A *triple A–Z Hebrew acrostic* placing hope right at the geometric center of grief.", "A battle chant", "A genealogy"],
+        options: ["An unhurried prose letter dispatched to reassure surviving elders", "A triple Hebrew alphabetic acrostic centering hope inside structured grief", "A triumphant marching chant celebrating sudden deliverance from siege", "A priestly genealogy linking mourners back to ancestors of Judah"],
         correctIndex: 1,
-        explanation: "Bringing organized honesty *from A to Z* gives chaotic grief a safe floor beneath hope.",
+        explanation: "Lamentations 3 crafts a triple A–Z acrostic (*ʾāleph* to *tāw*), placing 'Great is Your faithfulness' (vv. 22–24) at the exact geometric center of the book.",
       },
       {
         prompt: "What comforting truth about God's heart appears in Lamentations 3:33?",
-        options: ["God enjoys suffering", "'He does not willingly bring affliction or grief to anyone'", "Mercy only comes yearly", "He forgot Jerusalem"],
+        options: ["God takes satisfaction whenever discipline strips arrogant nations of pride", "He does not willingly bring affliction or grief to anyone", "Mercy refreshes only once yearly during the solemn Day of Atonement", "Jerusalem's devastation proved God severed covenant memory for several generations"],
         correctIndex: 1,
-        explanation: "God grieves alongside the wounds He allows to heal stubbornness.",
+        explanation: "Lamentations 3:33 safeguards God's tender character amid raw catastrophe—sorrow is never his delight, and his mercies renew every dawn.",
       },
     ],
     reflectionPrompt: "What single line of God's past faithfulness can you intentionally 'call to mind' (v. 21) in a hard moment today?",
@@ -1262,15 +1262,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing turn closes Ezekiel 16's scathing indictment of unfaithful Jerusalem (vv. 60–63)?",
-        options: ["Total permanent divorce", "God promises to *establish an everlasting covenant* and personally make atonement for all she did.", "Moving Eden to Tyre", "Forgetting Judah"],
+        options: ["An irreversible decree of divorce severing Jerusalem permanently from covenant hope", "A promise of an everlasting covenant sealed by God's personal atonement", "A plan to relocate Eden's sanctuary permanently onto the island fortress of Tyre", "An announcement that Judah's exile would erase all memory of Abraham's oath"],
         correctIndex: 1,
-        explanation: "God's faithfulness doesn't hinge on our spotless track record—it rests on *His* grace.",
+        explanation: "Ezekiel 16:60–63 shocks listeners with sheer grace: God himself remembers the covenant and atones for everything Jerusalem did, melting pride into awe.",
       },
       {
         prompt: "Which Genesis setting supplies the symbolic backdrop for Ezekiel's lament over the King of Tyre (Ezek 28:13–15)?",
-        options: ["Babel's brickyard", "The Garden of Eden (jewels, holy mountain, cherub, pride leading to downfall).", "Noah's ark", "Sodom's plain"],
+        options: ["Babel's unfinished brick tower symbolizing human ambition against heaven's order", "The Garden of Eden, with jewels, holy mountain, cherub, and prideful downfall", "Noah's ark resting atop Ararat after judgment washed corrupted empires away", "Sodom's fertile valley destroyed when prosperous citizens abused helpless strangers"],
         correctIndex: 1,
-        explanation: "Arrogant rulers—and the spiritual evil behind them—keep replaying Eden's fatal pride.",
+        explanation: "Ezekiel 28:13–15 drapes Tyre's arrogant king in Edenic sanctuary imagery—exposing how proud tyrants, and the evil behind them, replay humanity's original fall.",
       },
     ],
     reflectionPrompt: "Do you feel more humbled by *fear of punishment*—or by discovering *God already atoned for all you have done*?",
@@ -1316,15 +1316,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What line in Daniel 3:18 defines mature faith that refuses to bargain with God?",
-        options: ["We hope to negotiate", "'But *even if He does not* [rescue us], we want you to know we will not serve your gods.'", "Ask the musicians", "Bow just once"],
+        options: ["We trust God will negotiate a compromise sparing both our faith and careers", "Even if he does not rescue us, we will not serve your gods", "Let the royal musicians repeat the anthem while we weigh our loyalty", "We can bow outwardly to survive as long as our hearts remain faithful"],
         correctIndex: 1,
-        explanation: "Faith stays loyal to God for *who He is*, regardless of immediate comfort.",
+        explanation: "Daniel 3:18 voices unconditional allegiance: God is able to save, yet loyalty never depends on securing a guaranteed escape.",
       },
       {
         prompt: "Why did Daniel open his upstairs windows toward Jerusalem while praying in Daniel 6:10?",
-        options: ["To show off to guards", "Following Solomon's prayer guidance in 1 Kings 8:48 for exiles seeking God's mercy", "To cool the room", "To watch markets"],
+        options: ["To display defiance openly before jealous rivals patrolling the palace courtyard", "To honor Solomon's prayer inviting exiles to turn toward Jerusalem for mercy", "To catch cool evening breezes drifting across the palace canal in summer", "To keep watch over caravan markets moving along Babylon's western highway"],
         correctIndex: 1,
-        explanation: "Even after 70 years in exile, Daniel's daily rhythm stayed anchored in God's covenant promises.",
+        explanation: "In Daniel 6:10, facing Jerusalem obeyed 1 Kings 8:48—anchoring seventy years of exile inside God's enduring covenant promises.",
       },
     ],
     reflectionPrompt: "Where do you need 'even if He does not' courage—choosing integrity without demanding an easy shortcut?",
@@ -1370,15 +1370,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising reason does God give in Hosea 11:9 for not permanently destroying rebellious Israel?",
-        options: ["Egypt paid tribute", "'For I am God, and not a man—the Holy One among you.' (divine holiness chooses redeeming mercy over human vengeance)", "Lack of armies", "Hosea stopped praying"],
+        options: ["Egypt offered silver tribute persuading Assyria to spare northern Israel", "God is God and not a man, whose holiness chooses redeeming mercy", "Babylon lacked siege forces to overthrow Samaria's hilltop gates", "Hosea's prayers delayed the decree until a later royal generation"],
         correctIndex: 1,
-        explanation: "God's transcendence sets His mercy light-years above fickle human resentment.",
+        explanation: "In Hosea 11:9, 'the Holy One among you' does not mean trigger-happy wrath—divine holiness refuses to imitate fickle, vengeful human anger.",
       },
       {
         prompt: "Which Gospel echoes Hosea 11:1 ('Out of Egypt I called My Son') to point straight to Jesus?",
-        options: ["Mark", "Matthew 2:15", "John", "Acts"],
+        options: ["Mark 1:12–13", "Matthew 2:15", "John 1:14", "Acts 7:34"],
         correctIndex: 1,
-        explanation: "Where Israel stumbled after leaving Egypt, Jesus triumphs completely as true Son.",
+        explanation: "Matthew 2:15 quotes Hosea 11:1 ('Out of Egypt I called my son'), presenting Jesus as the true, faithful Son succeeding where Israel stumbled.",
       },
     ],
     reflectionPrompt: "How does Hosea 11's picture of God stooping to teach a toddler reshape how you hear His voice when you stumble?",
@@ -1421,15 +1421,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What specific natural feature stands behind Amos 5:24's phrase 'an ever-flowing stream'?",
-        options: ["Ocean tides", "A *perennial* stream (*naḥal ʾêṯān*) that keeps flowing all year—unlike dry summer wadis.", "Ice glaciers", "Mountain snow"],
+        options: ["Predictable coastal tides that sweep debris away twice every single day", "A perennial stream flowing year-round, unlike seasonal wadis that dry up", "Slow-moving alpine glaciers feeding fertile valleys across long ancient eras", "Sudden winter snowmelt rushing briefly downhill before vanishing by late spring"],
         correctIndex: 1,
-        explanation: "God isn't impressed by occasional charity spikes—He wants steady, year-round integrity.",
+        explanation: "Amos 5:24 pictures *naḥal ʾêṯān* ('ever-flowing stream')—calling for steady, inconvenient, year-round justice rather than brief charity spikes.",
       },
       {
         prompt: "What misconception about the 'Day of the LORD' did Amos shatter in 5:18–20?",
-        options: ["It would never happen", "Smug insiders assumed it would bring only light for them—forgetting unrepentant privilege faces judgment too.", "It was only for Judah", "It passed in Moses' day"],
+        options: ["They believed the day was purely poetic and carried no historical reckoning", "Insiders expected only light, ignoring judgment on unrepentant injustice", "They restricted its warning exclusively to Judah rather than the northern tribes", "They assumed the event had already concluded centuries earlier under Moses' leadership"],
         correctIndex: 1,
-        explanation: "Covenant grace always invites humble justice, never arrogant entitlement.",
+        explanation: "Amos 5:18–20 overturned smug entitlement: covenant privilege carries higher moral accountability, never a free pass for oppressing the poor.",
       },
     ],
     reflectionPrompt: "Where in your everyday spending, fairness, or treatment of workers can justice flow *year-round* rather than seasonally?",
@@ -1475,15 +1475,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What three core actions summarize what the LORD requires in Micah 6:8?",
-        options: ["Fasting, silence, tithes", "Act justly, love mercy (*ḥesed*), and walk humbly with your God.", "Build altars, sing loud, flee cities", "Buy land, raise sheep, write scrolls"],
+        options: ["Observe strict weekly fasting, guard sacred silence, and bring generous grain tithes", "Act justly, love covenant mercy, and walk humbly with your God", "Construct hillside altars, sing solemn festival hymns, and withdraw from cities", "Preserve ancestral land, tend unblemished flocks, and copy prophetic temple scrolls"],
         correctIndex: 1,
-        explanation: "Every religious ritual exists to serve justice, loyal mercy, and humble friendship with God.",
+        explanation: "Micah 6:8 distills covenant fidelity into *mišpāṭ* (justice), *ḥesed* (loyal mercy), and humble attentiveness—far outranking lavish ritual bribes.",
       },
       {
         prompt: "What hidden pun ties the prophet's name (*Micah*) to Micah 7:18?",
-        options: ["Means 'farmer'", "*Mî-ḵāh* means 'Who is like Yah?'—echoed verbatim by 'Who is a God like You, who pardons sin?'", "Means 'judge'", "Means 'lion'"],
+        options: ["It denotes a humble tenant farmer defending small village plots against elites", "It asks who is like Yah, echoed by celebrating God's unmatched pardon", "It designates a courtroom magistrate weighing guilt beneath ancient city gates", "It recalls a roaring lion arising from the foothills to strike Assyria"],
         correctIndex: 1,
-        explanation: "What makes God utterly incomparable is His *delight* in forgiving sinners.",
+        explanation: "Micah's own name (*Mî-ḵāh*, 'Who is like Yah?') sparks the pun in 7:18—celebrating a God utterly incomparable because he delights to show mercy.",
       },
     ],
     reflectionPrompt: "Which of Micah 6:8's three traits (*justice, mercy, humility*) feels most stretched—or most exciting—for you this week?",
@@ -1529,15 +1529,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "How do the books of Jonah and Nahum complement each other regarding Nineveh?",
-        options: ["They contradict each other", "Jonah proves God forgives repentant enemies; Nahum proves unrepentant cruelty faces eventual justice ~100 years later.", "Both praise Assyria", "Both are set in Egypt"],
+        options: ["They present incompatible portraits because prophets differed sharply on Assyria's fate", "Jonah shows mercy to repentant enemies; Nahum judges renewed cruelty generations later", "Both celebrate Nineveh's lasting conversion and urge Judah to imitate imperial law", "Both address Egyptian oppression using Nineveh purely as a veiled poetic code"],
         correctIndex: 1,
-        explanation: "God's mercy is vast, yet never indifferent to brutal abuse of the innocent.",
+        explanation: "Read side by side, Jonah and Nahum hold mercy and justice together—God welcomes the repentant yet protects victims from unrepentant brutality (~100 years later).",
       },
       {
         prompt: "What striking portrait of God's affection crowns Zephaniah 3:17?",
-        options: ["A stern judge leaving town", "He takes great delight in you, quiets you with His love, and rejoices over you *with singing.*", "He stops answering prayer", "He hides in silence"],
+        options: ["A stern judge withdrawing silently from Jerusalem to let exiles rebuild alone", "A loving savior who quiets fears and rejoices over his people singing", "A weary king suspending covenant promises until Israel perfects temple obedience", "A distant sentinel hidden behind storm clouds waiting for final earthly peace"],
         correctIndex: 1,
-        explanation: "Few verses anywhere show God's warm parental joy more vividly than Zeph 3:17.",
+        explanation: "Zephaniah 3:17 unveils astonishing parental delight: the Mighty Warrior quiets his redeemed people with love and exults over them with singing.",
       },
     ],
     reflectionPrompt: "Do you ever pause long enough in stillness to imagine God *quieting your heart with His love and singing*?",
@@ -1584,15 +1584,15 @@ export const ADVANCED_PART_9: Lesson[] = [
     quiz: [
       {
         prompt: "What unforgettable promise comforted Zerubbabel while rebuilding Jerusalem's modest temple (Zech 4:6)?",
-        options: ["Persia will send gold", "'Not by might nor by power, **but by My Spirit.**'", "Wait 100 years", "Hire Egypt"],
+        options: ["Persia will dispatch abundant silver convoys funding cedar beams from distant Lebanon", "Not by might nor by power, but by my Spirit", "Pause foundation labor for a century until exiled tribes return in strength", "Negotiate a defensive alliance with Egypt to deter hostile regional governors"],
         correctIndex: 1,
-        explanation: "God's lasting work runs on Spirit empowerment, never raw human muscle.",
+        explanation: "Zechariah 4:6 reassures Zerubbabel that lasting kingdom work runs on Spirit empowerment, never raw human muscle or impressive budgets.",
       },
       {
         prompt: "How does Zechariah 3:1–5 vividly picture justification before God?",
-        options: ["Joshua washes himself 7 times", "God rebukes Satan, strips off Joshua's filthy clothes, and dresses him in rich clean garments.", "Angels ignore the sin", "Joshua hides outside"],
+        options: ["Joshua scrubs his priestly garments seven times inside the bronze sanctuary basin", "God silences the Accuser, strips Joshua's filthy clothes, and provides clean robes", "Heavenly attendants overlook the stains because returning exiles worked under hardship", "Joshua withdraws silently outside the court until sacrifice replaces ancient guilt"],
         correctIndex: 1,
-        explanation: "Forgiveness isn't self-cleaning—God actively removes our guilt and clothes us in grace.",
+        explanation: "Zechariah 3:1–5 offers a vivid Old Testament portrait of justification: God himself removes sin's stain and clothes the guilty in unearned righteousness.",
       },
     ],
     reflectionPrompt: "What 'small beginning' in your faith or calling are you tempted to despise instead of trusting the Spirit?",

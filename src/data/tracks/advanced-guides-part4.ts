@@ -76,13 +76,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: How do many devotional readings distort Lamentations 3:22–23 ('Great is Your faithfulness')?",
       options: [
-        "By quoting it as a breezy promise of trouble-free days while erasing the smoking 586 BC siege, wormwood, and unanswered prayers that surround it.",
-        "By noticing the Hebrew noun for 'mercies' is plural in verse 22.",
-        "By linking verse 23 to God's self-revelation of steadfast love in Exodus 34:6.",
-        "By reading verses 21–24 as the structural hinge of a triple Hebrew acrostic.",
+        "By quoting it as a breezy promise of easy days while erasing the siege, wormwood, and unanswered prayers surrounding it.",
+        "By treating the lines strictly as ancient funeral liturgy detached from any present hope for surviving exilic grief.",
+        "By focusing solely on the triple acrostic structure while viewing the confession of mercy as poetic ornament.",
+        "By reading the promise of fresh morning compassion purely as a national prophecy limited to rebuilding the walls.",
       ],
       correctIndex: 0,
-      explanation: "Lamentations 3:22–23 shines precisely because it sits inside catastrophic loss—not by denying suffering, but by anchoring survival in God's covenant faithfulness when everything else has burned.",
+      explanation: 
+        "Lamentations 3:22–23 shines precisely because it sits inside catastrophic 586 BC loss—not by denying suffering, but by anchoring survival in God's covenant faithfulness when everything else has burned.",
       kind: "hermeneutics",
       connectionRef: "Exod 34:6",
     },
@@ -163,13 +164,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why does the canonical ordering place Psalm 138 right after Psalm 137's exilic grief?",
       options: [
-        "Because both psalms were composed on the same afternoon during Solomon's reign.",
-        "Because editorial pairing answers lament with defiance: the God remembered in exile also reigns over rival 'gods' and kings and will not abandon His work.",
-        "To imply that faithful believers should suppress grief and never pray laments.",
-        "Because ancient Hebrew scrolls prohibited ending a lament before a thanksgiving psalm.",
+        "Because liturgical rubrics routinely paired every river hymn with a royal processional song celebrating temple glory.",
+        "Because editorial pairing answers lament with hope, showing the remembered God reigns over rival powers and finishes His work.",
+        "Because scribes grouped psalms by shared words alone without intending deliberate dialogue between adjacent poems.",
+        "Because Psalm 138 corrects the raw honesty of exilic grief, moving readers quickly past memories toward gratitude.",
       ],
       correctIndex: 1,
-      explanation: "Reading adjacent psalms canonically reveals intentional theological dialogue: Psalm 137 refuses cheap songs under oppression, and Psalm 138 anchors that loyalty in YHWH's enduring purpose and cosmic sovereignty.",
+      explanation: 
+        "Reading adjacent psalms canonically reveals intentional theological dialogue: Psalm 137 refuses cheap songs under oppression, and Psalm 138 anchors that loyalty in YHWH's enduring purpose and cosmic sovereignty.",
       kind: "hermeneutics",
       connectionRef: "Rom 12:19",
     },
@@ -246,13 +248,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What mistake occurs when interpreters draw literal blueprint schematics of Ezekiel's throne-chariot?",
       options: [
-        "They underestimate the height of Solomon's temple threshold.",
-        "They confuse the Kebar Canal in Babylon with the Jordan River.",
-        "They ignore Ezekiel's 28+ hedging words ('likeness,' 'appearance of'), treating apocalyptic vision-language meant to evoke transcendent awe as flat physical mechanics.",
-        "They wrongly assume Ezekiel 10 describes the same cherubim seen in chapter 1.",
+        "They understate the symbolic role of compass directions in mapping the exact orientation of the later restored sanctuary.",
+        "They assume the prophet borrowed common Babylonian palace motifs strictly to mock foreign kings without spiritual meaning.",
+        "They ignore Ezekiel's repeated hedging words like appearance and likeness, flattening visionary awe into physical mechanics.",
+        "They overlook that ancient apocalyptic writers reserved wheel imagery exclusively for describing seasonal agricultural cycles.",
       ],
       correctIndex: 2,
-      explanation: "Ezekiel deliberately buffers every sensory image with 'like' and 'appearance of' to preserve God's transcendence—the rainbowed throne signals sovereign, mobile covenant rule, not an engineering diagram.",
+      explanation: 
+        "Ezekiel deliberately buffers every sensory image with 28+ hedging words ('likeness,' 'appearance of') to preserve God's transcendence—the rainbowed throne signals sovereign, mobile covenant rule, not an engineering diagram.",
       kind: "hermeneutics",
       connectionRef: "Rev 4:3",
     },
@@ -333,13 +336,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: How should careful readers handle the Eden/cherub imagery directed at the 'king of Tyre' in Ezekiel 28:11–19?",
       options: [
-        "Treat it strictly as literal biography proving a Phoenician merchant lived inside Genesis 2's garden.",
-        "Discard the oracle as unrelated to Tyre's historical trade empire.",
-        "Assume Ezekiel invented the Garden of Eden story as a metaphor for Mediterranean islands.",
-        "Read it on two layered horizons: primarily a poetic lament over Tyre's historic arrogance using Eden/high-priest jewels, which simultaneously exposes the deeper cosmic pride behind fallen powers.",
+        "Read it strictly as literal ancient history, placing Tyre's merchant king inside Genesis 2 before his city's decline.",
+        "Treat it purely as timeless cosmic mythology about spiritual rebellion while setting Tyre's historical trade empire aside.",
+        "Read the jewel list mainly as architectural inventory cataloging royal imports traded across Phoenician coastal harbors.",
+        "Read it on two horizons, lamenting Tyre's historic arrogance in Eden imagery while exposing cosmic pride behind fallen powers.",
       ],
       correctIndex: 3,
-      explanation: "Good prophetic hermeneutics honors the immediate historical target (Tyre's king and dishonest trade, v. 16–18) without flattening the deliberately mythic Eden language that unveils spiritual evil standing behind human empire.",
+      explanation: 
+        "Good prophetic hermeneutics honors the immediate historical target (Tyre's king and dishonest trade, Ezek 28:16–18) without flattening the deliberately mythic Eden/high-priest language that unveils spiritual evil behind human empire.",
       kind: "hermeneutics",
       connectionRef: "Isa 14:12–15",
     },
@@ -420,13 +424,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What theological tension in Ezekiel 34 do flat literalist readings miss between verses 11 and 23?",
       options: [
-        "YHWH declares 'I Myself' will be Israel's shepherd (vv. 11–16), yet promises 'one shepherd, My servant David' (vv. 23–24)—a deliberate convergence fulfilled when the divine Son arrives in David's line.",
-        "Ezekiel expected literal sheepherding to replace Judah's agriculture.",
-        "Verse 23 contradicts verse 11, indicating two editors disagreed.",
-        "Davidic kingship was permanently canceled after the Babylonian exile.",
+        "God promises He Himself will shepherd Israel yet appoints one shepherd David, converging in the divine Son in David's line.",
+        "The chapter contrasts brief divine rescue during exile with later restoration led solely by an ordinary human king.",
+        "Verse 23 uses David loosely as a poetic emblem for wise civic leaders rather than pointing to a literal royal ruler.",
+        "The dual phrasing preserves two separate drafts combined after return without attempting one unified royal theology.",
       ],
       correctIndex: 0,
-      explanation: "Rather than a contradiction, Ezekiel 34 weaves divine and Davidic shepherding together—creating the exact biblical category Jesus claims in John 10 when He identifies Himself as both the Good Shepherd and one with the Father.",
+      explanation: 
+        "Rather than a contradiction, Ezekiel 34 weaves divine shepherding (vv. 11–16) and Davidic shepherding (vv. 23–24) together—creating the exact biblical category Jesus claims in John 10 as both Good Shepherd and one with the Father.",
       kind: "hermeneutics",
       connectionRef: "John 10:11",
     },
@@ -498,13 +503,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why does reading Ezekiel 36:25–27 dismantle the common assumption that Jesus meant physical amniotic fluid in John 3:5 ('born of water and Spirit')?",
       options: [
-        "Because Nicodemus had never attended a childbirth.",
-        "Because Jesus rebukes Nicodemus as 'Israel's teacher' for not knowing this—pointing straight to Ezekiel 36's prophetic pairing of cleansing water and the renewing Spirit.",
-        "Because water purification rituals did not exist in First-Century Judaism.",
-        "Because 'water' in John always refers exclusively to the Sea of Galilee.",
+        "Because Jesus contrasts natural birth with water baptism exclusively, leaving Old Testament prophetic texts largely behind.",
+        "Because Jesus expects Israel's teacher to recall Ezekiel 36's prophetic pairing of cleansing water and the renewing Spirit.",
+        "Because the phrase echoes ordinary first-century hospitality washings practiced whenever guests entered a scholar's home.",
+        "Because Nicodemus understood water strictly as poetic wisdom instruction rather than referring to spiritual inner renewal.",
       ],
       correctIndex: 1,
-      explanation: "Jesus holds Nicodemus accountable to Old Testament Scripture, not obstetrics. Ezekiel 36:25–27 pairs 'clean water' and 'My Spirit' directly to describe new-covenant cleansing and regeneration.",
+      explanation: 
+        "Jesus holds Nicodemus accountable to Old Testament Scripture ('Israel's teacher'), not obstetrics. Ezekiel 36:25–27 pairs 'clean water' and 'My Spirit' directly to describe new-covenant cleansing and regeneration.",
       kind: "hermeneutics",
       connectionRef: "John 3:5–10",
     },
@@ -585,13 +591,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What error occurs when readers interpret Ezekiel 37:1–14 purely as an individual pep-talk about 'dry motivation' while omitting verse 11?",
       options: [
-        "They forget that ruach appears only once in the Hebrew text.",
-        "They wrongly connect the vision to the Book of Genesis.",
-        "They detach the metaphor from God's explicit interpretation in vv. 11–14: Israel's real communal death in exile, promised restoration, and the ultimate gift of God's indwelling Spirit.",
-        "They treat the bone assembly as a literal account of 586 BC battlefield archaeology.",
+        "They read the valley bones strictly as private spiritual fatigue, ignoring how prophets addressed individual repentance directly.",
+        "They emphasize physical resurrection exclusively without noticing how the passage applies metaphorically to daily encouragement.",
+        "They detach the vision from verse 11's own key of communal death in exile, promised renewal, and the indwelling Spirit.",
+        "They miss that Ezekiel portrays quiet inward meditation rather than depicting a dramatic national restoration inside the land.",
       ],
       correctIndex: 2,
-      explanation: "Scripture supplies its own primary referent in verse 11: 'These bones are the whole house of Israel.' Individual encouragement flows validly only *after* honoring the corporate exilic and new-creation meaning.",
+      explanation: 
+        "Scripture supplies its own primary referent in Ezekiel 37:11: 'These bones are the whole house of Israel.' Individual encouragement flows validly only after honoring the corporate exilic and new-creation meaning (vv. 11–14).",
       kind: "hermeneutics",
       connectionRef: "Rom 8:11",
     },
@@ -672,13 +679,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why does John 7:38 cite Ezekiel's temple-river motif right during the Feast of Tabernacles?",
       options: [
-        "Because Jerusalem had run out of drinking water during the Roman census.",
-        "To announce a civil-engineering aqueduct project leading to Jericho.",
-        "Because Tabernacles featured no water rituals or Old Testament readings.",
-        "Because daily water-pouring ceremonies celebrated Zechariah 14 and Ezekiel 47's coming sanctuary river—and Jesus stood up declaring Himself the true source of that life-giving Spirit.",
+        "Because Tabernacles celebrated harvest rains generally, offering a convenient seasonal backdrop unrelated to sanctuary prophecy.",
+        "Because the crowd expected Jesus to launch a literal water-supply improvement easing seasonal shortages near Jerusalem's gates.",
+        "Because John links Jesus' call strictly to wilderness rock traditions while leaving Ezekiel's temple vision outside the scene.",
+        "Because daily water-pouring echoed Ezekiel 47's sanctuary river, and Jesus claimed Himself as the life-giving Spirit's source.",
       ],
       correctIndex: 3,
-      explanation: "Ezekiel 47 feeds straight into Second Temple Tabernacles liturgy; Jesus reveals that the eschatological Temple from which healing waters surge is His own glorified body pouring out the Spirit.",
+      explanation: 
+        "Ezekiel 47 (alongside Zechariah 14) feeds straight into Second Temple Tabernacles liturgy; standing up during daily water-pouring ceremonies, Jesus reveals His glorified body is the true Temple pouring out the Spirit (John 7:38).",
       kind: "hermeneutics",
       connectionRef: "Rev 22:1–2",
     },
@@ -759,13 +767,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What core interpretive error happens when readers focus exclusively on identifying modern politicians in the statue's ten toes?",
       options: [
-        "They miss Daniel's plain central contrast: every human empire is temporary and top-heavy, while God's kingdom is divinely launched ('not by human hands') and expands permanently across the earth.",
-        "They accurately recognize that Daniel 2 never mentions Babylon, silver, or bronze.",
-        "They assume 'cut without human hands' refers to Nabopolassar's quarry workers.",
-        "They overlook that Daniel 2 was written originally in Classical Greek.",
+        "They miss the plain central contrast between temporary top-heavy empires and God's enduring kingdom launched not by human hands.",
+        "They overread the sequence of metals spiritually while overlooking the detailed geopolitical calendar encoded in the statue's feet.",
+        "They assume the dream addresses Babylon's court exclusively rather than forecasting successive historical dynasties across centuries.",
+        "They forget that Daniel interprets the final stone mainly as a warning about internal palace divisions rather than God's reign.",
       ],
       correctIndex: 0,
-      explanation: "Daniel 2 devotes its climax (vv. 44–45) not to sensational geopolitical guessing games, but to the humbling truth that God sets up and removes kings—and His stone-kingdom alone endures forever.",
+      explanation: 
+        "Daniel 2 devotes its climax (vv. 44–45) not to sensational geopolitical guessing games, but to the humbling truth that God sets up and removes kings—and His stone-kingdom alone endures forever.",
       kind: "hermeneutics",
       connectionRef: "Luke 20:17–18",
     },
@@ -846,13 +855,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: Why does quoting Daniel 3 and 6 as a guarantee that faithful Christians will never suffer harm misread the text?",
       options: [
-        "Because Nebuchadnezzar actually spared the youths before they reached the furnace.",
-        "Because the youths' own confession—'even if He does not' (3:18)—explicitly refuses transactional faith, proving God honors loyalty whether deliverance comes through escape or through death.",
-        "Because Daniel 6 happened only in a dream rather than in Persia.",
-        "Because lions in Babylon were never kept for royal executions.",
+        "Because miraculous rescues applied exclusively to royal officials serving inside exile courts rather than ordinary believers.",
+        "Because even if He does not refuses transactional faith, honoring loyalty whether deliverance comes through escape or death.",
+        "Because both narratives highlight clever courtroom persuasion as the real safeguard protecting faithful minorities in diaspora.",
+        "Because the stories intentionally exaggerate historical danger to reassure anxious readers that trials rarely turn truly fatal.",
       ],
       correctIndex: 1,
-      explanation: "Daniel 3:18 is the theological anchor of both stories (echoed by Heb 11:33–38): God is certainly able to deliver, yet faith obeys because He is worthy—not because physical survival is contractually promised.",
+      explanation: 
+        "Daniel 3:18 ('even if He does not') is the theological anchor of both stories (echoed by Heb 11:33–38): God is certainly able to deliver, yet faith obeys because He is worthy—not because physical survival is contractually promised.",
       kind: "hermeneutics",
       connectionRef: "Heb 11:33–38",
     },
@@ -924,13 +934,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why did first-century listeners react with shock when Jesus claimed the 'Son of Man' title from Daniel 7:13?",
       options: [
-        "Because 'Son of Man' was a Latin insult used only by Roman soldiers.",
-        "Because Daniel 7 prohibited anyone from mentioning clouds inside Jerusalem.",
-        "Because 'riding the clouds' was a divine prerogative reserved for YHWH in the OT—so Jesus combined true humanity with direct equality in God's eternal glory and worship.",
-        "Because Jews expected a silent angel rather than a human figure in Daniel 7.",
+        "Because first-century audiences heard the phrase purely as a humble self-reference signaling ordinary prophetic mortality.",
+        "Because the title implied a quiet priestly mediator avoiding political thrones rather than exercising sovereign royal authority.",
+        "Because riding clouds was God's prerogative in Scripture, uniting true humanity with direct share in divine glory and worship.",
+        "Because popular expectation reserved cloud imagery strictly for unnamed angelic messengers announcing future covenant renewal.",
       ],
       correctIndex: 2,
-      explanation: "People often flatten 'Son of Man' to mean merely 'ordinary human.' In Daniel 7:13–14, the human figure rides the divine storm-clouds (cf. Ps 104:3) and receives universal worship (*pĕlaḥ*) offered only to God.",
+      explanation: 
+        "People often flatten 'Son of Man' to mean merely 'ordinary human.' In Daniel 7:13–14, the human figure rides divine storm-clouds (cf. Ps 104:3) and receives universal worship (pĕlaḥ) offered only to God.",
       kind: "hermeneutics",
       connectionRef: "Mark 14:62",
     },
@@ -1011,13 +1022,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What false conclusion about God's sovereignty does Daniel 9:2–4 directly refute?",
       options: [
-        "That God keeps His promises on an appointed historical schedule.",
-        "That Old Testament prophets read and trusted earlier canonical scrolls.",
-        "That corporate intercession should appeal to God's mercy rather than human merit.",
-        "That 'if God already promised it in Scripture, praying for it is unnecessary'—for Jeremiah's 70-year decree actually ignited Daniel's most urgent fasting and intercession.",
+        "That historical prophecy unfolds on God's appointed timetable regardless of shifting imperial decrees across Babylon or Persia.",
+        "That faithful leaders regularly study earlier canonical scrolls to anchor present hope inside enduring covenant promises.",
+        "That corporate intercession appeals humbly to God's steadfast mercy rather than claiming moral merit earned by the people.",
+        "That promised outcomes make prayer unnecessary, whereas Jeremiah's 70-year word actually ignited Daniel's urgent intercession.",
       ],
       correctIndex: 3,
-      explanation: "Jeremiah 29:10–12 pairs the 70-year promise directly with God's call to seek Him in prayer. Knowing God's sure word never breeds passive fatalism; it fuels bold, humble petition.",
+      explanation: 
+        "Jeremiah 29:10–12 pairs the 70-year promise directly with God's call to seek Him in prayer. Knowing God's sure word never breeds passive fatalism; it fuels bold, humble petition (Dan 9:2–4).",
       kind: "hermeneutics",
       connectionRef: "Jer 29:10–13",
     },
@@ -1098,13 +1110,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why is Nehemiah 9:36 ('Here we are today as slaves') a crucial clue for understanding the New Testament's arrival?",
       options: [
-        "It shows that geographic return from Babylon did not yet end Israel's spiritual exile under foreign rule—setting the stage for Jesus' New Exodus and true Kingdom liberation.",
-        "It proves Ezra and Nehemiah were still residing inside Babylon when they prayed.",
-        "It implies God had broken His promise to let Jews rebuild Jerusalem's temple.",
-        "It shows that Persian governors prohibited all temple sacrifices.",
+        "It shows geographic return had not ended spiritual exile under foreign rule, preparing for Jesus' true Kingdom liberation.",
+        "It expresses exaggerated liturgical humility meant to win sympathy from Persian administrators auditing Jerusalem's tax tribute.",
+        "It reflects nostalgia for Solomon's wealth generally without implying Israel still awaited deeper covenant restoration.",
+        "It signals the community regretted leaving Babylon's stable commerce rather than expressing longing for divine deliverance.",
       ],
       correctIndex: 0,
-      explanation: "Even back in Judea with walls and an altar, Israel still paid heavy imperial tribute without a Davidic king or returning glory cloud. That honest ache in Ezra-Nehemiah explains the urgency of the Gospels.",
+      explanation: 
+        "Even back in Judea with walls and an altar, Israel still paid heavy imperial tribute without a Davidic king or returning glory cloud. That honest ache in Nehemiah 9:36 explains the urgency of the Gospels.",
       kind: "hermeneutics",
       connectionRef: "Hag 2:9",
     },
@@ -1190,13 +1203,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What happens when readers cite Haggai 2:9 ('the latter glory of this house will be greater') solely as a promise of architectural luxury under Herod?",
       options: [
-        "They recognize that 'peace' (*šālôm*) in verse 9 echoes Isaiah's Prince of Peace.",
-        "They reduce a prophetic promise of cosmic shaking, global treasure, and divine *šālôm* to stonework—missing how its ultimate glory walked into that house in the incarnate Messiah (cf. John 1:14; 2:19–21).",
-        "They wrongly assume the Hebrew word *hā-ʾaḥărôn* refers to a temple built after Solomon.",
-        "They remember that Hebrews 12:26 quotes Haggai 2:6.",
+        "They exaggerate minor construction delays while forgetting Ezra's elders openly celebrated the modest restored altar outside.",
+        "They shrink cosmic shaking, global treasure, and divine peace to stonework, missing glory arriving in the incarnate Messiah.",
+        "They confuse the later expansion with Ezekiel's visionary sanctuary rather than honoring Zerubbabel's humble timber frame.",
+        "They overlook that Haggai spoke purely of renewed agricultural harvests financing brighter festival lamps inside the courtyard.",
       ],
       correctIndex: 1,
-      explanation: "Herod's later expansion added marble splendor, yet the text explicitly climaxes in YHWH filling the house with His glory and *šālôm*—fulfilled when the Word made flesh entered the Second Temple and became the true Temple.",
+      explanation: 
+        "Herod's later expansion added marble splendor, yet Haggai 2:6–9 explicitly climaxes in cosmic shaking (cf. Heb 12:26) and YHWH filling the house with His glory and šālôm—fulfilled when the Word made flesh entered the Second Temple and became the true Temple (John 1:14; 2:19–21).",
       kind: "hermeneutics",
       connectionRef: "Heb 12:26–28",
     },
@@ -1268,13 +1282,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why is the first-person pronoun in Zechariah 12:10 ('they will look on Me, the one they have pierced') so exegetically explosive?",
       options: [
-        "Because Zechariah was speaking strictly about King Cyrus of Persia.",
-        "Because no prophet in the Old Testament ever used first-person speech for God.",
-        "Because YHWH Himself is the speaker—yet the verse immediately shifts to 'mourn for him' as an only son, creating a mystery of divine-human piercing unlocked at Calvary (John 19:37).",
-        "Because 'pierced' in Zechariah always meant diplomatic rejection.",
+        "Because the verse refers strictly to public grief over an unnamed military captain falling during Jerusalem's late defense.",
+        "Because the Hebrew phrasing preserves a rare poetic lament borrowed freely from neighboring annual harvest mourning customs.",
+        "Because God speaks as the pierced One yet shifts to mourn for him, unlocking a divine-human mystery fulfilled at Calvary.",
+        "Because ancient scribes regularly alternated first- and third-person pronouns randomly without carrying theological weight.",
       ],
       correctIndex: 2,
-      explanation: "The striking pronoun pivot ('on Me… for him') refuses simplistic resolution—until the New Testament reveals YHWH's own pierced representative, Jesus Christ, opening a fountain of grace and supplication.",
+      explanation: 
+        "The striking pronoun pivot in Zechariah 12:10 ('on Me… for him') refuses simplistic resolution—until the New Testament reveals YHWH's own pierced representative, Jesus Christ, opening a fountain of grace and supplication (John 19:37).",
       kind: "hermeneutics",
       connectionRef: "John 19:37",
     },
@@ -1355,13 +1370,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What mistake do readers make when they treat Esther's silence about God as evidence of a weak, secular book?",
       options: [
-        "They forget that Esther was composed during the Babylonian exile under Nebuchadnezzar.",
-        "They assume fasting in Esther 4:16 had no connection to prayer.",
-        "They overlook that Mordecai mentions the Jerusalem Temple frequently.",
-        "They miss the author's deliberate literary artistry: hiding God's name mirrors diaspora life under pagan bureaucracy while exposing His unmistakable hand behind every ironic reversal.",
+        "They assume the court chronicle survives purely as an origin story for Purim detached from Israel's wider covenant story.",
+        "They treat the narrator's restraint as mild skepticism common among wealthy diaspora officials living far from the temple.",
+        "They notice the Persian setting mainly to excuse Esther's silence rather than tracing moral courage inside the palace.",
+        "They miss deliberate artistry, since hiding God's name mirrors diaspora life while exposing His hand behind reversals.",
       ],
       correctIndex: 3,
-      explanation: "Esther's silence is rhetorical genius, not secular skepticism. Mordecai's certainty that deliverance 'will arise from another place' (4:14) openly rests on Israel's unbreakable Abrahamic covenant.",
+      explanation: 
+        "Esther's silence is rhetorical genius, not secular skepticism. Mordecai's certainty that deliverance 'will arise from another place' (Esth 4:14) openly rests on Israel's unbreakable Abrahamic covenant.",
       kind: "hermeneutics",
       connectionRef: "Gen 12:3",
     },
@@ -1424,13 +1440,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: How did Jesus resolve the Second Temple expectation that Elijah must literally descend from heaven before Messiah arrives?",
       options: [
-        "By clarifying that John the Baptist came 'in the spirit and power of Elijah' (Luke 1:17; Matt 11:14)—a typological fulfillment rather than physical reincarnation.",
-        "By denying that Malachi 4 was part of Israel's inspired Scripture.",
-        "By claiming Elijah appeared secretly only to Sadducees in Jerusalem.",
-        "By postponing Malachi 4 entirely until after the resurrection of the church.",
+        "By explaining John came in Elijah's spirit and power, offering typological fulfillment rather than literal physical return.",
+        "By reinterpreting Malachi's closing promise purely as a poetic symbol describing internal repentance inside every believer.",
+        "By placing the expected arrival strictly after His own ministry ended, separating John entirely from Malachi's oracle.",
+        "By pointing toward His own prophetic teaching style exclusively while treating John simply as an ordinary desert preacher.",
       ],
       correctIndex: 0,
-      explanation: "Old Testament prophecy routinely signals future messengers by the names of past archetypes (just as Messiah is called 'David'). John's desert dress, bold repentance call, and heart-turning ministry fulfill Malachi 4:5–6.",
+      explanation: 
+        "Old Testament prophecy routinely signals future messengers by the names of past archetypes (just as Messiah is called 'David'). John's desert dress, bold repentance call, and heart-turning ministry fulfill Malachi 4:5–6 (Luke 1:17; Matt 11:14).",
       kind: "hermeneutics",
       connectionRef: "Matt 11:14",
     },
@@ -1502,13 +1519,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What error happens when readers assume Jesus' quote of 'the abomination of desolation' (Matt 24:15) cancels out its historical fulfillment under Antiochus IV?",
       options: [
-        "They rightly note that Daniel never wrote about Greek rulers.",
-        "They miss biblical typology/multi-horizon fulfillment: Antiochus's 167 BC sacrilege really fulfilled Daniel 11:31 *and* established the repeatable template Jesus applies to Rome's coming destruction of Jerusalem (AD 70) and beyond.",
-        "They mistakenly assume the Greek Septuagint erased Daniel 11.",
-        "They ignore that the Maccabees successfully rededicated the altar in 164 BC.",
+        "They treat Jesus' warning purely as figurative moral advice without intending any connection to literal events in Judea.",
+        "They miss multi-horizon typology where Antiochus fulfilled Daniel's pattern and set the template Jesus applies beyond.",
+        "They confuse Daniel's historical crisis under Greek rulers with later Maccabean festival songs celebrating altar purification.",
+        "They assume Matthew borrowed a generic warning phrase loosely without echoing Daniel's specific prophetic framework.",
       ],
       correctIndex: 1,
-      explanation: "Recognizing historical fulfillment *plus* typological recurrence prevents false either/or traps. Real 167 BC events furnished the exact pattern Jesus invokes to warn first-century disciples.",
+      explanation: 
+        "Recognizing historical fulfillment (Antiochus IV, 167 BC) plus typological recurrence (AD 70 and beyond) prevents false either/or traps. Real past events furnished the exact pattern Jesus invokes to warn first-century disciples.",
       kind: "hermeneutics",
       connectionRef: "Matt 24:15",
     },
@@ -1580,13 +1598,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: How does comparing Qumran's use of Isaiah 40:3 with John the Baptist's illuminate the uniqueness of the Gospel?",
       options: [
-        "Both groups rejected Isaiah's prophecies of God's glory.",
-        "Both used Isaiah 40:3 identically to build permanent stone bunkers above the Dead Sea.",
-        "While Qumran withdrew into pure sectarian isolation studying scrolls, John proclaimed Isaiah's highway as an urgent public call welcoming sinners, soldiers, and outsiders to the returning YHWH—Jesus.",
-        "Qumran scribes knew Isaiah only in Latin translation.",
+        "Both movements viewed Isaiah's highway metaphor mainly as private inner study while discouraging bold public calls to repent.",
+        "Qumran awaited an immediate military campaign opening Jerusalem, whereas John withdrew quietly into monastic desert caves.",
+        "Qumran withdrew into sectarian isolation over scrolls, while John preached an open highway welcoming sinners to returning God.",
+        "The scrolls used Isaiah 40 strictly as liturgical poetry for feast days, leaving Messianic hope outside daily community life.",
       ],
       correctIndex: 2,
-      explanation: "The Dead Sea Scrolls confirm both extraordinary textual preservation (`1QIsaᵃ`) and genuine Second Temple longing—highlighting how radically open and outward Jesus' fulfillment of Isaiah 40 proved to be.",
+      explanation: 
+        "The Dead Sea Scrolls confirm both extraordinary textual preservation (1QIsaᵃ) and genuine Second Temple longing—highlighting how radically open and outward Jesus' fulfillment of Isaiah 40 proved to be.",
       kind: "hermeneutics",
       connectionRef: "John 1:23",
     },
@@ -1667,13 +1686,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: Why do critics misunderstand Matthew 1:17 when they attack it for omitting a few historical kings (e.g., between Joram and Uzziah)?",
       options: [
-        "Because Matthew was unaware that 2 Kings existed.",
-        "Because Hebrew 'was the father of' (*yālad*) only meant immediate biological fathers with zero exceptions.",
-        "Because Matthew's genealogy actually lists only twelve names in the middle section.",
-        "Because ancient Hebrew genealogies routinely telescoped names to serve literary theology—here crafting three balanced sets of 14 echoing David's numerical value (D-W-D = 4+6+4 = 14).",
+        "Because Matthew relied on abbreviated oral summaries circulating in Galilee without intending historical accuracy in lineage.",
+        "Because royal scribes customarily dropped unpopular monarchs purely to protect the reputation of later Davidic households.",
+        "Because ancient readers viewed genealogical lists as decorative prefaces rather than tracking actual family descent carefully.",
+        "Because Hebrew genealogies telescoped names for theology, shaping three balanced fourteens echoing David's numerical value.",
       ],
       correctIndex: 3,
-      explanation: "Skipping intermediate generations was standard biblical practice (cf. Ezra 7:1–5). Matthew isn't making a math slip; he's orchestrating a literary fanfare that shouts 'Son of David' in three rhythmic movements.",
+      explanation: 
+        "Skipping intermediate generations was standard biblical practice (cf. Ezra 7:1–5). Matthew 1:17 isn't making a math slip; he's orchestrating a literary fanfare that shouts 'Son of David' (D-W-D = 4+6+4 = 14) in three rhythmic movements.",
       kind: "hermeneutics",
       connectionRef: "Ruth 4:18–22",
     },
@@ -1745,13 +1765,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: Why does accusing Matthew of 'misquoting Hosea 11:1 out of context' miss how biblical fulfillment (*plēroō*) works?",
       options: [
-        "Matthew knowingly employs typological fulfillment—not claiming Hosea lacked a past Exodus meaning, but unveiling Jesus as the true Son who recapitulates and completes Israel's entire history.",
-        "Hosea 11:1 never actually referred to Israel's departure from Egypt.",
-        "Matthew confused the Book of Hosea with the Book of Genesis.",
-        "Typological echoes only work when the original OT passage has zero historical context.",
+        "He applies typological fulfillment, honoring Hosea's Exodus sense while unveiling Jesus completing Israel's whole history.",
+        "He reuses a familiar phrase purely as poetic ornament without claiming real theological correspondence between both events.",
+        "He argues Hosea's opening line remained unfulfilled historically until Jesus finally arrived to give it actual meaning.",
+        "He cites Greek phrasing selectively to contrast Christ's peaceful childhood sharply against Israel's earlier desert murmuring.",
       ],
       correctIndex: 0,
-      explanation: "Hosea 11:1 plainly looks back at the Exodus. By invoking it, Matthew activates a rich Exodus drama where Herod plays Pharaoh, Jesus plays both Israel and Moses, and Ramah's grief (Jer 31:15) anticipates restoration.",
+      explanation: 
+        "Hosea 11:1 plainly looks back at the Exodus. By invoking fulfillment (plēroō), Matthew activates a rich Exodus drama where Herod plays Pharaoh, Jesus plays both Israel and Moses, and Ramah's grief (Jer 31:15) anticipates restoration.",
       kind: "hermeneutics",
       connectionRef: "Jer 31:15",
     },
@@ -1832,13 +1853,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why are Mary's verbs in Luke 1:51–53 ('He has brought down rulers… filled the hungry') written in the past/aorist tense even before Jesus' birth?",
       options: [
-        "Mary mistakenly believed Rome's senate had already been dissolved.",
-        "They function as classic 'prophetic aorists'—mirroring OT victory hymns that speak of God's promised reversal as already sealed and certain once the Messiah enters history.",
-        "Greek grammar lacked any future tense for describing God's mercy.",
-        "Luke copied the hymn from a post-AD 70 diary written by Joseph.",
+        "Mary recalls past political turnovers in Judea as reassuring proof that proud rulers rarely keep authority indefinitely.",
+        "They act as prophetic aorists, echoing victory hymns speaking of God's reversal as already sealed once Messiah arrives.",
+        "Luke mirrors classical Greek storytelling habits that narrate hopeful wishes in past tense to soften dramatic tension.",
+        "The hymn celebrates John's birth primarily, looking back gratefully on the silent relief granted inside Zechariah's home.",
       ],
       correctIndex: 1,
-      explanation: "Steeped in Hannah's song (1 Sam 2) and the Psalms, Mary sings with covenant certainty: the moment God takes flesh in her womb, the defeat of arrogance and hunger is as good as done.",
+      explanation: 
+        "Steeped in Hannah's song (1 Sam 2) and the Psalms, Mary sings with covenant certainty in Luke 1:51–53: the moment God takes flesh in her womb, the defeat of arrogance and hunger is as good as done.",
       kind: "hermeneutics",
       connectionRef: "1 Sam 2:1–10",
     },
@@ -1919,13 +1941,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What imbalance occurs when readers ignore Luke 2:52 ('Jesus grew in wisdom and stature') while defending His full deity?",
       options: [
-        "They accidentally overemphasize Jesus' Aramaic education in Nazareth.",
-        "They falsely assume Anna doubted Jesus was the Messiah.",
-        "They drift toward docetism—treating Jesus' humanity as a mere costume—when Luke insists the eternal Son genuinely experienced human learning, growth, and filial obedience.",
-        "They forget that Joseph and Mary offered a fattened lamb in Luke 2:24.",
+        "They understate the cultural honor young Jewish sons owed village elders during annual Passover pilgrimages to Jerusalem.",
+        "They treat Jesus' childhood summary strictly as symbolic allegory celebrating spiritual maturity inside the early church.",
+        "They drift toward docetism, treating humanity like a costume, whereas Luke insists Jesus truly experienced learning and growth.",
+        "They overlook that Luke contrasts human growth sharply against divine wisdom rather than uniting both inside one person.",
       ],
       correctIndex: 2,
-      explanation: "Orthodox Christology holds both mysteries tightly: at age 12 Jesus uniquely calls the Temple 'My Father's house' (v. 49), yet genuinely grows in wisdom, stature, and favor (v. 52).",
+      explanation: 
+        "Orthodox Christology holds both mysteries tightly: at age 12 Jesus uniquely calls the Temple 'My Father's house' (Luke 2:49), yet genuinely grows in wisdom, stature, and favor (v. 52).",
       kind: "hermeneutics",
       connectionRef: "Isa 49:6",
     },
@@ -1997,13 +2020,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: What hermeneutical trap did Satan model in Matthew 4:6 by quoting Psalm 91:11–12?",
       options: [
-        "He quoted an apocryphal poem that was not in the Hebrew Bible.",
-        "He mispronounced the Hebrew tetragrammaton.",
-        "He argued that angels do not exist in the Old Testament.",
-        "He isolated a true promise of divine protection from its context of humble trust—twisting it to manufacture a reckless, self-serving test of God.",
+        "He interpreted metaphorical psalm poetry strictly as literal instruction, ignoring how wisdom hymns celebrate inner security.",
+        "He quoted a royal enthronement ode meant strictly for Davidic kings, overlooking Jesus' humble role during wilderness trials.",
+        "He shifted focus from trusting God's Word toward questioning whether the angels truly obeyed divine commands in Jerusalem.",
+        "He isolated a true promise from its context of humble trust, twisting it to manufacture a reckless test of God.",
       ],
       correctIndex: 3,
-      explanation: "Scripture must be interpreted by Scripture in full context. Jesus refutes isolated proof-texting not by rejecting Psalm 91, but by balancing it with Deuteronomy 6:16 ('Do not test the Lord').",
+      explanation: 
+        "Scripture must be interpreted by Scripture in full context. Jesus refutes isolated proof-texting not by rejecting Psalm 91:11–12, but by balancing it with Deuteronomy 6:16 ('Do not test the Lord').",
       kind: "hermeneutics",
       connectionRef: "Deut 6:16",
     },
@@ -2084,13 +2108,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: Why do critics err when claiming Mark 1:2–3 'blundered' by attributing Exodus 23:20 and Malachi 3:1 solely to Isaiah?",
       options: [
-        "Standard first-century Jewish citation practice named the dominant or crowning prophet of a thematic composite quote—here weaving Exodus, Malachi, and Isaiah under Isaiah's New-Exodus banner.",
-        "Mark had accidentally sewn Isaiah's scroll onto the front of Malachi.",
-        "Ancient readers lacked access to the Book of Malachi entirely.",
-        "Isaiah 40:3 was not originally part of the Hebrew canon.",
+        "First-century citation practice named the crowning prophet in a composite quote, framing Exodus and Malachi under Isaiah.",
+        "Early Gospel writers grouped prophetic sayings thematically from memory while leaving exact scroll origins largely secondary.",
+        "Mark cites Isaiah exclusively as a respectful tribute to the largest prophetic book circulating inside synagogues.",
+        "The opening formula attaches Malachi's messenger strictly to historical renewal while reserving Isaiah purely for later chapters.",
       ],
       correctIndex: 0,
-      explanation: "Composite citations (*haraz*/stringing pearls) routinely cited the major prophet setting the overarching framework—and Jesus stands squarely in YHWH's place walking down Isaiah's prepared road.",
+      explanation: 
+        "Composite citations (haraz, 'stringing pearls') routinely cited the major prophet setting the overarching framework—weaving Exodus 23:20, Malachi 3:1, and Isaiah 40:3 under Isaiah's New-Exodus banner, with Jesus standing in YHWH's place.",
       kind: "hermeneutics",
       connectionRef: "Mark 15:38",
     },
@@ -2171,13 +2196,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why did Luke 4:19 intentionally halt *before* reading the next phrase of Isaiah 61:2 ('and the day of vengeance of our God')?",
       options: [
-        "Because the synagogue scroll tore right after the word 'favor.'",
-        "Because Jesus' first coming opens the prolonged 'year of the Lord's favor' for repentance and healing, holding final judgment open until His glorious return.",
-        "Because Luke deleted every reference to divine judgment from his Gospel.",
-        "Because Jesus believed the Old Testament contained no future judgment.",
+        "Because Nazareth's listeners expected comfort readings exclusively during Sabbath worship rather than stern judgment texts.",
+        "Because His first coming opens an extended year of mercy, holding final judgment open until His glorious return.",
+        "Because Luke reorganizes prophetic citations carefully to reserve harsher judgment warnings strictly for later city chapters.",
+        "Because Jesus frames Isaiah's closing clause metaphorically as fulfilled inside Rome's earlier defeat of foreign occupiers.",
       ],
       correctIndex: 1,
-      explanation: "Old Testament prophets often saw Messiah's salvation and judgment like two mountain peaks appearing side by side. Stopping at the comma unveils the entire Church age of grace stretching between them.",
+      explanation: 
+        "Old Testament prophets often saw Messiah's salvation and judgment like two mountain peaks appearing side by side. Stopping mid-sentence in Luke 4:19 unveils the entire Church age of grace stretching between them.",
       kind: "hermeneutics",
       connectionRef: "Isa 61:1–2",
     },
@@ -2254,13 +2280,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: Why does limiting John 1:29's 'Lamb of God' solely to the Passover lamb miss the richness of John's theology?",
       options: [
-        "Because Passover never involved a lamb in Exodus 12.",
-        "Because John 19:36 never connects Jesus' death to Passover timing.",
-        "Because Passover lambs weren't explicitly labeled 'sin-bearers'—so John's phrase simultaneously fuses Moriah (Gen 22), daily *Tamid* offerings, Passover deliverance, and Isaiah 53's sin-bearing Servant.",
-        "Because John the Baptist actually meant a military conqueror symbol rather than sacrifice.",
+        "Because John draws chiefly from apocalyptic warrior imagery symbolizing victory rather than recalling temple sacrificial rites.",
+        "Because Passover serves strictly as historical calendar framing without shaping the deeper theological meaning of Christ's death.",
+        "Because Passover lambs were not labeled sin-bearers, and John fuses Moriah, daily offerings, Passover, and Isaiah 53.",
+        "Because the Baptist speaks mainly of moral reform clearing away impurities rather than pointing toward substitutionary rescue.",
       ],
       correctIndex: 2,
-      explanation: "Passover frames the exodus liberation in John's Gospel, while Isaiah 53 supplies the sin-bearing substitute. John intentionally packs multiple Old Testament sacrificial streams into one breathtaking title.",
+      explanation: 
+        "Passover frames the exodus liberation in John's Gospel (cf. John 19:36), while Isaiah 53 supplies the sin-bearing substitute. John 1:29 intentionally packs Moriah (Gen 22), daily Tamid offerings, Passover, and the Servant into one title.",
       kind: "hermeneutics",
       connectionRef: "Isa 53:7",
     },
@@ -2341,13 +2368,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why does John carefully note that the Cana jars were carved of *stone* and held 'for Jewish rites of purification' (2:6)?",
       options: [
-        "Because clay jars were illegal under Roman taxation.",
-        "To record a trivial architectural footnote unrelated to Jesus' identity.",
-        "To show that Jesus disapproved of celebrating weddings in Galilee.",
-        "Because John's miracles are theological *signs* (*sēmeia*): turning six incomplete ritual-cleansing jars into lavish wedding wine announces that Christ replaces external purification shadows with New-Creation joy.",
+        "To confirm the wealthy host could afford durable furnishings capable of hosting an unusually large Galilean wedding guest list.",
+        "To record vivid eyewitness hospitality detail grounding the miracle naturally inside everyday first-century village life.",
+        "To demonstrate that ceremonial water remained readily available whenever unexpected shortages embarrassed local families.",
+        "Because stone jars are theological signs where turning six cleansing jars into lavish wine announces New-Creation joy.",
       ],
       correctIndex: 3,
-      explanation: "Archaeology confirms stone jars resisted ritual impurity. John highlights both material and number (six) so attentive readers immediately grasp the old-to-new covenant transition happening inside Cana's courtyard.",
+      explanation: 
+        "Archaeology confirms stone jars resisted ritual impurity. John highlights both material and number (six, incomplete) so attentive readers grasp the old-to-new covenant transition inside Cana's courtyard—a true sēmeion (sign).",
       kind: "hermeneutics",
       connectionRef: "Amos 9:13",
     },
@@ -2419,13 +2447,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What nuance of John 3:16 is lost when readers overlook *houtōs* ('in *this* way') and verses 14–15 right before it?",
       options: [
-        "They miss that John 3:16 explains *how* God loved the world—by giving His unique Son (*monogenēs*) to be lifted up like Moses' bronze serpent—not merely *how intensely* He felt.",
-        "They mistakenly assume John 3:16 refers to eternal life rather than temporal wealth.",
-        "They misread *kosmos* as referring strictly to angelic hosts.",
-        "They forget that Nicodemus arrived at midday in full sunlight.",
+        "They miss it explains how God loved the world, giving His unique Son lifted up like Moses' bronze serpent.",
+        "They overlook the intense emotional warmth conveyed by the Greek adverb while emphasizing the cross mechanics too narrowly.",
+        "They miss that John speaks mainly about God's enduring care for creation generally rather than targeting human unbelief.",
+        "They detach the verse from the opening dialogue's subtle irony praising Nicodemus for coming quietly to ask honest questions.",
       ],
       correctIndex: 0,
-      explanation: "Reading John 3:16 standalone turns it into a vague sentiment. Attached to vv. 14–15 and v. 17, it becomes a razor-sharp cross proclamation: salvation is a free rescue mission, not a condemnation tour.",
+      explanation: 
+        "Reading John 3:16 standalone turns it into a vague sentiment. Noting houtōs ('in this way') attached to vv. 14–15 (bronze serpent) and v. 17 turns it into a razor-sharp cross proclamation of God giving His unique Son (monogenēs).",
       kind: "hermeneutics",
       connectionRef: "Num 21:8–9",
     },
@@ -2515,13 +2544,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What error happens when readers treat Jesus' 'You have heard it said… but I say to you' as abolishing Moses' Torah?",
       options: [
-        "They correctly note that Jesus lowered God's moral standard to make discipleship easy.",
-        "They ignore both Matthew 5:17 ('fulfill, not abolish') and the text itself: Jesus actually affirms Torah's true goal—unveiling distorted traditions (like 'hate your enemy') and deepening commands down to the heart.",
-        "They forget that 'hate your enemy' is a direct quotation from Leviticus 19:18.",
-        "They assume 'be perfect' (*teleios*) meant never experiencing human emotion.",
+        "They overlook that Jesus replaces Mosaic ethics gently with simpler inner intentions suited for life under Roman governance.",
+        "They ignore Matthew 5:17, where Jesus affirms Torah's goal, clearing distorted traditions and deepening commands to the heart.",
+        "They confuse the Sermon on the Mount's sweeping ideals with practical community rules intended strictly for later apostles.",
+        "They treat the antitheses as rhetorical debates praising Pharisee legal precision while merely adjusting outer application.",
       ],
       correctIndex: 1,
-      explanation: "Jesus never pits grace against Torah's heart. He clears away evasive loopholes (oath-tiers, shrinking 'neighbor') and intensifies the Law toward mercy—clarified directly by Luke 6:36 ('Be merciful').",
+      explanation: 
+        "Jesus never pits grace against Torah's heart. He clears away evasive loopholes (like oath-tiers or 'hate your enemy,' never in Lev 19:18) and intensifies the Law toward mercy—clarified directly by Luke 6:36 ('Be merciful').",
       kind: "hermeneutics",
       connectionRef: "Luke 6:36",
     },
@@ -2602,13 +2632,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why does reading Matthew 11:27 ('No one knows the Father except the Son') challenge the popular claim that 'high Christology' was invented late only in John?",
       options: [
-        "Because Matthew was actually composed centuries after John's Gospel.",
-        "Because 'Father and Son' imagery did not appear in any Synoptic Gospel.",
-        "Because right inside Matthew's early Synoptic tradition stands an unmistakable claim of unique, mutual divine knowledge between Father and Son—matching John's voice verbatim.",
-        "Because Jesus used the phrase only once when speaking to Roman soldiers.",
+        "Because Matthew borrows common wisdom idioms describing devoted prophets who enjoyed unusually close communion during prayer.",
+        "Because the verse highlights Jesus' modest teaching authority compared against John's bolder cosmic claims about eternity.",
+        "Because inside early Synoptic tradition stands mutual divine knowledge between Father and Son, matching John's voice verbatim.",
+        "Because the saying applies strictly to post-resurrection instruction inserted briefly into the Galilean ministry narrative.",
       ],
       correctIndex: 2,
-      explanation: "Scholars nickname Matthew 11:27 'the Johannine thunderbolt' because it proves the earliest Gospel tradition already testified to Jesus' uniquely transcendent sonship and authority to reveal God.",
+      explanation: 
+        "Scholars nickname Matthew 11:27 'the Johannine thunderbolt' because it proves the earliest Gospel tradition already testified to Jesus' uniquely transcendent sonship and authority to reveal God.",
       kind: "hermeneutics",
       connectionRef: "Jer 6:16",
     },
@@ -2689,13 +2720,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What interpretive mistake do readers make if they conclude Matthew 12:1–14 teaches that God's laws are optional whenever inconvenient?",
       options: [
-        "They forget that the Pharisees applauded Jesus' healing in verse 14.",
-        "They ignore that plucking trailside grain violated Deuteronomy 23:25.",
-        "They confuse Matthew 12's grainfield with the Feast of Unleavened Bread.",
-        "They miss Jesus' actual argument: He invokes Torah itself (David, priests, sheep-rescue) plus Hosea 6:6 to prove that compassion is the supreme law *inside* Torah, never its abolition.",
+        "They miss Jesus prioritizes personal inner peace over communal worship rhythms whenever travelers feel fatigued in transit.",
+        "They overlook that Jesus treats harvest laws casually while honoring temple sacrifices strictly during major pilgrimage weeks.",
+        "They assume the Pharisees objected to hunger itself rather than debating lawful grain borders established inside Deuteronomy.",
+        "They miss Jesus appeals to Torah and Hosea 6:6 to prove compassion is the Law's own heart rather than its abolition.",
       ],
       correctIndex: 3,
-      explanation: "Jesus defeats rigid legalism using deeper Scripture, not personal convenience. He asks what the Law's own purpose is—preserving life and mercy—and crowns Himself Lord of the Sabbath.",
+      explanation: 
+        "Jesus defeats rigid legalism using deeper Scripture (David, priests, sheep-rescue, Hosea 6:6), not personal convenience. He asks what the Law's own purpose is—preserving life and mercy—and crowns Himself Lord of the Sabbath.",
       kind: "hermeneutics",
       connectionRef: "Hos 6:6",
     },
@@ -2776,13 +2808,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: Why do interpreters distort Matthew 13:33 ('kingdom… like leaven') when they automatically label leaven 'evil sin' because of Passover?",
       options: [
-        "Context governs symbols: while leaven can picture corruption in Passover or Matt 16:6, Jesus explicitly introduces it here to picture the *Kingdom's* unstoppable, hidden, good influence permeating the whole batch.",
-        "Leaven was actually never used in any First-Century Galilean home.",
-        "Three *seahs* was too tiny an amount to require any yeast at all.",
-        "Matthew 13:33 contradicts the Parable of the Mustard Seed right before it.",
+        "Context governs symbols because leaven pictures corruption elsewhere yet illustrates the Kingdom's unstoppable good here.",
+        "The parable warns disciples subtly that even faithful local churches quickly absorb harmful compromises unless watched closely.",
+        "Matthew records an alternate peasant proverb celebrating abundant village baking without implying deeper Kingdom symbolism.",
+        "The verse reverses Passover imagery strictly to emphasize Gentile inclusion rather than illustrating hidden inward growth.",
       ],
       correctIndex: 0,
-      explanation: "Biblical metaphors are never rigid code-rings (just as 'lion' can mean either Jesus or Satan!). Here, paired with the mustard seed, leaven celebrates joyful, unstoppable transformation across ~100 people's worth of flour.",
+      explanation: 
+        "Biblical metaphors are never rigid code-rings (just as 'lion' can mean either Jesus or Satan). Paired with the mustard seed, leaven in Matt 13:33 celebrates joyful, unstoppable transformation across three seahs (~100 people's worth) of flour.",
       kind: "hermeneutics",
       connectionRef: "Ps 78:2",
     },
@@ -2863,13 +2896,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why does noting the defensive function of ancient city 'gates' flip the common reading of 'the gates of Hades will not prevail' (Matt 16:18)?",
       options: [
-        "Because 'gates' in Greek always means siege catapults.",
-        "Gates don't charge into battle—they lock fortresses shut; so Christ pictures His resurrection-empowered church advancing against death's stronghold, and death cannot hold out.",
-        "Because Hades had no symbolic link to death inside Jewish Scripture.",
-        "Because Jesus promised His followers would hide safely underground forever.",
+        "Gates stand for royal courtroom decrees generally, picturing faithful church elders winning theological debates against skeptics.",
+        "Gates lock fortresses shut, so Christ pictures His church advancing against death's stronghold while death cannot hold out.",
+        "The phrase echoes fortified mountain passes in Caesarea Philippi, promising quiet safety whenever surrounding culture turns hostile.",
+        "The imagery reflects standard ancient battle boasts celebrating enduring walls rather than implying active mission outside them.",
       ],
       correctIndex: 1,
-      explanation: "The popular mental picture of Christians cowering behind walls while hell attacks reverses the metaphor. The Church storms the prison-house of death with gospel keys, setting captives free.",
+      explanation: 
+        "The popular mental picture of Christians cowering behind walls while hell attacks reverses Matt 16:18's metaphor. Gates are defensive—the Church storms the prison-house of death with gospel keys, setting captives free.",
       kind: "hermeneutics",
       connectionRef: "Rev 1:18",
     },
@@ -2950,13 +2984,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: What imbalance occurs when readers treat Matthew 18:22–35 as requiring victims to erase wisdom, accountability, or safe boundaries?",
       options: [
-        "They forget that 100 denarii was worth far more than 10,000 talents.",
-        "They mistakenly assume Peter offered to forgive only twice.",
-        "They confuse *heart-forgiveness* (releasing vengeance to God's court out of cross-shaped gratitude) with blind denial of harm—overlooking Matthew 18:15–17's own structured steps for confronting sin.",
-        "They recognize that Josephus confirmed Judea paid ~600 talents yearly.",
+        "They forget the king's final judgment addresses only major financial debts while leaving everyday relational hurts flexible.",
+        "They treat the parable purely as hyperbolic storytelling meant to emphasize gratitude without shaping actual community ethics.",
+        "They confuse heart-forgiveness releasing vengeance with denying harm, ignoring verses 15 to 17's steps confronting sin.",
+        "They miss that forgiving seventy-seven times speaks strictly of minor accidental slips rather than repeated moral failure.",
       ],
       correctIndex: 2,
-      explanation: "Just four verses earlier (18:15–17), Jesus laid out honest confrontation and accountability! Forgiving from the heart cancels private payback while leaving justice, truth, and wise protection intact.",
+      explanation: 
+        "Just four verses earlier (Matt 18:15–17), Jesus laid out honest confrontation and accountability. Forgiving from the heart cancels private payback while leaving justice, truth, and wise protection intact.",
       kind: "hermeneutics",
       connectionRef: "Gen 4:24",
     },
@@ -3037,13 +3072,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why is the scribes' shocked question in Mark 2:7 ('Who can forgive sins but God alone?') actually essential to Mark's Christology?",
       options: [
-        "It reveals that Jesus never intended to forgive sins—only to cure paralysis.",
-        "It proves Capernaum's scribes denied that God ever forgave sinners in Israel.",
-        "It shows Jesus was merely quoting a well-known Greek philosophical proverb.",
-        "Their premise is completely right—only God pardons sin—so when Jesus refuses to retract His words and heals the man on command, Mark leaves readers forced to reckon with Jesus standing in God's own place.",
+        "It exposes stubborn misunderstanding, since teachers knew ordinary prophets routinely pronounced sins forgiven on God's behalf.",
+        "It emphasizes dramatic tension before Jesus politely clarifies that His words simply announced God's separate future pardon.",
+        "It highlights regional jealousy between local Capernaum teachers and visiting Galilean rabbis competing for synagogue influence.",
+        "Their premise is right because only God pardons, so healing on command leaves readers reckoning with Jesus in God's place.",
       ],
       correctIndex: 3,
-      explanation: "Jesus never replies, 'You misunderstood—I'm just offering friendly comfort.' He validates the scribes' premise by doing the harder, verifiable miracle ('Get up, walk') to unveil His divine identity.",
+      explanation: 
+        "Jesus never replies, 'You misunderstood—I'm just offering friendly comfort.' In Mark 2:7–12 He validates the scribes' premise by doing the harder, verifiable miracle ('Get up, walk') to unveil His divine identity.",
       kind: "hermeneutics",
       connectionRef: "Ps 103:3",
     },
@@ -3124,13 +3160,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Spot the Misread: Why does reducing Mark 4:35–41 to a comforting slogan about 'Jesus calming your personal stress' miss Mark's most jarring verse?",
       options: [
-        "Because the Sea of Galilee never experienced sudden violent windstorms.",
-        "Because in v. 41 the disciples aren't relieved and cozy—they are *even more terrified*, suddenly realizing the One commanding storm-chaos shares the exclusive identity of YHWH (Ps 107:29).",
-        "Because Mark 4:39 borrows a farming phrase rather than an exorcism command.",
-        "Because Jonah 1 has zero literary parallels to Mark's boat scene.",
+        "Because Jesus calms the wind mainly to prove His superior familiarity with sudden Galilean weather patterns across the lake.",
+        "Because verse 41 leaves disciples even more terrified, grasping the One commanding chaos shares God's own exclusive identity.",
+        "Because Mark emphasizes the sleeping cushion detail chiefly to underline Jesus' genuine physical exhaustion after long teaching.",
+        "Because the storm miracle functions primarily as an allegory encouraging anxious churches to trust quiet prayer during storms.",
       ],
       correctIndex: 1,
-      explanation: "Comfort comes *through* awe, not by shrinking Jesus into a life-coach. Mark's question—'Who then is this?'—stands deliberately unanswered so the reader confesses Jesus as the Creator-King.",
+      explanation: 
+        "Comfort comes through awe, not by shrinking Jesus into a life-coach. Mark 4:41's question—'Who then is this?'—stands deliberately unanswered so the reader confesses Jesus as the Creator-King (Ps 107:29).",
       kind: "hermeneutics",
       connectionRef: "Ps 107:28–30",
     },
@@ -3211,13 +3248,14 @@ export const ADVANCED_GUIDES_PART_4: Record<string, AdvancedStudyGuide> = {
     hermeneuticsQuestion: {
       prompt: "Context Check: Why is treating Mark 8:22–26 purely as an odd account of a 'weak first attempt' a classic misread of Mark's literary craft?",
       options: [
-        "Because Bethsaida's blind man refused to let Jesus touch his eyes a second time.",
-        "Because Mark borrowed the healing directly from the Book of Leviticus.",
-        "Because Jesus healed demons immediately before this scene using the exact same word.",
-        "Because Mark intentionally sandwiches his entire Gospel's hinge between two blind-healing stories (8:22–26; 10:46–52)—turning 'walking trees' into an acted parable of Peter seeing 'Messiah' clearly yet seeing the cross blurry.",
+        "Because the hesitant progress reflects temporary unbelief among Bethsaida's villagers before Jesus tries a second prayer quietly.",
+        "Because Mark preserves raw eyewitness hesitation simply to highlight how patiently Jesus worked with unusually stubborn ailments.",
+        "Because ancient healing stories customarily featured two distinct steps showing gentle bedside care rather than sudden command.",
+        "Because Mark sandwiches his hinge between two blind healings, turning blurry sight into a parable of Peter's partial grasp.",
       ],
       correctIndex: 3,
-      explanation: "Jesus never ran out of power in Bethsaida! Mark arranges the two-touch healing right before Peter's confession and rebuke so readers recognize their own gradual awakening to the crucified King.",
+      explanation: 
+        "Jesus never ran out of power in Bethsaida. Mark frames his Gospel's hinge between Mark 8:22–26 and 10:46–52 so 'walking trees' becomes an acted parable of Peter seeing 'Messiah' clearly while still seeing the cross blurry.",
       kind: "hermeneutics",
       connectionRef: "Mark 10:52",
     },

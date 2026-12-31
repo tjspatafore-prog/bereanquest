@@ -42,15 +42,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle progression of posture warns against gradual spiritual drift in Psalm 1:1?",
-        options: ["Run → jump → fly", "**Walk** (casual advice) → **stand** (lingering lifestyle) → **sit** (settled mockery).", "Sit → stand → run", "Sleep → wake"],
+        options: ["Run swiftly, pause briefly, and soar proudly above criticism", "Walk past counsel, stand lingering, and sit settled in mockery", "Sit quietly, rise slowly, and sprint blindly toward temptation", "Sleep carelessly, wake confused, and stumble outside wisdom"],
         correctIndex: 1,
-        explanation: "Spotting drift at step #1 saves entire decades.",
+        explanation: "Psalm 1:1 maps a triple downward slide: walk → stand → sit; counsel → way → seat; wicked → sinners → scoffers. Spotting drift at step one saves entire decades.",
       },
       {
         prompt: "What agricultural verb (*šāṯûl*, v. 3) shows the righteous tree wasn't accidental?",
-        options: ["Chopped down", "**'Transplanted / intentionally planted'** beside life-giving irrigation streams.", "Withered", "Sold"],
+        options: ["Trimmed sharply to survive scorching summer desert winds", "Intentionally transplanted beside steady irrigation streams", "Withered briefly until autumn rains soaked cracked roots", "Harvested early before barren soil drained all sweetness"],
         correctIndex: 1,
-        explanation: "Grace moves our roots deliberately next to God's nourishing river.",
+        explanation: "Šāṯûl ('transplanted', Ps 1:3) shows the righteous tree was not accidental—grace moves our roots deliberately beside God's nourishing river.",
       },
     ],
     reflectionPrompt: "Whose casual *counsel* quietly shapes your instincts right now—streams of truth or dry scoffing?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What humbling nuance sets Hebrew *ʾĕnôš* (Ps 8:4) apart from ordinary words for 'man'?",
-        options: ["Strong warrior", "It stresses **human frailty, weakness, and brief mortality**—making God's care astonishing.", "Royal king", "Angelic"],
+        options: ["It highlights unstoppable heroic stamina during hard battles", "It stresses human frailty and mortality under vast night skies", "It designates royal authority inherited from ancient dynasties", "It implies semi-angelic status hovering near heavenly courts"],
         correctIndex: 1,
-        explanation: "God's love values tiny fragile humans *above* giant mute galaxies.",
+        explanation: "Unlike generic terms, ʾĕnôš emphasizes frail, brief mortality (paired with ben-ʾāḏām, 'son of red dirt/dust'). God's care values fragile humans above giant mute galaxies.",
       },
       {
         prompt: "How does Hebrews 2:8–9 resolve the tension that not everything obeys fallen humanity yet?",
-        options: ["Denying Psalm 8", "Saying **'but we see *Jesus*.'**—crowned with glory after tasting death, reclaiming our destiny.", "Waiting for aliens", "Skipping Ps 8"],
+        options: ["By arguing Psalm 8 described only Israel's pre-exilic kings", "Saying but we see Jesus crowned after tasting death for us", "By postponing human dignity until earthly time vanishes wholly", "By treating Genesis dominion as permanently canceled by sin"],
         correctIndex: 1,
-        explanation: "Christ stands as the true perfected Image-Bearer restoring humanity's crown.",
+        explanation: "Hebrews 2:8–9 resolves the tension directly: 'but we see Jesus'—the true perfected Image-Bearer who stooped lower to reclaim humanity's lost crown permanently.",
       },
     ],
     reflectionPrompt: "When you feel painfully small under vast responsibilities, how does **Ps 8:5** restore God-given dignity?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What simple, devastating evidence did Peter give at Pentecost (Acts 2:29) showing Psalm 16:10 pointed past David?",
-        options: ["David moved to Rome", "David **died, was buried, and his tomb stood right there**—so the verse had to point to the *risen* Messiah.", "David forgot Psalms", "Ps 16 wasn't David's"],
+        options: ["David journeyed west and died unburied beyond Roman borders", "David died and his tomb stood right there, pointing past him", "David excluded Psalm 16 from earlier official royal scrolls", "Anonymous temple poets composed Psalm 16 after the exile"],
         correctIndex: 1,
-        explanation: "Every apostle grounded Easter squarely inside Old Testament Scripture.",
+        explanation: "At Pentecost (Acts 2:29–31), Peter pointed straight to David's occupied tomb down the street—proving David looked past himself to Jesus' uncorrupted risen body.",
       },
       {
         prompt: "What does *śōḇaʿ śǝmāḥōṯ* ('fullness of joy', Ps 16:11) highlight in Hebrew?",
-        options: ["Mild relief", "**Overflowing, complete plural *joys* and lasting pleasures** right inside God's presence.", "Brief happiness", "Earthly gold"],
+        options: ["Quiet relief easing anxious memories once trials subside", "Overflowing, complete plural joys right in God's presence", "Brief seasonal happiness fading whenever winter returns", "Lasting earthly comfort secured by abundant royal silver"],
         correctIndex: 1,
-        explanation: "God is the *inventor*—never the enemy—of genuine deep joy.",
+        explanation: "Śōḇaʿ śǝmāḥōṯ ('fullness of joys', Ps 16:11) uses an exuberant plural: God is the inventor—never the enemy—of deep, lasting joy.",
       },
     ],
     reflectionPrompt: "Where do you still quietly fear obeying God shrinks joy—instead of trusting **Ps 16:11's fullness**?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What consistent 3-part literary pattern drives all six Torah lines in Psalm 19:7–9?",
-        options: ["Date · place · king", "**Title of Scripture · Attribute · Life-giving Effect** (in crisp Hebrew meter.)", "Sin · wrath · exile", "Animal · fruit · tree"],
+        options: ["Date of oracle, target city, and sovereign monarch named", "Title of Scripture, trait, and life-giving effect in meter", "Human transgression, divine wrath, and promised exile return", "Wilderness animal, harvest fruit, and sheltering cedar tree"],
         correctIndex: 1,
-        explanation: "Every trait of God's Word corresponds to a tangible blessing inside human life.",
+        explanation: "Six consecutive lines in Ps 19:7–9 follow crisp 3+2 meter: Title · Attribute · Life-giving Effect (revives, wisens, gladdens, brightens, endures, vindicates).",
       },
       {
         prompt: "Which two intimate personal titles close David's final prayer in Psalm 19:14?",
-        options: ["Judge and Lion", "'**My Rock (*ṣûrî*) and my Redeemer (*gōʾălî*).**'", "King and Scribe", "Sun and Shield"],
+        options: ["Sovereign Judge and Roaring Lion ruling over silent hills", "My Rock and my Redeemer closing prayer in personal trust", "Wise Monarch and Faithful Scribe editing covenant tablets", "Blazing Sun and Sturdy Shield guarding morning journeys"],
         correctIndex: 1,
-        explanation: "Good theology always ends in warm personal dependence.",
+        explanation: "David closes Psalm 19:14 with intimate personal titles—ṣûrî ('my Rock') and gōʾălî ('my Redeemer'). Good theology always ends in warm personal dependence.",
       },
     ],
     reflectionPrompt: "Which of Psalm 19's **six effects** (*refresh, wisdom, joy, light, permanence, fairness*) does your heart crave most today?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What 1st-century Hebrew manuscript discovery supports the 'they pierced' reading (with LXX.) in Psalm 22:16?",
-        options: ["Rosetta Stone", "The **Nahal Hever Psalms scroll (*5/6ḤevPs*)** found near the Dead Sea.", "Tel Dan Stele", "Moabite Stone"],
+        options: ["The Rosetta Stone uniting Greek and Egyptian royal decrees", "The Nahal Hever Psalms scroll found near the Dead Sea", "The Tel Dan Stele honoring the ancient House of David", "The Moabite Stone recording battles east of the Jordan"],
         correctIndex: 1,
-        explanation: "Differing only by *yōḏ* (`י`) vs. *wāw* (`ו`)—text-critical gold.",
+        explanation: "The 1st-century AD Nahal Hever scroll (5/6ḤevPs) supports LXX ōryxan ('they pierced'), Syriac, and Vulgate—differing from medieval MT kāʾărî ('like a lion') by just yōḏ (י) vs. wāw (ו).",
       },
       {
         prompt: "What triumphant declaration closes the final line of Psalm 22 (v. 31)—eerily anticipating John 19:30?",
-        options: ["'Still lost'", "'**He has done it.**' (*ʿāśāh* — matching Jesus' *tetelestai* 'It is finished.')", "'Wait forever'", "'Run away'"],
+        options: ["The darkness still remains across every distant generation", "He has done it, echoing Jesus' cry It is finished", "Wait silently forever until ancient kingdoms crumble flat", "Flee far away until enemies forget the righteous singer"],
         correctIndex: 1,
-        explanation: "What began in raw agony finishes in global salvation victory.",
+        explanation: "Psalm 22:31 ends with ʿāśāh ('He has done it')—eerily anticipating John 19:30's tetelestai ('It is finished'). Raw agony finishes in global salvation victory.",
       },
     ],
     reflectionPrompt: "How does knowing **Jesus ended Ps 22's story with *'It is finished.'*** comfort prayers that still start in *v. 1*?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Hebrew pronoun shift occurs right when David enters the dark valley of Psalm 23:4?",
-        options: ["'I' → 'they'", "He shifts from talking *about* God (**'He/His'**) to speaking directly *to* God (**'for *YOU* are with me.'**)", "No shift", "Plural 'you'"],
+        options: ["He shifts smoothly from singular I to communal plural they", "He shifts from about God as He to directly to God as You", "He drops personal pronouns entirely while crossing darkness", "He alternates rapidly between plural you and distant kings"],
         correctIndex: 1,
-        explanation: "Hard seasons strip casual distance away into intimate face-to-face closeness.",
+        explanation: "In sunny meadows (vv. 1–3) David talks about God ('He leads'); inside ṣalmāweṯ (v. 4, dark valley), he speaks directly to God ('for YOU are with me'). Hard seasons pull us face-to-face.",
       },
       {
         prompt: "What surprising intensity lies inside Hebrew *rāḏap* ('follow', Ps 23:6)?",
-        options: ["Stroll slowly", "**'Pursue / chase / hunt down'**—God's goodness and *ḥesed* actively *pursue* His sheep all life long.", "Wait behind", "Watch afar"],
+        options: ["To stroll quietly behind travelers keeping respectful distance", "To pursue, chase, and hunt down steadily all life long", "To pause cautiously behind sheep until storms roll past", "To watch afar from safe hilltops without stepping closer"],
         correctIndex: 1,
-        explanation: "Far stronger than passive trailing—grace *chases you home.*",
+        explanation: "Rāḏap ('follow', Ps 23:6) actually means 'pursue / chase down'—goodness and ḥesed actively pursue His sheep like twin sheepdogs chasing you home.",
       },
     ],
     reflectionPrompt: "Where has a hard valley recently moved your prayer from *'He is…'* straight into *'YOU are with me.'*?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What unique divine metaphor appears explicitly *only here* in the entire Old Testament (Ps 27:1)?",
-        options: ["'My rock'", "'**The LORD is my light** (*ʾôrî*)'—later fulfilled vividly by Jesus in John 8:12.", "'My shield'", "'My shepherd'"],
+        options: ["The LORD is my rock echoing Moses' song beside Mount Nebo", "The LORD is my light, fulfilled directly in John 8:12", "The LORD is my shield recalling promises sworn to Abraham", "The LORD is my shepherd guiding sheep past still meadows"],
         correctIndex: 1,
-        explanation: "Casting out every shadow of panic and dread.",
+        explanation: "Psalm 27:1 is the sole explicit OT declaration 'the LORD is my light' (ʾôrî)—later echoed boldly by Jesus in John 1:4–9 and 8:12, casting out every shadow of dread.",
       },
       {
         prompt: "What single focus ('One thing I ask', v. 4) anchors David even while armies encamp around him?",
-        options: ["Bigger horses", "Dwelling in God's house to **gaze upon His beauty/delightfulness (*nōʿam*)**.", "Gold crowns", "Silent hills"],
+        options: ["Stronger warhorses securing high walls against siege bands", "Dwelling in God's house to gaze upon His delightful beauty", "Fresh golden crowns sealing lasting peace across Philistia", "Quiet hidden caves far beyond hostile border skirmishes"],
         correctIndex: 1,
-        explanation: "Enjoying God Himself cures obsession with every smaller fear.",
+        explanation: "Out of all possible requests, David asks one thing (ʾaḥaṯ, v. 4): to gaze on the nōʿam (beauty/delightfulness) of the LORD. Enjoying God cures obsession with every smaller fear.",
       },
     ],
     reflectionPrompt: "If God handed you **one single blank check** like Ps 27:4 today, how close would *'gaze on Your beauty'* rank?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "Which three forgiveness actions match the three words for sin inside Psalm 32:1–2?",
-        options: ["Delayed, fined, forgotten", "**Lifted/carried off (*nāśāʾ*) · Covered (*kāsāh*) · Not counted/imputed (*lōʾ yaḥšōḇ*).**", "Paid, doubled, held", "Ignored, hidden, feared"],
+        options: ["Delayed briefly, fined evenly, and forgotten after fasting", "Lifted off, completely covered, and not counted against us", "Repaid fully, doubled yearly, and held inside royal books", "Ignored lightly, hidden behind walls, and feared constantly"],
         correctIndex: 1,
-        explanation: "Every shade of human brokenness gets answered completely by God's mercy.",
+        explanation: "Three sin nouns (pešaʿ, ḥăṭāʾāh, ʿāwōn) meet three grace verbs in Ps 32:1–2: nāśāʾ (lifted/carried off), kāsāh (covered), and lōʾ yaḥšōḇ (not counted/imputed, cited in Rom 4:7–8).",
       },
       {
         prompt: "What happened to David physically while he tried keeping silent about his sin (vv. 3–4)?",
-        options: ["He slept peacefully", "His **bones wasted away and strength dried up** like summer heat—exposing the toxic weight of buried guilt.", "He grew stronger", "Nothing"],
+        options: ["He slept peacefully hoping silence would soften memory", "His bones wasted away and strength dried like summer heat", "He grew resilient by concealing guilt from court peers", "His outward health stayed steady while his crown flourished"],
         correctIndex: 1,
-        explanation: "Confession isn't grim punishment—it is opening the window for healing air.",
+        explanation: "Burying sin silently drained David physically (Ps 32:3–4). Confession is not grim punishment—it is throwing open the window for healing air.",
       },
     ],
     reflectionPrompt: "Is any unconfessed burden quietly *draining summer sap* out of your joy right now?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What unusual messy moment in David's life forms the superscription backdrop for Psalm 34?",
-        options: ["His coronation", "Right after escaping **Philistine Gath by pretending to be insane** (1 Sam 21).", "Solomon's birth", "Ark procession"],
+        options: ["His joyful coronation procession entering Jerusalem's gates", "Escaping Philistine Gath by feigning madness before Achish", "Solomon's peaceful birth following long palace repentance", "David dancing joyfully while bringing the Ark uphill home"],
         correctIndex: 1,
-        explanation: "God rescues flawed survivors—and turns even embarrassing escapes into timeless songs.",
+        explanation: "The superscription places Ps 34 right after 1 Sam 21, when David escaped Gath drooling fake madness. God rescues flawed survivors and turns messy escapes into timeless songs.",
       },
       {
         prompt: "To whom does Psalm 34:18 promise God draws *especially close*?",
-        options: ["The spotless proud", "The **brokenhearted** and those **crushed in spirit**.", "Only kings", "Only prophets"],
+        options: ["The spotless proud who never stumbled beneath heavy strain", "The brokenhearted and those crushed low in weary spirit", "Exclusively ordained kings guarding northern border towers", "Solely revered prophets reciting scrolls inside courtyards"],
         correctIndex: 1,
-        explanation: "Pain doesn't lock God out—it acts as a magnet pulling His nearness straight in.",
+        explanation: "Psalm 34:18 promises God draws nearest to the brokenhearted and crushed in spirit. Pain acts as a magnet pulling His nearness straight in.",
       },
     ],
     reflectionPrompt: "Who near you right now feels *crushed in spirit*—needing someone to reflect **Ps 34:18's gentle closeness**?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "Which iconic Genesis 1:2 word resurfaces in Psalm 42:7 ('deep calls to deep')?",
-        options: ["*Rāqîaʿ*", "***Tǝhôm*** (the **chaotic primeval watery deep**) — capturing how grief can feel like drowning.", "*ʾÔr*", "*Bārāʾ*"],
+        options: ["Rāqîaʿ naming the vaulted expanse dividing upper skies", "Tǝhôm naming the chaotic primeval deep of Genesis 1:2", "ʾÔr announcing the sudden first flash of creation's light", "Bārāʾ describing God's effortless speech shaping the earth"],
         correctIndex: 1,
-        explanation: "God who tamed *tǝhôm* in Genesis 1 stays Lord over every overwhelming wave today.",
+        explanation: "Psalm 42:7 echoes Genesis 1:2's tǝhôm (chaotic primeval abyss) to voice drowning grief—yet the God who tamed tǝhôm still commands ḥesed over every wave.",
       },
       {
         prompt: "What 24-hour rhythm sustains the poet straight inside verse 8?",
-        options: ["Silence all day", "By **day**, God directs His *ḥesed* (unfailing love); at **night**, His song stays with him.", "Fleeing north", "Only fasting"],
+        options: ["Silence endures steadily from dawn until midnight passes", "Day sends God's loyal love; night brings His song beside", "Pilgrims flee northward seeking cooler shade above Dan", "Strict fasting replaces music until dry seasons conclude"],
         correctIndex: 1,
-        explanation: "Zero hours of grief slip outside God's caring watch.",
+        explanation: "Verse 8 guards all 24 hours: by day (yômām) God directs His ḥesed; by night (ba-llaylāh) His song stays right beside the mourner. Zero hours slip outside His watch.",
       },
     ],
     reflectionPrompt: "What quiet *'night song'* steadies your thoughts when sleep drags slow?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What forceful meaning hides inside Hebrew *harpû* ('Be still.', Ps 46:10) right after v. 9's broken bows?",
-        options: ["Hum softly", "'**Stop fighting / drop your weapons / let go**'—addressed to warring nations and striving hearts.", "Close eyes", "Hide indoors"],
+        options: ["Hum softly inside quiet prayer rooms before daylight fades", "Stop fighting, drop your weapons, and let go of control", "Close weary eyes peacefully until roaring battles finish", "Retreat indoors quickly until distant storm clouds lift"],
         correctIndex: 1,
-        explanation: "Surrendering white-knuckled control honors God's absolute sovereignty.",
+        explanation: "Harpû (Hiphil imperative of rāpāh, 'let go/slacken grip') immediately follows v. 9's broken bows and burned shields—commanding warring empires and anxious hearts to stand down.",
       },
       {
         prompt: "What surprising geographic fact highlights the wonder of Psalm 46:4 ('there is a river…')?",
-        options: ["Jerusalem sits by the ocean", "Jerusalem has **no major river**—only small Gihon spring. Pointing to God's presence and Rev 22:1.", "Jordan flows through it", "Euphrates hit it"],
+        options: ["Jerusalem overlooks a wide Mediterranean coastal harbor", "Jerusalem has no major river—just the small Gihon spring", "The deep Jordan river splits straight through temple courts", "Tributaries from the Euphrates encircled Mount Zion's wall"],
         correctIndex: 1,
-        explanation: "True joy springs straight from God's throne, never geographic luxury.",
+        explanation: "Having no major river makes 'there is a river' (Ps 46:4) all the more astonishing—pointing past tiny Gihon straight to Rev 22:1's crystal river from God's throne.",
       },
     ],
     reflectionPrompt: "What white-knuckled *'sword'* are you exhausting yourself gripping today—ready for *harpû* ('let go.')?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What vigorous ancient washing method lies behind David's verb *kāḇas* ('wash me', Ps 51:2)?",
-        options: ["Dry brushing", "**Pounding/stomping stained cloth vigorously on stone** using soap until spotless.", "Perfume spraying", "Hiding stains"],
+        options: ["Light dry brushing lifting surface dust off linen sleeves", "Pounding and stomping stained cloth hard on rock with soap", "Spraying fragrant cedar oil to mask stubborn bitter odors", "Folding darkened robes discreetly inside back storage rooms"],
         correctIndex: 1,
-        explanation: "True grace doesn't mask sin under cheap perfume—it *thoroughly removes* it.",
+        explanation: "Kāḇas ('wash me', Ps 51:2) denotes vigorous ancient fulling—pounding and scrubbing stubborn stains out of fibers. Grace removes sin thoroughly rather than masking it with cheap perfume.",
       },
       {
         prompt: "What three distinct nuances sit inside *pešaʿ, ʿāwōn,* and *ḥaṭṭāʾṯ* across Psalm 51:1–2?",
-        options: ["Three temple lamps", "**Rebellious treason, crooked/twisted guilt, and missing the mark.**", "Three seasons", "Three kings"],
+        options: ["Three golden temple lamps illuminating the outer curtain", "Rebellious treason, crooked guilt, and missing the mark", "Three agricultural seasons dividing spring and autumn rain", "Three royal ancestors symbolizing David's unbroken throne"],
         correctIndex: 1,
-        explanation: "Every angle of human brokenness gets washed wholly away by God's mercy.",
+        explanation: "Psalm 51:1–2 diagnoses every angle of human brokenness: pešaʿ (treason/rebellion), ʿāwōn (twisted guilt), and ḥaṭṭāʾṯ (missing the target)—all three washed cleanly away.",
       },
     ],
     reflectionPrompt: "Do you bring *just surface smudges* to God—or trust Him honestly with *deeply woven* stains too?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing comparison anchors David's wilderness praise in Psalm 63:3?",
-        options: ["Better than gold", "'**Because Your steadfast love (*ḥesed*) is better than *life itself* (`ḥayyîm`).**'", "Better than music", "Better than sleep"],
+        options: ["Better than refined gold hoarded inside royal storehouses", "Better than physical life itself, freeing hearts from fear", "Better than choral music sung beside gilded temple lamps", "Better than restful sleep inside cool cedar bedchambers"],
         correctIndex: 1,
-        explanation: "When God's love outranks even survival, fear loses every ounce of leverage.",
+        explanation: "Singing from scorching wilderness (Ps 63:3), David values God's ḥesed above ḥayyîm ('physical life/breathing itself'). When love outranks survival, fear loses every ounce of leverage.",
       },
       {
         prompt: "What rich imagery describes praising God from a barren desert cave in Psalm 63:5?",
-        options: ["Eating sand", "**Being fully satisfied as with the richest banquet food**.", "Starving silently", "Missing bread"],
+        options: ["Enduring desert dust faithfully while rations run dry", "Being fully satisfied as with the richest banquet food", "Fasting in stoic silence until rain fills dry cisterns", "Longing nostalgically for fresh loaves left in Jerusalem"],
         correctIndex: 1,
-        explanation: "Presence with God feeds hunger deeper than physical calories.",
+        explanation: "Psalm 63:5 compares fellowship in a dry cave to feasting on rich banquet food—presence with God feeds hunger deeper than physical calories.",
       },
     ],
     reflectionPrompt: "When sleepless hours drag on tonight, how can you borrow **David's v. 6 rhythm**—turning quiet darkness into grateful memory?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What sacred Temple object matches Psalm 67's famous 7-verse concentric chiasm?",
-        options: ["Bronze laver", "The **7-branch golden lampstand (menorah)**—centering squarely on *v. 4: all nations singing for joy.*", "Incense shovel", "Table of bread"],
+        options: ["The wide bronze washbasin placed before the altar steps", "The seven-branch golden menorah centered on nations singing", "The ornate incense shovel carried once yearly past the veil", "The cedar table holding twelve freshly baked showbread loaves"],
         correctIndex: 1,
-        explanation: "Israel literally stood as the world's lampstand reflecting God's light outward.",
+        explanation: "Psalm 67's 7-verse chiasm mirrors the 7-branch menorah: v. 1↔7 · v. 2↔6 · v. 3↔5 · center v. 4 (all nations singing for joy). Israel stood as the world's lampstand.",
       },
       {
         prompt: "Which Torah blessing opens Psalm 67:1 before expanding out to *all nations* in v. 2?",
-        options: ["Genesis 10", "**Numbers 6:24–25** ('May God be gracious to us and bless us and make His face shine on us.')", "Exod 12", "Deut 17"],
+        options: ["Genesis 10 listing scattered clans descending after Noah", "Numbers 6:24–25 praying God's face shines across all earth", "Exodus 12 mandating spotless lambs for Passover midnight", "Deuteronomy 17 setting clear limits around royal greed"],
         correctIndex: 1,
-        explanation: "Blessed *to become a blessing*—unbroken thread from Gen 12:3 straight to Rev 7:9.",
+        explanation: "Psalm 67:1 adapts the Priestly Blessing (Num 6:24–25) and immediately widens it globally in v. 2—blessed to become a blessing from Gen 12:3 straight to Rev 7:9.",
       },
     ],
     reflectionPrompt: "Whenever you pray *'Lord, bless me'*, how could finishing with **'so that…'** widen your heart toward others?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What poetic phrase proves Psalm 72 sets the bar *far* above mortal Solomon's flawed reign?",
-        options: ["Only rules Judea", "'**From sea to sea, to the ends of the earth… all nations will be blessed through Him.**' (echoing Gen 12:3.)", "Builds a big wall", "Taxes double"],
+        options: ["His peace endures solely inside fortified Judean hills", "He rules sea to sea and all nations find blessing in Him", "He raises taller stone walls separating coast from valley", "He doubles annual silver tribute owed by neighboring kings"],
         correctIndex: 1,
-        explanation: "Every royal psalm stretches Israel's hope straight forward toward Messiah.",
+        explanation: "No mortal Solomon matched 'from sea to sea, to the ends of the earth… all nations will be blessed through Him' (Ps 72:8, 17, echoing Gen 12:3)—stretching hope straight toward King Jesus.",
       },
       {
         prompt: "What tender natural image pictures the righteous King's arrival in Psalm 72:6?",
-        options: ["A hailstorm", "**Rain falling softly on a mown field** (showers watering parched earth.)", "A wildfire", "Dry wind"],
+        options: ["A fierce hailstorm stripping bitter thorns from vineyards", "Rain falling gently onto a mown field to refresh dry soil", "A sweeping wildfire clearing barren valleys before spring", "A steady dry breeze scattering chaff high over hilltops"],
         correctIndex: 1,
-        explanation: "Christ's rule refreshes exhausted souls instead of crushing them.",
+        explanation: "Psalm 72:6 paints the righteous King arriving like gentle rain on mown grass—Christ's rule refreshes exhausted souls instead of crushing them.",
       },
     ],
     reflectionPrompt: "Where does **Psalm 72:14** (*'precious is their blood'*) reshape how we value forgotten, vulnerable people?",
@@ -810,15 +810,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What catastrophic historical crisis explains the jarring shift at Psalm 89:38 ('But *You* rejected… Your anointed')?",
-        options: ["Egypt's drought", "The **Babylonian destruction of Jerusalem and David's throne (586 BC)**—seeming to shatter 2 Sam 7.", "Samson's death", "Babel's tower"],
+        options: ["A sudden multi-year drought emptying Egypt's river basin", "Babylon's 586 BC destruction shattering David's earthly throne", "Samson's collapse beneath Gaza's heavy stone roof pillars", "The dispersal of workers across Shinar's unfinished tower"],
         correctIndex: 1,
-        explanation: "The Psalter deliberately preserved raw exile confusion—preparing Book IV's answer.",
+        explanation: "Psalm 89:38–51 reflects the gut-punch exile crisis of 586 BC when 2 Sam 7 looked shattered in rubble—honestly preserved to launch Book IV's answer: YHWH Himself reigns.",
       },
       {
         prompt: "How does Ethan end Psalm 89 *even without* seeing the crown restored yet (v. 52)?",
-        options: ["Quitting faith", "Still sealing his agonizing lament with worship: '**Praise be to the LORD forever. Amen and Amen!**'", "Moving to Moab", "Naming idols"],
+        options: ["Closing his scroll abruptly in quiet bitterness and doubt", "Sealing his lament with Praise to the LORD forever, Amen", "Urging faithful remnant clans to settle far beyond Moab", "Asking neighboring monarchs to lend rival royal shields"],
         correctIndex: 1,
-        explanation: "Deepest faith praises God *before* the rubble turns green again.",
+        explanation: "Even without seeing the crown restored, Ethan closes Ps 89:52 singing 'Praise be to the LORD forever! Amen and Amen!' Deepest faith praises before rubble turns green.",
       },
     ],
     reflectionPrompt: "Where do you hold *honest unanswered questions* right alongside **v. 52's quiet 'Amen and Amen'**?",
@@ -861,15 +861,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What precious Hebrew noun in Psalm 90:1 echoes Moses' closing blessing in Deuteronomy 33:27?",
-        options: ["*Šālôm*", "***Māʿôn*** ('**dwelling place / home / refuge**').", "*Manna*", "*Sabbath*"],
+        options: ["Šālôm celebrating peace resting calmly over tribal camps", "Māʿôn meaning dwelling place, refuge, and permanent home", "Manna recalling daily bread scattered over morning dew", "Šabbāṯ honoring weekly rest enjoyed beside Sinai's peak"],
         correctIndex: 1,
-        explanation: "God Himself—never stone masonry—is His people's permanent address.",
+        explanation: "After Ps 89 mourned a burnt temple and fallen throne, Book IV opens with Moses' word māʿôn ('dwelling place / refuge', Ps 90:1, echoing Deut 33:27): God Himself is our permanent home.",
       },
       {
         prompt: "What spiritual gift grows when we pray 'teach us to number our days' (Ps 90:12)?",
-        options: ["Panic", "'**A heart of wisdom**' (*lǝḇaḇ ḥoḵmāh*)—living intentionally rather than drifting.", "Bitterness", "Greed"],
+        options: ["Restless panic anticipating how swiftly summers vanish", "A heart of wisdom guiding each brief day intentionally", "Sullen bitterness toward wealthier rivals enjoying ease", "Anxious hoarding guarding grain stores against old age"],
         correctIndex: 1,
-        explanation: "Remembering life is brief makes *every day* shine sharper.",
+        explanation: "Psalm 90:12 prays 'teach us to number our days, that we may gain a heart of wisdom' (lǝḇaḇ ḥoḵmāh)—making every day shine sharper.",
       },
     ],
     reflectionPrompt: "If you saw your week through **Ps 90:12's clear hourglass**, what *one* petty worry drops straight off?",
@@ -912,15 +912,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What vital promise in Psalm 91:15 keeps the psalm deeply realistic inside a fallen world?",
-        options: ["Zero trials ever touch believers", "'**I will be WITH him in trouble**, I will deliver him and honor him.'", "Money doubles", "No illness exists"],
+        options: ["Faithful believers never experience pain, loss, or illness", "I will be with him in trouble, delivering and honoring him", "Silver reserves double quietly whenever surrounding wars rage", "Seasonal sickness bypasses every righteous household door"],
         correctIndex: 1,
-        explanation: "God's deepest promise isn't avoiding every valley—it's *His unbreakable presence inside it.*",
+        explanation: "Psalm 91:15 stays deeply honest inside a fallen world: not zero trouble, but unbreakable presence—'I will be with him in trouble.'",
       },
       {
         prompt: "What remarkable shift occurs at Psalm 91:14–16?",
-        options: ["David returns", "**God Himself speaks in the first person**, delivering seven personal rescue and honor promises.", "A priest sings", "Enemies speak"],
+        options: ["David interrupts the hymn to recall past cave escapes", "God speaks first-person, sealing seven rescue promises", "A temple choir steps in chanting alternating blessings", "Hostile kings speak aloud confessing sudden defeat below"],
         correctIndex: 1,
-        explanation: "Climaxing with 'I will show him **My salvation** (*yǝšûʿāṯî*).'",
+        explanation: "At Ps 91:14–16, God Himself takes the microphone in the first person, issuing seven personal 'I will' promises climaxing in 'My salvation' (yǝšûʿāṯî).",
       },
     ],
     reflectionPrompt: "Which of God's **four refuge names** (*Most High, Almighty, LORD, My God*) feels dearest entering tomorrow?",
@@ -963,15 +963,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What comforting truth about human limits shines straight out of Psalm 103:14 (*yēṣer / ʿāpār*)?",
-        options: ["We must become iron", "**God knows our fragile molded frame and gently *remembers we are dust*.**", "Dust means worthless", "We never need rest"],
+        options: ["We must forge iron resolve before seeking fatherly mercy", "God knows our fragile frame and remembers we are dust", "Mortal dust signals total worthlessness outside the court", "Faithful servants outgrow physical limits and need no rest"],
         correctIndex: 1,
-        explanation: "The Potter treats His clay vessels with infinitely more gentleness than we treat ourselves.",
+        explanation: "Psalm 103:14 echoes Gen 2:7's potter imagery (yēṣer / ʿāpār). The Potter handles His clay vessels far more gently than we treat ourselves.",
       },
       {
         prompt: "Why does the imagery 'east from west' (v. 12) exceed 'north from south' in expressing forgiveness?",
-        options: ["Easier to spell", "On a globe, north and south meet at finite poles—whereas **east and west never meet.**", "West is warmer", "Random"],
+        options: ["Hebrew scribes spelled east and west with simpler letters", "North and south meet at poles; east and west never meet", "Warm western sea breezes symbolized fresh desert rainfall", "The two pairs carried identical meaning picked at random"],
         correctIndex: 1,
-        explanation: "Removed sins never circle back into God's courtroom.",
+        explanation: "On a globe, north meets south at finite poles, whereas traveling east never hits west—infinite removal (Ps 103:12). Removed sins never circle back into God's courtroom.",
       },
     ],
     reflectionPrompt: "Where do you hold *harsher demands* toward your human limits than **Psalm 103:14** does?",
@@ -1014,15 +1014,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What unanswerable riddle did Jesus pose from Psalm 110:1 in Mark 12:35–37?",
-        options: ["Who built Zion?", "'If the Messiah is merely David's son, **why does David call him *MY Lord* (`ʾăḏōnî`)** seated at YHWH's right hand?'", "How tall is Melchizedek?", "Where is Hebron?"],
+        options: ["Who first laid Zion's cornerstones before David arrived", "Why David calls his own future son MY Lord beside YHWH", "How tall Melchizedek stood outside early Salem's walls", "Where Abraham hid bronze gifts after returning past Dan"],
         correctIndex: 1,
-        explanation: "He is simultaneously David's human descendant *and* David's eternal divine Lord.",
+        explanation: "Jesus' riddle in Mark 12:35–37 highlights Ps 110:1 (nǝʾum YHWH laʾăḏōnî): the Messiah is simultaneously David's human descendant and David's eternal divine Lord.",
       },
       {
         prompt: "Why was the promise 'You are a priest forever, in the order of Melchizedek' (v. 4) impossible under Moses' law?",
-        options: ["No oil existed", "Torah split **kingship (Judah)** from **priesthood (Levi)**—so fusing both required a higher eternal priesthood (*Heb 7*).", "Only angels were priests", "Temples closed"],
+        options: ["Anointing oil stayed scarce outside Levitical storehouses", "Torah split Judah's kingship from Levi's priestly line", "Mosaic law restricted eternal oaths solely to angelic beings", "Central sanctuaries shut briefly whenever kings held court"],
         correctIndex: 1,
-        explanation: "Jesus unites throne *and* altar flawlessly forever.",
+        explanation: "Under Torah, kings came from Judah while priests came from Levi. Uniting throne and altar required a higher eternal priesthood in Melchizedek's order (Heb 7)—fulfilled solely in Jesus.",
       },
     ],
     reflectionPrompt: "How does picturing Jesus **seated right now at the Father's right hand** quiet daily restlessness?",
@@ -1065,15 +1065,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What practical lesson lies behind comparing God's Word to an ancient handheld clay lamp (*nēr*, Ps 119:105)?",
-        options: ["Lights 100 miles ahead", "It lights **just enough path for the *next faithful step***—keeping us walking close to God instead of demanding full future maps.", "Never goes outdoors", "Replaces stars"],
+        options: ["It floodlights distant horizons miles past every valley", "It illuminates the next faithful step, training daily trust", "It stays safely indoors far away from rocky night trails", "It replaces stars completely once autumn clouds roll over"],
         correctIndex: 1,
-        explanation: "God gives daily guidance, just like daily manna.",
+        explanation: "An ancient clay oil foot-lamp (nēr, Ps 119:105) illuminates only tonight's next step—not a 100-mile map. God gives daily guidance, just like daily manna.",
       },
       {
         prompt: "What mathematical structure governs Psalm 119 across all 176 verses?",
-        options: ["Random notes", "**22 Hebrew alphabet letters × 8 lines each**, weaving 8 synonyms for God's Word.", "10×17", "50 pairs"],
+        options: ["Free-form sayings gathered randomly across three centuries", "Twenty-two Hebrew letters times eight lines using eight terms", "Ten royal decrees paired evenly beside seventeen proverbs", "Fifty wisdom couplets balanced between sunrise and dusk"],
         correctIndex: 1,
-        explanation: "A monumental love song written literally from A to Z.",
+        explanation: "Psalm 119 is the Mount Everest of Hebrew acrostics: 22 alphabet letters × 8 lines each = 176 verses, weaving 8 Torah synonyms literally from A to Z.",
       },
     ],
     reflectionPrompt: "Where are you waiting anxiously for a *floodlight* when God already lit *Step #1* clearly?",
@@ -1116,15 +1116,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What real geographic phenomenon fuels the prayer 'like streams in the Negev' (Ps 126:4)?",
-        options: ["Glaciers melting", "**Sudden flash-floods** turning bone-dry desert canyons into roaring rivers of life almost overnight.", "Nile tides", "Deep wells"],
+        options: ["Slow spring snowmelt creeping steadily down Lebanon peaks", "Sudden flash-floods filling bone-dry desert canyons fast", "Predictable summer Nile tides overflowing coastal grain beds", "Deep artesian wells springing quietly beneath oasis palms"],
         correctIndex: 1,
-        explanation: "God never needs decades to revive what looks completely dry.",
+        explanation: "In southern Judah's Negev wadis, sudden flash-floods turn bone-dry canyons into roaring rivers almost overnight (Ps 126:4). God revives dry seasons quickly.",
       },
       {
         prompt: "What emphatic certainty does the Hebrew infinitive absolute *bōʾ-yāḇōʾ* express in Psalm 126:6?",
-        options: ["Maybe later", "The one sowing in tears '**will *SURELY, unmistakably* return** with songs of joy.'", "Only if dry", "Never again"],
+        options: ["A tentative hope that harvest returns only after dry years", "Absolute certainty they will unmistakably return in joy", "A conditional vow tied strictly to spotless summer tithing", "A warning that exiles rarely reclaim prior harvest plots"],
         correctIndex: 1,
-        explanation: "Tearful faithfulness always ends in harvest laughter.",
+        explanation: "The Hebrew infinitive absolute bōʾ-yāḇōʾ (Ps 126:6) guarantees unmistakable certainty: tearful faithfulness always ends in shouts of harvest joy.",
       },
     ],
     reflectionPrompt: "What painful labor right now feels like *throwing seed in tears*—yet carries **Ps 126:6's guaranteed harvest**?",
@@ -1167,15 +1167,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "What surprising result flows from God's forgiveness (*sǝlîḥāh*) according to Psalm 130:4?",
-        options: ["Careless laziness", "**So that You may be *revered/feared*.** (Astonishing mercy sparks deeper devotion than punishment ever could.)", "Total silence", "Leaving Israel"],
+        options: ["Careless complacency assuming mercy cancels moral weight", "So that God may be revered, melting proud hearts in awe", "Awkward silence withdrawing from public sanctuary prayers", "Hasty departure leaving Israel's demanding vows behind"],
         correctIndex: 1,
-        explanation: "True grace never breeds cynicism—it melts proud hearts into joyful awe.",
+        explanation: "Psalm 130:4 flips legalism upside down: with You there is forgiveness (sǝlîḥāh), so that You may be feared/revered. Mercy melts hearts deeper than threats ever do.",
       },
       {
         prompt: "Why is the metaphor of 'watchmen waiting for morning' (v. 6) so rich for hope?",
-        options: ["Morning might skip", "Because **sunrise is 100% guaranteed**—we wait through dark hours with *certain expectation*, not guesswork.", "They loved sleep", "No night existed"],
+        options: ["Watchmen fear winter sunrises might skip dark weeks", "Dawn is 100 percent certain, turning waiting into hope", "Soldiers prized sleep above guarding quiet stone walls", "Coastal skies stayed twilight bright throughout the night"],
         correctIndex: 1,
-        explanation: "Our hope rests on God's unchanging dawn.",
+        explanation: "Watchmen never guess whether morning exists—they wait eagerly because sunrise is guaranteed (Ps 130:6). Our hope rests on God's unchanging dawn.",
       },
     ],
     reflectionPrompt: "Where do you experience *Psalm 130:4* personally—astonishing forgiveness making you *love* God more fiercely?",
@@ -1218,15 +1218,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "Which sacred Exodus artifact shares the exact Hebrew verb *rāqam* ('intricately woven', Ps 139:15)?",
-        options: ["Stone tablets", "The **embroidered Tabernacle curtains and High Priest's garments** (Exod 26:36; 28:39).", "Bronze laver", "Wooden poles"],
+        options: ["The chiseled stone tablets placed inside the gilded Ark", "Embroidered Tabernacle curtains and High Priest garments", "The hammered bronze basin stationed outside the doorway", "The acacia wooden poles gilded cleanly for desert marches"],
         correctIndex: 1,
-        explanation: "Every human soul bears the royal craftsmanship of God's own sanctuary weaver.",
+        explanation: "Rāqam ('intricately woven / embroidered', Ps 139:15) is the exact rare verb used for the Tabernacle screen (Exod 26:36) and priestly robes (28:39)—you are woven sacred art.",
       },
       {
         prompt: "What astonishing reassurance closes David's meditation on darkness in Psalm 139:12?",
-        options: ["Darkness blocks God", "'**Even the darkness is not dark to You**; the night shines like the day.'", "Only stars see", "Wait till noon"],
+        options: ["Dense midnight darkness briefly dims divine perception", "Even darkness is not dark to God; night shines like day", "Only bright stars transmit prayers upward through clouds", "Seeking refuge stays safest after sunrise clears valleys"],
         correctIndex: 1,
-        explanation: "Zero lonely midnight hour sits outside the Weaver's loving sight.",
+        explanation: "Psalm 139:12 promises 'even the darkness is not dark to You; the night shines like the day.' Zero lonely midnight hours slip outside the Weaver's loving sight.",
       },
     ],
     reflectionPrompt: "How does viewing *yourself and frustrating neighbors* as **hand-embroidered sanctuary tapestry** shift respect today?",
@@ -1269,15 +1269,15 @@ export const SCHOLAR_PART_14: Lesson[] = [
     quiz: [
       {
         prompt: "Which 1956 Dead Sea Scroll discovery restored the missing *nûn* (`נ`) acrostic verse in Psalm 145:13b?",
-        options: ["The Copper Scroll", "**Qumran Cave 11 Psalms Scroll (`11QPsᵃ`)**—matching the LXX, Syriac, and Vulgate.", "Tel Dan Stele", "Ketef Hinnom"],
+        options: ["The Copper Scroll cataloging buried silver temple caches", "Qumran Cave 11 Psalms Scroll matching LXX and Syriac", "The Tel Dan Stele verifying an early Davidic royal house", "The Ketef Hinnom silver amulets holding priestly lines"],
         correctIndex: 1,
-        explanation: "Modern translations faithfully include v. 13b noting its ancient manuscript support.",
+        explanation: "Discovered in 1956, Qumran's 11QPsᵃ restored the missing nûn (נ) acrostic line (Ps 145:13b), agreeing with LXX, Syriac, and Vulgate—proof of transparent, checkable manuscript preservation.",
       },
       {
         prompt: "What fitting opening Hebrew word begins that restored *nûn* verse?",
-        options: ["*Nāśāʾ*", "***Nǝʾĕmān*** ('**Faithful** is the LORD in all His words.') — from the root of *Amen!*", "*Naḥămû*", "*Nēṣer*"],
+        options: ["Nāśāʾ proclaiming God lifts burdens off weary shoulders", "Nǝʾĕmān declaring Faithful is the LORD in all His words", "Naḥămû commanding messengers to comfort mourning cities", "Nēṣer announcing a fresh shoot rising from Jesse's stump"],
         correctIndex: 1,
-        explanation: "God's faithfulness shines right inside the story of how His text was preserved.",
+        explanation: "The restored nûn line opens with nǝʾĕmān ('Faithful is the LORD in all His words')—from the same Hebrew root as Amen—shining right inside the story of textual preservation.",
       },
     ],
     reflectionPrompt: "How does watching **Qumran, LXX, and Masoretic MSS** work together boost your joy in careful Bible study?",

@@ -118,46 +118,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the ancient commercial meaning of arrabōn (G728, Heb. ʿērābôn) shape the assurance of Ephesians 1:13–14?",
         options: [
-          "It describes a temporary loan fee paid by believers to maintain membership in the church",
+          "It represents a provisional fee believers remit to preserve standing",
           "It denotes a legally binding first installment guaranteeing that the full inheritance will certainly follow",
-          "It represents a refundable deposit that God forfeits whenever believers stumble in doubt",
-          "It functions solely as a poetic metaphor for physical wealth promised in the present Roman Empire",
+          "It characterizes a revocable pledge that expires automatically whenever struggling believers waver in temporary doubt",
+          "It serves as a figurative promise of prosperity in the Roman Empire",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Gen 38:17–18; 2 Cor 1:21–22",
         explanation:
-          "Both Hebrew ʿērābôn and Greek arrabōn designate an earnest-money pledge committing the giver to complete the full transfer—still echoed in modern Greek's word for an engagement ring.",
+          "Both Hebrew ʿērābôn (H6162, Gen 38:17–18) and Greek arrabōn (G728) designate an earnest-money pledge committing the giver to complete the full transfer—still echoed in modern Greek's word for an engagement ring.",
       },
       {
         prompt:
           "What unifying theological structure binds all three movements of Paul's 202-word Greek sentence in Ephesians 1:3–14?",
         options: [
-          "Three alternating warnings about losing Roman citizenship under hostile emperors",
-          "A chronological history of Paul's three missionary journeys from Antioch to Rome",
-          "Three Trinitarian stanzas—Father (vv. 3–6), Son (vv. 7–12), and Spirit (vv. 13–14)—each ending with 'to the praise of His glory'",
-          "Three Old Testament festival calendars applied strictly to Jewish believers in Ephesus",
+          "Three exhortations warning Gentile churches against adopting Roman civic loyalties under pressure",
+          "A disguised chronological summary of Paul's three circuits stretching from Antioch toward Rome",
+          "Three Trinitarian stanzas for Father, Son, and Spirit, each closing with praise of God's glory",
+          "Three festival hymns adapted specifically for Sabbath use among Jewish believers in Ephesus",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Eph 1:6, 12, 14",
         explanation:
-          "Recognizing the refrains in vv. 6, 12, and 14 reveals the Trinitarian architecture beneath Paul's continuous Greek syntax.",
+          "Recognizing the refrains in vv. 6, 12, and 14 ('to the praise of His glory') reveals the Trinitarian architecture beneath Paul's continuous 202-word Greek syntax: Father (vv. 3–6), Son (vv. 7–12), and Spirit (vv. 13–14).",
       },
       {
         prompt:
           "Which twin ideas combine in the rare compound anakephalaiōsasthai (G340) in Ephesians 1:10?",
         options: [
           "Summing up scattered elements and bringing heaven and earth back under Christ as one legitimate Head",
-          "Separating spiritual souls permanently from the material cosmos at death",
-          "Replacing the Father's authority with an angelic council over the Gentile nations",
-          "Restricting salvation history exclusively to the political restoration of earthly Jerusalem",
+          "Separating immortal human souls permanently from the corruptible material universe at resurrection",
+          "Delegating cosmic reconciliation across angelic powers governing the Gentile provinces",
+          "Focusing restoration strictly on earthly Jerusalem under David's restored political dynasty",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Rom 13:9; Col 1:20",
         explanation:
-          "Built from ana + kephalē/kephalaion, the verb depicts both summing up all totals and uniting fractured creation under one living Head, Jesus Christ.",
+          "Built from ana + kephalē/kephalaion, anakephalaiōsasthai (G340) depicts both summing up all totals and uniting fractured creation under one living Head, Jesus Christ.",
       },
     ],
     reflectionPrompt:
@@ -274,10 +274,10 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does rigorous Greek grammar caution against claiming the neuter pronoun touto ('this') in Ephesians 2:8 refers strictly to feminine 'faith' alone?",
         options: [
-          "Because touto is a plural noun pointing solely to the Gentile nations outside Israel",
-          "Because Paul omitted both grace and faith from the earliest Alexandrian manuscripts",
-          "Because Greek grammar forbids neuter pronouns from ever following feminine nouns in a sentence",
-          "Because charis and pistis are feminine, so neuter touto naturally encompasses the entire preceding clause of salvation by grace through faith as God's gift",
+          "Because touto functions as a plural relative pronoun referring solely to the Gentile converts welcomed in Ephesus",
+          "Because early Alexandrian manuscripts omit both grace and faith from the opening clause of verse 8",
+          "Because Greek syntax strictly prohibits neuter demonstrative pronouns from ever referencing feminine nouns nearby",
+          "Because charis and pistis are feminine, so neuter touto naturally sweeps up the whole clause of salvation as God's gift",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
@@ -289,31 +289,31 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Romans 1:20 deepen our appreciation of Paul calling believers God's poiēma (G4161) in Ephesians 2:10?",
         options: [
-          "It is the only other NT use of poiēma, linking the artistry of physical creation directly to God's new-creation craftsmanship in redeemed believers",
-          "It uses poiēma exclusively for human-authored legal contracts written in Rome",
-          "It argues that the physical cosmos has already been abandoned as flawed workmanship",
-          "It limits God's artistic activity strictly to the architecture of Solomon's temple",
+          "It is the sole other NT use of poiēma, linking physical creation artistry to God's new-creation work in believers",
+          "It restricts poiēma to formal legal documents and civic charters inscribed by Roman provincial magistrates",
+          "It implies the physical cosmos represents a provisional draft discarded once redeemed souls depart earth",
+          "It limits God's artistic craftsmanship specifically to the carved stonework of Solomon's historic temple",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Rom 1:20",
         explanation:
-          "Seeing poiēma paired with the Genesis-echoing verb ktizō ('create') highlights that saving sinners is an act of divine artistry matching the creation of the universe.",
+          "Seeing poiēma (G4161) paired with the Genesis-echoing verb ktizō ('create,' G2936) highlights that saving sinners is an act of divine artistry matching the creation of the universe.",
       },
       {
         prompt:
           "What exact shift occurs between the prepositions describing 'works' in Ephesians 2:9 and 2:10?",
         options: [
-          "Works shift from Gentile temple rituals in v. 9 to Mosaic dietary laws in v. 10",
-          "Works shift from being excluded as the causal basis (ouk ex, 'not from') in v. 9 to being embraced as the gracious goal (epi, 'for') in v. 10",
-          "Works shift from earthly rewards to angelic merit in the heavenly courtroom",
-          "There is no shift—Paul forbids good works equally in both verses",
+          "Works shift from Gentile idol-rites in v. 9 to Mosaic purity statutes in v. 10",
+          "Works shift from excluded causal basis in v. 9 to embraced gracious goal prepared beforehand in v. 10",
+          "Works shift from earthly merit claims toward angelic intercession in heaven",
+          "Works retain identical condemnation in both verses, contrasting human striving against passive contemplation",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Tit 3:4–7; Jas 2:17–18",
         explanation:
-          "Grace removes works as the payment ticket (ouk ex) while establishing them as the joyful destination (epi) prepared ahead of time by God.",
+          "Grace removes works as the payment ticket (ouk ex ergōn, 'not from works') while establishing them as the joyful destination (epi ergois agathois, 'for good works') prepared ahead of time (proētoimasen, G4282) by God.",
       },
     ],
     reflectionPrompt:
@@ -430,46 +430,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why is Paul's choice of the Greek noun naos (G3485) instead of hieron in Ephesians 2:21 so startling to first-century readers?",
         options: [
-          "Because hieron referred strictly to the inner sanctuary while naos meant only the outer Gentile parking court",
-          "Because naos was a secular Greek word for Roman baths that avoided temple imagery entirely",
-          "Because Paul used naos strictly for the heavenly temple reserved for angels after the millennium",
-          "Because hieron included outer courts where Gentiles stopped, whereas naos named the inner Holy of Holies—now formed by Jews and Gentiles together",
+          "Because hieron meant the inner shrine while naos meant the outer court",
+          "Because naos functioned purely as a civic term avoiding temple imagery",
+          "Because Paul reserved naos solely for the eschatological heavenly shrine inhabited by angels rather than earthly churches",
+          "Because hieron included outer Gentile-stopping courts, while naos named the inner sanctuary formed by both peoples",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Acts 21:27–29",
         explanation:
-          "Using naos declares that former outsiders no longer stand behind a warning fence; they are built directly into God's innermost indwelling sanctuary.",
+          "Using naos (G3485) declares that former outsiders no longer stand behind a warning fence; they are built directly into God's innermost indwelling sanctuary (Holy of Holies).",
       },
       {
         prompt:
           "What historical connection links Paul's Roman imprisonment and his Ephesian readers directly to the mesotoichon (G3320) of Ephesians 2:14?",
         options: [
-          "The arrest in Acts 21 stemmed from an accusation that Paul led Trophimus—a Gentile from Ephesus—past Herod's stone temple barrier",
-          "Ephesian silversmiths donated marble from the temple of Artemis to construct Herod's dividing wall",
-          "Caesar Augustus issued a decree ordering all synagogues in Asia Minor to erect limestone warning signs",
-          "Paul wrote Ephesians immediately after repairing the broken soreg wall in Jerusalem",
+          "Paul's arrest began with an accusation he led Trophimus of Ephesus past Herod's stone temple barrier",
+          "Ephesian benefactors funded marble warning inscriptions modeled on the soreg near local synagogues",
+          "Provincial magistrates ordered stone walls separating Jewish and Greek members in regional churches",
+          "Paul wrote Ephesians from Jerusalem after inspecting the reconstructed balustrade wall in person",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Acts 21:27–29",
         explanation:
-          "Trophimus the Ephesian stood at the center of the very Jerusalem riot that triggered Paul's chains, making Eph 2:14 piercingly personal for the church in Ephesus.",
+          "Trophimus the Ephesian (Acts 21:29) stood at the center of the very Jerusalem riot that triggered Paul's chains, making Eph 2:14's shattered mesotoichon (G3320) piercingly personal for the church in Ephesus.",
       },
       {
         prompt:
           "How does Isaiah 57:19 function inside Paul's argument in Ephesians 2:17?",
         options: [
-          "It promises that only geographical Jerusalem will experience political peace after the exile",
-          "It identifies 'those far off' (Gentiles) and 'those near' (Jews) as dual recipients of one single proclamation of peace through Christ",
-          "It instructs Gentile converts to undergo full ceremonial conversion before approaching the altar",
-          "It predicts that the dividing wall will be rebuilt higher during the messianic age",
+          "It promises political security strictly within Judea following exile",
+          "It names those far off and those near as dual recipients of one peace proclamation through Christ",
+          "It outlines staged proselyte conversion before nations join Israel's table",
+          "It anticipates renewed stone separation walls distinguishing priestly lineage during the coming messianic kingdom",
         ],
         correctIndex: 1,
         kind: "typology",
         connectionRef: "Isa 57:18–19",
         explanation:
-          "Paul reads Isaiah's return-from-exile oracle canonically: Christ Himself arrives as the peace preached equally to covenant insiders and once-distant nations.",
+          "Paul reads Isaiah 57:19's return-from-exile oracle canonically: Christ Himself arrives as the peace preached equally to covenant insiders ('those near') and once-distant nations ('those far off').",
       },
     ],
     reflectionPrompt:
@@ -586,46 +586,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do the two participial phrases in Philippians 2:7 guard against misunderstanding 'emptied Himself' (ekenōsen, G2758)?",
         options: [
-          "They indicate Jesus surrendered His moral perfection temporarily while walking through Judea",
-          "They describe Christ leaving heaven permanently and dissolving into an invisible spirit at the cross",
-          "They explain the emptying as addition rather than subtraction—taking the form of a servant and being born in human likeness",
-          "They prove the hymn was added centuries later during the fourth-century Trinitarian councils",
+          "They imply the Son divested divine omniscience temporarily while in Judea",
+          "They portray Christ leaving heaven to assume an immaterial spirit form",
+          "They define emptying as addition, taking a servant's form and being born in human likeness",
+          "They indicate the Christ-hymn originated during later fourth-century doctrinal debates over Trinitarian ontology",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Phil 2:6–8",
         explanation:
-          "The participles labōn ('taking') and genomenos ('being born') define how Christ emptied Himself: veiling privilege by assuming real humanity, never deleting divine nature.",
+          "The participles labōn ('taking') and genomenos ('being born') define how Christ emptied Himself (ekenōsen, G2758): veiling privilege by assuming real humanity, never deleting divine nature.",
       },
       {
         prompt:
           "What precise sense does modern lexical analysis confirm for the idiom harpagmon hēgeomai (G725) in Philippians 2:6?",
         options: [
-          "Attempting to steal divine equality that one did not previously possess",
+          "Striving to snatch divine equality not previously possessed by nature",
           "Refusing to treat an equality already possessed as a selfish advantage to exploit",
-          "Competing with angelic rulers to inherit an earthly throne in Jerusalem",
-          "Abandoning one's human responsibilities to pursue philosophical contemplation",
+          "Negotiating with angels to secure rightful rule over earthly Israel",
+          "Withdrawing from civic honor in pursuit of detached Stoic calm",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Gen 3:4–6",
         explanation:
-          "In contrast to Adam grabbing upward at what he lacked, Christ possessed divine form and declined to leverage His status for self-preservation.",
+          "In contrast to Adam grabbing upward at what he lacked (Gen 3:4–6), harpagmon hēgeomai (G725) shows Christ possessed divine form and declined to leverage His status for self-preservation.",
       },
       {
         prompt:
           "Why does quoting Isaiah 45:23 in Philippians 2:10–11 carry monumental weight for early Christian views of Jesus' deity?",
         options: [
-          "Because Isaiah 45:23 originally described King Cyrus conquering Babylon peacefully",
-          "Because Isaiah 45:23 predicted only the political subjugation of Roman governors",
-          "Because Isaiah 45:23 instructed Israel to reserve knee-bowing strictly for archangels",
-          "Because Isaiah 45:23 records Yahweh's exclusive oath that every knee bows to Him alone—applied directly to Jesus as Kyrios",
+          "Because Isaiah 45:23 praised King Cyrus establishing Persian tolerance",
+          "Because Isaiah 45:23 narrowed submission strictly to Roman governors",
+          "Because Isaiah 45:23 directed liturgical knee-bowing primarily toward exalted angelic guardians of the covenant",
+          "Because Isaiah 45:23 records Yahweh's exclusive oath that every knee bows to Him alone, applied to Jesus",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Isa 45:22–23",
         explanation:
-          "Applying Yahweh's uncompromising monotheistic oath to Jesus barely three decades after Calvary displays the highest imaginable Christology embedded in early worship.",
+          "Applying Yahweh's uncompromising monotheistic oath to Jesus as Kyrios (G2962, LXX for YHWH) barely three decades after Calvary displays the highest imaginable Christology embedded in early worship.",
       },
     ],
     reflectionPrompt:
@@ -742,40 +742,40 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do Psalm 89:27 and Colossians 1:16 work together to guard the meaning of prōtotokos (G4416) in verse 15?",
         options: [
-          "They demonstrate Jesus was created first among angels and then delegated to govern earth temporarily",
-          "Psalm 89 applies 'firstborn' to David (youngest son) as royal rank, and Col 1:16 declares Christ created all things—placing Him above creation",
-          "They restrict the title 'firstborn' strictly to Jesus' physical resurrection without reference to creation",
-          "They prove Paul substituted Greek prōtoktistos in the earliest papyrus copies of Colossians",
+          "They portray Jesus as the premier created angel commissioned to fashion material reality on God's behalf",
+          "Psalm 89 names David firstborn as royal rank, and verse 16 affirms Christ created all things above creation",
+          "They narrow firstborn solely to post-resurrection vindication with no bearing on Jesus' pre-existent status",
+          "They indicate early papyrus witnesses originally substituted the unambiguous adjective prōtoktistos in verse 15",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Ps 89:27; Col 1:16",
         explanation:
-          "Hebrew bǝḵôr / Greek prōtotokos denotes preeminent royal heirship, and v. 16 explicitly names Christ Creator of all things—ruling out any 'first creature' reading.",
+          "Hebrew bǝḵôr / Greek prōtotokos (G4416) denotes preeminent royal heirship (even for youngest son David in Ps 89:27), and v. 16 explicitly names Christ Creator of all things—ruling out any 'first creature' reading.",
       },
       {
         prompt:
           "What does the perfect active verb synestēken (G4921) in Colossians 1:17 affirm about Christ's ongoing relation to the cosmos?",
         options: [
           "In Him all things continuously cohere and remain held together moment by moment",
-          "He launched creation once in the past and now observes it passively from heaven",
-          "He created only visible physical matter while angels hold together the invisible realm",
-          "He waits until the final day before exercising any authority over natural laws",
+          "He initiated cosmic order before leaving stability to natural law",
+          "He sustains visible matter while angels govern invisible realms",
+          "He awaits eschatological renewal before ruling physical laws",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Heb 1:3",
         explanation:
-          "Christ is not merely the cosmos's starter motor; the perfect tense portrays ongoing active coherence inside Him.",
+          "Christ is not merely the cosmos's starter motor; the perfect active verb synestēken (G4921) portrays ongoing active coherence inside Him.",
       },
       {
         prompt:
           "Why does Paul deliberately list 'thrones, powers, rulers, or authorities' in Colossians 1:16 before culminating in v. 20's peace?",
         options: [
-          "To instruct Colossian believers to build protective shrines honoring benevolent regional spirits",
-          "To mirror Roman Senate ranks solely as a political compliment to Emperor Nero",
-          "To argue that spiritual beings exist outside God's original creative jurisdiction",
-          "To reassure anxious believers that every feared cosmic power is created by, subordinate to, and pacified under the risen Christ",
+          "To urge Colossian believers to honor regional spirits alongside Christ",
+          "To echo Roman Senate ranks as diplomatic tribute to local magistrates",
+          "To suggest invisible celestial hierarchies emerged independently outside the Son's original creative plan",
+          "To assure anxious believers that every feared cosmic power is created by and pacified under Christ",
         ],
         correctIndex: 3,
         kind: "connection",
@@ -898,46 +898,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which everyday legal document from first-century Greek papyri informs Paul's hapax noun cheirographon (G5498) in Colossians 2:14?",
         options: [
-          "A royal citizenship charter purchased by wealthy Roman veterans",
-          "A naval manifest recording grain shipments traveling from Alexandria to Rome",
-          "A temple purity certificate issued exclusively by Sadducean priests in Jerusalem",
-          "A debtor's personally signed handwritten IOU acknowledging an unpaid obligation",
+          "An imperial citizenship diploma issued to retired provincial veterans",
+          "A maritime invoice enumerating grain shipments from Alexandria to Ostia",
+          "A temple purification ledger verified exclusively by Sadducean priests officiating during pilgrimage feasts",
+          "A debtor's personally signed handwritten IOU acknowledging an unpaid legal obligation",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Isa 43:25",
         explanation:
-          "Egyptian papyri confirm cheirographon was the standard term for a signed bond of debt—canceled here by wiping the ink clean (exaleipsas) and nailing it to the cross.",
+          "Egyptian papyri confirm cheirographon (G5498, NT hapax) was the standard term for a signed bond of debt—canceled here by wiping the ink clean (exaleipsas, G1813) and nailing it to the cross (prosēlōsas, G4338).",
       },
       {
         prompt:
           "How does Paul's pairing of theotēs and present-tense katoikei with sōmatikōs (G4985) in Colossians 2:9 counter the Colossian error?",
         options: [
-          "It teaches that divine fullness gradually evaporates from Jesus' humanity after the resurrection",
-          "It proves believers must add angelic intermediaries to reach the fullness of God",
-          "It declares that the full essence of Deity permanently dwells inside Jesus' real human body—leaving believers complete in Him",
-          "It suggests physical bodies are inherently evil illusions to be escaped through strict dieting",
+          "It implies divine fullness rested upon Jesus temporarily during earthly ministry before receding at ascension",
+          "It reinforces the Colossian philosophy that believers require angelic mediators to access complete fullness",
+          "It declares full divine essence dwells permanently in Jesus' real human body, leaving believers complete",
+          "It supports ascetic detachment by depicting physical embodiment as a hindrance gradually transcended by faith",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Col 2:8–10",
         explanation:
-          "Present tense katoikei ('dwells') plus sōmatikōs ('bodily') affirms the risen Christ still embodies all divine fullness, eliminating any need for rival ladders.",
+          "Present tense katoikei ('dwells') plus theotēs ('Deity') and sōmatikōs (G4985, 'bodily') affirms the risen Christ still embodies all divine fullness, eliminating any need for rival ladders.",
       },
       {
         prompt:
           "What radical inversion does Paul achieve with the verb thriambeuō (G2358) in Colossians 2:15?",
         options: [
-          "He turns Rome's instrument of maximum public shame—the cross—into Christ's triumph parade stripping defeated cosmic powers",
-          "He predicts the Roman army will march peacefully into Colossae to protect the local church",
-          "He contrasts Caesar's glorious victory march with the defeat of the Jewish disciples",
-          "He uses the verb purely as a financial term for repaying overdue taxes",
+          "He turns the cross of public shame into Christ's triumph parade stripping defeated cosmic powers",
+          "He anticipates an imperial Roman legion marching east to protect Lycus Valley assemblies from harm",
+          "He contrasts Caesar's victorious procession against the apparent civic defeat of the apostles",
+          "He employs commercial auction imagery portraying rulers repurchasing forfeited authority in court",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "2 Cor 2:14; Rom 8:33–34",
         explanation:
-          "Echoing the Roman triumphus down the Via Sacra, Paul proclaims that the cross publicly disarmed and paraded the hostile rulers behind Christ's victory.",
+          "Echoing the Roman triumphus down the Via Sacra, thriambeuō (G2358) proclaims that the cross publicly disarmed and paraded the hostile rulers behind Christ's victory.",
       },
     ],
     reflectionPrompt:
@@ -1054,46 +1054,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Granville Sharp's TSKS construction work in Titus 2:13 ('tou megalou theou kai sōtēros hēmōn Iēsou Christou')?",
         options: [
-          "One governing definite article unites two singular, personal nouns joined by kai so both titles identify one Person: Jesus Christ",
-          "Omitting the second article separates the Father from the Son as two completely unrelated gods",
-          "Repeating the possessive pronoun forces the sentence to refer strictly to God the Father",
-          "The absence of a verb makes it grammatically impossible to determine whom 'Savior' modifies",
+          "One governing article unites two singular personal nouns linked by kai so both designate Jesus Christ",
+          "Omitting the second article divides Father and Son into two distinct figures sharing complementary offices",
+          "Placing the possessive pronoun after Savior restricts the entire clause strictly to God the Father",
+          "Because the clause contains no finite verb, Greek syntax leaves the referent of Savior wholly ambiguous",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "2 Pet 1:1",
         explanation:
-          "When one article governs two singular personal nouns linked by kai (confirmed by context, epiphaneia usage, and 2 Pet 1:1), both titles point to the same referent—Jesus Christ.",
+          "When one article governs two singular personal nouns linked by kai (confirmed by context, epiphaneia usage, and 2 Pet 1:1), Granville Sharp's TSKS rule ties both titles—'great God' and 'Savior'—to the same referent, Jesus Christ.",
       },
       {
         prompt:
           "Which second New Testament passage confirms Paul's exact Christological construction word-for-word?",
         options: [
-          "Galatians 1:1 ('Paul, an apostle—sent not from men')",
-          "2 Peter 1:1 ('of our God and Savior Jesus Christ')",
-          "1 Corinthians 13:1 ('the tongues of men or of angels')",
-          "Hebrews 11:1 ('the assurance of things hoped for')",
+          "Galatians 1:1, naming Paul sent through Jesus Christ and God the Father",
+          "2 Peter 1:1, addressing the righteousness of our God and Savior Jesus Christ",
+          "1 Corinthians 8:6, pairing one God the Father alongside one Lord Jesus Christ",
+          "Hebrews 1:3, naming the Son exact imprint of God's substantial being",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "2 Pet 1:1–2",
         explanation:
-          "Both Paul (Titus 2:13) and Peter (2 Pet 1:1) apply the exact same TSKS syntax to Jesus Christ, revealing united apostolic confession.",
+          "Both Paul (Titus 2:13) and Peter (2 Pet 1:1) apply the exact same TSKS syntax ('our God and Savior Jesus Christ') to Jesus Christ, revealing united apostolic confession.",
       },
       {
         prompt:
           "Which Old Testament covenant image lies behind the NT hapax laon periousion (G4041) in Titus 2:14?",
         options: [
-          "The builders who scattered from the tower of Babel in Genesis 11",
-          "The temporary grain tax stored inside Joseph's granaries in Genesis 41",
-          "Israel as Yahweh's sǝgullāh—'treasured possession'—in Exodus 19:5 LXX",
-          "The captive exiles weeping beside the canals of Babylon in Psalm 137",
+          "The remnant scattered from Shinar prior to Abraham's calling in Genesis 11",
+          "The priestly line at Shiloh before David moved the Ark to Jerusalem",
+          "Israel as Yahweh's treasured royal possession in Exodus 19:5 Septuagint",
+          "Post-exilic rebuilders gathered around Haggai and Zechariah",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Exod 19:5–6",
         explanation:
-          "Titus 2:14 lifts LXX Exodus 19:5 directly, draping Israel's precious royal-treasure identity over Christ's redeemed church on Crete.",
+          "Titus 2:14 lifts LXX Exodus 19:5 (laos periousios, G4041, rendering Hebrew sǝgullāh, H5459) directly, draping Israel's precious royal-treasure identity over Christ's redeemed church on Crete.",
       },
     ],
     reflectionPrompt:
@@ -1210,46 +1210,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does translating theopneustos (G2315) as 'God-breathed' capture 2 Timothy 3:16 more accurately than modern notions of 'inspired'?",
         options: [
-          "Because it describes human poets admiring nature until their writing becomes sacred",
-          "Because it restricts Scripture strictly to visions given without human language or personality",
-          "Because the compound literally means 'breathed OUT by God,' spotlighting divine origin rather than human genius",
-          "Because the word appears over fifty times in Greek drama for ecstatic prophetic frenzy",
+          "Because it conveys human writers channeling elevated aesthetic intuition before divine endorsement arrived",
+          "Because it suggests mechanical dictation overriding the authors' individual vocabulary, history, and personality",
+          "Because the compound literally means breathed out by God, spotlighting divine origin over human genius",
+          "Because classical Greek poetry regularly applied the same compound to ecstatic oracles spoken at Delphi",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "2 Pet 1:20–21; Isa 55:11",
         explanation:
-          "Theos + pneō stresses God actively breathing out His Word through human authors—divine origin joined to restorative authority.",
+          "Theos + pneō in theopneustos (G2315, NT hapax) stresses God actively breathing out His Word through human authors—divine origin joined to restorative authority (cf. 2 Pet 1:20–21).",
       },
       {
         prompt:
           "How should an honest reader evaluate the verbless Greek clause pasa graphē theopneustos kai ōphelimos in 2 Timothy 3:16?",
         options: [
-          "By claiming the missing verb makes it impossible to tell whether Scripture comes from God",
-          "By reading it strictly as a reference to Greco-Roman philosophical treatises in Ephesus",
-          "By concluding only the Psalms are useful while narrative books remain optional",
-          "By noting both predicative ('All Scripture is God-breathed and useful') and attributive ('Every God-breathed Scripture is also useful') readings presuppose divine out-breathing",
+          "By concluding the omitted copula renders divine origin indeterminate without supplementary patristic testimony",
+          "By applying graphē loosely to edifying philosophical treatises circulating widely across Ephesian schools",
+          "By restricting enduring usefulness primarily to liturgical Psalms while treating narrative histories as optional",
+          "By noting both predicative and attributive syntax readings explicitly presuppose divine out-breathing of Scripture",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "2 Tim 3:15",
         explanation:
-          "Predicative syntax best fits the immediate context of v. 15's 'sacred writings,' yet even the alternative attributive option explicitly affirms Scripture is God-breathed.",
+          "Predicative syntax ('All Scripture is God-breathed and useful') best fits the immediate context of v. 15's 'sacred writings,' yet even the alternative attributive option ('Every God-breathed Scripture is also useful') explicitly affirms Scripture is God-breathed.",
       },
       {
         prompt:
           "Which twin restorative and equipping pictures emerge from epanorthōsis (G1882) and exērtismenos (G1822) in 2 Timothy 3:16–17?",
         options: [
-          "Shaming weak believers publicly and locking them out of community leadership",
+          "Enforcing strict judicial exclusion to preserve doctrinal purity within contested diaspora leadership circles",
           "Setting something fallen upright again, and fully outfitting a vessel for every good work",
-          "Replacing Old Testament scrolls with new rituals copied from Roman civic temples",
-          "Recording historical trivia solely for academic debate inside synagogue courts",
+          "Supplanting ancestral Old Testament scrolls with fresh liturgical manuals adapted to Roman urban churches",
+          "Archiving historical genealogical details chiefly to defend apostolic pedigree during synagogue disputations",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Ps 19:7–9; Jn 17:17",
         explanation:
-          "Scripture corrects to restore (setting upright) and equips like a fully provisioned ship—guiding believers from salvation wisdom into practical love.",
+          "Scripture corrects to restore (epanorthōsis, G1882, setting upright) and equips like a fully provisioned ship (exērtismenos, G1822)—guiding believers from salvation wisdom into practical love.",
       },
     ],
     reflectionPrompt:
@@ -1366,46 +1366,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does the ancient craft image behind the NT hapax charaktēr (G5481) illuminate Christ's relationship to God in Hebrews 1:3?",
         options: [
-          "It describes a faint pencil sketch drawn quickly by an apprentice artist",
-          "It depicts an engraved metal die pressing an exact, matching imprint of God's own essential being (hypostasis)",
-          "It represents a decorative frame hung loosely around an unrelated portrait",
-          "It mirrors the later fourth-century technical distinction between ousia and three hypostaseis",
+          "It evokes a faint sketch drafted by an artisan before executing the finished sculpture",
+          "It depicts an engraved metal die stamping an exact, matching imprint of God's essential being",
+          "It signifies a decorative frame enclosing an unrelated portrait of similar outward shape",
+          "It imports the later fourth-century technical distinction separating one ousia from three hypostaseis",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Col 1:15",
         explanation:
-          "Used for coin dies and wax seals, charaktēr presents the Son as the exact stamp of God's substantial nature (hypostasis in its first-century sense).",
+          "Used for coin dies and wax seals, charaktēr (G5481) presents the Son as the exact stamp of God's substantial nature (hypostasis, G5287, in its first-century sense).",
       },
       {
         prompt:
           "What theological weight lies behind the textual choice pherōn ('upholding/carrying') in Hebrews 1:3 despite the famous Vaticanus margin rebuke?",
         options: [
-          "Backed by P46, Sinaiticus, and Alexandrinus, pherōn portrays Christ actively steering and sustaining all things forward by His powerful word",
-          "The angry medieval margin note proved phanerōn ('manifesting') is supported by every surviving second-century papyrus",
-          "Pherōn implies Christ struggles passively under the heavy weight of uncreated matter",
-          "Textual critics reject both readings as late additions copied from the Gospel of John",
+          "Early papyri and uncials confirm pherōn, portraying Christ actively steering and sustaining all things",
+          "The medieval marginal note reflects unanimous second-century papyrus consensus favoring phanerōn over pherōn",
+          "Pherōn emphasizes Christ laboring passively beneath the burden of uncreated physical elements awaiting order",
+          "Textual critics treat both pherōn and phanerōn as marginal glosses assimilated from the opening of John's Gospel",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Heb 1:3",
         explanation:
-          "Early and diverse witnesses confirm pherōn, highlighting Christ's purposeful, dynamic governance of the universe toward its appointed end.",
+          "Early and diverse witnesses (P46, Sinaiticus, Alexandrinus) confirm pherōn (G5342) over Vaticanus's debated phanerōn, highlighting Christ's purposeful, dynamic governance of the universe toward its appointed end.",
       },
       {
         prompt:
           "Why did the closing declaration 'He sat down at the right hand of the Majesty' stun first-century Jewish listeners?",
         options: [
-          "Because Levitical kings never entered the temple court during daytime festivals",
-          "Because angels were forbidden to stand upright inside Isaiah's throne-room vision",
-          "Because Tabernacle and Temple contained no chairs—priests stood endlessly, whereas Jesus sat down because His purification is finished forever",
-          "Because sitting down signaled Jesus abdicated His priesthood permanently after Pentecost",
+          "Because Davidic monarchs rarely entered courts during autumn feasts",
+          "Because angels in Isaiah's throne vision stood without royal seats",
+          "Because the sanctuary had no chairs, yet Jesus sat down since His purification finished forever",
+          "Because taking a seat signified temporary cessation of priestly intercession until the eschaton dawned",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Ps 110:1; Heb 10:11–12",
         explanation:
-          "Hebrews 10:11–12 draws the contrast explicitly: continuous standing vs. one completed sacrifice followed by permanent royal seating.",
+          "Hebrews 10:11–12 draws the contrast explicitly: continuous standing in a chairless Tabernacle/Temple vs. one completed sacrifice followed by permanent royal seating (ekathisen, G2523, echoing Ps 110:1).",
       },
     ],
     reflectionPrompt:
@@ -1522,46 +1522,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What distinct nuance differentiates the coined hapax sabbatismos (G4520) in Hebrews 4:9 from ordinary cessation of labor?",
         options: [
-          "It mandates strict silence inside synagogue courtyards without singing or prayer",
-          "It describes passive unconscious sleep awaiting the physical destruction of earth",
-          "It narrows God's promise strictly to agricultural land-fallow cycles inside Judea",
-          "It evokes active, joyful Sabbath-festival celebration modeled after God's finished Day-7 delight",
+          "It enforces strict ritual silence across diaspora assemblies rather than sung liturgy or spoken thanksgiving",
+          "It depicts passive intermediate unconsciousness awaiting the ultimate dissolution of the physical universe",
+          "It restricts covenant rest specifically to agricultural land-fallow cycles practiced within Roman Judea",
+          "It evokes active, joyful Sabbath-festival celebration modeled on God's finished Day-7 delight",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Gen 2:1–3; Exod 16:23",
         explanation:
-          "Echoing Hebrew šabbātôn, sabbatismos celebrates resting joyfully from frantic self-saving effort inside God's completed work.",
+          "Echoing Hebrew šabbātôn (H7677), sabbatismos (G4520, earliest attested Greek occurrence!) celebrates resting joyfully from frantic self-saving effort inside God's completed work.",
       },
       {
         prompt:
           "How does Hebrews 4:15's double-negative litotes ('not unable to sympathize') function pastorally right after the surgical exposure of vv. 12–13?",
         options: [
-          "It warns believers to hide secret struggles until they achieve moral perfection alone",
-          "It emphatically affirms that our sinless High Priest deeply feels human weakness—driving laid-bare hearts straight to grace, not despair",
-          "It suggests Jesus lost His divine knowledge while experiencing mild inconvenience on earth",
-          "It limits Christ's empathy strictly to the twelve apostles who witnessed the transfiguration",
+          "It urges believers to conceal fragile weaknesses privately until achieving steady moral resilience beforehand",
+          "It emphatically affirms our sinless High Priest feels human weakness, drawing exposed hearts to grace",
+          "It indicates the incarnate Son suspended divine foreknowledge strictly during mild everyday inconveniences",
+          "It confines Christ's empathetic priesthood mainly to apostles who witnessed His transfiguration and agony",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Heb 4:12–16",
         explanation:
-          "Classic Greek litotes intensifies the positive claim: Scripture cuts open our hidden motives precisely so our deeply empathetic High Priest can heal them.",
+          "Classic Greek double-negative litotes intensifies the positive claim (sympathēsai, G4834): Scripture cuts open our hidden motives precisely so our deeply empathetic High Priest can heal them.",
       },
       {
         prompt:
           "Which civic ideal informs parrhēsia (G3954) as believers approach the throne of grace in Hebrews 4:16?",
         options: [
-          "A free citizen's boldness to speak everything openly and honestly without court flattery or terror",
-          "A foreign diplomat's obligation to speak only through paid temple interpreters",
-          "A merchant's legal right to bargain down unpaid taxes with Roman prefects",
-          "A soldier's silent obedience when standing guard outside Caesar's palace",
+          "A free citizen's boldness to speak openly and honestly without court flattery or terror",
+          "A foreign envoy's diplomatic protocol routing petitions strictly through intermediaries",
+          "A guild member's legal privilege to appeal municipal taxes before provincial governors",
+          "A household steward's disciplined deference when entering Roman imperial chambers",
         ],
         correctIndex: 0,
         kind: "connection",
         connectionRef: "Heb 10:19–22",
         explanation:
-          "Parrhēsia (all-speech) overturns ancient throne-room dread: Christ's intercession grants weary sinners honest, unafraid access to timely mercy.",
+          "Parrhēsia (G3954, literally 'all-speech') overturns ancient throne-room dread: Christ's intercession grants weary sinners honest, unafraid access to timely (eukairon) mercy.",
       },
     ],
     reflectionPrompt:
@@ -1678,46 +1678,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Hebrews 9:13–14 apply classic rabbinic qal wāḥōmer ('how much more') reasoning between Old Covenant sacrifices and Christ?",
         options: [
-          "If animal blood and red-heifer ashes genuinely cleansed outer ceremonial flesh, Christ's self-offering through the eternal Spirit surely cleanses the inner conscience",
-          "It argues that Old Testament sacrifices were deceptive pagan inventions lacking any symbolic meaning",
-          "It claims Christ must repeat His heavenly offering annually alongside Jerusalem's priesthood",
-          "It treats ceremonial cleansing and inward conscience renewal as identical physical procedures",
+          "If animal blood cleansed outer ceremonial flesh, Christ's self-offering surely cleanses the inner conscience",
+          "It characterizes Mosaic sacrifices as misguided cultural concessions possessing zero genuine pedagogical value",
+          "It presupposes Christ must re-present His heavenly sacrifice annually alongside Jerusalem's standing priesthood",
+          "It equates external ritual washing and inward moral renewal as functionally identical liturgical transactions",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Lev 16:15–17; Num 19:17–19",
         explanation:
-          "Posō mallon ('how much more') honors the temporary shadow lane of Moses while celebrating Christ's far deeper inward cleansing.",
+          "Posō mallon ('how much more') honors the temporary shadow lane of Moses (Lev 16; Num 19) while celebrating Christ's far deeper inward cleansing of the syneidēsis (G4893) through the eternal Spirit.",
       },
       {
         prompt:
           "What does the emphatic Greek adverb ephapax (G2178) declare in Hebrews 9:12?",
         options: [
-          "That Christ entered the earthly temple court twice during Passover week",
-          "That believers must undergo water purification once per decade to renew forgiveness",
-          "That Christ entered the heavenly sanctuary once for all time, securing eternal redemption without repeated sacrifices",
-          "That animal blood remains effective whenever combined with New Testament prayers",
+          "That the High Priest entered Jerusalem's earthly sanctuary twice during the pivotal final Passover week",
+          "That baptized congregations should renew covenant purification liturgically once every ten-year cycle",
+          "That Christ entered the heavenly sanctuary once for all, securing eternal redemption without repetition",
+          "That Levitical animal blood retains supplemental efficacy whenever joined with ongoing Christian intercession",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Heb 9:12",
         explanation:
-          "Ephapax slams shut Yom Kippur's revolving annual calendar: Christ's ransom (lytrōsis) lasts eternally.",
+          "Ephapax (G2178, 'once for all time') slams shut Yom Kippur's revolving annual calendar: Christ's ransom (aiōnian lytrōsin, G3085) lasts eternally.",
       },
       {
         prompt:
           "What crucial reality is named by 'dead works' (nekrōn ergōn) in Hebrews 9:14, from which Christ frees the conscience?",
         options: [
-          "Ordinary secular trades like carpentry, farming, or tentmaking",
-          "Caregiving responsibilities owed to aging parents and neighbors",
-          "Historical narratives preserved inside the books of Joshua and Judges",
+          "Ordinary secular vocations such as carpentry, farming, or tentmaking performed outside sanctuary walls",
+          "Practical mercy obligations owed consistently to aging parents, widows, and vulnerable neighbors",
+          "Historical narratives recording Israel's warfare and exile across the Former Prophets and Writings",
           "Lifeless self-effort or guilt-driven rituals trusted to appease God apart from living faith",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Heb 6:1; Jer 31:31–34",
         explanation:
-          "Even outwardly impressive religious deeds become 'dead works' when used to quiet guilt; a cleansed conscience yields joyful worship toward the living God.",
+          "Even outwardly impressive religious deeds become 'dead works' (nekrōn ergōn) when used to quiet guilt; a cleansed conscience yields joyful worship (latreuein) toward the living God.",
       },
     ],
     reflectionPrompt:
@@ -1834,46 +1834,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How do first-century Egyptian papyri responsibly illuminate—without overstating—the Greek noun hypostasis (G5287) in Hebrews 11:1?",
         options: [
-          "They prove hypostasis only ever meant an emotional daydream detached from verifiable reality",
-          "They indicate the word exclusively described nautical anchors used by Alexandrian grain merchants",
-          "Within its broader range of 'assurance/foundation/substance,' papyri show it naming the official title-deed bundle substantiating a legal claim",
-          "They demonstrate Hebrews originally copied the entire paragraph verbatim from Plato's Republic",
+          "They indicate hypostasis functioned chiefly as a poetic figure for wishful feeling detached from legal evidence",
+          "They suggest the noun belonged exclusively to maritime shipping manifests cataloging Alexandrian grain cargo",
+          "Within its broader range of assurance and substance, papyri show it naming a title-deed dossier",
+          "They demonstrate Hebrews lifted its opening definition from Stoic essays",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Heb 11:1",
         explanation:
-          "Scholarly precision honors both the word's semantic breadth and the vivid papyrus sense of title-deed documents backing a real claim.",
+          "Scholarly precision honors both the semantic breadth of hypostasis (G5287) and the vivid papyrus sense (e.g., P.Oxy. 237) of official title-deed documents backing a real claim.",
       },
       {
         prompt:
           "What logical bridge connects Hebrews 11:3 (creation by God's word) to the definition of faith in Hebrews 11:1?",
         options: [
-          "Because the visible universe itself sprang from God's unseen spoken command (rhēmati theou), relying on unseen divine promises is profoundly rational",
-          "Because visible creation proves God abandoned the material world right after Genesis 1",
-          "Because angels built the physical cosmos using visible pre-existing matter",
-          "Because Christians should ignore scientific observation and physical history entirely",
+          "Because visible reality sprang from God's unseen spoken word, trusting unseen promises is profoundly rational",
+          "Because material creation reveals God withdrew entirely from visible history following the seventh day",
+          "Because angelic architects assembled the visible cosmos using eternal pre-existing physical elements",
+          "Because faithful exegesis requires dismissing empirical history and physical observation as unreliable",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Gen 1:1–3",
         explanation:
-          "If God's invisible speech framed the ages (katērtisthai), unseen promise holds deeper permanence than temporary headlines.",
+          "If God's invisible speech (rhēmati theou) framed the ages (katērtisthai, G2675), unseen promise holds deeper permanence than temporary headlines.",
       },
       {
         prompt:
           "Which two convictions must anyone approaching God hold according to Hebrews 11:6?",
         options: [
-          "That God exists, and that human suffering earns immediate political authority",
-          "That God exists, and that He generously rewards (misthapodotes) those who earnestly seek Him",
-          "That angels mediate salvation, and that Old Testament saints lacked real forgiveness",
-          "That faith replaces moral honesty, and that visible obedience is unnecessary",
+          "That God exists, and that patient endurance merits political authority over empires",
+          "That God exists, and that He generously rewards those who earnestly seek Him",
+          "That angelic mediators represent seekers while lacking true forgiveness",
+          "That sincere assent replaces obedience, yielding purely symbolic spiritual fruit",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Gen 5:21–24; 15:1–6",
         explanation:
-          "Trusting God's goodness as Rewarder sits right beside affirming His existence—turning dry duty into warm, pleasing faith.",
+          "Trusting God's goodness as Rewarder (misthapodotes, G3406, NT hapax) sits right beside affirming His existence—turning dry duty into warm, pleasing faith.",
       },
     ],
     reflectionPrompt:
@@ -1990,46 +1990,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does 1 Peter 2:4–5 transform static temple imagery using the oxymoron lithoi zōntes ('living stones')?",
         options: [
-          "It instructs churches to abandon physical gatherings and build isolated stone monasteries",
-          "It restricts the title 'living stone' strictly to the apostle Peter and his immediate successors",
-          "It encourages believers to carve memorial statues of Old Testament prophets inside local houses",
-          "It fuses cold masonry with present-tense resurrection vitality, picturing God actively building believers into a Spirit-indwelt sanctuary",
+          "It urges Asia Minor churches to withdraw from civic neighborhoods into fortified communal stone enclaves",
+          "It restricts the honorable title living stone exclusively to Peter and his designated apostolic successors",
+          "It echoes Second Temple memorial traditions dedicating carved courtyard pillars to martyred Hebrew prophets",
+          "It fuses cold masonry with resurrection life, picturing God building believers into a Spirit-indwelt house",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Matt 16:18; Eph 2:21",
         explanation:
-          "Present passive oikodomeisthe shows God continuously fitting living believers together around Christ, the living Cornerstone.",
+          "Present passive oikodomeisthe shows God continuously fitting living believers (lithoi zōntes, G3037) together around Christ, the living Cornerstone.",
       },
       {
         prompt:
           "Which three Old Testament streams converge inside Peter's covenant titles in 1 Peter 2:9–10?",
         options: [
-          "Leviticus 11 dietary laws, Judges 16 Samson narratives, and Proverbs 31",
-          "Genesis 11 Babel scattering, Ruth 4 kinsman-redeemer law, and Esther 8",
-          "Exodus 19:5–6 (Sinai royal priesthood & treasure), Isaiah 43:20–21 (chosen to proclaim praise), and Hosea 2:23 (mercy reversal)",
-          "Numbers 22 Balaam oracles, 1 Kings 6 cedar measurements, and Ecclesiastes 3",
+          "Leviticus 11 dietary boundaries, Deuteronomy 20 warfare rules, and Proverbs 31 household portraits",
+          "Genesis 11 Babel dispersion, Ruth 4 kinsman-redeemer statute, and Esther 8 royal decree narratives",
+          "Exodus 19:5–6 royal priesthood, Isaiah 43:20–21 praise calling, and Hosea 2:23 mercy reversal",
+          "Numbers 22 Balaam blessings, 1 Kings 6 cedar dimensions, and Ecclesiastes 3 seasonal reflections",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Exod 19:5–6; Isa 43:20–21; Hos 2:23",
         explanation:
-          "Peter weaves Torah and Prophets seamlessly to extend Israel's treasured calling outward to every mercy-rescued believer.",
+          "Peter weaves Torah and Prophets seamlessly—Exod 19:5–6 (kingdom of priests/treasured possession), Isa 43:20–21 (chosen to proclaim praise), and Hos 2:23 ('My people' / mercy)—to extend Israel's treasured calling outward to every mercy-rescued believer.",
       },
       {
         prompt:
           "What grammatical purpose clause (hopōs) governs all four lofty honors bestowed in 1 Peter 2:9?",
         options: [
-          "So that believers may proclaim (exangeilēte) the excellencies of Him who called them out of darkness into His marvelous light",
-          "So that believers may assert social superiority over non-Christian neighbors in Asia Minor",
-          "So that Gentile believers may replace ethnic Israel permanently outside God's mercy",
-          "So that scattered churches may retreat silently until Roman emperors embrace Christianity",
+          "So believers may proclaim the excellencies of Him who called them from darkness into marvelous light",
+          "So marginalized believers may claim civic precedence over unbelieving neighbors in Asia Minor",
+          "So Gentile assemblies may supersede ethnic Israel outside God's original covenant compassion",
+          "So vulnerable churches may retreat quietly until imperial rulers endorse Christian worship",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Isa 43:21",
         explanation:
-          "Every covenant title serves outward doxology and witness—privilege always turns into proclamation of God's rescuing light.",
+          "Every covenant title serves outward doxology and witness (exangeilēte, G1804, NT hapax)—privilege always turns into proclamation of God's rescuing light.",
       },
     ],
     reflectionPrompt:
@@ -2146,46 +2146,46 @@ export const SCHOLAR_DEEP_ERA_11: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Greek grammar in 1 John 4:8 (ho theos agapē estin) prevent reversing the statement into 'love is God'?",
         options: [
-          "Because the sentence omits any linking verb and functions purely as an exclamation",
-          "Because only ho theos carries the definite article, marking God as subject and agapē as predicate defining His character",
-          "Because agapē is plural in early Greek manuscripts, referring strictly to human friendships",
-          "Because John forbade applying the word 'love' to anyone outside the apostles",
+          "Because the clause drops its linking verb and operates purely as an acclamatory liturgical exclamation",
+          "Because only ho theos carries the article, marking God as subject and agapē as defining predicate",
+          "Because agapē stands plural in early papyri, identifying diverse expressions of human covenant affection",
+          "Because John restricts agapē solely to internal relationships forged among the original twelve apostles",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "1 Jn 4:7–8",
         explanation:
-          "The article locks God as the sovereign subject defining true love—so love never gets redefined into whatever a culture desires.",
+          "The definite article locks God (ho theos) as the sovereign subject defining true love (agapē, G26)—so love never gets redefined into whatever a culture desires.",
       },
       {
         prompt:
           "How does 1 John 4:10 hold together expiation and propitiation inside hilasmos (G2434) while completely overturning pagan sacrifice?",
         options: [
-          "By arguing that sin carries zero moral consequence and therefore needs no real atonement",
-          "By teaching that human devotion and monetary gifts persuade a reluctant God to forgive",
-          "By portraying the Son strictly as an angelic messenger who avoids real suffering",
-          "By showing that God Himself initiates and provides the sacrifice out of love, both removing guilt and turning aside righteous wrath",
+          "By implying moral evil incurs no judicial penalty and therefore needs only warm reassurance of acceptance",
+          "By portraying human devotion and votive offerings as the trigger persuading a reluctant deity to relent",
+          "By depicting the Son as an incorporeal angelic envoy shielded from authentic bodily suffering and death",
+          "By showing God Himself supplies the sacrifice in love, removing guilt and turning aside righteous wrath",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Rom 3:24–26; Exod 34:6–7",
         explanation:
-          "Unlike pagan appeasement from below, the Father's own love supplies the hilasmos, uniting holy justice and merciful forgiveness at the cross.",
+          "Unlike pagan appeasement from below, the Father's own love supplies the hilasmos (G2434), uniting holy justice (propitiation) and merciful forgiveness (expiation) at the cross.",
       },
       {
         prompt:
           "What precise nuance do Hebrews 11:17 and Greek etymology confirm for monogenēs (G3439) in 1 John 4:9?",
         options: [
-          "That the Son is an ordinary prophet chosen randomly from a large angel family",
-          "That the Son was biologically created inside historical time at Bethlehem",
-          "That the Son is 'unique / one-of-a-kind' (monos + genos)—highlighting the incomparable cost of the Father sending Him",
-          "That the Son shares no unique bond with the Father beyond moral agreement",
+          "That the Son is a favored prophetic messenger elevated from among created heavenly council members",
+          "That the Son originated biologically within historical time exclusively at His nativity in Bethlehem",
+          "That the Son is unique and one-of-a-kind, underscoring the incomparable cost of the Father sending Him",
+          "That the Son shares moral alignment with the Father while lacking any unique ontological relationship",
         ],
         correctIndex: 2,
         kind: "context",
         connectionRef: "Jn 3:16; Heb 11:17",
         explanation:
-          "Derived from monos + genos ('one of a kind'), monogenēs spotlights the Son's incomparable, irreplaceable relationship to the Father.",
+          "Derived from monos + genos ('one of a kind,' G3439—as Heb 11:17 calls Isaac Abraham's monogenēs even though Ishmael existed), monogenēs spotlights the Son's incomparable, irreplaceable relationship to the Father.",
       },
     ],
     reflectionPrompt:

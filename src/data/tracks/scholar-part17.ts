@@ -42,15 +42,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What clever Greek double meaning hides inside *mōranthē* ('loses its saltiness', Matt 5:13)?",
-        options: ["'Grows salty'", "'**Becomes foolish / dull**' (exact root of *moron*.)—blending in removes distinct witness.", "'Melts'", "'Turns sweet'"],
+        options: ["Grows intensely salty when heated over baking coals", "Becomes foolish or dull, losing its distinct edge", "Dissolves instantly inside coastal limestone cistern basins", "Turns unusually sweet after blending with bitter gypsum"],
         correctIndex: 1,
-        explanation: "Flavorless Christianity helps nobody—loving distinctiveness preserves the world.",
+        explanation: "Greek mōranthē derives from mōros ('foolish,' the root of 'moron'), capturing both flavorless salt dust and disciples who lose their distinct witness by blending in.",
       },
       {
         prompt: "Who receives the ultimate glory from believers' visible 'good deeds' in Matthew 5:16?",
-        options: ["The apostles", "**Your Father in heaven.**", "City elders", "Rome"],
+        options: ["The twelve apostles training early churches", "Your Father in heaven seen through humble works", "The righteous elders ruling each town gate", "Roman magistrates keeping public order"],
         correctIndex: 1,
-        explanation: "Good deeds are glass windows pointing straight to God's kindness.",
+        explanation: "Matthew 5:16 redirects all applause away from the disciple: good deeds act like clear windows pointing observers straight to God's kindness.",
       },
     ],
     reflectionPrompt: "Do your good works quietly point spectators toward *you*—or straight upward toward **the Father**?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What linguistic distinction makes Greek *epiousios* ('daily', Matt 6:11) famous among classicists?",
-        options: ["Most common word", "It is **virtually unique**—occurring nowhere in classical Greek before Matt 6:11 & Luke 11:3.", "Latin slang", "Appears 500×"],
+        options: ["It ranks among the ten commonest verbs in Attic poetry", "It is virtually unique outside Matthew 6:11 and Luke 11:3", "It entered Koine Greek as a loanword from Roman barracks", "It occurs over fifty times across early Alexandrian papyri"],
         correctIndex: 1,
-        explanation: "Every nuance—'necessary,' 'for today,' or 'for the coming day'—echoes wilderness manna trust.",
+        explanation: "Origen noted (~AD 230) that Greek epiousios ('daily') appears nowhere else in surviving ancient Greek literature; its debated roots ('necessary,' 'for today,' 'for the coming day') echo wilderness manna trust.",
       },
       {
         prompt: "What subtle pronoun pattern shapes the entire Lord's Prayer in Matthew 6:9–13?",
-        options: ["Only 'I' and 'me'", "It uses exclusively **plural pronouns ('our / us / we')**—reminding believers we belong to one family.", "Third person", "No pronouns"],
+        options: ["Singular pronouns focusing private prayer on personal needs", "Plural pronouns reminding believers they pray as one family", "Detached third-person pronouns emphasizing divine transcendence", "Complete omission of pronouns echoing poetic Hebrew psalms"],
         correctIndex: 1,
-        explanation: "Even praying alone in your bedroom connects you to brothers and sisters worldwide.",
+        explanation: "Repeating 'our / us / we' seven times with zero 'I / my / me' ensures even solitary closet prayer remembers brothers and sisters across God's family.",
       },
     ],
     reflectionPrompt: "Do your prayers drift toward *'me/my'*—and how does shifting to **'our / us'** widen compassion today?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What vivid psychological picture hides inside Greek *merimnaō* ('worry/be anxious', 6× in Matt 6:25–34)?",
-        options: ["Sleeping deeply", "Root *merizō* ('**divide / pull apart**')—tearing the mind into anxious pieces between today and tomorrow.", "Running quickly", "Singing"],
+        options: ["Sleeping deeply despite approaching harvest storms outside", "Being pulled apart between today and imaginary tomorrows", "Running breathlessly toward crowded Galilean market stalls", "Singing anxious laments echoing late exilic psalm collections"],
         correctIndex: 1,
-        explanation: "Putting God's Kingdom *first* (v. 33) pulls scattered worries back into one peaceful center.",
+        explanation: "Derived from merizō ('divide / split apart'), merimnaō pictures worry tearing the mind in pieces; seeking God's Kingdom first (v. 33) re-integrates attention into peace.",
       },
       {
         prompt: "What comforting truth precedes Jesus' promise 'all these things will be given to you as well' (v. 32–33)?",
-        options: ["Work twice as hard", "'**Your heavenly Father *knows* that you need them.**'", "Borrow from Rome", "Skip eating"],
+        options: ["Work twice as hard before summer heat arrives", "Your heavenly Father already knows what you need", "Borrow seasonal grain reserves from Roman tax stores", "Fast voluntarily until harvest anxieties fade away"],
         correctIndex: 1,
-        explanation: "Childlike trust rests on *who knows our needs*, not pretending needs vanish.",
+        explanation: "Matthew 6:32 grounds trust in paternal knowledge: we seek the Kingdom first not because needs vanish, but because our heavenly Father sees them already.",
       },
     ],
     reflectionPrompt: "Which *borrowed tomorrow worry* can you leave politely in Tuesday's inbox while living **Matt 6:34** today?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What hilarious contrast makes Jesus' carpenter-joke in Matthew 7:3–5 unforgettable?",
-        options: ["Coin vs. stone", "A microscopic **sawdust speck (*karphos*)** vs. a giant **structural roof-beam (*dokos*)** sticking out of one's own eye.", "Wine vs. water", "Sun vs. lamp"],
+        options: ["A copper coin measured against a smooth river pebble", "A tiny sawdust speck versus a massive roof beam", "Diluted festival wine set beside clear spring water", "Noonday sunlight compared against a smoking clay lamp"],
         correctIndex: 1,
-        explanation: "Self-righteousness is always blindest to its own giant faults.",
+        explanation: "Jesus the tektōn (carpenter) contrasts a tiny splinter (karphos) with a structural roof timber (dokos) to lampoon self-righteous blindness to one's own faults.",
       },
       {
         prompt: "Does Matthew 7:5 forbid believers from *ever* gently helping a brother or sister with a real fault?",
-        options: ["Yes, ignore everyone", "No—it says **remove your *own* beam first**, *so you can see clearly* to gently help remove theirs.", "Only elders help", "Never mention sin"],
+        options: ["Yes, ignore every fault permanently to preserve harmony", "No, remove your own beam first before helping gently", "Only ordained elders may correct struggling community members", "Never name sin openly even inside close family circles"],
         correctIndex: 1,
-        explanation: "Humility restores vision; hypocrisy wrecks it.",
+        explanation: "Matthew 7:5 does not forbid restoration—it sequences humility first: clear your own vision so you can help your brother or sister with gentleness.",
       },
     ],
     reflectionPrompt: "How would your last frustrating disagreement have sounded if you'd applied **v. 5's *'first.'*** silently first?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What vital nuance does the Greek *future perfect periphrastic* (*estai dedemenon*) unveil in Matthew 16:19?",
-        options: ["Earth bosses heaven around", "Whatever the church faithfully declares on earth **'shall *already have been* bound/loosed in heaven'**—echoing Heaven's authority.", "Only Peter decides", "No church exists"],
+        options: ["Earthly councils override heavenly verdicts whenever they agree", "What the church binds will already have been bound in heaven", "Only Peter holds ongoing authority to unlock future decrees", "No visible church structure existed prior to Pentecost morning"],
         correctIndex: 1,
-        explanation: "The church serves as herald announcing *God's* finished verdict, never inventing its own.",
+        explanation: "The future perfect periphrastic (estai dedemenon / lelumenon) shows heaven leading the verdict while the church faithfully heralds God's already-settled Gospel door.",
       },
       {
         prompt: "Why does picturing 'the gates of Hades' accurately flip anxious Christians onto joyful offense?",
-        options: ["Gates run fast", "**Gates are *defensive* fortifications, never weapons**—meaning death's prison cannot withstand Christ's advancing Gospel.", "Gates burn easily", "Hades is small"],
+        options: ["Ancient iron gates charged rapidly ahead of Roman legions", "Gates are defensive walls unable to stop Christ's advance", "Wooden gates burned quickly whenever siege fires caught wind", "Hades guarded only a narrow cellar beneath Jerusalem's wall"],
         correctIndex: 1,
-        explanation: "Jesus already tore the bars down on Easter morning.",
+        explanation: "Gates never attack—they defend prisons. On Easter morning Jesus shattered Death's bars so His advancing Gospel sets captives free.",
       },
     ],
     reflectionPrompt: "Do you picture the church hunkered nervously *behind walls*—or joyfully carrying *keys* to Death's defeated doors?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What warm commercial meaning sits inside Jesus' verb *kerdainō* ('you have *won* them over', Matt 18:15)?",
-        options: ["'Scored points'", "'**Gained / profited**'—treating a restored sibling as a *priceless treasure won back.*", "'Billed them'", "'Expelled them'"],
+        options: ["Scored debating points inside a formal village council", "Gained or profited, valuing a restored sibling as treasure", "Charged overdue penalties matching Mosaic restitution law", "Expelled troublemakers swiftly to shield public honor"],
         correctIndex: 1,
-        explanation: "Every step aims at restoration and protection of dignity.",
+        explanation: "Kerdainō is a merchant profit verb (cf. Matt 16:26; 1 Cor 9:19–22), showing reconciliation's sole prize is winning back a precious person, never humiliating them.",
       },
       {
         prompt: "What ironic author-signature softens 'treat them as a tax collector' in Matthew 18:17?",
-        options: ["Rome wrote it", "**Matthew himself *was* a forgiven tax collector**—proving Jesus' community *keeps pursuing* outsiders with grace.", "Tax collectors were kings", "No irony"],
+        options: ["Roman scribes dictated the line to soften harsh penalties", "Matthew himself was a tax collector pursued by grace", "Tax collectors held respected priestly rank across Galilee", "No irony existed because outsiders were shunned permanently"],
         correctIndex: 1,
-        explanation: "Boundaries never erase persistent praying love.",
+        explanation: "The Gospel's own author was a forgiven tax collector, reminding the church that loving boundaries never erase persistent, redemptive pursuit.",
       },
     ],
     reflectionPrompt: "Who deserves a *private, gentle 1-on-1* instead of being talked *about* with a third friend?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What unmistakable grammatical force does the Greek preposition *anti* carry in *lytron anti pollōn* (Matt 20:28)?",
-        options: ["'Near'", "'**In place of / instead of**'—expressing direct *substitutionary* exchange (just like Matt 2:22.)", "'After'", "'Without'"],
+        options: ["Near or alongside, picturing calm teaching among crowds", "In place of, expressing direct substitutionary exchange", "After or following, marking a later historical reward", "Without or apart from, rejecting any sacrificial cost"],
         correctIndex: 1,
-        explanation: "Jesus literally traded His spotless life in place of countless captives.",
+        explanation: "In lytron anti pollōn (Matt 20:28), anti carries its clear substitutionary force (cf. Matt 2:22): Jesus traded His spotless life in place of countless captives.",
       },
       {
         prompt: "What real-world Greco-Roman document illuminates *lytron* ('ransom') in everyday 1st-century ears?",
-        options: ["Tax census", "Surviving **manumission freedom-receipts** (e.g, at Delphi.) recording payments freeing slaves.", "Music scores", "Theater tickets"],
+        options: ["Imperial census rolls listing annual provincial tribute", "Manumission receipts recording payments freeing slaves", "Musical notations copied for Alexandrian theater choruses", "Wax tablets tallying daily vineyard labor distributions"],
         correctIndex: 1,
-        explanation: "Freedom wasn't free—the King Himself paid our full emancipation price.",
+        explanation: "Surviving inscriptions (such as at Delphi) record payments freeing slaves, illustrating how lytron ('ransom') proclaimed the King paying our full emancipation price.",
       },
     ],
     reflectionPrompt: "Where do you instinctively chase *v. 25's spotlight* instead of **v. 28's downward servant joy**?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What vital contrast hides between 'prepared *for you*' (Matt 25:34) and 'prepared *for the devil*' (v. 41)?",
-        options: ["Zero contrast", "God designed the **Kingdom *for humanity* from creation**, whereas eternal fire was **designed for the devil and his angels**.", "Both say 'for kings'", "Both say 'yesterday'"],
+        options: ["Both clauses repeat identical wording with zero contrast", "The Kingdom was prepared for humans, fire for the devil", "Both realms were reserved exclusively for ancient rulers", "Both clauses describe temporary judgments enacted overnight"],
         correctIndex: 1,
-        explanation: "God's deepest desire has always been welcoming human beings home.",
+        explanation: "Matthew 25:34 and 41 use hetoimazō sharply differently: God prepared the Kingdom for humanity from creation, while eternal fire was prepared for the devil and his angels.",
       },
       {
         prompt: "Why were the righteous *completely surprised* ('When did we see You?') in Matthew 25:37–39?",
-        options: ["They had amnesia", "Authentic Christlike love acts **instinctively without keeping score or staging cameras for applause.**", "They skipped church", "They were asleep"],
+        options: ["Long exile had dimmed memories of Galilean village visits", "Genuine love serves naturally without keeping any scorecard", "They skipped synagogue gatherings where alms were listed", "They were asleep while angels assisted the imprisoned"],
         correctIndex: 1,
-        explanation: "Pure grace overflows naturally into quiet, forgotten kindnesses.",
+        explanation: "The righteous didn't keep an invoice of good deeds—grace shapes hearts that feed the hungry and visit the prisoner instinctively, un-self-consciously.",
       },
     ],
     reflectionPrompt: "Which of Jesus' **six ordinary mercies** (*food, drink, welcome, clothes, sick-visit, prisoner-care*) stands closest to your path this month?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "Which four spheres receive the emphatic Greek word *pas* ('all/every') inside Matthew 28:18–20?",
-        options: ["Gold, land, war, tax", "**all authority · all nations · all commands · all the days.**", "Sea, sky, hill, tree", "Past only"],
+        options: ["Wealth, territory, conquest, and royal tribute revenue", "Authority, nations, commands, and every single day", "Oceans, skies, mountain heights, and fruitful orchards", "Past covenants preserved solely for Israel's first temple"],
         correctIndex: 1,
-        explanation: "Every pillar of Christian confidence rests squarely inside Jesus' exhaustive *all.*",
+        explanation: "Four consecutive uses of Greek pas ('all / every') anchor the Great Commission: all authority, all nations (ta ethnē), all commands, and all days.",
       },
       {
         prompt: "What vital Trinitarian clue hides inside 'in the *name* of the Father and of the Son and of the Holy Spirit' (v. 19)?",
-        options: ["Three names", "**'Name' (*to onoma*) is *SINGULAR***—uniting all three Persons within the *one* divine Name.", "Missing Spirit", "Optional"],
+        options: ["It uses three distinct plural names indicating separate wills", "Name is singular, uniting Father, Son, and Spirit together", "It omits the Spirit to focus strictly on Davidic kingship", "It treats baptismal titles as optional regional formulas"],
         correctIndex: 1,
-        explanation: "Pure biblical monotheism unfolding into joyful Trinitarian clarity.",
+        explanation: "Singular to onoma ('the Name') encompasses all three Persons together, revealing biblical monotheism unfolding into Trinitarian clarity.",
       },
     ],
     reflectionPrompt: "Which of Jesus' **four *ALLs*** (*power, tribes, teaching, days*) strengthens your heart most heading into tomorrow?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What famous ancient inscription (9 BC) confirms *euangelion* ('Gospel') was originally a bold Roman imperial headline?",
-        options: ["Rosetta Stone", "The **Priene Calendar Inscription** (hailing Augustus' birth as *euangelion*.)", "Tel Dan Stele", "Behistun Rock"],
+        options: ["The Rosetta Stone decree honoring Ptolemy's Egyptian temple", "The Priene Calendar Inscription hailing Augustus' birth", "The Tel Dan Stele naming the royal House of David", "The Behistun Rock carving celebrating Persian conquest"],
         correctIndex: 1,
-        explanation: "Every single sentence in Mark announced a peaceful rival Emperor to Caesar.",
+        explanation: "Dated 9 BC, the Priene Calendar Inscription calls Caesar's birthday euangelion—highlighting how boldly Mark claims Rome's imperial headline strictly for Jesus.",
       },
       {
         prompt: "How does Greek *kairos* (Mark 1:15) differ from *chronos*?",
-        options: ["Shorter second", "*Chronos* = linear clock-ticking; ***kairos* = ripe, decisive, appointed *breakthrough moment.***", "Future myth", "Calendar error"],
+        options: ["Kairos measures shorter seconds while chronos marks centuries", "Chronos ticks linear time; kairos marks decisive breakthrough", "Kairos describes mythical cycles outside real human history", "Chronos corrects an older lunar calendar error in Judea"],
         correctIndex: 1,
-        explanation: "Centuries of prophetic waiting had finally burst open right inside Galilee.",
+        explanation: "Mark 1:15 declares peplērōtai ho kairos: not merely watch-ticking (chronos), but the ripe, appointed hour when God's Kingdom broke into Galilee.",
       },
     ],
     reflectionPrompt: "Do you treat repentance (*metanoeō*) as grim groveling—or **joyfully turning toward ripe Good News** right at hand?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "Why do many textual scholars take the harder reading *orgistheis* ('indignant/angry', Codex Bezae) seriously in Mark 1:41?",
-        options: ["Jesus hated the man", "Under *lectio difficilior*, scribes are far more likely to *soften* 'anger' into 'compassion'—pointing to **Jesus' anger *at leprosy's cruelty.***", "Latin error only", "Zero reason"],
+        options: ["It suggests Jesus resented the man for breaking quarantine", "Lectio difficilior favors anger softened later into compassion", "A Latin copyist misread an ordinary healing verb by chance", "Codex Bezae reflects zero knowledge of early Greek idioms"],
         correctIndex: 1,
-        explanation: "Either way, Jesus immediately reached out and touched the untouchable with total love.",
+        explanation: "Scribes rarely change 'compassion' into 'anger,' so lectio difficilior makes orgistheis worth weighing—expressing Jesus' righteous anger at leprosy's cruelty before touching him in love.",
       },
       {
         prompt: "What striking substitutionary reversal happens at the end of the story (Mark 1:45)?",
-        options: ["The man hid in caves", "The healed outcast **walked freely into towns**, while **Jesus withdrew outside into lonely places.**", "Both left Galilee", "Priests arrested both"],
+        options: ["The healed man chose to withdraw permanently into desert caves", "The outcast entered towns while Jesus stayed in lonely places", "Both men departed Galilee quietly to escape Roman spies", "Local priests arrested both men for breaching purity codes"],
         correctIndex: 1,
-        explanation: "Jesus took the outsider's loneliness onto Himself—previewing the Cross.",
+        explanation: "Mark 1:45 closes with striking substitution: the cleansed outcast moves freely into public towns while Jesus takes the outsider's isolation in desert places.",
       },
     ],
     reflectionPrompt: "Do you believe Jesus is *powerful*—yet quietly doubt whether He's *willing* (`v. 40`) to touch your messy corner?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What does Greek *mystērion* ('secret/mystery', Mark 4:11) actually mean in Jewish apocalyptic thought (cf. Dan 2)?",
-        options: ["Forever unknowable riddle", "**A once-hidden divine truth *now generously revealed* to humble recipients.**", "A secret password", "Pagan ritual"],
+        options: ["An unsolvable riddle hidden permanently from ordinary readers", "A once-hidden divine truth now revealed to humble hearts", "A secret guild password protecting synagogue inner circles", "A pagan initiation rite requiring costly bronze offerings"],
         correctIndex: 1,
-        explanation: "Christianity invites everyone inside to learn—never hiding truth behind paid tiers.",
+        explanation: "Mirroring Aramaic rāz in Daniel 2, Greek mystērion denotes God's long-hidden Kingdom truth now generously unveiled to disciples who ask.",
       },
       {
         prompt: "What makes 'thirty, sixty, or a hundred times' (Mark 4:20) shock ancient Galilean farmers?",
-        options: ["Too small", "Typical ancient grain yields ran **~7 to 10-fold**—making 30–100× *extravagantly miraculous.*", "Only olive trees", "Drought average"],
+        options: ["Even thirtyfold fell far below normal hillside wheat output", "Typical ancient yields ran sevenfold to tenfold at best", "Such figures applied strictly to irrigated olive groves", "Only severe drought years averaged below a hundredfold"],
         correctIndex: 1,
-        explanation: "Where God's Word sinks deep, harvest explodes beyond human expectation.",
+        explanation: "With typical Galilean grain harvests around 7–10×, a 30–100× yield signals extravagant, supernatural Kingdom overflow where God's Word takes root.",
       },
     ],
     reflectionPrompt: "Which of the **four soils** (*hard path, shallow rock, choking thorns, open heart*) feels closest to your listening this week?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What structural clue explains *why* Mark placed this unique 2-stage blind healing right before Mark 8:27–33?",
-        options: ["By mistake", "It acts as a **living parable of the disciples' *partial, blurry sight***—seeing Messiah right, needing a *second touch* to understand the Cross.", "Jesus ran low on time", "Bethsaida lacked light"],
+        options: ["An editor accidentally merged two separate Galilean accounts", "It illustrates the disciples' partial sight before grasping the Cross", "Heavy afternoon crowds cut short Jesus' initial prayer time", "Overcast weather around Bethsaida clouded the man's pupils"],
         correctIndex: 1,
-        explanation: "Every miracle placement in Mark teaches deep theological discipleship.",
+        explanation: "Placed right before Peter's confession and rebuke (Mark 8:27–33), the two-step miracle enacts partial sight needing a second touch to see the Cross clearly.",
       },
       {
         prompt: "How did Jesus treat the man when Touch #1 left his vision still fuzzy ('people like trees')?",
-        options: ["Sent him away", "**Patiently laid His hands on the man's eyes *a second time*** until he saw everything crystal clear.", "Scolded his faith", "Blamed Bethsaida"],
+        options: ["Dismissed him quietly to await the next Sabbath morning", "Laid hands on him again until he saw everything clearly", "Rebuked his weak confidence before the watching disciples", "Blamed Bethsaida's unbelief for slowing the healing touch"],
         correctIndex: 1,
-        explanation: "Our Teacher never gets impatient with gradual spiritual growth.",
+        explanation: "Mark 8:25 stacks three verbs of restored sight (dieblepen, apekatestē, tēlaugōs)—Jesus stays patient with gradual spiritual clarity.",
       },
     ],
     reflectionPrompt: "Where in your walk do you gratefully recognize you are still between *Touch #1* and *Touch #2*?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What vivid action picture hides inside Greek *boētheō* ('help.', Mark 9:24)?",
-        options: ["Pointing directions", "'**Run rapidly at a cry for help**' (*boē* = cry + *theō* = run.).", "Waiting outside", "Writing notes"],
+        options: ["Pointing calm directions toward an alternate mountain road", "Running rapidly in response to a cry for help", "Waiting silently outside the courtyard until tension passed", "Drafting careful instructions for later village elders"],
         correctIndex: 1,
-        explanation: "Every honest cry pulls Jesus straight into motion.",
+        explanation: "Greek boētheō fuses boē ('cry / shout') with theō ('run'), picturing Jesus sprinting straight toward the desperate father's honest cry.",
       },
       {
         prompt: "What liberating truth does Jesus' instant healing right after v. 24 teach trembling believers?",
-        options: ["Wait until zero doubt exists", "Even **honest, imperfect, tearful faith** clinging to Jesus is completely enough for Him to act.", "Only apostles qualify", "Never mention doubt"],
+        options: ["Believers must extinguish every doubt before asking healing", "Honest, tearful, imperfect faith clinging to Jesus suffices", "Only commissioned apostles can pray amid spiritual crisis", "Voicing doubt publicly forfeits God's promised intervention"],
         correctIndex: 1,
-        explanation: "The strength of salvation sits inside *Jesus*, never the volume of our confidence.",
+        explanation: "The father confessed unbelief right beside belief—and Jesus healed his son immediately, because saving power rests in Christ, not flawless self-confidence.",
       },
     ],
     reflectionPrompt: "Where do you need permission today to pray honestly: *'I believe—sprint to help my unbelief.'*?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What physical affection is captured by Mark's rare verb *enankalisamenos* (Mark 10:16)?",
-        options: ["Pointed from afar", "**Scooping/cradling tightly inside His arms** (full warm embrace—not a hurried wave.)", "Wrote a note", "Walked past"],
+        options: ["Pointed warmly from a dignified seat across the room", "Scooped and cradled the children tightly inside His arms", "Wrote a brief protective blessing onto a wooden tablet", "Walked quickly past while greeting only their parents"],
         correctIndex: 1,
-        explanation: "Mark preserves Peter's vivid eyewitness memory of Jesus' warmth.",
+        explanation: "Used only in Mark (9:36; 10:16), enankalisamenos depicts an unhurried, full embrace followed by kateulogeō ('fervently blessed').",
       },
       {
         prompt: "Why does Jesus say the Kingdom must be received 'like a little child' (v. 15)?",
-        options: ["Zero thinking", "Because a child brings **zero status, resume, or leverage**—receiving grace purely as *gift.*", "Never growing up", "Skipping Scripture"],
+        options: ["Suppressing critical thought when reading difficult passages", "Bringing zero status or leverage, receiving purely as gift", "Avoiding adult responsibilities inside daily community life", "Setting aside Scripture study in favor of simple feelings"],
         correctIndex: 1,
-        explanation: "Trusting receptivity beats impressive performance every time.",
+        explanation: "In antiquity, young children held zero social leverage or résumé—receiving the Kingdom like a child means trusting, empty-handed receptivity.",
       },
     ],
     reflectionPrompt: "Do you approach Jesus like a *stressed applicant*—or letting **Mark 10:16** scoop you up *empty-handed*?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Hebrew/Aramaic placename *Gethsemane* literally mean?",
-        options: ["'Green meadow'", "'**Oil press**'—where olives were crushed beneath heavy stone to produce pure oil.", "'High cliff'", "'Salt gate'"],
+        options: ["Shaded meadow overlooking the Kidron brook", "Oil press where olives were crushed under heavy stone", "High limestone cliff by Jerusalem's north gate", "Salt-gate cistern supplying Passover pilgrims"],
         correctIndex: 1,
-        explanation: "Every place-name in the Passion week echoes deeper redeeming meaning.",
+        explanation: "Aramaic/Hebrew gath-šǝmānîm literally means 'oil press,' turning the garden's very name into a vivid portrait of crushing pressure yielding pure oil.",
       },
       {
         prompt: "Which two Pauline epistles preserve Jesus' exact intimate Aramaic word *Abba* for adopted believers?",
-        options: ["1–2 Tim", "**Romans 8:15 and Galatians 4:6**—sharing Jesus' own family address with us.", "Titus & Philemon", "1–2 Thess"],
+        options: ["First and Second Timothy addressing Ephesian church elders", "Romans 8:15 and Galatians 4:6 sharing Christ's family cry", "Titus and Philemon emphasizing household reconciliation", "First and Second Thessalonians comforting waiting saints"],
         correctIndex: 1,
-        explanation: "Christ walked through the dark *without* escaping the cup so we step straight into *Abba's* embrace.",
+        explanation: "Both Romans 8:15 and Galatians 4:6 preserve Jesus' untranslated Aramaic Abba (Mark 14:36), inviting adopted believers into His own intimate address to the Father.",
       },
     ],
     reflectionPrompt: "Where do you need **Gethsemane's twin rhythm**—honest *'take this cup.'* paired gently with *'yet Your will'*?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "Which Old Testament sanctuary scene uses the exact Greek verb *episkiazō* ('overshadow', Luke 1:35) in the LXX?",
-        options: ["Babel's tower", "**Exodus 40:35** (God's glory-cloud settling over the Tabernacle/Ark.).", "Joshua's stones", "Jonah's plant"],
+        options: ["Babel's tower standing defiant beneath descending storm clouds", "Exodus 40:35 where glory-cloud covered the Tabernacle", "Joshua's twelve stones resting silent inside the Jordan bed", "Jonah's leafy plant shading him beside eastern Nineveh"],
         correctIndex: 1,
-        explanation: "Marking Jesus' Incarnation as the living presence of God returning straight to humanity.",
+        explanation: "Greek episkiazō matches the LXX verb of Exodus 40:35, framing the Incarnation in Nazareth as God's glory-cloud returning to dwell among humanity.",
       },
       {
         prompt: "Where is the *only other place* in the entire New Testament using Gabriel's verb *charitoō* (Luke 1:28)?",
-        options: ["Jude 1:1", "**Ephesians 1:6** (describing *every believer* richly graced **'in the Beloved.'**).", "Acts 1:1", "James 1:1"],
+        options: ["The terse warning opening the short epistle of Jude", "Ephesians 1:6 describing believers graced in the Beloved", "Luke's opening preface launching the Book of Acts", "James 1:1 greeting scattered twelve-tribe congregations"],
         correctIndex: 1,
-        explanation: "The *grace* lavished on Mary flows straight out of the *same* Beloved Son onto us.",
+        explanation: "Outside Luke 1:28 (kecharitōmenē), charitoō occurs only in Ephesians 1:6—showing every believer shares lavish, already-given grace in the Beloved Son.",
       },
     ],
     reflectionPrompt: "How does Mary's fearless optative *'May it be to me.'* (v. 38) inspire courage facing unknown chapters?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle 1-letter difference shifts Luke 2:14 from 'good will toward men' to 'on whom His favor rests'?",
-        options: ["Adding *alpha*", "Reading the earliest **genitive form *eudokias* (ending in *sigma* `ς`.)**—confirmed by Qumran's *'sons of His favor'*.", "Dropping *peace*", "Using Latin"],
+        options: ["Adding an initial alpha before the Greek word for peace", "Genitive eudokias ending in sigma, matching Qumran usage", "Dropping the prepositional phrase describing earth's shores", "Substituting a Latin noun borrowed from Augustus' senate"],
         correctIndex: 1,
-        explanation: "True peace flows *from God's delighting grace*, never fragile human goodness.",
+        explanation: "Earliest manuscripts (ℵ*, B*, A, W) read genitive eudokias ('of [His] favor'), matching Dead Sea Scroll Hebrew bǝnê rǝṣônô ('sons of His good pleasure').",
       },
       {
         prompt: "What bold political subtext carried Luke 2:11's triple title 'Savior… Messiah… Lord'?",
-        options: ["Random honorifics", "Directly reclaiming **Emperor Augustus' favorite propaganda titles** exclusively for the newborn Jesus.", "Temple taxes", "Greek sports"],
+        options: ["Routine honorifics drawn from everyday village synagogues", "Reclaiming Emperor Augustus' propaganda titles for Jesus", "Legal categories specifying Roman provincial temple taxation", "Athletic titles celebrating winners of regional footraces"],
         correctIndex: 1,
-        explanation: "The true King of Peace bypassed Rome's palaces completely.",
+        explanation: "Savior (Sōtēr), Messiah (Christos), and Lord (Kyrios) reclaimed the very imperial titles Caesar boasted of, announcing the true King in a Bethlehem feed-trough.",
       },
     ],
     reflectionPrompt: "How does shifting from *'try having goodwill'* to *'rest in His favor'* lighten heavy December expectations?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What everyday ancient marketplace picture animates Jesus' phrase 'poured into your lap' (Luke 6:38)?",
-        options: ["Coin jars", "Holding up the **deep belted pocket-fold of a robe (*kolpos*)** while a generous merchant heaps grain past the brim.", "Baking bread", "Washing pots"],
+        options: ["Sealed clay coin jars stacked beside a money-changer's table", "A tunic's belted front pocket heaped full of packed grain", "Freshly kneaded barley loaves set around village clay ovens", "Copper measuring jugs rinsed beside a hillside cistern well"],
         correctIndex: 1,
-        explanation: "Every listener smiled picturing a merchant shaking air-pockets down to pack even *more*.",
+        explanation: "Shoppers lifted the front fold (kolpos) of their robe as a pouch; four participles picture a generous merchant pressing and shaking out air pockets until grain spills over.",
       },
       {
         prompt: "What shocking trait of our Father anchors Jesus' call to unconditional mercy in Luke 6:35–36?",
-        options: ["Only rewards friends", "He is '**kind to the ungrateful and wicked**' — modeling free grace without demanding repayment.", "Forgives once", "Keeps tallies"],
+        options: ["He rewards solely friends who reciprocate timely kindness", "He is kind to the ungrateful and wicked without tallying", "He extends pardon strictly once before closing His account", "He records every favor carefully to collect future interest"],
         correctIndex: 1,
-        explanation: "Real mercy resembles the *Father*, never stingy transactional networking.",
+        explanation: "Luke 6:35–36 anchors radical generosity in the Father's own nature (chrēstos)—loving without waiting for thank-you cards or repayment.",
       },
     ],
     reflectionPrompt: "Where do you catch yourself giving *carefully leveled half-cups*—instead of trusting **Luke 6:38's** overflowing sack?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What unique detail sets the raising of the widow's son at Nain apart from nearly every other Gospel miracle?",
-        options: ["Happened at midnight", "**Nobody asked Jesus to heal or raise him**—pure unprompted compassion moved Him to halt the funeral.", "Used mud", "Happened inside a temple"],
+        options: ["It unfolded beneath torchlight past midnight inside Nain", "Nobody asked Jesus; unprompted pity halted the funeral", "He molded moist clay across the young man's closed eyes", "It took place inside a crowded Jerusalem temple courtyard"],
         correctIndex: 1,
-        explanation: "God's pity moves *long before* our words even find breath.",
+        explanation: "Seeing a widow lose her only son (monogenēs), Jesus' heart knotted with compassion (esplagchnisthē) and He intervened before anyone spoke a single request.",
       },
       {
         prompt: "Which Old Testament prophet story is echoed verbatim by 'gave him back to his mother' (Luke 7:15)?",
-        options: ["Moses & Aaron", "**Elijah raising the widow's son at Zarephath** (1 Ki 17:23)—also echoed near Elisha's Shunem.", "Samson", "Jonah"],
+        options: ["Moses and Aaron halting plague beside the wilderness tent", "Elijah raising the widow's son at Zarephath", "Samson restoring shattered water springs across dry Lehi", "Jonah stepping ashore alive after three nights beneath waves"],
         correctIndex: 1,
-        explanation: "And Jesus didn't even need to stretch over the boy—*one single spoken word raised him.*",
+        explanation: "Luke 7:15 quotes LXX 1 Kings 17:23 verbatim—and Nain sits only about six miles from Shunem where Elisha raised another mother's only son (2 Kings 4).",
       },
     ],
     reflectionPrompt: "Who is walking past you in quiet numbness—unable even to ask—needing *Nain-style* compassion today?",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing cultural taboo did the father break in Luke 15:20 by *running* (*edramen*) toward his returning son?",
-        options: ["Running on Sabbath", "In Middle Eastern honor culture, **dignified elders *never* ran**—he willingly absorbed public shame to spare his son.", "Leaving shoes behind", "Speaking loudly"],
+        options: ["Crossing the town gate quickly before Sabbath lamps dimmed", "Dignified elders never ran, yet he absorbed public shame", "Stepping onto the dusty road without leather house sandals", "Calling out loudly across the fields in front of neighbors"],
         correctIndex: 1,
-        explanation: "Prefiguring Jesus absorbing public shame at the Cross to welcome us home.",
+        explanation: "In Middle Eastern honor culture, lifting robes to run (edramen) invited public ridicule—prefiguring Jesus bearing public shame at the Cross to welcome prodigals home.",
       },
       {
         prompt: "What status signal did *putting sandals on his feet* (v. 22) instantly communicate?",
-        options: ["Ready to walk back", "In antiquity, **slaves went barefoot—only free sons wore sandals**. (refusing his 'hired hand' plea.)", "Cold stone floor", "Long trip"],
+        options: ["Preparing the son promptly for another long road journey", "Slaves went barefoot; sandals restored full sonship status", "Shielding bruised ankles from cold limestone courtyard floors", "Marking an honored guest staying temporarily past Passover"],
         correctIndex: 1,
-        explanation: "Grace refuses to park forgiven prodigals in the back hallway.",
+        explanation: "In antiquity, slaves walked barefoot while free sons wore sandals—refusing the boy's rehearsed plea to be kept merely as a hired servant.",
       },
     ],
     reflectionPrompt: "Are you rehearsing a *'hired-servant'* apology toward God—forgetting **His sandals, ring, and sprint**?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What vital atonement root links *hilasthēti* (Luke 18:13) straight to Romans 3:25?",
-        options: ["*Pistis*", "***Hilaskomai / hilastērion*** — pleading **God's Mercy-Seat atoning grace**, not vague pity.", "*Nomos*", "*Sophia*"],
+        options: ["Pistis, pointing toward steady intellectual assent alone", "Hilaskomai, pleading God's Mercy-Seat atoning provision", "Nomos, committing to stricter obedience on future feasts", "Sophia, requesting hidden wisdom for public debates"],
         correctIndex: 1,
-        explanation: "He threw himself directly upon God's provision for sin—and walked home justified.",
+        explanation: "Greek hilasthēti shares the exact root of hilastērion ('Mercy Seat,' Rom 3:25)—throwing oneself on God's atoning provision and walking home justified (dedikaiōmenos).",
       },
       {
         prompt: "What subtle clue reveals the tax collector stopped comparing himself to anyone else (v. 13)?",
-        options: ["Shouting loud", "Using the **definite article**: 'to me, ***THE* sinner**' (*tō hamartōlō*).", "Mentioning Rome", "Tearing robes"],
+        options: ["Shouting his confession loudly beside the bronze incense altar", "Saying to me, the sinner, with the definite article", "Naming Roman taxes explicitly as the root of his guilt", "Tearing his linen outer cloak before watching Levites"],
         correctIndex: 1,
-        explanation: "True humility looks solely at God's holiness and mercy—never scoring higher than neighbors.",
+        explanation: "Using the definite article tō hamartōlō ('the sinner'), the tax collector stopped ranking himself against neighbors and stood solely before God's holiness and mercy.",
       },
     ],
     reflectionPrompt: "Do you feel any quiet pull toward *Pharisee comparison*—instead of resting inside six honest words of mercy?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What strong historical clue suggests copyists *omitted* Luke 23:34 rather than inventing it?",
-        options: ["Too long to fit", "After **AD 70's destruction of Jerusalem**, some scribes struggled seeing how 'forgive them' aligned with judgment—while **Acts 7:60** echoes it directly.", "It contradicted Matthew", "No Greeks knew it"],
+        options: ["Late copyists lacked margin space along that passion column", "Post-AD 70 discomfort may have prompted omission by scribes", "The prayer conflicted directly with Matthew's temple curtain", "Greek-speaking churches lacked memory of Roman crucifixion"],
         correctIndex: 1,
-        explanation: "Internal Lukan harmony plus early church fathers (Irenaeus, ~AD 180) strongly support authenticity.",
+        explanation: "Some scribes struggled after Jerusalem's AD 70 fall to reconcile forgiveness with judgment, yet early fathers (e.g., Irenaeus ~AD 180) and Stephen's echo (Acts 7:60) weigh heavily for authenticity.",
       },
       {
         prompt: "What vivid action does the *imperfect* tense of *elegon / elegen* ('was saying') capture at Calvary?",
-        options: ["Whispered once quietly", "**Repeatedly saying / praying it over and over** right while soldiers drove nails and cast lots.", "After resurrection", "Only to Pilate"],
+        options: ["He whispered the petition once softly before darkness fell", "He kept praying it repeatedly while nails were driven in", "He voiced it later only after exiting the garden tomb", "He directed the promise solely toward Pilate's guards"],
         correctIndex: 1,
-        explanation: "Mercy flowed out continuously under the worst injustice in history.",
+        explanation: "The imperfect tense elegen captures ongoing, repeated intercession pouring out even under brutal injustice at Golgotha.",
       },
     ],
     reflectionPrompt: "Who still feels *impossible* to forgive—until you picture **Jesus repeating *aphes autois*** while hammered?",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "Which essential Bible-study discipline takes its name straight from *diermēneuō* in Luke 24:27?",
-        options: ["Archaeology", "**Hermeneutics** (sound, Christ-centered biblical interpretation.)", "Liturgics", "Eschatology"],
+        options: ["Archaeology, uncovering buried first-century Judean villages", "Hermeneutics, guiding faithful Christ-centered interpretation", "Liturgics, organizing weekly choral prayers and feast days", "Eschatology, charting apocalyptic timelines of coming ages"],
         correctIndex: 1,
-        explanation: "Every grammar tool exists purely to help us see Jesus clearly in *all* Scripture.",
+        explanation: "Greek diermēneuō ('dia-' + 'hermēneuō,' unpack thoroughly) gives English 'hermeneutics'—reading all Scripture faithfully toward Jesus.",
       },
       {
         prompt: "What three things does Jesus 'open' (*dianoigō*) across Luke 24 (vv. 31, 32, 45)?",
-        options: ["Scrolls, gates, tombs", "**Their eyes (v. 31), the Scriptures (v. 32), and their minds (v. 45).**", "Boats, nets, jars", "Doors only"],
+        options: ["Locked scrolls, stone gates, and empty garden tombs", "Their eyes, the Scriptures, and their understanding minds", "Fishing boats, tangled nets, and empty clay water jars", "Upper-room doors, village shutters, and temple curtains"],
         correctIndex: 1,
-        explanation: "Spiritual clarity is always a gift opened personally by the risen Christ.",
+        explanation: "Luke 24 repeats dianoigō across three scenes: eyes opened (v. 31), Scriptures opened (v. 32), and minds opened (v. 45)—clarity is always the risen Christ's gift.",
       },
     ],
     reflectionPrompt: "When was the last time *one biblical insight* left your chest quietly **burning** with fresh love for Jesus?",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_17: Lesson[] = [
     quiz: [
       {
         prompt: "What major Old Testament structure did Jesus explicitly confirm in Luke 24:44?",
-        options: ["Only five books", "The **three-part Hebrew canon (*TaNaKh*)**: Law of Moses, Prophets, and Psalms/Writings.", "Greek apocrypha", "Only Proverbs"],
+        options: ["Only the five Mosaic scrolls read weekly in synagogues", "The three-part Hebrew canon: Law, Prophets, and Psalms", "Later Greek apocryphal histories composed in Alexandria", "Strictly wisdom collections grouped under royal proverbs"],
         correctIndex: 1,
-        explanation: "Corroborated externally by Ben Sira (~130 BC) and Josephus (~AD 95).",
+        explanation: "Luke 24:44 confirms the three-part TaNaKh—Law (Torah), Prophets (Nǝḇîʾîm), and Psalms/Writings (Kǝṯûḇîm)—corroborated by Ben Sira (~130 BC) and Josephus (~AD 95).",
       },
       {
         prompt: "What stunning grace shines in Jesus commanding mission to begin 'at Jerusalem' (v. 47)?",
-        options: ["Fastest boats", "Forgiveness was offered **first to the very city that rejected and crucified Him.**", "Shortest hike", "Only priests"],
+        options: ["Merchant boats sailed fastest directly from Judea's ports", "Forgiveness began first where Jesus had been crucified", "Pilgrims preferred shorter hikes before Pentecost arrived", "Priests alone possessed permission to preach repentance"],
         correctIndex: 1,
-        explanation: "Calvary never cancels God's patience—even toward His own crucifiers.",
+        explanation: "Commanding mission to start 'at Jerusalem' (Luke 24:47) displays staggering mercy—offering forgiveness first to the very city that rejected Him.",
       },
     ],
     reflectionPrompt: "Where do you need **v. 49's patient *waiting to be clothed*** before charging ahead on empty batteries?",

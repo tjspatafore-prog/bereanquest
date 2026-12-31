@@ -74,14 +74,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader treats Mark 9:5–7 as teaching that Jesus, Moses, and Elijah stand as three equal co-founders of faith deserving matching shrines. What contextual clue corrects this?",
       options: [
-        "The cloud removes Moses and Elijah from view, leaving Jesus alone as the Father declares, 'This is My Beloved Son. Listen to Him!'",
-        "Peter already possessed a stone shrine-building permit from Herod that the Father postponed until Pentecost.",
-        "Mark implies Moses and Elijah arrived only as silent angels with no connection to Israel's Scriptures.",
-        "Jesus rebuked Peter because the mountain plateau had room for only two tents instead of three.",
+        "The cloud conceals Moses and Elijah, leaving Jesus alone as the Father tells the disciples to listen to Him.",
+        "Peter's offer of three tents is presented as premature only until Jesus finishes His Galilean preaching tour.",
+        "Moses and Elijah appear solely as silent visual symbols reminding Peter of Israel's past failure to obey.",
+        "Jesus explains privately on the descent that He will assume Moses' role while Elijah retains equal authority.",
       ],
       correctIndex: 0,
       explanation:
-        "The Father's command directly quotes Deuteronomy 18:15 ('listen to Him') while pairing Sinai's six-day cloud with Isaiah 42:1 ('Beloved Son'). Moses and Elijah serve as witnesses whose Law and Prophets culminate in—and hand authority solely to—Jesus.",
+        "The cloud removes Moses and Elijah from view so Jesus stands alone, and the Father's command—'This is My Beloved Son; listen to Him!'—directly echoes Deuteronomy 18:15 ('listen to Him') paired with Isaiah 42:1. The Law and Prophets witness to Jesus and hand decisive authority solely to Him.",
       kind: "hermeneutics",
       connectionRef: "Deuteronomy 18:15",
     },
@@ -166,14 +166,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Someone argues from Luke 7:47 ('her many sins have been forgiven, for she loved much') that her tears and perfume purchased her forgiveness. Which sentence in the passage refutes that reading?",
       options: [
-        "Simon explicitly announced before dinner that perfume was accepted as Temple atonement payment.",
-        "Jesus explained that the creditor required the 500-denarii debtor to pay back at least half in tears.",
-        "In the debtor parable, both debts are freely canceled first—and Jesus closes in v. 50 saying, 'Your faith has saved you,' not your ointment.",
-        "Luke clarifies in 8:2 that only wealthy donors could receive pronouncement of peace.",
+        "Simon's objection shows that ancient hospitality custom required guests to offer ointment before receiving forgiveness.",
+        "The parable distinguishes major and minor sinners by assigning different levels of penance before pardon is granted.",
+        "In the debtor parable, both debts are freely canceled first, and Jesus concludes by saying her faith has saved her.",
+        "Luke follows the meal by noting that forgiven followers should repay their spiritual debt through financial support.",
       ],
       correctIndex: 2,
       explanation:
-        "Both debtors had 'nothing to pay' and received complete cancellation before love responded (vv. 42–43). In Greek, hoti ('for/because') points to the evidence of prior forgiveness, confirmed by v. 50: 'Your faith has saved you.'",
+        "Both debtors had 'nothing to pay' and received complete cancellation before love responded (vv. 42–43). In Greek, hoti ('for/because') points to the evidence of prior forgiveness, confirmed in v. 50: 'Your faith has saved you'—not her ointment.",
       kind: "hermeneutics",
       connectionRef: "Luke 7:42–43",
     },
@@ -243,14 +243,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why is Luke's single word exodos in 9:31 so crucial for understanding both the Transfiguration and the travel narrative beginning at 9:51?",
       options: [
-        "It indicates Jesus planned to leave Judea permanently and relocate His ministry to Alexandria in Egypt.",
-        "It frames Jesus' death, resurrection, and ascension as the ultimate Passover liberation—explaining why He resolves to face Jerusalem without calling fire on enemies.",
-        "It proves Moses had never entered Canaan and was seeking a new burial site outside Jerusalem.",
-        "It is Luke's technical term for ending a Sabbath synagogue service.",
+        "It signals that Jesus' mission will relocate outside Judea so Gentile cities can become the new center of worship.",
+        "It frames Jesus' death, resurrection, and ascension as a greater Passover liberation accomplished in Jerusalem.",
+        "It recalls Moses' departure from Egypt primarily to warn the disciples against entering Samaritan territory.",
+        "It serves as Luke's standard narrative marker announcing the transition from Galilee's synagogues to Judea's villages.",
       ],
       correctIndex: 1,
       explanation:
-        "In the Greek Old Testament (LXX), exodos denotes Israel's departure from Egypt. By using it for Jesus' approaching passion and ascension ('days of His being taken up,' v. 51), Luke casts Jesus as the greater Moses liberating humanity from sin and death.",
+        "In the Greek Old Testament (LXX), exodos denotes Israel's departure from Egypt. By using it for Jesus' approaching passion and ascension ('days of His being taken up,' v. 51), Luke casts Jesus as the greater Moses leading liberation from sin and death—explaining why He sets His face toward Jerusalem without calling fire on enemies.",
       kind: "hermeneutics",
       connectionRef: "Isaiah 50:7",
     },
@@ -320,14 +320,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A Bible study concludes from Luke 10:42 that Jesus condemned hospitality and practical service in favor of doing nothing but quiet reading. How does reading vv. 25–42 as a paired unit correct this?",
       options: [
-        "Jesus tells Martha to sell her kitchen immediately and join the Jericho innkeeper.",
-        "Luke notes that Mary was actually preparing the evening meal faster than Martha in the courtyard.",
-        "The command 'Go and do likewise' applies only to priests, whereas laypeople are told only to sit.",
-        "Luke pairs active, costly mercy (vv. 25–37) directly beside unhurried listening (vv. 38–42)—Jesus frees Martha from anxious distraction (periespato), not from loving service.",
+        "Jesus directs practical hospitality primarily to community outsiders while reserving quiet teaching for close disciples.",
+        "The contrast highlights that outward acts of mercy matter less in the kingdom than achieving uninterrupted private stillness.",
+        "Luke presents Mary's posture as a temporary exception meant only for women who had no household obligations to fulfill.",
+        "Placed beside the Samaritan story, Jesus frees Martha from anxious distraction rather than condemning loving service.",
       ],
       correctIndex: 3,
       explanation:
-        "Placed side-by-side deliberately by Luke, the two stories guard against opposite imbalances: compassion without communion grows resentful and anxious, while devotion without neighbor-love becomes self-enclosed.",
+        "Placed side by side deliberately by Luke (vv. 25–37 and vv. 38–42), the two scenes guard against opposite imbalances: active, costly mercy without attentive communion grows anxious and resentful (periespato, 'pulled in different directions'), while devotion without neighbor-love turns inward.",
       kind: "hermeneutics",
       connectionRef: "2 Chronicles 28:15",
     },
@@ -397,14 +397,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some claim John 5:19 ('the Son can do nothing by Himself') proves Jesus denied being divine. How does the surrounding paragraph (vv. 17–23) refute that reading?",
       options: [
-        "Jesus is explaining inseparable unity with the Father—immediately claiming to do 'whatever the Father does,' to raise the dead, to execute final judgment, and to receive equal honor.",
-        "Jesus was speaking only about His inability to lift heavy stone beds on the Sabbath.",
-        "The verse refers to a different prophet standing behind Jesus in the colonnade.",
-        "John inserts a footnote admitting Jesus withdrew His earlier claim to call God 'My Father.'",
+        "It expresses inseparable unity with the Father, paired with claims to raise the dead, judge all people, and share equal honor.",
+        "It clarifies that Jesus possessed prophetic insight but awaited a separate divine mandate before exercising any sovereign power.",
+        "It reflects John's emphasis that the Son operates strictly as a created agent who delegates ultimate honor back to the Father.",
+        "It limits Jesus' authority solely to Sabbath healing signs while reserving final resurrection and judgment for God alone.",
       ],
       correctIndex: 0,
       explanation:
-        "In context, 'can do nothing by Himself' affirms the Son never acts independently like a rival deity (avoiding ditheism). Verse 23 clinches full equality: all must honor the Son 'just as' they honor the Father.",
+        "In context (vv. 17–23), 'can do nothing by Himself' affirms the Son never acts independently like a rival deity (avoiding ditheism). He immediately claims to do 'whatever the Father does,' give life to the dead, execute final judgment, and receive equal honor 'just as' the Father is honored.",
       kind: "hermeneutics",
       connectionRef: "Deuteronomy 32:39",
     },
@@ -474,14 +474,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does John intentionally highlight that the crowd 'began to grumble' in John 6:41 right after hearing Jesus compare Himself to manna?",
       options: [
-        "They were angry that Jesus stopped healing sick children at the shoreline.",
-        "They objected solely because they preferred barley loaves over wheat loaves.",
-        "They misunderstood Jesus' Galilee accent while standing outside the synagogue doors.",
-        "John deliberately echoes Exodus 16's wilderness grumbling against Moses—showing unbelief repeating Israel's ancient pattern in front of the greater Bread from heaven.",
+        "They reject Jesus' comparison because they view Moses' miracles as strictly symbolic lessons rather than real history.",
+        "They hesitate out of reverence for the Torah, fearing that any claim of heavenly bread diminishes Israel's covenant past.",
+        "They doubt whether Jesus' disciples have enough provisions to sustain the Galilean crowds through the Passover season.",
+        "John echoes Israel's wilderness murmuring to show unbelief repeating the same pattern before the true Bread from heaven.",
       ],
       correctIndex: 3,
       explanation:
-        "The Greek verb goggyzō ('grumble/murmur') is the exact Septuagint word used throughout Exodus 16 when Israel complained despite miraculous manna. Seeing Him merely as 'Joseph's son' blinds them to His heavenly origin.",
+        "The Greek verb goggyzō ('grumble/murmur') is the exact Septuagint word used throughout Exodus 16 when Israel complained despite miraculous manna. Fixating on Jesus merely as 'Joseph's son' blinds the crowd to His heavenly origin.",
       kind: "hermeneutics",
       connectionRef: "Exodus 16:4",
     },
@@ -557,14 +557,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What prevents a reader from treating Jesus' promise of 'rivers of living water' in John 7:38 as a vague metaphor for positive emotions?",
       options: [
-        "Jesus immediately handed out golden pitchers filled from the Pool of Siloam to the crowd.",
-        "John explicitly explains in v. 39 that Jesus spoke of the Holy Spirit, soon to be poured out once Jesus was glorified.",
-        "Josephus writes that Sukkot always ended with an earthquake opening a real river beneath the altar.",
-        "The next verse commands believers to build a stone aqueduct out of Jerusalem.",
+        "Jesus connects the promise directly to Israel's seasonal rains, assuring pilgrims of covenant abundance in the land.",
+        "John explicitly adds that Jesus spoke of the Holy Spirit, to be given once Jesus was glorified.",
+        "The surrounding dialogue treats the image as an invitation to inner serenity modeled after the wisdom tradition.",
+        "The priests interpret the cry as a renewal of the Siloam water ritual performed at the close of every autumn feast.",
       ],
       correctIndex: 1,
       explanation:
-        "Always check the author's own interpretive aside! John 7:39 removes all guesswork: 'living water' refers directly to the Spirit bestowed after Christ's cross, resurrection, and ascension (Acts 2).",
+        "Always check the author's own interpretive aside. John 7:39 removes all guesswork: 'living water' refers directly to the Holy Spirit bestowed after Christ's cross, resurrection, and ascension (Acts 2).",
       kind: "hermeneutics",
       connectionRef: "Zechariah 14:8",
     },
@@ -658,14 +658,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader says Jesus wept in John 11:35 because He was anxious that He might fail to raise Lazarus after four days. What in the text proves that wrong?",
       options: [
-        "Lazarus' friends blocked the cave entrance until the sun went down.",
-        "Jesus had already told the disciples He would not travel to Bethany.",
-        "Jesus already declared 'I am the resurrection and the life' (v. 25), asked for the stone to be removed, and thanked the Father ahead of time (vv. 41–42)—His tears reflect genuine love and anger at death's tyranny.",
-        "John clarifies that Jesus cried strictly because of smoke from the mourners' lamps.",
+        "Jesus openly expresses doubt about Martha's faith before deciding to attempt a sign after the fourth day had passed.",
+        "John explains that Jesus waited four days precisely because His own strength diminished until His Father sent assurance.",
+        "Jesus already claimed to be the resurrection and thanked the Father; His tears express grief and anger at death.",
+        "The mourners' weeping overwhelms Jesus momentarily, causing Him to pause and reconsider whether raising Lazarus was wise.",
       ],
       correctIndex: 2,
       explanation:
-        "Two verses before v. 35, John uses embrimaomai ('deeply moved/indignant in spirit'), depicting fierce sorrow and outrage over death's invasion of God's good creation—even while knowing victory was seconds away.",
+        "Jesus declared 'I am the resurrection and the life' (v. 25), asked for the stone to be removed, and thanked the Father before calling Lazarus out (vv. 41–42). Two verses before v. 35, John uses embrimaomai ('deeply moved/indignant in spirit'), revealing fierce sorrow and outrage over death's invasion of God's creation.",
       kind: "hermeneutics",
       connectionRef: "John 11:33",
     },
@@ -744,14 +744,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which immediately preceding event in John explains who the 'thieves and robbers' and negligent shepherds are in John 10:1–13?",
       options: [
-        "The religious leaders of John 9 who interrogated and cast out the healed blind man—echoing the corrupt leaders rebuked in Ezekiel 34.",
-        "Roman sailors stealing Galilean fishing boats during a storm.",
-        "Samaritan merchants overcharging pilgrims at Jacob's well.",
-        "The wedding stewards at Cana who ran out of wine.",
+        "The religious leaders of John 9 who interrogated and cast out the healed blind man, echoing Ezekiel's rebuke of failed shepherds.",
+        "The Roman authorities overseeing Judea whose taxation policies burdened ordinary Galilean families and impoverished local villages.",
+        "The temple merchants whose commercial tables displaced prayer and hindered devout pilgrims from observing Passover faithfully.",
+        "The rival apocalyptic movements in Judea that urged zealous followers to withdraw from synagogue life into the wilderness.",
       ],
       correctIndex: 0,
       explanation:
-        "Chapter breaks didn't exist in John's original manuscript. Jesus speaks John 10 immediately after leaders expelled the beggar (9:34), directly stepping into Ezekiel 34's promise that God Himself would replace failing shepherds.",
+        "Chapter breaks did not exist in John's original manuscript. Jesus speaks John 10 immediately after leaders expelled the beggar (9:34), stepping directly into Ezekiel 34:11–12's promise that God Himself would replace negligent shepherds.",
       kind: "hermeneutics",
       connectionRef: "Ezekiel 34:11–12",
     },
@@ -821,14 +821,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does the Greek preposition anti in Mark 10:45 ('a ransom for [anti] many') communicate beyond merely setting a good moral example?",
       options: [
-        "It means 'against many,' depicting Jesus arriving to conquer disobedient crowds.",
-        "It signals substitution ('in the place of'), matching the real-world payment (lytron) that frees a captive slave by standing in their stead.",
-        "It indicates Jesus paid a literal coin tax to Caesar on behalf of the Twelve.",
-        "It restricts Jesus' service solely to James and John as cabinet ministers.",
+        "It depicts Jesus standing over against the crowds in prophetic confrontation, exposing their misguided zeal for dominance.",
+        "It signals substitution in the place of others, matching the ransom price that buys a captive free.",
+        "It emphasizes moral solidarity, teaching that disciples should imitate Jesus' willingness to endure social misunderstanding.",
+        "It narrows the beneficiaries to the twelve apostles, commissioning them as future rulers in the restored kingdom.",
       ],
       correctIndex: 1,
       explanation:
-        "Paired with lytron ('redemption/manumission price') and echoing Isaiah 53:10–12 ('many'), anti points directly to substitutionary self-giving—Jesus absorbs the cost that releases captives into freedom.",
+        "Paired with lytron ('redemption/manumission price') and echoing Isaiah 53:10–12 ('many'), anti ('in place of') points directly to substitutionary self-giving—Jesus absorbs the cost that releases captives into freedom.",
       kind: "hermeneutics",
       connectionRef: "Isaiah 53:12",
     },
@@ -907,14 +907,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many sermons stop at Luke 15:24 and label the parable solely about 'getting saved from wild sin.' What crucial detail from the audience setting in Luke 15:1–2 gets lost when we omit vv. 25–32?",
       options: [
-        "That the fattened calf was meant for the Roman garrison down the road.",
-        "That the younger son never genuinely returned home from the pig field.",
-        "That Luke added the elder brother only as a humorous epilogue with no spiritual point.",
-        "That Jesus told the climax directly at grumbling religious insiders—showing you can be physically near the Father's house yet completely estranged by resentful scorekeeping.",
+        "That the younger son's repentance remains incomplete until he proves his sincerity through a season of humble servitude.",
+        "That the father divides his affection unevenly because the faithful elder brother deserves greater honor than the returning prodigal.",
+        "That the elder brother's protest simply offers a realistic portrait of family friction without confronting any spiritual attitude.",
+        "That Jesus aims the climax at grumbling insiders who stay near the Father's house yet resent grace through scorekeeping.",
       ],
       correctIndex: 3,
       explanation:
-        "Notice the story's deliberate cliffhanger: we never learn whether the elder brother walks inside! Like the lost sheep and lost coin before it, Luke 15:11–32 confronts self-righteous refusal to celebrate grace.",
+        "Luke 15:1–2 sets the entire trilogy against grumbling Pharisees and scribes. Leaving the elder brother outside the feast creates a deliberate cliffhanger: like the lost sheep and coin before it, vv. 25–32 confront self-righteous refusal to celebrate grace.",
       kind: "hermeneutics",
       connectionRef: "Luke 15:1–2",
     },
@@ -984,14 +984,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches that Zacchaeus earned Jesus' dinner invitation and salvation by promising to give away half his wealth. Which structural order in Luke 19:5–9 corrects this?",
       options: [
-        "Zacchaeus handed Jesus a signed contract while still perched in the sycamore tree.",
-        "Jesus refused to enter the house until every villager confirmed they had been reimbursed.",
-        "Jesus freely initiated fellowship first ('I must stay at your house today,' v. 5)—and Zacchaeus' fourfold restitution (v. 8) erupts as the joyful fruit of already being sought and welcomed.",
-        "Luke clarifies that Zacchaeus owed restitution only to the Roman governor, not to neighbors.",
+        "Zacchaeus proves his worthiness through public restitution before Jesus agrees to share fellowship under his roof.",
+        "Jesus grants forgiveness provisionally while urging the crowd to withhold acceptance until Zacchaeus' payments are verified.",
+        "Jesus initiates welcome first, and Zacchaeus' restitution flows as the joyful fruit of being sought and saved.",
+        "Luke treats restitution as a separate civic duty unrelated to the salvation Jesus announces at the close of the meal.",
       ],
       correctIndex: 2,
       explanation:
-        "Just as Luke 18:14 grounds justification purely in atoning mercy (hilaskomai), Luke 19:5–10 reveals seeking grace first and transformed generosity second. The Son of Man rescues the lost; rescued hearts naturally become open-handed.",
+        "Jesus declares 'I must stay at your house today' (v. 5) before Zacchaeus speaks a word of restitution (v. 8). Just as Luke 18:14 grounds justification in atoning mercy (hilaskomai), Luke 19:5–10 shows seeking grace first and transformed generosity second.",
       kind: "hermeneutics",
       connectionRef: "Exodus 22:1",
     },
@@ -1061,14 +1061,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What heartbreaking wordplay sits inside Jesus' lament in Luke 19:42 ('If you had known... what would bring you peace')?",
       options: [
-        "Jerusalem's very name evokes shālôm ('peace'), yet by rejecting its humble peacemaking King the city walked straight into the violent AD 70 siege.",
-        "Jesus was referring strictly to a temporary tax truce negotiated with Pontius Pilate.",
-        "Luke copied the word 'peace' by mistake from a letter about Galilean fishing treaties.",
-        "The warning promised that Rome would spare every stone of the Temple walls.",
+        "Jerusalem's name evokes peace, yet by rejecting its peacemaking King the city moves straight toward siege and ruin.",
+        "Jesus uses peace primarily to describe inner calm among His disciples once their pilgrimage to the feast concludes.",
+        "The lament alludes to Rome's fragile truce with Judean leaders, predicting renewed unrest during the Passover week.",
+        "Luke echoes covenant peace solely to assure faithful residents that the Temple sanctuary itself will remain protected.",
       ],
       correctIndex: 0,
       explanation:
-        "Jerusalem ('foundation/city of peace') missed the visitation of the Prince of Peace—choosing paths of power and rebellion that culminated forty years later in Titus' 4.5-mile siege wall and the Temple's ruin.",
+        "Jerusalem ('foundation/city of shālôm/peace') missed the visitation of the Prince of Peace—choosing paths of power and rebellion that culminated forty years later in Titus' AD 70 siege wall and the Temple's ruin.",
       kind: "hermeneutics",
       connectionRef: "Zechariah 9:9",
     },
@@ -1138,10 +1138,10 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Throughout John 1–11, Jesus repeatedly says 'My hour has not yet come.' What immediate event causes Him to suddenly declare 'The hour has come' in John 12:23?",
       options: [
-        "Pilate sent an official courier commanding Jesus to report to Caesarea.",
-        "Greek Gentiles arrived at Passover asking to see Jesus—signaling that the global harvest requiring the seed's death was now ready to begin.",
-        "Peter completed building a permanent schoolhouse on the Mount of Olives.",
-        "The Sanhedrin voted unanimously to crown Jesus high priest.",
+        "The Sanhedrin resolves to arrest Jesus immediately, forcing Him to abandon public teaching for private discipleship.",
+        "Greek Gentiles arrive asking to see Jesus, signaling the global harvest that begins through the seed's death.",
+        "The crowd hails Him as David's royal heir with palms, confirming that immediate political coronation has arrived.",
+        "Mary anoints His feet at Bethany, marking the conclusion of His miraculous signs before returning to Galilee.",
       ],
       correctIndex: 1,
       explanation:
@@ -1224,14 +1224,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers turn Matthew 21:43 ('taken away from you and given to a people') into anti-Jewish rhetoric claiming God discarded Israel. What contextual fact corrects that misread?",
       options: [
-        "Jesus addressed Gentile Romans rather than Temple officials in the courtyard.",
-        "Matthew states Jesus promised never to quote Hebrew prophets again after Passion Week.",
-        "Jesus is confronting specific unfaithful leaders (v. 45: 'the chief priests and Pharisees knew He was speaking about them')—transferring stewardship to a fruit-bearing remnant led by Jewish apostles who welcome the nations.",
-        "The vineyard metaphor refers strictly to agricultural taxes in Galilee.",
+        "Jesus speaks to Israel as an undifferentiated nation, declaring that the promises to the patriarchs have been suspended.",
+        "Matthew treats the vineyard as an emblem of earthly empires whose stewardship regularly shifts between world powers.",
+        "Jesus confronts unfaithful leaders specifically, transferring stewardship to a fruit-bearing remnant welcoming the nations.",
+        "The parable limits its warning strictly to first-century Temple taxation without addressing covenant leadership more broadly.",
       ],
       correctIndex: 2,
       explanation:
-        "Verse 45 unmistakably names the target: the corrupt religious establishment blocking the fruit of God's Kingdom. Jesus Himself, the Twelve, and the earliest church are faithful Israel bringing forth the vineyard's promised fruit (cf. Rom 11:1).",
+        "Verse 45 unmistakably names the target: 'the chief priests and Pharisees knew He was speaking about them.' Jesus Himself, the Twelve, and the earliest church are faithful Israel bearing the vineyard's promised fruit (cf. Rom 11:1).",
       kind: "hermeneutics",
       connectionRef: "Isaiah 5:1–2",
     },
@@ -1310,14 +1310,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader claims Matthew 25:34–40 teaches salvation is purchased by accumulating enough charity points. Which two details inside the scene dismantle that reading?",
       options: [
-        "The King explicitly says He weighs silver coins donated inside the Temple treasury.",
-        "Matthew states that only wealthy landowners could afford to visit prisoners.",
-        "Jesus explains that the sheep earned their status strictly by avoiding goats all day.",
-        "The King calls the Kingdom an 'inheritance' prepared before creation (v. 34), and the righteous are stunned because they never kept a transactional tally sheet (vv. 37–39).",
+        "The King measures each nation's devotion strictly by public donations made during solemn pilgrimage feasts.",
+        "The goats are surprised solely because they underestimated how many good deeds were needed to tip the balance.",
+        "Matthew presents mercy to the vulnerable as an optional ideal that complements religious observance without proving faith.",
+        "The Kingdom is called an inheritance prepared beforehand, and the righteous never kept a transactional tally sheet.",
       ],
       correctIndex: 3,
       explanation:
-        "One does not purchase an inheritance—one receives it as a family heir! Mercy toward the vulnerable serves as visible, unselfconscious evidence of genuine allegiance to the King, not a currency that buys grace.",
+        "One does not purchase an inheritance (v. 34)—one receives it as an heir. The righteous' stunned response (vv. 37–39) confirms that unselfconscious mercy toward the vulnerable is visible fruit of allegiance to the King, not currency buying grace.",
       kind: "hermeneutics",
       connectionRef: "Ezekiel 34:17",
     },
@@ -1387,14 +1387,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People often assume 'den of robbers' (Mark 11:17) means merely that moneychangers charged unfairly high fees. What deeper warning does Jeremiah 7:9–11 supply when read in full?",
       options: [
-        "A robber's 'den' is the hideout thieves flee to after committing injustice—exposing leaders who used the Temple as a religious shield promising immunity while refusing justice and shutting out the nations.",
-        "Jeremiah originally condemned merchants for selling sheep instead of goats during Passover.",
-        "The phrase strictly refers to Roman highway bandits hiding inside the Holy of Holies.",
-        "Mark quotes Jeremiah only to argue that sacrificing animals was never commanded in Torah.",
+        "A robber's den is a hideout where wrongdoers seek immunity after injustice, masking corruption while shutting out the nations.",
+        "Jeremiah rebuked merchants solely for conducting commerce on holy ground instead of trading outside the city gates.",
+        "The warning targets individual worshippers who brought imperfect livestock to satisfy their annual Passover obligations.",
+        "Mark quotes Jeremiah mainly to announce that Temple sacrifices had become obsolete and no longer held spiritual value.",
       ],
       correctIndex: 0,
       explanation:
-        "In Jeremiah 7, the people chanted 'The temple of the Lord!' as a magic talisman while oppressing widows and orphans. Jesus echoes that exact indictment—pairing it with Isaiah 56:7's passion for all nations to pray.",
+        "In Jeremiah 7:9–11, people chanted 'The temple of the Lord!' as a protective talisman while oppressing widows and orphans. Jesus echoes that indictment—pairing it with Isaiah 56:7's vision of a house of prayer for all nations.",
       kind: "hermeneutics",
       connectionRef: "Jeremiah 7:11",
     },
@@ -1473,14 +1473,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What hermeneutical safeguard keeps a reader from turning every modern headline about wars or earthquakes into proof that the end arrives next week (Luke 21:9, 20–24)?",
       options: [
-        "Luke warns disciples to ignore history completely and never verify historical events.",
-        "Jesus explicitly cautions 'the end will not come right away' (v. 9) and gives concrete near-horizon markers—Jerusalem surrounded by armies—fulfilled in Rome's AD 70 destruction before 'the times of the Gentiles.'",
-        "The prophecy was fulfilled secretly three days after Jesus left the Temple.",
-        "Jesus intended 'not one stone left' solely as a parable about fishing nets.",
+        "Luke instructs readers to treat every historical crisis as an unmistakable signal that the final consummation has begun.",
+        "Jesus cautions that the end is not immediate and supplies concrete near-horizon markers fulfilled in Jerusalem's fall.",
+        "The discourse speaks purely in timeless spiritual metaphors unrelated to actual armies, siege works, or first-century Judea.",
+        "Jesus promises that Jerusalem's liberation from foreign armies will precede any mission among the surrounding Gentile nations.",
       ],
       correctIndex: 1,
       explanation:
-        "Sound prophecy reading distinguishes near-horizon judgment (AD 70, confirmed by Josephus and toppled Western Wall stones) from final consummation. Jesus replaces frantic date-setting with calm, faithful endurance.",
+        "Jesus explicitly warns 'the end will not come right away' (v. 9) and points to Jerusalem surrounded by armies—fulfilled in Rome's AD 70 destruction before 'the times of the Gentiles.' Sound prophecy reading distinguishes near-horizon judgment from final consummation.",
       kind: "hermeneutics",
       connectionRef: "Daniel 9:26",
     },
@@ -1550,14 +1550,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone describes the Holy Spirit as an impersonal energy force or a junior angelic assistant replacing an absent Jesus. Which two clues in John 14:16–18 and 26 refute that?",
       options: [
-        "Jesus calls the Spirit 'wind' and never mentions Him teaching anyone.",
-        "The text commands believers to build a stone courtroom to invoke an angel.",
-        "Jesus promises 'another [allos — same kind] Advocate' who personally dwells, teaches, and reminds—and immediately equates His coming with 'I will come to you' (v. 18).",
-        "John clarifies the Spirit remained active only during the forty days after Easter.",
+        "Jesus portrays the Spirit as a poetic extension of His recorded teachings that believers recall through careful memory.",
+        "The passage depicts an angelic mediator dispatched temporarily whenever local churches face heightened opposition.",
+        "Jesus promises another Advocate of the same kind who personally teaches, and equates His coming with His own return.",
+        "John restricts the Spirit's indwelling ministry to the founding apostles until the written Gospels are widely circulated.",
       ],
       correctIndex: 2,
       explanation:
-        "Notice both grammar and theology: allos (same divine essence, unlike heteros) plus personal actions ('teach,' 'remind,' 'be with you forever') reveal the Spirit as a divine Person bringing Jesus' own living presence inside us.",
+        "Jesus promises 'another Advocate' using allos (another of the same divine essence, unlike heteros), assigns personal actions ('teach,' 'remind,' 'be with you forever'), and immediately declares 'I will come to you' (v. 18)—revealing the Spirit as a divine Person mediating Christ's living presence.",
       kind: "hermeneutics",
       connectionRef: "1 John 2:1",
     },
@@ -1627,14 +1627,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A discouraged believer reads 'cuts off' and 'prunes' in John 15:2 and assumes God hurts faithful Christians out of anger. What wordplay and purpose clause in vv. 2–3 and 11 correct that?",
       options: [
-        "The Father prunes already-fruitful branches (kathairō, linked to 'clean,' katharos) out of attentive care 'so that it will be even more fruitful'—culminating in complete joy (v. 11).",
-        "The gardener in v. 1 actually removes all fruit so the branch stays barren for winter.",
-        "Jesus states that only branches already bearing zero fruit ever receive pruning.",
-        "John clarifies that pruning refers exclusively to Temple goldsmiths repairing Herod's arch.",
+        "The Father prunes fruitful branches in attentive care to increase fruitfulness and bring believers into complete joy.",
+        "Pruning marks a season of divine silence meant to test whether believers can sustain devotion apart from the vine.",
+        "Jesus applies pruning only to immature shoots that have failed to show any outward evidence of genuine faith.",
+        "John uses trimming chiefly as a warning against false teachers who distort the message from outside the community.",
       ],
       correctIndex: 0,
       explanation:
-        "In viticulture, skilled trimming removes energy-draining shoots so grapes grow richer and sweeter. Jesus pairs cleaning (katharos) through His word (v. 3) with pruning toward overflowing joy—never divine spite.",
+        "In v. 2, 'prunes' uses kathairō—wordplay with 'clean' (katharos) in v. 3—describing skilled trimming that removes draining shoots 'so that it will be even more fruitful.' The goal is overflowing love and complete joy (v. 11), never divine spite.",
       kind: "hermeneutics",
       connectionRef: "Psalm 80:14–15",
     },
@@ -1719,14 +1719,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People often reduce 'that all of them may be one' (John 17:21) to forced uniformity where every church shares identical music and budgets. What model of unity does Jesus actually point to in vv. 11 and 21–23?",
       options: [
-        "Organizing every synagogue under one Roman magistrate.",
-        "Suppressing all discussion of truth so nobody disagrees publicly.",
-        "Sending every future believer back to live together inside Galilee.",
-        "Relational unity 'just as You are in Me and I am in You'—distinct Persons united in shared mission, truth, and self-giving love so the world believes.",
+        "Institutional uniformity where every congregation adopts identical governance, liturgy, and centralized oversight.",
+        "Doctrinal flexibility that sets aside contested truths so outward harmony can be preserved without friction.",
+        "Geographic gathering of all scattered believers into one physical center where mutual fellowship is easily managed.",
+        "Relational unity modeled on Father and Son: distinct Persons joined in shared truth, mission, and self-giving love.",
       ],
       correctIndex: 3,
       explanation:
-        "Trinitarian unity is never flat sameness! Father and Son remain distinct Persons yet wholly one in love, glory, and purpose—giving believers a unity grounded in Christ's truth and visible affection.",
+        "Trinitarian unity ('just as You are in Me and I am in You,' v. 21) is never flat sameness. Father and Son remain distinct Persons wholly one in love, glory, and purpose—giving the church a unity anchored in truth and visible affection.",
       kind: "hermeneutics",
       connectionRef: "Hebrews 7:25",
     },
@@ -1796,14 +1796,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: In the Greek grammar of Matthew 28:19–20, how do the surrounding participles ('going, baptizing, teaching') relate to the single main imperative verb?",
       options: [
-        "They instruct Christians to stop baptizing once the first eleven apostles died.",
-        "They all serve the one core command—'make disciples' (mathēteusate)—showing that everyday going, initiating into the Triune name, and teaching obedience define lifelong disciple-making.",
-        "They prove the Great Commission applied exclusively to professional overseas travelers.",
-        "They treat teaching Jesus' words as optional compared with traveling far distances.",
+        "They list four equally independent tasks that different believers may choose according to their personal gifting.",
+        "They all serve the main command to make disciples through going, baptizing into the Triune name, and teaching obedience.",
+        "They confine mission work to apostolic leaders who relocate permanently across distant national and cultural borders.",
+        "They elevate baptismal initiation above ongoing ethical instruction as the primary measure of faithful obedience.",
       ],
       correctIndex: 1,
       explanation:
-        "Every participle orbits the single imperative mathēteusate ('make disciples'). Combined with the singular 'name' (to onoma) of Father, Son, and Spirit and the bookend promise 'I am with you always,' mission becomes every believer's identity.",
+        "Every participle orbits the single imperative mathēteusate ('make disciples'). Combined with the singular 'name' (to onoma) of Father, Son, and Spirit and the bookend promise 'I am with you always,' disciple-making defines every believer's calling.",
       kind: "hermeneutics",
       connectionRef: "Daniel 7:14",
     },
@@ -1873,14 +1873,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What literary clue in Mark makes the Roman centurion's sentence in 15:39 ('Truly this man was the Son of God') the dramatic climax of the entire Gospel?",
       options: [
-        "Across fifteen chapters, Mark has withheld a full human confession of Jesus as 'Son of God'—saving it for a Gentile executioner standing straight beneath the cross, proving who Jesus is through how He dies.",
-        "Mark states the centurion became the first high priest in Jerusalem after the veil tore.",
-        "The centurion spoke before Jesus cried out, simply repeating a rumor from Pilate.",
-        "It was a mandatory Roman military report read after every Judean crucifixion.",
+        "Across fifteen chapters Mark withheld full human confession, saving it for a Gentile executioner beneath the cross.",
+        "Mark uses the centurion's remark as dark irony showing that Roman soldiers still mistook Jesus for a dying hero.",
+        "The confession summarizes the crowd's sudden regret once the midday darkness lifted and the sanctuary veil tore.",
+        "It echoes Peter's earlier declaration in chapter 8 by repeating identical titles without adding new meaning.",
       ],
       correctIndex: 0,
       explanation:
-        "Mark opens in 1:1 naming Jesus 'the Son of God,' yet only God and demons repeat that title until 15:39. Paired with the veil tearing downward (anōthen), Calvary simultaneously exposes Jesus' true identity and welcomes the nations.",
+        "Mark opens in 1:1 calling Jesus 'the Son of God,' yet only God and demons repeat that title until 15:39. Paired with the veil tearing from top to bottom (anōthen), Calvary exposes Jesus' true identity as the cross welcomes the nations.",
       kind: "hermeneutics",
       connectionRef: "Hebrews 10:19–20",
     },
@@ -1959,14 +1959,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What foundational rule for reading the Old Testament does the risen Jesus Himself model in Luke 24:25–27?",
       options: [
-        "Old Testament history has lost all relevance after Easter and can safely be archived.",
-        "Only passages mentioning Rome directly apply to the coming of the Messiah.",
-        "Beginning with Moses and all the Prophets, the entire Old Testament forms one unified witness whose suffering-then-glory pattern finds its climax in Jesus.",
-        "Scripture makes sense only when interpreted without reference to the cross.",
+        "Old Testament narratives preserve helpful moral examples while their messianic expectations fade away after Easter.",
+        "Only explicit predictive passages mentioning suffering directly bear witness to the ministry and death of the Messiah.",
+        "Moses and all the Prophets form a unified witness whose suffering-then-glory pattern culminates in Jesus.",
+        "Israel's Scriptures remain sealed behind literal history unless believers apply private spiritual meanings to each text.",
       ],
       correctIndex: 2,
       explanation:
-        "Luke 24:27 is the gold standard of biblical theology. Jesus does not cherry-pick obscure trivia; He traces the grand redemptive arc from Genesis through the Prophets—setting cold, grieving hearts ablaze (v. 32).",
+        "Luke 24:25–27 models the gold standard of biblical theology. Jesus does not cherry-pick obscure trivia; He traces the grand redemptive arc from Genesis through the Prophets—setting grieving hearts ablaze (v. 32).",
       kind: "hermeneutics",
       connectionRef: "Genesis 3:15",
     },
@@ -2036,14 +2036,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone interprets John 18:36 ('My kingdom is not of this world') to mean Jesus has no authority over real history, ethics, or earthly nations. What exact distinction does Jesus make in that verse?",
       options: [
-        "Jesus teaches that Christians must abandon society and live only on mountaintops.",
-        "He denies caring about Pontius Pilate's courtroom or Israel's Scriptures.",
-        "He states that Caesar secretly holds superior moral authority over truth.",
-        "He explains His kingdom's origin and method ('from another place,' therefore no sword-fighting)—not its lack of real-world lordship, as proven in 19:11 where Pilate's own authority comes from above.",
+        "Jesus withdraws His kingdom from earthly ethics and public life, confining His reign strictly to private inner devotion.",
+        "He treats Roman governance as an autonomous realm entirely outside the jurisdiction of God's righteous rule.",
+        "He contrasts a purely future heavenly realm with present history, postponing His lordship until the final age.",
+        "He clarifies His kingdom's origin and method rather than lacking earthly lordship, rejecting violence as its weapon.",
       ],
       correctIndex: 3,
       explanation:
-        "The Greek preposition ek ('out of/from') denotes source, not destination or irrelevance! Christ's Kingdom invades this real world and judges its empires—it simply does not derive its origin or power from political violence.",
+        "The Greek preposition ek ('out of/from') denotes source, not irrelevance. Christ's Kingdom engages real history—as proven in 19:11, where Pilate's own authority is 'given from above'—it simply rejects political violence as its foundation.",
       kind: "hermeneutics",
       connectionRef: "John 19:11",
     },
@@ -2122,14 +2122,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What structural pair binds John 20:28 ('My Lord and my God!') to the start of the Gospel, AND links John 21:15–17 back to John 18:18?",
       options: [
-        "Both passages deliberately omit Jesus' physical body to emphasize a purely spiritual vision.",
-        "Thomas' worship completes John's inclusion with 1:1 ('the Word was God'), while the rare word anthrakia ('charcoal fire,' appearing only twice in the NT) ties Peter's breakfast restoration directly to his night of denial.",
-        "Both scenes occur inside the high priest's courtyard on the exact same night.",
-        "John uses Thomas' confession simply to prove he wrote his Gospel before Mark.",
+        "Both accounts emphasize spiritual perception over bodily presence, warning against relying on physical encounters.",
+        "Thomas' confession completes the opening claim of Christ's deity, and the charcoal fire echoes Peter's denial to restore him.",
+        "John places both dialogues in Jerusalem to show that apostolic ministry remained centered beside the Temple courts.",
+        "Each scene primarily corrects outsiders' rumors about the disciples rather than addressing faith and forgiveness.",
       ],
       correctIndex: 1,
       explanation:
-        "John crafts intentional literary symmetry: skeptic Thomas voices the highest Christological confession in the Gospels, and Jesus returns to the exact sensory trigger of Peter's shame to restore him completely.",
+        "John crafts intentional symmetry: Thomas' worship ('My Lord and my God!') forms an inclusio with 1:1 ('the Word was God'), while the rare noun anthrakia ('charcoal fire,' appearing only in 18:18 and 21:9) returns Peter to the sensory trigger of his shame for full restoration.",
       kind: "hermeneutics",
       connectionRef: "John 18:18",
     },
@@ -2199,14 +2199,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: How does Acts 1:1 ('all that Jesus began to do and to teach') reshape the way we read the rest of the book of Acts?",
       options: [
-        "It signals that Luke's Gospel was only volume one—Acts records what the risen, ascended King continues doing and teaching from heaven through His Spirit and church.",
-        "It indicates Jesus stopped acting in history once He ascended behind the cloud.",
-        "It proves Acts was originally intended solely as a biography of Peter and Paul.",
-        "It requires believers to stay inside Jerusalem until an exact calendar date arrives.",
+        "Luke's Gospel was volume one, and Acts tracks what the risen King continues doing and teaching through His Spirit.",
+        "Jesus completed His active work on earth at the ascension, leaving the apostles to carry on His memory independently.",
+        "The opening line frames Acts primarily as a historical defense submitted to clear Paul before Roman magistrates.",
+        "It emphasizes Jerusalem's exclusive authority by keeping the church's decisive witness centered inside Judea.",
       ],
       correctIndex: 0,
       explanation:
-        "Luke frames the Gospel as what Jesus *began*—so Acts is really 'The Continuing Acts of the Risen Jesus by the Spirit,' unfolding cleanly along the geographic table of contents given in Acts 1:8.",
+        "Luke frames the Gospel as what Jesus *began* to do and teach—so Acts records the continuing ministry of the risen, ascended Jesus by the Spirit, unfolding cleanly along the geographic outline of Acts 1:8.",
       kind: "hermeneutics",
       connectionRef: "Acts 28:30–31",
     },
@@ -2276,14 +2276,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What classic Old Testament pattern ties the timing of Acts 2:1 (Pentecost), the sights/sounds of wind and fire, and the response of 3,000 converts (Acts 2:41) into one unified story?",
       options: [
-        "They copy the exact details of Solomon's wedding feast in 1 Kings 3.",
-        "They mirror Elijah hiding inside the cave at Carmel for forty days.",
-        "Fifty days after Passover (matching Jewish Shavuot celebrating Sinai), God re-enacts Sinai's fire on hearts rather than stone—reversing Exodus 32's 3,000 deaths into 3,000 saved while healing Babel's language scatter.",
-        "Luke borrowed the number 3,000 purely as a Greek poetic word for 'about twenty people.'",
+        "They recall Israel's dedication of Solomon's Temple, signaling that permanent worship has returned to Jerusalem.",
+        "They echo Elijah's solitary encounter at Horeb to confirm that quiet inward renewal replaces public proclamation.",
+        "At Shavuot, God echoes Sinai on hearts, reversing three thousand deaths and healing Babel's scatter.",
+        "Luke highlights Pentecost mainly as a seasonal pilgrimage backdrop explaining why travelers happened to gather there.",
       ],
       correctIndex: 2,
       explanation:
-        "Pentecost stitches together three huge OT threads in one morning: Sinai (fire, sound, 3,000 reversed), Babel (every nation understands), and Joel 2 (Spirit poured across every age, gender, and social class).",
+        "Fifty days after Passover (matching Jewish Shavuot celebrating Sinai), Pentecost weaves three major OT threads together: Sinai's fire and 3,000 deaths reversed (Exod 32:28) into 3,000 saved, Babel's language confusion healed, and Joel 2's Spirit poured on all flesh.",
       kind: "hermeneutics",
       connectionRef: "Exodus 32:28",
     },
@@ -2368,14 +2368,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone skims Acts 7 and wonders why Stephen spends so much time retelling familiar stories of Abraham, Joseph, and Moses instead of answering the Sanhedrin's Temple accusation. What brilliant thread ties the entire speech together?",
       options: [
-        "Stephen was stalling politely until Roman soldiers could rescue him from the chamber.",
-        "He wanted to prove that Abraham originally constructed Solomon's Temple in Ur.",
-        "Luke inserted an unrelated synagogue sermon to pad the middle chapters of Acts.",
-        "Every vignette proves a unified thesis: God's presence traveled freely outside Israel's borders—and leaders repeatedly rejected the deliverers He sent, just as they rejected Jesus.",
+        "Stephen recounts familiar patriarchal stories mainly to prove his orthodox credentials before contesting specific legal charges.",
+        "His historical survey argues that Israel's entire sanctuary tradition was misguided from the very start of the Exodus.",
+        "Luke presents the speech as a general catechism summarizing Genesis and Exodus for newly converted Gentile readers.",
+        "Every vignette argues that God's presence travels beyond Israel's borders and that leaders repeatedly reject His deliverers.",
       ],
       correctIndex: 3,
       explanation:
-        "Stephen's speech is razor-sharp forensic theology. By quoting Isaiah 66:1–2 and tracing Mesopotamia, Egypt, and Midian, he exposes the irony of charging him with blasphemy while they themselves resisted the living God.",
+        "Stephen's speech is razor-sharp forensic theology. Quoting Isaiah 66:1–2 and tracing God's presence in Mesopotamia, Egypt, and Midian, he exposes the irony of charging him with blasphemy while the council itself resists God's Messiah.",
       kind: "hermeneutics",
       connectionRef: "Isaiah 66:1–2",
     },
@@ -2445,14 +2445,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which tiny pronoun in Acts 9:4 ('Why do you persecute Me?') unlocks one of the foundational doctrines of all of Paul's later letters?",
       options: [
-        "Jesus does not ask 'Why persecute My followers?'—He identifies Himself personally with His church, planting the seed of believers' inseparable union as the living Body of Christ.",
-        "Jesus meant that Saul had physically traveled back in time to Jerusalem's trial.",
-        "The pronoun signals that Ananias alone counted as the true church in Damascus.",
-        "It reflects a minor Greek copying error substituting 'Me' for 'them.'",
+        "Jesus identifies personally with His church, planting the seed of union with Christ as His living Body.",
+        "The question reminds Saul of his earlier approval of Stephen's stoning rather than linking Jesus to believers.",
+        "It emphasizes that suffering disciples act as temporary substitutes representing an otherwise distant heavenly Lord.",
+        "Luke uses the singular pronoun simply as a rhetorical figure capturing the seriousness of arresting synagogue leaders.",
       ],
       correctIndex: 0,
       explanation:
-        "Across thirteen letters, Paul's favorite phrase is en Christō ('in Christ'). That radical union—where the Head feels every blow struck against His smallest member—was burned into Paul's soul at noon outside Damascus.",
+        "Jesus does not ask 'Why persecute My followers?'—He asks 'Why do you persecute Me?' Across thirteen letters, Paul's signature phrase en Christō ('in Christ') grows straight from this Damascus-road revelation of the Head united with His Body.",
       kind: "hermeneutics",
       connectionRef: "1 Corinthians 12:27",
     },
@@ -2540,14 +2540,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What undeniable sign in Acts 10:44–47 happened BEFORE circumcision or even water baptism—forcing Peter's Jewish companions to admit Gentiles belonged fully to Christ?",
       options: [
-        "The Holy Spirit fell on Cornelius' household while Peter was still speaking, causing them to speak in tongues just as the apostles had at Pentecost.",
-        "Cornelius produced an official Roman decree permitting synagogues in Caesarea.",
-        "Peter discovered that Cornelius was secretly descended from King David.",
-        "Cornelius agreed to undergo a year of dietary probation before any prayer meeting.",
+        "The Holy Spirit fell on Cornelius' household during the sermon, reproducing the Pentecost sign before baptism.",
+        "Cornelius presented a formal endorsement from the local synagogue certifying his years of charitable almsgiving.",
+        "A heavenly voice instructed Peter privately to postpone full fellowship until the apostles met back in Jerusalem.",
+        "The household agreed to observe key dietary distinctions first so Jewish believers could comfortably share a meal.",
       ],
       correctIndex: 0,
       explanation:
-        "God deliberately interrupted Peter's sermon! By giving Gentiles the exact Pentecost hallmark with zero cultural prerequisites, God settled the inclusion debate before any human committee could vote.",
+        "God deliberately interrupted Peter's sermon (10:44–47)! By pouring out the Spirit with tongues—matching Pentecost—prior to circumcision or even water baptism, God settled Gentile inclusion before any human council voted.",
       kind: "hermeneutics",
       connectionRef: "Ephesians 2:14",
     },
@@ -2626,14 +2626,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: How does Paul prove to his synagogue audience in Acts 13:35–37 that Psalm 16:10 ('You will not let Your Holy One see decay') could NOT have ended with King David himself?",
       options: [
-        "He claims David never actually composed any psalms during his lifetime.",
-        "He explains that Psalm 16 was originally written about John the Baptist.",
-        "David served his generation, died, was buried, and his body saw decay—whereas the risen Jesus, whom God raised never to die again, literally fulfilled it.",
-        "He argues that 'Holy One' refers purely to the stones of the Jerusalem Temple.",
+        "He suggests David borrowed the psalm's language from earlier prophecies without intending any royal application.",
+        "He argues that the Hebrew word for decay referred solely to Israel's national exile rather than bodily death.",
+        "David died, was buried, and saw decay, whereas Jesus rose never to die again and literally fulfilled the promise.",
+        "He contends that ancient singers expected every righteous king to receive exemption from the grave through faithfulness.",
       ],
       correctIndex: 2,
       explanation:
-        "This mirrors Peter's exact Pentecost exegesis (Acts 2:29–31). Because David's tomb undeniably held decayed bones, Israel's own Scripture demanded a greater Davidic Son vindicated over death.",
+        "This mirrors Peter's exact Pentecost exegesis (Acts 2:29–31). Because David served his generation, died, and undeniably saw bodily decay, Psalm 16:10 pointed ahead to a greater Davidic Son vindicated over death.",
       kind: "hermeneutics",
       connectionRef: "Psalm 16:10",
     },
@@ -2712,14 +2712,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone reads James' four guidelines in Acts 15:20 and claims the Council sneaked 'grace plus four laws' back into salvation. What in vv. 10–11 and 19–21 refutes that?",
       options: [
-        "James states Gentiles must still keep all 613 laws after five years of church membership.",
-        "Peter explicitly insists both Jews and Gentiles are saved strictly by grace (v. 11), and James adds those four courtesies purely for peaceful table fellowship alongside synagogue communities (v. 21)—never as a salvation checklist.",
-        "The letter required circumcision exclusively for leaders in Antioch.",
-        "Paul rejected the Jerusalem decision immediately upon reading v. 20.",
+        "The guidelines serve as a reduced moral code replacing Mosaic law while still contributing toward Gentile acceptance.",
+        "Peter grounds salvation strictly in grace, and James adds four courtesies solely for peaceful fellowship near synagogues.",
+        "The council limits grace alone to initial conversion while treating dietary compliance as a lasting measure of maturity.",
+        "James offers a temporary compromise expecting Gentile churches eventually to adopt fuller covenant observance over time.",
       ],
       correctIndex: 1,
       explanation:
-        "Notice the genius of Acts 15: theology protects absolute freedom (zero works added to justification), while love asks voluntary sensitivity around idol-tainted meat and blood so brothers and sisters aren't alienated at shared meals.",
+        "In v. 11 Peter insists both Jews and Gentiles are saved strictly by grace—never works. James' four guidelines (vv. 20–21) safeguard peaceful shared table fellowship alongside neighboring synagogue communities, without sneaking works back into justification.",
       kind: "hermeneutics",
       connectionRef: "Amos 9:11–12",
     },
@@ -2798,14 +2798,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers accuse Paul of watering down the Gospel on Mars Hill because he quoted pagan poets instead of citing Old Testament chapters directly. What in Acts 17:22–31 disproves that?",
       options: [
-        "Paul refused to mention judgment or repentance while speaking in Athens.",
-        "He endorsed the idolatrous altars as equal paths to the one Creator.",
-        "He dropped the resurrection completely once Epicureans began scoffing.",
-        "He adapted his starting point for listeners unfamiliar with Torah (Creator God & poets), yet confronted idolatry head-on and ended squarely on God's command to repent because of the risen Jesus.",
+        "He softens the uniqueness of Christ so Athenian philosophers can fold biblical teaching smoothly into Stoic thought.",
+        "He affirms local altar worship as a genuine preparation that needs only minor clarification rather than repentance.",
+        "He postpones mentioning judgment and resurrection altogether until listeners commit to reading Israel's Scriptures.",
+        "He begins with creation and local poets yet confronts idolatry directly, ending with repentance and the risen Jesus.",
       ],
       correctIndex: 3,
       explanation:
-        "Contextualization is not compromise! Paul honors sparks of truth in his listeners' culture (vv. 23, 28) while faithfully delivering the scandal of repentance, judgment, and bodily resurrection (vv. 30–31)—winning both Dionysius and Damaris.",
+        "Contextualization is not compromise! Paul builds a bridge from what his audience knows (vv. 23, 28) while faithfully delivering the scandal of idolatry condemned, universal repentance, coming judgment, and bodily resurrection (vv. 30–31).",
       kind: "hermeneutics",
       connectionRef: "Isaiah 42:5",
     },
@@ -2884,14 +2884,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Which astonishing line in Acts 20:28 both warns elders against exploiting the church AND offers one of the earliest New Testament witnesses to Jesus' full deity?",
       options: [
-        "'Never teach inside private homes once you leave Ephesus.'",
-        "'Keep watch over yourselves and all the flock... be shepherds of the church of God, which He bought with His own blood.'",
-        "'Collect silver and gold regularly so the assembly earns Roman favor.'",
-        "'Only elders who travel to Rome may preach the Gospel of grace.'",
+        "'Keep watch inside the established sanctuaries where sound doctrine stays pure.'",
+        "'Shepherd the church of God, which He bought with His own blood.'",
+        "'Entrust oversight only to messengers appointed by the Jerusalem elders.'",
+        "'Maintain honorable standing so churches prosper free from opposition.'",
       ],
       correctIndex: 1,
       explanation:
-        "Notice how effortlessly Paul speaks of the church of *God* purchased with *His own blood*—identifying Christ's sacrificial blood so closely with God Himself. That priceless cost demolishes all careless or self-serving leadership.",
+        "Paul speaks effortlessly of the church of God purchased with His own blood—identifying Christ's sacrificial blood so closely with God Himself. That priceless cost both testifies to Jesus' full deity and demolishes self-serving leadership.",
       kind: "hermeneutics",
       connectionRef: "Ezekiel 33:7–9",
     },
@@ -2979,14 +2979,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone argues that God's unconditional promise in Acts 27:22–24 ('no life will be lost') meant humans could passively stop rowing or let sailors escape in the lifeboat. How does Acts 27:30–36 correct that fatalism?",
       options: [
-        "God withdrew the promise once the bow struck the Malta sandbar.",
-        "The promise applied only to Paul, while the soldiers abandoned the crew.",
-        "Paul warned 'unless these men stay with the ship, you cannot be saved' (v. 31) and urged everyone to eat—showing God's sovereign promises work through, never against, wise human means.",
-        "Luke notes that Paul secretly ordered everyone to jump overboard during midnight.",
+        "God's promise suspended natural danger entirely, so ordinary sailing precautions no longer affected the outcome.",
+        "The assurance applied conditionally only to Paul's survival, leaving the crew's safety uncertain until daybreak.",
+        "Paul insisted the crew must stay aboard to be saved, showing sovereign promise works through faithful human means.",
+        "Luke uses the storm rescue strictly as a symbolic picture of inner calm rather than practical providence.",
       ],
       correctIndex: 2,
       explanation:
-        "Acts 27 is a textbook lesson on providence and human responsibility: total confidence in God's word did not produce apathy—it fueled calm leadership, practical courage, and thankful nourishment right inside the storm.",
+        "Acts 27:30–36 is a textbook lesson on providence and human responsibility: Paul's warning ('unless these men stay with the ship, you cannot be saved,' v. 31) and call to eat prove that God's promises fuel courageous action, never fatalism.",
       kind: "hermeneutics",
       connectionRef: "Acts 27:31",
     },
@@ -3080,14 +3080,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: People frequently confuse 'God tests faith' (James 1:3) with 'God tempts us to sin.' How does James 1:13–17 keep those two completely separate?",
       options: [
-        "James states God occasionally sends small temptations purely to teach humility.",
-        "He argues that trials produce endurance to mature believers, while temptation to evil springs strictly from our own desires—never from the unwaveringly good Father of lights.",
-        "He implies only wealthy believers ever encounter evil desires.",
-        "He advises believers to stop asking God for wisdom whenever trials begin.",
+        "He concedes that God sends lesser enticements during hardship so immature believers can learn discernment firsthand.",
+        "Trials mature endurance from God, while temptation to evil springs strictly from our own desires, never from Him.",
+        "He limits temptation solely to external persecution, distinguishing it sharply from internal struggles of the heart.",
+        "He counsels sufferers to remain silent about trials until steady patience removes every trace of inner doubt.",
       ],
       correctIndex: 1,
       explanation:
-        "Notice the vivid astronomy contrast in v. 17: sun and moon drift and cast shadows, whereas God never shifts between good and sinister motives. Testing strengthens faith; internal craving births sin.",
+        "Notice the vivid astronomy contrast in v. 17: sun and moon drift and cast shadows, whereas the Father of lights never shifts toward sinister motives. Testing strengthens faith; internal craving births temptation and sin (vv. 13–15).",
       kind: "hermeneutics",
       connectionRef: "Genesis 1:27",
     },
@@ -3172,14 +3172,14 @@ export const ADVANCED_GUIDES_PART_5: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Readers often assume Paul (Romans 3:28) and James (James 2:24) flatly contradict each other on justification. What two contextual keys prove they stand back-to-back defending one Gospel?",
       options: [
-        "James wrote exclusively for non-believers while Paul wrote only for apostles.",
-        "They disagreed over whether Genesis 15:6 belonged inside Israel's Scriptures.",
-        "Paul argues purely about Gentile temple taxes, not personal salvation.",
-        "They fight opposite enemies and use 'justify' for different stages: Paul battles legalism using Genesis 15:6 (declared righteous before God by faith alone), while James battles dead orthodoxy using Genesis 22 and Rahab (proven genuine before people by living fruit).",
+        "Paul and James address the same legalistic audience but emphasize different eras in Abraham's spiritual pilgrimage.",
+        "Paul treats faith as intellectual assent alone, whereas James insists that sincere obedience completes partial belief.",
+        "James reserves justification by works for covenant insiders while Paul applies justification by faith to Gentile converts.",
+        "They answer opposite errors: Paul defends being declared righteous by faith alone; James exposes dead, fruitless orthodoxy.",
       ],
       correctIndex: 3,
       explanation:
-        "Checking each author's audience and word sense solves the apparent clash completely. As the classic summary puts it: we are justified by faith alone, yet the faith that justifies is never alone.",
+        "Context and word sense dissolve the supposed clash: Paul fights legalism with Genesis 15:6 (declared righteous before God by faith alone), while James fights dead orthodoxy with Genesis 22 and Rahab (proven genuine before people by living fruit). Faith alone justifies, yet saving faith is never alone.",
       kind: "hermeneutics",
       connectionRef: "Romans 4:3",
     },

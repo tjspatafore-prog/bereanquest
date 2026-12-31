@@ -118,46 +118,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Psalm 51:1–5 draw directly on Exodus 34:6–7 in the way David structures his confession?",
         options: [
-          "He quotes Sinai's dietary laws to prove his ceremonial innocence before Nathan.",
-          "He pairs God's loving devotion and abundant compassion with the exact triad of transgression, iniquity, and sin from Exodus 34:7.",
-          "He argues that royal kings are exempt from the moral boundaries given to Moses.",
-          "He demands that Sinai's covenant be replaced by Babylonian royal cleansing rites.",
+          "He cites Sinai purity statutes to establish ritual innocence.",
+          "He pairs divine compassion with Exodus 34:7's three sin nouns.",
+          "He claims royal exemption from moral penalties given to Moses.",
+          "He blends Sinai confession with regional royal cleansing rites.",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Exodus 34:6–7",
         explanation:
-          "David grounds bold mercy in God's own revealed character at Sinai—stacking pešaʿ, ʿāwōn, and ḥaṭṭāʾṯ right beside ḥesed and raḥămîm without softening his guilt.",
+          "Psalm 51:1–5 prays God's own Exodus 34:6–7 self-revelation back to Him—stacking pešaʿ, ʿāwōn, and ḥaṭṭāʾṯ right beside ḥesed and raḥămîm without minimizing guilt.",
       },
       {
         prompt:
           "Why was David unable to resolve his guilt in Psalm 51 simply by multiplying routine temple sacrifices?",
         options: [
-          "The Tabernacle was temporarily locked during the harvest festival.",
-          "David did not own enough sheep or bulls to cover the priests' fees.",
-          "Psalm 51 was composed during the Babylonian exile after the Temple was gone.",
-          "Israel's Torah provided no routine sacrifice for deliberate, high-handed adultery and murder, forcing David to rely wholly on God's mercy.",
+          "Temporary sanctuary closure halted routine blood offerings.",
+          "Royal households faced stricter fees during harvest months.",
+          "Exilic settings left worshipers without Jerusalem's altar.",
+          "Torah lacked routine sacrifice for deliberate sin.",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Numbers 15:30–31",
         explanation:
-          "Levitical offerings covered unintentional sins, not calculated betrayal and bloodshed—so David throws himself entirely on forgiving grace rather than ritual payoff.",
+          "Levitical offerings covered unintentional sins, not premeditated adultery and murder (Num 15:30–31), driving David to rely solely on God's forgiving mercy.",
       },
       {
         prompt:
           "What theological weight enters Psalm 51:10 through David's choice of the Hebrew verb bārāʾ (H1254)?",
         options: [
-          "It echoes Genesis 1:1's divine-only creation verb, portraying inner renewal as a work of new creation rather than self-repair.",
-          "It describes carefully repainting an old structure so outside cracks stay hidden.",
-          "It is an Aramaic trade word referring strictly to paying off financial debts.",
-          "It limits forgiveness to external behavior while leaving the human heart unchanged.",
+          "It echoes Genesis 1:1's verb, seeking new creation.",
+          "It depicts restoring a weathered wall with fresh plaster.",
+          "It draws on commercial idiom for settling old debts.",
+          "It limits forgiveness to conduct while hearts stay fixed.",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "2 Corinthians 5:17",
         explanation:
-          "Throughout the Old Testament, Qal bārāʾ takes only God as its subject—framing true forgiveness as miraculous inward recreation fulfilled in Christ.",
+          "Qal bārāʾ (H1254) takes exclusively God as its subject across the OT; David begs not for self-repair, but for inner recreation fulfilled in Christ (2 Cor 5:17).",
       },
     ],
     reflectionPrompt:
@@ -274,46 +274,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Psalm 67 reshape the priestly blessing originally spoken over Israel in Numbers 6:24–25?",
         options: [
-          "It replaces praise with lament because the harvest failed during a prolonged drought.",
-          "It restricts God's shining face strictly to Levitical priests standing inside the sanctuary.",
-          "It turns God's grace and shining face toward Israel into a missionary bridge so His salvation becomes known to all nations.",
-          "It eliminates the mention of God's blessing and focuses purely on military conquest.",
+          "It shifts blessing into lament during severe regional drought.",
+          "It narrows God's shining face strictly to Levitical ministers.",
+          "It channels Israel's blessing outward to reach all nations.",
+          "It trims mercy language to emphasize royal victory instead.",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Numbers 6:24–25",
         explanation:
-          "Psalm 67 borrows Aaron's exact blessing triad (grace, blessing, shining face) and immediately attaches verse 2's 'so that'—channeling blessing outward to every nation.",
+          "Psalm 67 echoes Aaron's triad from Numbers 6:24–25 and attaches verse 2's 'so that'—turning God's favor toward Israel into a missionary light for the earth.",
       },
       {
         prompt:
           "Why does verse 4 stand as the central shaft of Psalm 67's seven-verse menorah symmetry?",
         options: [
-          "Because it anchors the whole psalm in the joy of all nations under God's just judgment and faithful leadership.",
-          "Because it contains the longest list of geographic place names anywhere in the Psalter.",
-          "Because it warns the nations to hide silently whenever God enters His courtroom.",
-          "Because it introduces a brand-new covenant promise unrelated to verses 1–3 and 5–7.",
+          "It anchors global joy in God's just rule and guidance.",
+          "It catalogues key geographic regions across the empire.",
+          "It calls nations to silence prior to royal judgment.",
+          "It introduces an unrelated oath outside the outer frame.",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Psalm 67:4",
         explanation:
-          "Outer branches mirror symmetrically (1↔7, 2↔6, 3↔5), lifting the single middle beam: nations singing gladly because God judges uprightly and guides the earth.",
+          "In Psalm 67's seven-verse menorah symmetry (1↔7, 2↔6, 3↔5), verse 4 forms the central shaft: all nations rejoicing because God judges uprightly and guides the earth.",
       },
       {
         prompt:
           "What subtle detail distinguishes sound exegesis of yǝšûʿāṯeḵā ('Your salvation', H3444) in Psalm 67:2?",
         options: [
-          "Claiming the psalmist originally wrote the verse in Koine Greek rather than Hebrew.",
-          "Ignoring the parallel term 'Your ways' and treating salvation purely as agricultural rainfall.",
-          "Assuming the word refers exclusively to political independence from Babylon.",
-          "Recognizing its immediate meaning as God's saving action while appreciating its shared Hebrew root with the name Yēšûaʿ (Jesus).",
+          "Reading the verse as originally composed in Greek prose.",
+          "Confining salvation solely to timely agricultural rainfall.",
+          "Treating the noun strictly as civic freedom from Babylon.",
+          "Honoring immediate rescue while noting its root in Yēšûaʿ.",
         ],
         correctIndex: 3,
         kind: "typology",
         connectionRef: "Revelation 7:9–10",
         explanation:
-          "Primary grammar keeps the word anchored in YHWH's delivering work; canonical perspective treasures how that exact root (y-š-ʿ) blossoms into the name and mission of Jesus.",
+          "Primary grammar grounds yǝšûʿāṯeḵā (H3444) in YHWH's saving action; canonical reflection treasures the shared root (y-š-ʿ) unfolding into Jesus' name (Rev 7:9–10).",
       },
     ],
     reflectionPrompt:
@@ -430,46 +430,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How does Psalm 89's sole Old Testament lexical parallel for nēʾartāh (H5010, v. 39) illuminate its setting?",
         options: [
-          "It also appears in Lamentations 2:7, tying verse 39 directly to the devastation of Jerusalem and the sanctuary in 586 BC.",
-          "It describes joyful wedding celebrations during Solomon's temple dedication.",
-          "It is borrowed from Genesis 1:2 to depict quiet waters before creation week.",
-          "It refers exclusively to an agricultural blight that ruined Judah's vineyards.",
+          "It recurs in Lamentations 2:7, tying it to 586 BC ruin.",
+          "It describes wedding joy at Solomon's temple dedication.",
+          "It echoes Genesis 1:2's quiet waters prior to creation.",
+          "It denotes a blight devastating Judah's autumn vines.",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Lamentations 2:7",
         explanation:
-          "Nāʾar (H5010) occurs only twice in Scripture—Psalm 89:39 and Lamentations 2:7—both grieving the day God's judgment appeared to shatter His own covenant signs.",
+          "Nāʾar (H5010) occurs only twice in Scripture—Psalm 89:39 and Lamentations 2:7—both mourning the shattering of covenant signs when Jerusalem fell.",
       },
       {
         prompt:
           "Why did the editors of the Psalter leave Psalm 89 unanswered at the very end of Book III?",
         options: [
-          "Because the concluding scroll fragment containing verse 53 was accidentally lost in medieval Europe.",
-          "Because David personally instructed singers to remove all royal promises during the exile.",
-          "Because the unanswered Davidic crisis sets up Book IV (Psalms 90–106), shifting hope to Moses' eternal refuge and YHWH's direct kingship.",
-          "Because Israel permanently rejected the hope of any future Messianic king after 586 BC.",
+          "The closing verse likely dropped out in medieval copying.",
+          "Royal scribes edited out triumph songs during captivity.",
+          "It launches Book IV, anchoring hope in YHWH's own reign.",
+          "Judah formally abandoned messianic expectations after 586.",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "Psalm 90:1–2",
         explanation:
-          "Macro-structure matters: Book III ends with a fallen human throne so Book IV can anchor faith in the everlasting God who reigns above every empire.",
+          "Leaving Psalm 89 unresolved at Book III's close propels readers into Book IV (Ps 90–106), shifting trust from fallen earthly thrones to God's everlasting kingship.",
       },
       {
         prompt:
           "What surprising act closes Psalm 89 in verse 52 despite no earthly reversal of the crisis yet?",
         options: [
-          "A solemn curse pronounced over the Davidic tribe for failing to protect Jerusalem.",
-          "An unbroken doxology—'Blessed be the LORD forever! Amen and amen'—clinging to God's character before seeing the fulfillment.",
-          "A petition asking Egypt's pharaoh to install a rival king on Mount Zion.",
-          "A command canceling all future singing of 2 Samuel 7 inside the synagogue.",
+          "A somber curse over David's line for leaving Zion open.",
+          "A doxology praising God before seeing fulfillment.",
+          "An appeal seeking Egyptian aid to seat a new monarch.",
+          "A decree retiring 2 Samuel 7 from public liturgy.",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Luke 1:32–33",
         explanation:
-          "Ethan refuses either fake denial or faithless resignation—praising God straight from the ashes until Christ claims David's eternal throne in Luke 1:32–33.",
+          "Verse 52 closes Psalm 89 in raw faith—'Blessed be the LORD forever. Amen and amen'—clinging to God's character until Christ claims David's eternal throne (Luke 1:32–33).",
       },
     ],
     reflectionPrompt:
@@ -586,46 +586,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What does the Masoretic pointing distinction in Psalm 110:1 (laʾăḏōnî vs. ʾĂḏōnāy) teach careful readers?",
         options: [
-          "That David accidentally confused two unrelated kings while writing during wartime.",
-          "That Psalm 110 contains no messianic implication beyond an ordinary palace celebration.",
-          "That the Hebrew text originally read 'Melchizedek' in place of YHWH inside verse 1.",
-          "Even though laʾăḏōnî ('my lord', H113) differs from the divine title ʾĂḏōnāy, seating this figure at YHWH's right hand creates a startling tension fulfilled in the divine-human Messiah.",
+          "David likely blurred two rival kings during wartime songs.",
+          "The verse speaks strictly of routine coronation ritual.",
+          "Early scribes substituted YHWH where Melchizedek stood.",
+          "Laʾăḏōnî differs from ʾĂḏōnāy, yet shares YHWH's throne.",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Matthew 22:41–46",
         explanation:
-          "Careful exegesis never blurs laʾăḏōnî and ʾĂḏōnāy; honoring the pointing actually sharpens the awe of seeing David's superior invited onto YHWH's own throne.",
+          "Respecting Masoretic pointing distinguishes laʾăḏōnî ('my lord', H113) from ʾĂḏōnāy—sharpening the mystery of David's superior seated at YHWH's right hand (Matt 22:41–46).",
       },
       {
         prompt:
           "Why was the combination of king and priest in Psalm 110:4 so radical inside Israel's Torah framework?",
         options: [
-          "Because Israel had eliminated all priests before King David moved the ark to Jerusalem.",
-          "Because Israel's Law separated Judah's royal throne from Levi's altar—making Melchizedek's dual office uniquely suited to an oath-sworn Messiah.",
-          "Because Levitical priests routinely served as standing military generals in battle.",
-          "Because the book of Hebrews abolished Melchizedek's order in favor of Aaron's sons.",
+          "David dissolved priestly roles upon entering Jerusalem.",
+          "Torah split king and priest, joined in Messiah.",
+          "Levites routinely commanded royal armies during siege.",
+          "Hebrews later shifted Melchizedek back toward Aaron.",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Hebrews 7:20–25",
         explanation:
-          "Kings from Judah dared not approach the incense altar (cf. 2 Chr 26); only an oath-sworn priest in Melchizedek's older order permanently unites both offices in Jesus.",
+          "Because Mosaic law separated Judah's throne from Levi's altar (cf. 2 Chr 26), only an oath-sworn priest after Melchizedek's order unites both offices in Jesus (Heb 7:20–25).",
       },
       {
         prompt:
           "How does Paul draw on the two-stage grammar of Psalm 110:1 in 1 Corinthians 15:25?",
         options: [
-          "By claiming Christ refuses to begin reigning until the very end of human history.",
-          "By treating enemies as an allegorical picture of ancient Israel's harvest seasons.",
-          "By showing Christ is already seated and reigning right now, progressively placing every enemy—including death—under His feet.",
-          "By replacing Psalm 110's royal scepter entirely with Greek philosophical virtue.",
+          "Christ delays reigning entirely until history concludes.",
+          "Enemies signify abstract seasonal hurdles inside Israel.",
+          "Christ reigns now, steadily placing foes under His feet.",
+          "Paul trades Davidic scepter imagery for Stoic virtue.",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "1 Corinthians 15:25",
         explanation:
-          "The imperative 'Sit at My right hand' establishes present enthronement while the footstool clause unfolds across history until death itself is defeated.",
+          "In 1 Corinthians 15:25, 'Sit at My right hand' establishes present enthronement while the footstool clause unfolds until death itself is defeated.",
       },
     ],
     reflectionPrompt:
@@ -742,46 +742,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "What urgent meaning lies inside the Hebrew imperative behind 'Hosanna' (hôšîʿāh nnāʾ, Ps 118:25)?",
         options: [
-          "A formal liturgical command inviting priests to lock the outer temple gates.",
-          "A desperate yet hopeful plea meaning 'Please, save us right now!' combining yāšaʿ with the entreaty particle nāʾ.",
-          "A victory slogan celebrating King David's defeat of the Philistine garrison.",
-          "A Hebrew agricultural blessing asking for calm weather during barley harvest.",
+          "A formal cue directing priests to bar the outer gates.",
+          "An urgent plea meaning please save us right now.",
+          "A battle shout marking victory over Philistine forces.",
+          "A seasonal wish asking mild skies for barley harvest.",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Mark 11:9–10",
         explanation:
-          "Far from polite cheering, Palm Sunday's 'Hosanna!' echoed Psalm 118:25's raw cry for immediate rescue—answered supremely five days later at the cross.",
+          "Behind Palm Sunday's 'Hosanna' stands hôšîʿāh nnāʾ (Ps 118:25)—a raw, hopeful plea for immediate rescue combining yāšaʿ with the entreaty particle nāʾ (Mark 11:9–10).",
       },
       {
         prompt:
           "How do Matthew 21:42, Acts 4:11, and 1 Peter 2:7 all harness the irony of Psalm 118:22?",
         options: [
-          "They show that humanity's rejection of Jesus did not ruin God's plan—instead, God made the rejected One the decisive Cornerstone.",
-          "They argue that Herod's massive Jerusalem temple walls needed immediate architectural repairs.",
-          "They restrict the stone metaphor exclusively to Old Testament kings prior to the exile.",
-          "They treat the builders' rejection as a permanent obstacle ending God's covenant promises.",
+          "God makes the rejected Messiah the decisive cornerstone.",
+          "They critique Herod's masonry across outer temple walls.",
+          "They limit the image strictly to pre-exilic monarchs.",
+          "They treat human rejection as ending covenant promises.",
         ],
         correctIndex: 0,
         kind: "typology",
         connectionRef: "Acts 4:10–12",
         explanation:
-          "Every New Testament author reading Psalm 118:22 marvels at God's upside-down architecture: the tossed-aside Messiah holds the entire new temple together.",
+          "Matthew 21:42, Acts 4:10–12, and 1 Peter 2:7 all highlight God's upside-down architecture: the builders' discarded stone anchors the entire new temple.",
       },
       {
         prompt:
           "What dual nuance does Hebrew rōʾš pinnāh ('head of the corner', H7218 + H6438) preserve across ancient translations?",
         options: [
-          "Either a decorative garden statue or a polished silver plaque above the gate.",
-          "A temporary scaffolding beam removed once the outer walls dried.",
-          "A simple doorway step worn smooth by generations of entering pilgrims.",
-          "Either the load-bearing foundation cornerstone squaring the walls or the crowning keystone locking an arch.",
+          "An ornamental statue or silver plaque over the porch.",
+          "A temporary timber prop cleared once mortar hardened.",
+          "A worn entrance threshold smoothing pilgrim footsteps.",
+          "Either foundation cornerstone or crowning capstone.",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "1 Peter 2:6–7",
         explanation:
-          "Both corner foundation stone and archway capstone highlight the single indispensable stone without which the whole house collapses.",
+          "Rōʾš pinnāh (H7218 + H6438) supports both load-bearing cornerstone and locking keystone—each denoting the single indispensable stone (1 Pet 2:6–7).",
       },
     ],
     reflectionPrompt:
@@ -907,46 +907,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which Old Testament craft illuminates David's choice of the rare verb ruqqamtî (rāqam, H7551) in Psalm 139:15?",
         options: [
-          "Carving monumental stone obelisks along royal desert highways.",
-          "Forging iron plowshares and bronze spears inside military foundries.",
-          "Embroidering multicolored curtains and priestly sashes for the Tabernacle in Exodus 26–28.",
-          "Baking daily barley loaves inside village courtyard clay ovens.",
+          "Carving royal inscriptions along desert caravan roads.",
+          "Forging spearheads inside Judah's palace foundries.",
+          "Embroidering Tabernacle curtains and priestly sashes.",
+          "Baking daily loaves inside courtyard clay ovens.",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Exodus 26:36–37",
         explanation:
-          "Rāqam occurs only 9× in Scripture, predominantly describing ornate Tabernacle textiles—framing human formation in the womb as sacred sanctuary artistry.",
+          "Rāqam (H7551) appears only nine times in Scripture, chiefly for ornate Tabernacle textiles (Exod 26:36–37)—framing womb formation as sacred sanctuary artistry.",
       },
       {
         prompt:
           "What does the Old Testament hapax legomenon gōlem (H1564) literally describe in Psalm 139:16?",
         options: [
-          "A finished silver coin stamped with the king's official royal profile.",
-          "A heavy leather scroll case protecting Torah manuscripts during travel.",
-          "A watchtower bell rung by sentries whenever enemies approach at dusk.",
-          "An unformed, rolled-up embryonic form already treasured by God's eyes before one day unfolds.",
+          "A minted coin stamped with royal dynasty emblems.",
+          "A leather case sheltering scrolls during travel.",
+          "A watchman's horn sounded across dusk ramparts.",
+          "An unformed embryo treasured under God's watchful eyes.",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "Jeremiah 1:5",
         explanation:
-          "Appearing only once in the Hebrew Bible (from the root 'to fold/roll up'), gōlem affirms God's intimate attention from the very earliest stage of life.",
+          "The hapax gōlem (H1564, 'folded/rolled up') affirms God's intimate attention from the earliest stage of human life (cf. Jer 1:5).",
       },
       {
         prompt:
           "How does pairing ḥāqar ('searched/mined', H2713) with yāḏaʿ ('known', H3045) shape the tone of Psalm 139:1–12?",
         options: [
-          "It portrays God as an angry prosecutor spying only to trap believers in minor errors.",
-          "It unites exhaustive knowledge with covenant intimacy, reassuring worshipers that even midnight darkness cannot hide them from God's care.",
-          "It limits God's knowledge strictly to spoken words rather than unspoken thoughts.",
-          "It teaches that fleeing to Sheol or across the sea temporarily blocks God's presence.",
+          "It depicts anxious scrutiny aiming to expose missteps.",
+          "It pairs total knowledge with comforting covenant care.",
+          "It restricts awareness solely to audible vocal prayers.",
+          "It hints deep Sheol briefly shields hidden thoughts.",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Psalm 139:12",
         explanation:
-          "David's response to God's searching is comfort, not terror—concluding that even darkness shines like daylight under the Weaver's loving gaze.",
+          "Joining ḥāqar ('searched/mined', H2713) with yāḏaʿ ('known', H3045) yields reassurance rather than terror: even midnight darkness shines like day under God's gaze (Ps 139:12).",
       },
     ],
     reflectionPrompt:
@@ -1064,46 +1064,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Which converging ancient manuscript witnesses restored the missing Nûn (נ) acrostic line in Psalm 145:13b?",
         options: [
-          "Dead Sea Scroll 11QPsᵃ (Cave 11, 1956), supported by the Greek Septuagint and Syriac Peshitta.",
-          "The Silver Amulets of Ketef Hinnom paired with the Siloam Tunnel inscription.",
-          "A single medieval Latin hymnbook discovered inside Rome with zero Hebrew parallels.",
-          "The Tel Dan Stele alongside the Moabite Mesha Stone from the ninth century BC.",
+          "Dead Sea Scroll 11QPsᵃ, supported by LXX and Peshitta.",
+          "Ketef Hinnom amulets paired with the Siloam inscription.",
+          "A lone medieval Latin psalter lacking Hebrew support.",
+          "The Tel Dan Stele alongside Moab's Mesha inscription.",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Psalm 145:13",
         explanation:
-          "Comparing MT, DSS 11QPsᵃ, LXX, and Peshitta confirms the authentic Nûn verse dropped via probable scribal eye-skip in most medieval Hebrew copies.",
+          "Converging witnesses—Cave 11's 11QPsᵃ (1956), the Greek Septuagint, and Syriac Peshitta—restore Psalm 145:13b's missing Nûn line dropped by probable eye-skip in most medieval Hebrew copies.",
       },
       {
         prompt:
           "Why is the restored opening word neʾĕmān (H539) so meaningful alongside verses 13a and 14?",
         options: [
-          "It introduces a sudden shift predicting the permanent end of God's kingdom.",
-          "From the root ʾāman ('Amen!'), it bridges God's everlasting kingdom (Mêm) and His upholding grace for all who fall (Sāmeḵ).",
-          "It names a geographic valley near Qumran where pilgrims camped for Passover.",
-          "It restricts God's kindness exclusively to sinless angels rather than fallen humans.",
+          "It signals an abrupt halt concluding Davidic monarchy.",
+          "Rooted in ʾāman, it links eternal reign to upholding grace.",
+          "It recalls a Judean valley linked to pilgrim festivals.",
+          "It restricts divine fidelity mainly to unfallen beings.",
         ],
         correctIndex: 1,
         kind: "hermeneutics",
         connectionRef: "Hebrews 10:23",
         explanation:
-          "Everlasting kingdom + faithful words + upholding hands form an unbroken three-step promise: the God who reigns forever can be trusted to catch you.",
+          "Neʾĕmān (H539) bridges God's everlasting kingdom (Mêm) with His hands catching all who stumble (Sāmeḵ)—echoed in Hebrews 10:23.",
       },
       {
         prompt:
           "Which foundational Old Testament creed does David place at verse 8 to define the King celebrated across Psalm 145?",
         options: [
-          "The Ten Commandments engraved on Mount Sinai regarding Sabbath rest.",
-          "Deuteronomy's royal regulations forbidding kings from multiplying horses.",
-          "Exodus 34:6—gracious, compassionate, slow to anger, and abounding in loving devotion.",
-          "Leviticus's purification checklist for diagnosing skin diseases inside camp.",
+          "Sinai's Decalogue statutes centering on Sabbath rest.",
+          "Deuteronomy's king-law limiting royal chariot horses.",
+          "Exodus 34:6's credo of compassion and steadfast love.",
+          "Leviticus's procedures examining bodily skin impurity.",
         ],
         correctIndex: 2,
         kind: "connection",
         connectionRef: "Exodus 34:6",
         explanation:
-          "By quoting Exodus 34:6 and immediately expanding compassion to 'all He has made' (v. 9), David anchors universal kingship inside mercy.",
+          "Quoting Exodus 34:6 at verse 8 and expanding compassion to 'all He has made' (v. 9), David anchors God's universal kingship inside tender mercy.",
       },
     ],
     reflectionPrompt:
@@ -1220,46 +1220,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "How did the Greek Septuagint translation of Proverbs 8:22 fuel the fourth-century Arian controversy?",
         options: [
-          "It omitted verse 22 completely, causing church leaders to debate whether Proverbs belonged in Scripture.",
-          "It inserted the Roman name of Emperor Constantine directly inside Solomon's creation poem.",
-          "It replaced the noun 'LORD' with an Egyptian sun-god title borrowed from Heliopolis.",
-          "It rendered Hebrew qānāh ('possess/acquire') with Greek ektisen ('created'), which Arius used to argue the Son was a created being.",
+          "It dropped verse 22, clouding canonical wisdom claims.",
+          "It imported Roman imperial titles into the creation hymn.",
+          "It replaced YHWH's name with an Egyptian solar epithet.",
+          "It translated qānāh as ektisen, fueling Arian debate.",
         ],
         correctIndex: 3,
         kind: "context",
         connectionRef: "John 1:1–3",
         explanation:
-          "Later Greek revisions (Aquila, Symmachus, Theodotion) restored ektēsato ('possessed/acquired'), aligning with Proverbs 8's poetic imagery and John 1's unambiguous eternal Logos.",
+          "Rendering qānāh ('possess/acquire') with Greek ektisen ('created') enabled Arius to argue the Son was created; later revisions (Aquila, Symmachus, Theodotion) restored ektēsato, matching John 1:1–3.",
       },
       {
         prompt:
           "What two plausible scholarly meanings shine behind the rare noun ʾāmôn (H525, occurring only twice in the OT) in Proverbs 8:30?",
         options: [
-          "Either 'master craftsman/architect' (cf. Akkadian ummânu) or 'cherished child/nursling' playing at God's side.",
-          "Either 'desert fortress' or 'heavy bronze shield' protecting Zion's temple gate.",
-          "Either 'scroll ink' or 'carved ivory pen' used by Solomon's court scribes.",
-          "Either 'harvest tithe' or 'grain bin' measured during Israel's autumn feasts.",
+          "Either master craftsman or cherished child at God's side.",
+          "Either fortified stronghold or bronze gate barrier.",
+          "Either dark ink pigment or carved scribe stylus.",
+          "Either autumn tithe measure or sealed harvest bin.",
         ],
         correctIndex: 0,
         kind: "hermeneutics",
         connectionRef: "Proverbs 3:19–20",
         explanation:
-          "Both nuances harmonize remarkably with the surrounding verses—drafting boundaries (vv. 27–29) and rejoicing exuberantly in God's presence (vv. 30–31).",
+          "ʾĀmôn (H525) plausibly evokes either 'master architect' (cf. Akkadian ummânu) or 'cherished child/nursling'—both fitting Wisdom's design role and delight in Proverbs 8:30–31.",
       },
       {
         prompt:
           "What surprisingly specific target crowns Wisdom's joy at the climax of Proverbs 8:31?",
         options: [
-          "Vast emptiness stretching beyond the outermost stars of the night sky.",
-          "Humanity ('the sons of men')—the crowning objects of God's delight inside the inhabited world.",
-          "Silent mountain peaks untouched forever by human feet or cities.",
-          "Golden temple vessels stored safely beneath Solomon's inner sanctuary.",
+          "Silent reaches curving past the outermost star fields.",
+          "Humanity, crowning God's delight in the inhabited world.",
+          "Untouched mountain summits beyond mortal reach or song.",
+          "Sacred temple vessels secured inside Zion's sanctum.",
         ],
         correctIndex: 1,
         kind: "connection",
         connectionRef: "Colossians 1:15–17",
         explanation:
-          "From start to finish, biblical creation aims at relational delight—God's joy centering on people, ultimately fulfilled when the Word becomes flesh.",
+          "At Proverbs 8:31's climax, Wisdom delights specifically in 'the sons of men'—pointing forward to the incarnate Word dwelling among us (Col 1:15–17).",
       },
     ],
     reflectionPrompt:
@@ -1376,46 +1376,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does flattening Hebrew heḇel (H1892) exclusively to 'meaningless' risk distorting Ecclesiastes 1:2?",
         options: [
-          "Because heḇel literally denotes 'heavy granite' signifying permanent stability.",
-          "Because heḇel originally referred strictly to unpaid royal debts inside Jerusalem.",
-          "Because heḇel literally means 'vapor, smoke, or fleeting breath'—warning life is brief and ungraspable, not worthless.",
-          "Because the book only uses heḇel one single time before dropping it completely.",
+          "It literally names dense stone conveying permanence.",
+          "It mainly denotes unpaid royal debts within Jerusalem.",
+          "It means vapor or fleeting breath, not sheer worthlessness.",
+          "It surfaces just once before yielding to wisdom terms.",
         ],
         correctIndex: 2,
         kind: "hermeneutics",
         connectionRef: "James 4:14",
         explanation:
-          "Breath and morning mist are real and precious—they simply cannot be trapped in a fist or treated as permanent net surplus.",
+          "Heḇel (H1892) portrays smoke, mist, or breath (cf. Jas 4:14): real and precious, yet brief and impossible to trap inside a clenched fist.",
       },
       {
         prompt:
           "What precise meaning does Ecclesiastes' signature noun yiṯrôn (H3504, appearing 10× solely in this book) carry in verse 3?",
         options: [
-          "Secret magical insight unlocked through chanting ancient Babylonian incantations.",
-          "Net surplus or lasting profit left standing in your hands after death clears the ledger.",
-          "Simple emotional enjoyment felt during an ordinary afternoon meal with friends.",
-          "Physical stamina gained from working long hours under the hot Judean sun.",
+          "Hidden esoteric lore unlocked by formal incantations.",
+          "Net surplus left standing once death clears the ledger.",
+          "Simple contentment shared over ordinary daily meals.",
+          "Vigorous stamina gained working long sunny seasons.",
         ],
         correctIndex: 1,
         kind: "context",
         connectionRef: "Ecclesiastes 12:13–14",
         explanation:
-          "Qoheleth distinguishes joyful daily gifts from permanent net gain ('yiṯrôn')—exposing why earthly legacies cannot beat death on their own.",
+          "Appearing 10× solely in Ecclesiastes, yiṯrôn (H3504) asks what lasting net profit outlasts mortality—pointing forward to the final reckoning in 12:13–14.",
       },
       {
         prompt:
           "How does Paul connect Ecclesiastes 1:2 directly to the gospel's cosmic future in Romans 8:20–21?",
         options: [
-          "He tells Christians to abandon physical work entirely because nothing ever improves.",
-          "He claims Ecclesiastes was mistaken about creation ever feeling frustration or decay.",
-          "He limits resurrection hope strictly to invisible thoughts rather than material earth.",
-          "He uses mataiotēs (the Septuagint word for heḇel) to declare creation's futility will be liberated into the glory of God's children.",
+          "He urges believers to drop ordinary labor completely.",
+          "He corrects Qoheleth's somber reading of natural decay.",
+          "He limits final hope strictly to disembodied thought.",
+          "He echoes mataiotēs, announcing creation's liberation.",
         ],
         correctIndex: 3,
         kind: "connection",
         connectionRef: "Romans 8:20–21",
         explanation:
-          "The gospel does not deny Ecclesiastes' honesty about vapor—it answers mataiotēs with resurrection hope liberating the whole cosmos.",
+          "Using mataiotēs (LXX's word for heḇel), Romans 8:20–21 does not deny futility—it announces creation's liberation into the glory of God's children.",
       },
     ],
     reflectionPrompt:
@@ -1532,46 +1532,46 @@ export const SCHOLAR_DEEP_ERA_5B: Record<string, ScholarDeepUpgrade> = {
         prompt:
           "Why does Song of Songs 8:6 spark intense textual curiosity across the Aleppo Codex, Ben Naphtali manuscripts, and the Septuagint?",
         options: [
-          "Because verse 6 preserves šalhēḇeṯ-yāh ('flame of YAH' / 'fiercest blaze'), the sole explicit Yahwistic element inside the Song, which LXX smoothed to 'its flames.'",
-          "Because the Septuagint inserted an extra chapter praising Solomon's fleet of ships from Tarshish.",
-          "Because medieval scribes deleted the entire closing verses of chapter 8 to shorten synagogue readings.",
-          "Because Ben Asher manuscripts translated verse 6 from Aramaic trade documents rather than Hebrew.",
+          "Hebrew preserves šalhēḇeṯ-yāh; LXX smoothed the -yāh.",
+          "LXX adds an extra stanza honoring Solomon's sea fleet.",
+          "Scribes shortened chapter 8 to fit synagogue cycles.",
+          "Ben Asher adopts Aramaic trade idioms for the line.",
         ],
         correctIndex: 0,
         kind: "context",
         connectionRef: "Song of Songs 8:6",
         explanation:
-          "Both Hebrew traditions preserve the -yāh ending—whether rendered as a divine superlative ('fiercest blaze') or source ('flame of YAH')—capturing love's God-lit intensity.",
+          "Both Hebrew manuscript traditions retain -yāh—read either as a superlative ('fiercest blaze') or source ('flame of YAH')—whereas LXX rendered it broadly as 'its flames.'",
       },
       {
         prompt:
           "What ancient Near Eastern background sharpens the daring claim that love is 'as strong as death (māweṯ)' in Song 8:6?",
         options: [
-          "Egyptian farming manuals guaranteeing double grain harvests after every summer flood.",
-          "Assyrian siege records celebrating wooden chariots crossing high mountain passes.",
-          "Babylonian tax codes charging hefty fines for broken pottery inside royal granaries.",
-          "Ugaritic poetry portraying Mot (Death) as an insatiable underworld force swallowing rivals unchallenged.",
+          "Egyptian manuals assuring twin harvests after floods.",
+          "Assyrian chronicles praising chariots in highland passes.",
+          "Babylonian codes setting fines for shattered jars.",
+          "Ugaritic poetry naming Mot as insatiable Death.",
         ],
         correctIndex: 3,
         kind: "hermeneutics",
         connectionRef: "Romans 8:38–39",
         explanation:
-          "Against a cultural world that treated Death (Mot) as unbeatable, placing covenant love in the ring opposite māweṯ and šǝʾôl is breathtakingly bold.",
+          "In a world picturing Mot (Death) as an unbeatable underworld power, Song 8:6's claim that love stands 'as strong as māweṯ' rings breathtakingly bold (cf. Rom 8:38–39).",
       },
       {
         prompt:
           "How should Christians hold both the plain literal meaning and the canonical echo of Song of Songs 8:6–7 together?",
         options: [
-          "Erase literal human love completely so the Song becomes only a coded prophecy about temple pillars.",
-          "Treat the Song strictly as secular tavern songs completely unrelated to God's faithful covenant character.",
-          "Honor its genuine celebration of faithful human love first, while seeing its Death-defying flame ultimately realized in Christ's love (Romans 8:38–39).",
-          "Argue that wealthy donors can purchase lasting forgiveness just as verse 7 supposedly recommends.",
+          "Replace human love with pure temple allegory alone.",
+          "Read it as tavern lyrics unrelated to covenant love.",
+          "Honor human love first, echoed in Christ's love.",
+          "Assume rich gifts secure forgiveness as verse 7 notes.",
         ],
         correctIndex: 2,
         kind: "typology",
         connectionRef: "Romans 8:38–39",
         explanation:
-          "Sound interpretation preserves the beauty of married covenant love on earth while marveling at how Jesus alone literally outlasts Death and mighty waters.",
+          "Sound exegesis celebrates literal married love first while marveling that its Death-defying intensity finds ultimate fulfillment in Christ's love (Rom 8:38–39).",
       },
     ],
     reflectionPrompt:

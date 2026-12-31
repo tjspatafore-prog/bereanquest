@@ -42,15 +42,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What does **Granville Sharp's Greek Rule** prove inside *tou megalou theou kai sōtēros hēmōn Iēsou Christou* (Titus 2:13)?",
-        options: ["Two different beings", "**Because *one* article *tou* governs both singular personal nouns joined by *kai*, both refer to *one Person: Jesus Christ.* **", "A scribal error", "Poetic exaggeration"],
+        options: ["It distinguishes two separate divine beings side by side", "One article names Jesus both God and Savior", "A scribal error merged two unrelated closing blessings", "Poetic exaggeration flatters an honored human teacher"],
         correctIndex: 1,
-        explanation: "The identical pattern also lights up **2 Peter 1:1** (*'our God and Savior Jesus Christ'*).",
+        explanation: "By Granville Sharp's Rule (article–noun–kai–noun for singular, personal, non-proper nouns), Titus 2:13 identifies one Person: 'our great God and Savior, Jesus Christ' (cf. 2 Pet 1:1).",
       },
       {
         prompt: "What surprising job does **grace** (*charis*) perform in Titus 2:12?",
-        options: ["Excuses rebellion", "**Acts as a *tutor/trainer* (*paideuousa*) teaching us to say no to ungodliness.**", "Sleeps until heaven", "Replaces Christ"],
+        options: ["Excuses lingering rebellion under a soft mercy policy", "Trains believers like a coach to renounce ungodliness", "Suspends moral change until heaven finally arrives", "Replaces Christ's finished cross with renewed striving"],
         correctIndex: 1,
-        explanation: "True grace never lowers the bar—it *empowers* delighted holiness.",
+        explanation: "Greek paideuousa ('tutoring / training') in Titus 2:12 reveals grace never lowers the bar—it coaches and empowers delighted holiness.",
       },
     ],
     reflectionPrompt: "Do you listen to *grace* as a loving coach (*paideuousa*)—not just a fire escape?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What are the **only two places** in the entire New Testament where *palingenesia* ('regeneration / re-genesis') appears?",
-        options: ["Mark 1 & Acts 2", "**Matthew 19:28 (*cosmic renewal*) and Titus 3:5 (*personal rebirth by the Spirit*).**", "Romans 1 & James 1", "John 1 & Jude 1"],
+        options: ["Mark 1 launching Galilee and Acts 2 at Pentecost", "Matthew 19:28 and Titus 3:5, cosmic and personal", "Romans 1 announcing faith and James 1 naming trials", "John 1 praising the Word and Jude 1 guarding truth"],
         correctIndex: 1,
-        explanation: "Every born-again heart is a *miniature preview* of the New Heaven & New Earth.",
+        explanation: "Greek palingenesia ('re-genesis / rebirth') occurs solely in Matthew 19:28 (cosmic renewal) and Titus 3:5 (personal rebirth by the Spirit)—each heart previews New Creation.",
       },
       {
         prompt: "What tender Greek virtue-word in Titus 3:4 gave English the word *'philanthropy'*?",
-        options: ["*Dikaiosynē*", "***Philanthrōpia* ('God's kindness & deep love for humanity').**", "*Katakrima*", "*Skandalon*"],
+        options: ["Dikaiosynē, emphasizing strict courtroom righteousness", "Philanthrōpia, God's deep kindness and love for humanity", "Katakrima, naming judicial condemnation against sin", "Skandalon, describing a stumbling stone in the path"],
         correctIndex: 1,
-        explanation: "God doesn't rescue humanity holding His nose—He overflows with *philanthrōpia.*",
+        explanation: "Titus 3:4 uses philanthrōpia (root of 'philanthropy'), applied to God uniquely here—showing He overflows with generous love for broken humanity.",
       },
     ],
     reflectionPrompt: "Do you picture God giving the Spirit *reluctantly drop-by-drop*, or *exēcheen plousiōs* ('richly poured out')?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What does the runaway slave's Greek name *Onēsimos* literally mean, powering Paul's pun in v. 11?",
-        options: ["Swift", "**'Useful / Beneficial' (once *useless*, now *genuinely useful*.)**", "Small", "Royal"],
+        options: ["Swift, contrasting slow footsteps with speedy service", "Useful, once useless and now genuinely beneficial", "Small, emphasizing humble rank inside Philemon's home", "Royal, mocking Roman pretensions of household power"],
         correctIndex: 1,
-        explanation: "Grace turns runaways into *beloved brothers* and *useful* partners.",
+        explanation: "Philemon 1:11 builds a triple Greek pun around Onēsimos ('useful'): once achrēstos ('useless'), now euchrēstos ('doubly useful,' echoing Christos).",
       },
       {
         prompt: "What stunning Gospel doctrine jumps straight off Paul's signed line *touto emoi elloga* ('charge it to my account', v. 18)?",
-        options: ["Asceticism", "**Substitution & *imputation*—taking another person's debt squarely onto one's own ledger.**", "Karma", "Blind fate"],
+        options: ["Strict asceticism repaying personal debt through fasting", "Substitution and imputation, taking debt on oneself", "Moral karma automatically balancing old injuries over time", "Blind fate overruling Roman household legal contracts"],
         correctIndex: 1,
-        explanation: "What Paul did for *Onesimus*, **Jesus did infinitely for *us.***",
+        explanation: "Greek touto emoi elloga ('charge it to my account,' Phil 1:18; cf. Rom 5:13) replays Calvary in miniature—Paul absorbs Onesimus's debt just as Christ absorbed ours.",
       },
     ],
     reflectionPrompt: "Who needs you to absorb a cost or extend *'welcome him as Christ'* grace this week?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What ancient everyday craft supplies the vivid metaphor behind *charaktēr* (Hebrews 1:3)?",
-        options: ["Weaving linen", "**A metal die/signet stamping an *exact mirror imprint* onto wax or coins.**", "Baking bread", "Carving ships"],
+        options: ["Weaving fine linen curtains matching tabernacle blue", "A die or signet stamping an exact mirror imprint", "Baking flat barley loaves over heated clay stones", "Carving sturdy merchant ships from Lebanese cedar"],
         correctIndex: 1,
-        explanation: "Every contour of God's nature (*hypostasis*) shines identically in Jesus.",
+        explanation: "Minting dies struck coins leaving a microscopic mirror (charaktēr) of the original—showing Jesus bears the exact imprint of God's very essence (hypostasis).",
       },
       {
         prompt: "Why is *ekathisen* (**'He sat down'** at God's right hand) so shocking against Old Testament temple furniture?",
-        options: ["Kings never sit", "**The Tabernacle & Temple contained *zero chairs*—Jesus sat down because His one sacrifice *finished* sin's bill.**", "Angels stood behind Him", "Priests sat on stools"],
+        options: ["Ancient kings traditionally stood throughout throne audiences", "No temple chair existed; sitting proves sin's bill finished", "Angels stood behind Him awaiting priestly substitution", "Levitical priests routinely rested upon gilded stools"],
         correctIndex: 1,
-        explanation: "Daily blood ended forever—our High Priest *is seated*.",
+        explanation: "Neither the Tabernacle nor the Temple contained a chair because animal sacrifices never ended—Jesus sat down (ekathisen) because His one offering finished the work.",
       },
     ],
     reflectionPrompt: "How does picturing your High Priest **seated**—mission finished!—quiet anxious striving today?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What heartwarming Greek root picture lives inside *boēthēsai* ('able to help', Hebrews 2:18)?",
-        options: ["Sending a letter", "***Boē* ('cry for help') + *theō* ('RUN')—sprinting straight to the sound of a cry.**", "Building a fence", "Waiting quietly"],
+        options: ["Dispatching a sealed letter offering calm distant advice", "Boē plus theō, sprinting straight toward a cry for help", "Erecting a protective fence separating vulnerable camps", "Waiting silently outside gates until hardship subsides"],
         correctIndex: 1,
-        explanation: "Temptation triggers a *sprint*, never a lecture, from your High Priest.",
+        explanation: "Greek boētheō fuses boē ('cry / scream for help') and theō ('run')—picturing our High Priest sprinting to the sound of temptation's cry (Heb 2:18).",
       },
       {
         prompt: "What two essential traits qualify Jesus as our High Priest in Hebrews 2:17?",
-        options: ["Wealthy & distant", "**Merciful (*eleēmōn*) AND faithful (*pistos*).**", "Strict & silent", "Tall & royal"],
+        options: ["Wealthy enough to fund gifts and distant from struggle", "Merciful to feel pain and faithful to hold every case", "Strict in legal oversight and silent during heavy grief", "Stately in stature and descended from royal Judean kings"],
         correctIndex: 1,
-        explanation: "Mercy loves us deeply; faithfulness holds us securely.",
+        explanation: "Hebrews 2:17 grounds Christ's priesthood in two essential traits: eleēmōn ('merciful') to sympathize deeply, and pistos ('faithful') never to drop a single case.",
       },
     ],
     reflectionPrompt: "What temptation feels heavy today—and have you actually *cried out* so *boētheō* springs into action?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle upgrade happens when Hebrews 4:9 switches from *katapausis* to *sabbatismos*?",
-        options: ["Just sleeping longer", "**From general *rest* to a joyous *Sabbath-celebration rest* sharing God's own delight.**", "Strict silence rule", "New calendar day"],
+        options: ["Simply sleeping longer after grueling manual labor", "From general rest to joyous Sabbath-celebration rest", "A stricter rule mandating unbroken weekly silence", "A new calendar day replacing Israel's seventh day"],
         correctIndex: 1,
-        explanation: "Joshua gave Canaan land; Jesus gives *true eternal Sabbath-keeping.*",
+        explanation: "Coined noun sabbatismos (Heb 4:9) elevates ordinary katapausis ('rest') into celebratory Sabbath-keeping sharing God's own completed delight.",
       },
       {
         prompt: "What English word descends from *kritikos* ('discerning', Heb 4:12)—and how does it flip normal reading?",
-        options: ["*Criteria*", "**'Critic'—instead of *us* critiquing the text, God's living Word *dissects & evaluates our hearts*.**", "*Crypt*", "*Crown*"],
+        options: ["Criteria, listing impersonal measures for exam grading", "Critic; instead of us judging text, Word examines us", "Crypt, depicting hidden chambers buried beneath altars", "Crown, honoring winners of ancient scholarly debates"],
         correctIndex: 1,
-        explanation: "Read humbly—let the **Surgeon's blade** uncover motives only to heal them.",
+        explanation: "Hebrews 4:12 reverses normal reading using kritikos (root of 'critic'): we don't sit dissecting the Bible—God's living Word lovingly operates on our hearts.",
       },
     ],
     reflectionPrompt: "Where are you resisting the Surgeon's gentle *machaira*—when He's really clearing space for *sabbatismos*?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Greek compound *parrhēsia* (*pan* + *rhēsis*, 'confidence/boldness') in Heb 4:16 literally mean?",
-        options: ["Loud shouting", "**'Saying *everything* / open, fearless honesty' before the King.**", "Whispered poetry", "Legal jargon"],
+        options: ["Unrestrained shouting commanding attention across courts", "Saying everything freely with fearless honesty before God", "Whispered poetic formulas protecting royal etiquette", "Technical courtroom jargon reserved for trained advocates"],
         correctIndex: 1,
-        explanation: "No plastic church masks needed—you can *say everything* at the Throne of Grace.",
+        explanation: "Democratic compound parrhēsia (pan + rhēsis, 'say all') invites believers to drop masks and speak openly at the Throne of Grace without terror.",
       },
       {
         prompt: "Why does *without sin* make Jesus **MORE** sympathetic to temptation—not less?",
-        options: ["It doesn't", "**Because giving in *stops* temptation's pressure early—only someone who *never* caves feels its 100% full weight.**", "He didn't feel tired", "Angels blocked pain"],
+        options: ["Being sinless prevents noticing the pull of desire", "Never caving lets Him feel temptation's full weight", "Physical exhaustion never weighed down His human frame", "Attending angels muted the sharpest moments of pain"],
         correctIndex: 1,
-        explanation: "C. S. Lewis's famous insight shines straight off Heb 4:15.",
+        explanation: "Giving in stops temptation's pressure early; because Jesus never yielded once, He felt 100% of temptation's full weight—deepening His compassion (Heb 4:15).",
       },
     ],
     reflectionPrompt: "What honest sentence have you been holding back that *parrhēsia* invites you to say to God right now?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What vital ancient harbor duty describes *prodromos* ('forerunner', Hebrews 6:20)?",
-        options: ["Harbor tax clerk", "**The *lead rowboat* carrying a big ship's anchor rope safely past reefs into the calm inner harbor.**", "Lighthouse cleaner", "Sail patcher"],
+        options: ["A port clerk tallying incoming merchant cargo tariffs", "The lead boat carrying anchor rope into calm harbor", "A tower keeper polishing oil lanterns on rocky capes", "A dockhand patching frayed canvas sails between voyages"],
         correctIndex: 1,
-        explanation: "Where Jesus *went*, He pulled our cable *straight behind Him.*",
+        explanation: "In ancient navies, the prodromos was the small lead rowboat carrying a vessel's heavy anchor line across reefs into harbor—Jesus pulled our hope safe behind the veil.",
       },
       {
         prompt: "What two unbreakable things guarantee God's hope in Hebrews 6:18?",
-        options: ["Sun & moon", "**God's *promise* AND God's *sworn oath*—making lying *adynaton* (impossible).**", "Gold & marble", "Law & kings"],
+        options: ["Sun and moon cycling steadily through appointed seasons", "God's promise and His sworn oath, making lying impossible", "Refined temple gold and quarried white marble pillars", "Moses' stone law tablets and David's enduring dynasty"],
         correctIndex: 1,
-        explanation: "He added an *oath* strictly for *our* anxious comfort—zero chance of default.",
+        explanation: "Hebrews 6:18 stacks God's promise plus His oath (Gen 22:16) as double steel locking in adynaton—it is impossible for God to lie or default.",
       },
     ],
     reflectionPrompt: "When waves rock your week, what concrete promise helps you *feel the tension on the rope* anchored inside the veil?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What dual meaning packs inside *eis to panteles* ('to the uttermost', Hebrews 7:25)?",
-        options: ["Loudly & publicly", "**Both *completely* (all the way, zero gap) AND *permanently* (forevermore).**", "Only early & late", "Rich & poor"],
+        options: ["Loudly before crowds and publicly across every province", "Both completely with zero gap and permanently forever", "Early during youth and late approaching life's close", "Equally for wealthy patrons and humble village poor"],
         correctIndex: 1,
-        explanation: "He never saves 90% and leaves you stranded—*100% forever.*",
+        explanation: "Greek eis to panteles carries twin force in Hebrews 7:25: depth (100% completely) and duration (forevermore), backed by Jesus' unending intercession.",
       },
       {
         prompt: "What recurring signature word in Hebrews (e.g, 7:27, 9:12, 10:10) shatters repeated sacrifices forever?",
-        options: ["*Pollakis* ('often')", "***Ephapax* ('ONCE FOR all').**", "*Palai* ('long ago')", "*Mikron* ('little')"],
+        options: ["Pollakis, noting frequently repeated altar offerings", "Ephapax, meaning once for all without repetition", "Palai, pointing back toward ancient patriarchal vows", "Mikron, describing a brief interval before return"],
         correctIndex: 1,
-        explanation: "No priest dies to pass the baton; no offering repeats tomorrow.",
+        explanation: "A signature drumbeat across Hebrews (7:27, 9:12, 10:10), ephapax ('once for all') closes the curtain on thousands of repeated Levitical sacrifices forever.",
       },
     ],
     reflectionPrompt: "How does picturing Jesus *actively praying for you right this minute* lighten your shoulders?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What vital contrast separates Levitical blood from Christ's blood in Hebrews 9:13–14?",
-        options: ["Price only", "**Animal blood cleansed *outer ceremonial flesh*; Christ's blood cleanses the *inner conscience* from dead works.**", "Color", "Timing only"],
+        options: ["Chiefly the silver market price paid for each bull", "Outer ceremonial flesh vs. inner conscience scrubbed", "Distinct dark crimson shades visible upon altar stone", "Seasonal calendar timing separating winter from spring"],
         correctIndex: 1,
-        explanation: "Calvary reaches deep where *no water basin or bull blood* ever could.",
+        explanation: "Using rabbinic qal wāḥōmer ('how much more') logic, Hebrews 9:13–14 moves from red-heifer ashes cleansing outer flesh to Christ's blood scrubbing the inner conscience.",
       },
       {
         prompt: "What does *dead works* (*nekrōn ergōn*) mean in Hebrews 9:14?",
-        options: ["Physical labor", "**Lifeless self-effort / rituals trusted to soothe guilt instead of living grace.**", "Farming", "Singing"],
+        options: ["Exhausting physical labor performed across hot fields", "Lifeless rituals used to soothe guilt without grace", "Seasonal orchard farming neglecting Sabbath rest laws", "Boisterous temple singing unsuited to solemn penitence"],
         correctIndex: 1,
-        explanation: "Once the conscience is *clean*, service springs alive toward **the Living God.**",
+        explanation: "Dead works (nekrōn ergōn) are lifeless attempts to bribe a guilty conscience—once Christ cleanses within, believers joyfully serve the living God.",
       },
     ],
     reflectionPrompt: "What *'dead work'* do you still perform out of guilt—instead of joyful service from a *scrubbed conscience*?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What concrete legal item do Koine Egyptian **papyri** show *hypostasis* ('assurance/substance', Heb 11:1) frequently meant?",
-        options: ["A lucky charm", "**A *legal title-deed* proving ownership of promised property.**", "A rumor", "A guess"],
+        options: ["A lucky charm carried safely inside traveling pouches", "A legal title-deed proving ownership of promised land", "An unverified rumor repeated beside crowded port wells", "An optimistic guess made without written guarantees"],
         correctIndex: 1,
-        explanation: "Faith isn't wishful smoke—it clutches **God's notarized deed**.",
+        explanation: "Koine papyri from Egypt reveal hypostasis designated a locked document chest or legal title-deed—making faith solid ownership assurance, never wishful thinking.",
       },
       {
         prompt: "Which **two beliefs** does Hebrews 11:6 insist genuine faith *must* hold?",
-        options: ["Fear & silence", "**God *exists* AND God *rewards those who earnestly seek Him*.**", "Only rules & dates", "Only miracles"],
+        options: ["Reverent fear paired with unbroken contemplative silence", "God exists and generously rewards those seeking Him", "Strict adherence to ritual rules and prophetic dates", "Expectation of dramatic visible miracles every week"],
         correctIndex: 1,
-        explanation: "A cold belief in *'some deity'* falls short—faith expects *generous goodness.*",
+        explanation: "Hebrews 11:6 insists genuine faith holds both truths: God exists (hoti estin) and He acts as generous rewarder (misthapodotēs) to seekers.",
       },
     ],
     reflectionPrompt: "Do you quietly believe God *exists*, yet doubt He *delights to reward* seeking Him?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What double focus sits inside the Greek verb *aphorōntes* ('fixing our eyes', Heb 12:2)?",
-        options: ["Half-asleep glance", "**Looking *AWAY from* every distraction *so as to gaze intently onto* Jesus.**", "Checking behind you", "Closing eyes"],
+        options: ["A drowsy glance scanning broadly across track lanes", "Looking away from distractions straight to Jesus", "Checking cautiously behind to measure rival sprinters", "Shutting eyelids briefly to recall older race times"],
         correctIndex: 1,
-        explanation: "Every race lost begins with *eyes drifting off the finish line.*",
+        explanation: "Compound verb aphorōntes (apo + horaō) captures dual focus: peeling eyes away from distractions while locking steadily onto Jesus, Pioneer and Finisher.",
       },
       {
         prompt: "What kept Jesus enduring the cross and *despising* its shame (Heb 12:2)?",
-        options: ["Stoic apathy", "**The *joy* (`chara`) set before Him—returning to His Father with His redeemed family.**", "Forgetting pain", "Anger"],
+        options: ["Detached Stoic apathy dulling sharp physical torment", "The joy set before Him, winning His redeemed family", "Brief mental escape imagining quiet Galilean shores", "Hot righteous anger aimed toward Roman sentencing guards"],
         correctIndex: 1,
-        explanation: "Calvary wasn't bitter resignation—it ran on *fierce unstoppable joy.*",
+        explanation: "Hebrews 12:2 uses anti tēs prokeimenēs charas ('for the joy set before Him')—the cross was not grim resignation, it was fueled by fierce joy.",
       },
     ],
     reflectionPrompt: "What *'long entangling robe'* (`euperistaton`) needs to be stripped off before you run tomorrow?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What exact **contrast** makes Jesus' blood *'speak a better word than the blood of Abel'* (Heb 12:24)?",
-        options: ["Louder echo", "**Abel's blood screamed *vengeance & condemnation* (Gen 4:10); Jesus' blood speaks *forgiveness & welcome*.**", "Older covenant", "Gold chalice"],
+        options: ["A louder echo ringing downward across Judean valleys", "Abel cried vengeance; Jesus' blood speaks forgiveness", "An older bloodline predating Sinai's bronze altar", "A gleaming gold chalice elevating temple ritual rank"],
         correctIndex: 1,
-        explanation: "Calvary turned *guilty soil* into *forgiven ground*.",
+        explanation: "Genesis 4:10 records Abel's blood crying from the ground for justice/vengeance; Jesus' sprinkled blood speaks better—announcing pardon, peace, and welcome home.",
       },
       {
         prompt: "What joyful ancient event does *panēgyrei* ('festal gathering', Heb 12:22) evoke?",
-        options: ["A tax audit", "**A radiant *civic festival / joyful public celebration*.**", "A funeral march", "A siege"],
+        options: ["A tense annual imperial tax audit in the plaza", "A radiant civic festival and joyful public assembly", "A solemn funeral procession winding outside city walls", "A prolonged military siege rationing meager water jugs"],
         correctIndex: 1,
-        explanation: "Every Sunday gathers our tiny room straight into heaven's *festival.* ",
+        explanation: "Greek panēgyris named joyful public/Olympic festivals—Hebrews 12:22 lifts even tiny house churches right into heaven's radiant festival square.",
       },
     ],
     reflectionPrompt: "Do you approach God as if standing under **Sinai's storm**—or **Zion's festival**?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What Old Testament **YHWH** title does *ho autos* ('the same', Heb 13:8) echo directly?",
-        options: ["Song 1:1", "**Psalm 102:27 ('You are the same, and Your years have no end.')**", "Judges 9:8", "Esther 2:1"],
+        options: ["Song 1:1 praising royal beauty inside spring gardens", "Psalm 102:27 declaring You remain the exact same", "Judges 9:8 recounting trees seeking an olive monarch", "Esther 2:1 opening Persia's royal household search"],
         correctIndex: 1,
-        explanation: "Calling *Jesus* **the exact same forever** puts the Creator's own *immutability* right on Him.",
+        explanation: "Calling Jesus ho autos ('the exact same,' Heb 13:8) echoes LXX Psalm 102:27 directly—attributing YHWH's unchangeable eternity squarely to the Son.",
       },
       {
         prompt: "What exact **Levitical ritual** did Jesus dying *'outside the gate'* fulfill in Hebrews 13:11–12?",
-        options: ["Baking loaves", "**Yom Kippur sin-offerings burned *outside the camp* (Lev 16:27).**", "Sounding trumpets", "Weaving bells"],
+        options: ["Baking twelve fresh loaves each Sabbath inside the hall", "Yom Kippur sin-offerings burned outside the camp", "Sounding twin silver trumpets heralding autumn assembly", "Weaving golden bells lining Aaron's priestly hem"],
         correctIndex: 1,
-        explanation: "Jesus stepped right into the outsider ash-heap to *make us holy.*",
+        explanation: "Dying outside Jerusalem's wall (exō tēs pylēs) fulfilled Leviticus 16:27, where Yom Kippur sin-offering bodies were burned outside the camp.",
       },
     ],
     reflectionPrompt: "Where does following Jesus call you *'outside the camp'* of applause or comfort this week?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What exact reassurance shines inside *mē oneidizontos* ('without reproach', James 1:5)?",
-        options: ["He gives only once", "**God *never* scolds, mocks, or shames you for coming back needy for wisdom.**", "He hides answers", "Only leaders ask"],
+        options: ["He answers urgent petitions solely once before tiring", "God never scolds or shames us for asking wisdom again", "He conceals plain guidance inside obscure riddle form", "He reserves generous counsel strictly for church leaders"],
         correctIndex: 1,
-        explanation: "Ask *one hundred times*—His tone stays warm and generous every single time.",
+        explanation: "Greek mē oneidizontos ('without reproach,' James 1:5) assures needy believers God never sighs, rolls His eyes, or scolds them for coming back again.",
       },
       {
         prompt: "What literal picture splits *dipsychos* ('double-minded', Jas 1:8) against *haplōs* ('generously/single-heartedly', Jas 1:5)?",
-        options: ["Rich vs. poor", "**'Two-souled' (split loyalty) vs. 'single-minded / unmixed' generosity.**", "Old vs. young", "Fast vs. slow"],
+        options: ["Wealthy merchants contrasted against struggling debtors", "Two-souled split loyalty versus single-minded generosity", "Aged elders weighed against eager youthful disciples", "Swift runners measured beside cautious steady walkers"],
         correctIndex: 1,
-        explanation: "A single-hearted God invites *single-hearted* trust.",
+        explanation: "James contrasts double-minded doubters (dipsychos, 'two-souled,' v. 8) with God's undivided, zero-strings generosity (haplōs, v. 5).",
       },
     ],
     reflectionPrompt: "Where do you hesitate to ask God for wisdom *again*—afraid He'll sound frustrated?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What striking Greek verb connects **sin's tragedy** (Jas 1:15) directly with **God's new birth** (Jas 1:18)?",
-        options: ["*Phtheirō*", "***Apokyeō* ('to bring forth / give birth')—lust births death; God's Word births firstfruits.**", "*Dikaioō*", "*Apostellō*"],
+        options: ["Phtheirō, warning against corrupting temple foundations", "Apokyeō, birth: lust births death; Word births us", "Dikaioō, declaring forgiven sinners legally righteous", "Apostellō, commissioning envoys across distant harbors"],
         correctIndex: 1,
-        explanation: "Brilliant rhetorical symmetry exposing two opposite wombs: *desire* vs. *God's Word.*",
+        explanation: "Repeating apokyeō ('give birth / bring forth') creates razor symmetry: unchecked desire births death (v. 15), whereas God's Word of truth births us as firstfruits (v. 18).",
       },
       {
         prompt: "What reassuring cosmic truth does *'no variation or shadow due to change'* guarantee about God?",
-        options: ["Stars never move", "**Unlike eclipsing suns & moons, God's goodness never fluctuates or hides a dark side.**", "Night doesn't exist", "Angels glow"],
+        options: ["Physical stars never trace shifting arcs across skies", "Unlike eclipsing lights, God's goodness casts no shadow", "Night darkness holds no real existence inside creation", "Heavenly angels radiate brighter light than solar rays"],
         correctIndex: 1,
-        explanation: "The God who sent **good gifts** yesterday carries **zero moody shadows** today.",
+        explanation: "James 1:17 uses astronomical vocabulary (parallagē, tropēs aposkiasma) to promise God never waxes, wanes, or hides a moody dark side.",
       },
     ],
     reflectionPrompt: "What subtle lie whispers that God is having an *'eclipse day'* toward you—and how does Jas 1:17 expose it?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What theater background makes *anypokritos* ('sincere', James 3:17) so unforgettable?",
-        options: ["Ticket booths", "***Hypokritēs* = stage actor behind a painted mask; true wisdom wears *no mask*.**", "Curtain ropes", "Orchestra pits"],
+        options: ["Ticket booths lining crowded Greco-Roman amphitheaters", "Hypokritēs meant masked actor; wisdom wears no mask", "Heavy linen curtain ropes dividing theater backdrops", "Sunken orchestra pits echoing dramatic chorus music"],
         correctIndex: 1,
-        explanation: "Godly wisdom looks *exact same* behind closed doors as it sounds onstage.",
+        explanation: "From hypokritēs (a stage actor behind a painted clay mask), anypokritos ('sincere,' James 3:17) describes authentic wisdom whose private life matches its public voice.",
       },
       {
         prompt: "What essential **first** trait anchors *all seven* traits that follow in James 3:17?",
-        options: ["Popular", "**Pure (*prōton men hagnē*).**", "Loud", "Clever"],
+        options: ["Popular enough to command wide civic endorsement", "Pure first, anchoring all seven traits that follow", "Boldly loud so skeptics retreat without reply", "Cleverly nuanced to outwit seasoned debate rivals"],
         correctIndex: 1,
-        explanation: "Never trade *purity* to rent fake *peace*—true peace grows right out of *pure truth.*",
+        explanation: "James 3:17 fronts prōton men hagnē ('first pure')—true peace never surrenders purity or truth to purchase hollow calm.",
       },
     ],
     reflectionPrompt: "In your last tense disagreement, which *wisdom flavor* (`below` or `anōthen`) actually ran the conversation?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What poetic triple rhythm celebrates our inheritance in Greek 1 Peter 1:4?",
-        options: ["Three sizes", "**Three rhyming *a-* ('un-') words: *imperishable, undefiled, unfading*.**", "Three colors", "Three kings"],
+        options: ["Three expanding sizes gauging heaven's vast domains", "Three rhyming alpha-privatives: decay, stain, fade-proof", "Three bright colors adorning Aaron's sacred breastplate", "Three royal dynasties guaranteeing lasting protection"],
         correctIndex: 1,
-        explanation: "Protected against *death*, *defilement*, and *time itself.*",
+        explanation: "Greek stacks three rhyming a- ('un-') words in 1 Peter 1:4—aphtharton (imperishable), amianton (undefiled), amaranton (unfading)—shielded from death, sin, and time.",
       },
       {
         prompt: "What comforting *double lock* unites 1 Peter 1:4 and 1:5?",
-        options: ["Gold & iron", "**God keeps the *inheritance* safe in heaven AND *garrisons YOU* (`phrourōmenous`) by His power through faith.**", "Angels & walls", "Books & seals"],
+        options: ["Refined temple gold locked behind reinforced iron doors", "He keeps the inheritance and garrisons you by His power", "Vigilant angels patrolling high fortified stone walls", "Sealed ledgers stamped permanently by royal decree"],
         correctIndex: 1,
-        explanation: "Vault *locked*, traveler *escorted*—unstoppable hope.",
+        explanation: "First Peter 1:4–5 provides double security: the inheritance is kept safe (tetērēmenēn) in heaven while God military-garrisons (phrourōmenous) the traveler on earth.",
       },
     ],
     reflectionPrompt: "Which *'a-'* promise (*decay-proof, stain-proof, fade-proof*) most steadies you against earthly loss today?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What vital misconception does *proegnōsmenou pro katabolēs kosmou* (1 Pet 1:20) demolish permanently?",
-        options: ["Jesus wasn't Jewish", "**The idea that Calvary was a rushed 'Plan B' invented *after* Adam & Eve fell.**", "No resurrection", "Silver was used"],
+        options: ["That Jesus entered history without Jewish ancestry", "That Calvary was a rushed Plan B invented after Eden", "That bodily resurrection remained purely metaphorical", "That temple silver funded Rome's manumission tribute"],
         correctIndex: 1,
-        explanation: "Before Genesis 1:1's first atom, **the Lamb's love stood ready.**",
+        explanation: "Foreknown before the foundation of the world (pro katabolēs kosmou, 1 Pet 1:20) proves the Cross sat at the center of God's heart before Genesis 1:1.",
       },
       {
         prompt: "What Old Testament ransom promise echoes inside *'not with perishable silver or gold'* (1 Pet 1:18)?",
-        options: ["Proverbs 3:1", "**Isaiah 52:3 ('You were sold for nothing, and without money you shall be redeemed.')**", "Song 8:6", "Jonah 2:1"],
+        options: ["Proverbs 3:1 promising lasting peace and lengthened days", "Isaiah 52:3 promising redemption without silver money", "Song 8:6 declaring love outlasts every raging flood", "Jonah 2:1 crying rescue from deep ocean currents"],
         correctIndex: 1,
-        explanation: "God never pays *cheap metal*—He paid **His own Son.**",
+        explanation: "Quoting Isaiah 52:3 ('redeemed without money'), 1 Peter 1:18 replaces perishable silver with the priceless blood of an unblemished Lamb.",
       },
     ],
     reflectionPrompt: "What *'futile/empty'* (`mataias`) habit did Christ's precious blood buy you free from?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What striking Old Testament **YHWH** command does 1 Peter 3:15 apply squarely to **Christ**?",
-        options: ["Deuteronomy 14:2", "**Isaiah 8:12–13 ('Do not fear what they fear; regard *YHWH of Hosts* as holy.')**", "Amos 7:1", "Malachi 2:1"],
+        options: ["Deuteronomy 14:2 declaring Israel a treasured nation", "Isaiah 8:12–13 sanctifying YHWH of Hosts as holy", "Amos 7:1 depicting locust swarms menacing green crops", "Malachi 2:1 charging priests to honor sacred vows"],
         correctIndex: 1,
-        explanation: "One heart-throne—when **Christ** rules as *YHWH*, human threats shrink tiny.",
+        explanation: "First Peter 3:15 quotes Isaiah 8:12–13—replacing 'YHWH of Hosts' squarely with 'Christ as Lord' (kyrion de ton Christon) set apart inside the heart.",
       },
       {
         prompt: "What **two non-negotiable attitudes** must wrap every Christian *apologia* ('defense', 1 Pet 3:15)?",
-        options: ["Sarcasm & volume", "**Gentleness/meekness (*praütēs*) AND reverence/respect (*phobos*).**", "Anger & speed", "Silence & hiding"],
+        options: ["Sharp sarcasm paired with commanding courtroom volume", "Gentleness and reverence framing every reasoned answer", "Righteous anger delivered with brisk rhetorical speed", "Prudent silence withdrawing quickly from tough questions"],
         correctIndex: 1,
-        explanation: "How you win the *person* matters just as much as winning the *point.*",
+        explanation: "First Peter 3:15 wraps courtroom defense (apologia) inside praütēs (strength bridled in gentleness) and phobos (reverence/respect)—how we answer matters as much as what we say.",
       },
     ],
     reflectionPrompt: "Who in your world might watch *gentle hope* under pressure and finally ask *'why?'*",
@@ -1062,15 +1062,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What does *theias koinōnoi physeōs* ('partakers of the divine nature', 2 Pet 1:4) **rightly** mean?",
-        options: ["Humans literally become almighty gods", "**Grace-given *participation* in God's moral character, holiness & incorruptible life (Creator/creature line stays intact.)**", "Pantheism", "Physical invisibility"],
+        options: ["Redeemed believers evolve into almighty divine beings", "Grace-given sharing in God's moral holiness and life", "All souls dissolve pantheistically into cosmic essence", "Believers gain hidden physical invisibility at rebirth"],
         correctIndex: 1,
-        explanation: "Context immediately clarifies: *escaping the world's moral corruption (`phthora`).*",
+        explanation: "Koinōnoi ('sharers/partners') preserves the Creator–creature line while celebrating participation in God's moral goodness and incorruptible life, escaping decay (phthora).",
       },
       {
         prompt: "What verb tense in 2 Peter 1:3 reveals we already hold *everything* needed for life & godliness?",
-        options: ["Distant future", "**Perfect passive (*dedōrēmenēs* — 'has ALREADY generously gifted.')**", "Optional subjunctive", "Negative imperative"],
+        options: ["Distant future tense awaiting the final resurrection", "Perfect passive showing all needed gifts already given", "Optional subjunctive hinging solely on future merit", "Negative imperative warning against overconfidence"],
         correctIndex: 1,
-        explanation: "You aren't missing a secret power-pack—walk *out* of what **already sits in Christ.**",
+        explanation: "Perfect passive dedōrēmenēs ('has already generously gifted,' 2 Pet 1:3) reassures believers nothing essential for life and godliness is missing.",
       },
     ],
     reflectionPrompt: "Which *'great and precious promise'* are you standing on to escape a subtle temptation today?",
@@ -1113,15 +1113,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What vivid **maritime picture** unlocks *pheromenoi* ('carried along', 2 Pet 1:21 / cf. Acts 27:15)?",
-        options: ["Robotic wax stamps", "**A ship *hoisting sails & being steadily carried along by the wind*—keeping human style while guaranteeing God's course.**", "Underwater rock", "Broken oar"],
+        options: ["Robotic wax stamps duplicating identical handwriting", "Wind-filled sailing ships guided while keeping voice", "Submerged bedrock boulders resisting violent currents", "Splintered wooden oars tossed aside during high gale"],
         correctIndex: 1,
-        explanation: "That explains *both* diverse human voices *and* unified divine infallibility.",
+        explanation: "Like Acts 27:15, pheromenoi depicts sailing vessels carried steadily by the Spirit's wind—preserving human style while guaranteeing God's exact course.",
       },
       {
         prompt: "Even after **seeing Jesus transfigured** on the mountain, what did Peter still urge believers to cling closely to (2 Pet 1:19)?",
-        options: ["Secret dreams", "**The *prophetic Word*—a lamp shining in a dark place until the Morning Star rises.**", "Imperial decrees", "Mountain stones"],
+        options: ["Private ecstatic dreams unveiling fresh hidden dates", "The prophetic Word shining like a sure lamp till dawn", "Imperial civic decrees confirming early church safety", "Carved mountain stones marking the exact vision site"],
         correctIndex: 1,
-        explanation: "Experiences fade—**God's written Word stays shining.**",
+        explanation: "Even after witnessing the Transfiguration, Peter calls written prophecy bebaion ('more fully confirmed,' 2 Pet 1:19)—a steady lamp until the Morning Star rises.",
       },
     ],
     reflectionPrompt: "Do you prize *Scripture* even above dramatic mountaintop feelings, trusting it as Peter did in v. 19?",
@@ -1164,15 +1164,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What astonishing reason does 1 John 1:9 give for why God cleanses confessed sin?",
-        options: ["He overlooks evil", "**He is *faithful and JUST* (`pistos kai dikaios`)—because Jesus' blood already paid the bill.**", "Time heals sin", "Tears earn credit"],
+        options: ["He politely overlooks evil to keep fragile peace", "He is faithful and just since Jesus paid the bill", "Passing decades naturally erase older moral debts", "Deep sorrowful tears purchase fresh pardon credits"],
         correctIndex: 1,
-        explanation: "Calvary puts **justice itself** squarely on the side of *forgiving believers.*",
+        explanation: "First John 1:9 grounds forgiveness in pistos kai dikaios ('faithful and just')—Calvary already satisfied justice, so God never double-bills confessed sin.",
       },
       {
         prompt: "What double role does Jesus fill simultaneously in 1 John 2:1–2?",
-        options: ["Judge & witness", "**Both *Paraklētos* (Defense Advocate) AND *hilasmos* (the atoning sacrifice itself).**", "King & prophet", "Shepherd & gate"],
+        options: ["Presiding judge alongside a silent court witness", "Both our Defense Advocate and the atoning sacrifice", "Anointed royal king paired with a desert prophet", "Gentle village shepherd guarding an iron gatepost"],
         correctIndex: 1,
-        explanation: "Unbeatable courtroom defense—He *speaks* for you holding *His own nail-scars.*",
+        explanation: "In 1 John 2:1–2, Jesus serves simultaneously as Paraklētos (Defense Advocate) and hilasmos (atoning sacrifice)—speaking for us holding His own nail-scars.",
       },
     ],
     reflectionPrompt: "Where are you hiding in shadow instead of practicing honest *homo-logeō* ('saying the exact same word')?",
@@ -1215,15 +1215,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What breathless awe hides inside *potapēn* ('what kind of / how great', 1 John 3:1)?",
-        options: ["Ordinary kindness", "**'From what *foreign country / other world* does love like this come?'**", "Ancient proverb", "Small spark"],
+        options: ["Routine neighborly kindness familiar inside towns", "From what foreign land or other world comes this love", "An ancient proverb handed down from patriarchal clans", "A fleeting emotional spark easily dimmed by hardship"],
         correctIndex: 1,
-        explanation: "God's adopting *agapē* belongs to another realm entirely.",
+        explanation: "Greek potapos originally asked 'from what foreign country?' (cf. Matt 8:27)—marveling at the otherworldly adopting love of God (1 John 3:1).",
       },
       {
         prompt: "What short, electrifying **two-word outburst** does John tack onto *'called children of God'* in 1 John 3:1?",
-        options: ["'Maybe later'", "**'AND WE ARE.' (*kai esmen.*)**", "'If worthy'", "'In secret'"],
+        options: ["Maybe later, awaiting final moral verification", "And we are, affirming present reality right now", "If worthy, conditioning sonship on spotless weeks", "In secret, shielding adoption from hostile neighbors"],
         correctIndex: 1,
-        explanation: "Not someday—*already adopted, already loved, already homeward-bound.*",
+        explanation: "First John 3:1 bursts out kai esmen ('AND WE ARE!')—not merely nicknamed children someday, but already adopted right now inside God's family.",
       },
     ],
     reflectionPrompt: "Pause for 10 seconds to let *'AND WE ARE.'* sink deeper than any earthly criticism today.",
@@ -1266,15 +1266,15 @@ export const SCHOLAR_PART_21: Lesson[] = [
     quiz: [
       {
         prompt: "What vivid image sits inside *aptaistous* ('from stumbling', Jude 1:24)?",
-        options: ["A locked vault", "**A *sure-footed* horse keeping every hoof firmly planted without slipping on rough terrain.**", "A silent room", "A fast arrow"],
+        options: ["A reinforced stone vault guarding royal silver coins", "Sure-footed like a horse gripping rough mountain rock", "A silent inner room shielded from noisy street cries", "A swift wooden arrow striking targets without drift"],
         correctIndex: 1,
-        explanation: "Where trails grow slick and steep, **He keeps our feet locked steady.**",
+        explanation: "Greek aptaistous ('un-stumbling,' Jude 1:24) pictured sure-footed warhorses holding steady on slick cliff-trails—God keeps His people upright all the way into joy.",
       },
       {
         prompt: "What does the phrase *'the faith once for all delivered'* (*hapax paradotheisē*, Jude 1:3) clarify?",
-        options: ["We need constant new gospels", "**The core apostolic Gospel is a *complete, unchangeable treasure* to guard faithfully.**", "Only one sermon ever", "Lost books"],
+        options: ["Each generation must author fresh updated gospels", "The apostolic Gospel is complete, delivered once", "Early churches preserved solely one single sermon text", "Many essential apostolic letters vanished before AD 70"],
         correctIndex: 1,
-        explanation: "Never invent a trendy upgrade—*treasure & defend* the original diamond.",
+        explanation: "Hapax paradotheisē ('once for all delivered,' Jude 1:3) treats 'the faith' (with definite article) as a complete, unchangeable treasure worth contending for.",
       },
     ],
     reflectionPrompt: "Where do you need **Jude 1:24's** *'He is able to keep you'* quiet confidence right alongside courageous truth?",

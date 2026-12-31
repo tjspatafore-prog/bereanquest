@@ -42,15 +42,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Which tiny Hebrew prefix causes the famous translation difference ('in my flesh' vs. 'apart from my flesh') in Job 19:26?",
-        options: ["*Waw*", "The preposition ***min* (`m-`)** prefixed to *bāśār* ('flesh').", "*Hē*", "*Lamed*"],
+        options: ["Conjunctive waw", "Preposition min", "Definite article hē", "Directional lamed"],
         correctIndex: 1,
-        explanation: "Hebrew *min* can express vantage-point ('from/in my flesh') or separation ('away from my flesh').",
+        explanation: "Hebrew min prefixed to bāśār ('flesh') allows both vantage-point ('in/from my flesh') and separation ('away from my flesh')."
       },
       {
         prompt: "What unshakeable core certainty remains crystal clear in *both* readings of Job 19:25–27?",
-        options: ["Job recovers gold quickly", "Job's *Gōʾēl* lives, and *Job personally*—with his own eyes, not as a stranger—will behold God.", "Friends apologize", "Death ends all"],
+        options: ["Job regains double flocks before the year concludes", "His living Gōʾēl ensures Job personally sees God", "His three friends promptly apologize at the gate", "Suffering fades peacefully into dreamless oblivion"],
         correctIndex: 1,
-        explanation: "Every nuance preserves personal, face-to-face vindication beyond despair.",
+        explanation: "Under either rendering of mibbǝśārî, Job affirms his Redeemer lives and that Job himself—not a stranger—will behold God face to face."
       },
     ],
     reflectionPrompt: "Why is it spiritually liberating when honest Hebrew scholarship shows us *both* options stay anchored inside solid faith?",
@@ -93,15 +93,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What playful, anti-myth image does God use for the chaotic ocean in Job 38:8–9?",
-        options: ["A giant dragon", "A **newborn infant** gently wrapped in cloud swaddling bands and placed behind doors.", "An iron sword", "A bronze chariot"],
+        options: ["A raging chaos dragon subdued by lightning spears", "A newborn wrapped in cloud bands behind sea doors", "An iron blade forged deep beneath ocean trenches", "A bronze chariot halted beside barren shorelines"],
         correctIndex: 1,
-        explanation: "Where neighboring nations saw terror, Israel saw effortless Creator tenderness.",
+        explanation: "Where neighboring myths feared chaotic sea monsters, Job 38:8–9 pictures effortless Creator tenderness wrapping the sea like an infant."
       },
       {
         prompt: "Which two parallel terms in Job 38:7 celebrated joyfully together when God founded the earth?",
-        options: ["Kings and priests", "**'Morning stars' and 'all the sons of God' (heavenly beings).**", "Sun and moon", "Clouds and rivers"],
+        options: ["Righteous kings and temple priests", "Morning stars and sons of God", "Rising sun and silver harvest moon", "Rain clouds and rushing mountain rivers"],
         correctIndex: 1,
-        explanation: "Creation was framed in angelic chorus—not grim cosmic conflict.",
+        explanation: "Job 38:7 frames creation in joyful angelic chorus—'morning stars' and 'sons of God' (heavenly beings) singing together."
       },
     ],
     reflectionPrompt: "Where do you crave a detailed blueprint *'Why?'* when peace actually waits inside meeting God's *'Who?'*?",
@@ -144,15 +144,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle grace gift closes Psalm 24:5 for those seeking God's face?",
-        options: ["Higher wages", "They *receive* **blessing and vindication/righteousness** from God their Savior.", "A new chariot", "Stone tablets"],
+        options: ["Abundant harvest wages stored inside barn walls", "Blessing and righteousness gifted from their Savior", "Royal bronze chariots securing southern borders", "Carved stone tablets displayed before village gates"],
         correctIndex: 1,
-        explanation: "Righteousness isn't merely demanded—God *gifts* it to sincere seekers.",
+        explanation: "Psalm 24:5 shows vindication/righteousness is not merely demanded—God gifts it graciously to sincere seekers."
       },
       {
         prompt: "Which title crowns the final line answering 'Who is this King of glory?' (Ps 24:10)?",
-        options: ["Son of Jesse", "**The LORD Almighty / of Hosts (*YHWH Ṣǝḇāʾôṯ*).**", "Judge of Moab", "Maker of rain"],
+        options: ["Righteous Son of Jesse", "The LORD of Hosts", "Mighty Judge of Moab", "Faithful Maker of Rain"],
         correctIndex: 1,
-        explanation: "He commands *all* heavenly and earthly forces—leaving zero rival standing.",
+        explanation: "YHWH Ṣǝḇāʾôṯ ('the LORD Almighty / of Hosts') crowns Psalm 24:10, commanding all heavenly and earthly powers without rival."
       },
     ],
     reflectionPrompt: "How does knowing **1 Cor 10:26** quotes **Ps 24:1** change how freely you enjoy good gifts with gratitude?",
@@ -195,15 +195,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "How do both the Greek Septuagint (LXX) and Hebrews 1:8 translate *ʾĔlōhîm* in Psalm 45:6?",
-        options: ["As a place name", "Directly as a **vocative address to the King/Son: 'Your throne, O *God*, is forever and ever.'**", "As a plural priest", "As 'Solomon'"],
+        options: ["As a geographic title honoring Jerusalem's hill", "As a vocative address: Your throne, O God", "As a plural reference to anointed temple priests", "As an honorary epithet restricted to King Solomon"],
         correctIndex: 1,
-        explanation: "Every mortal Davidic king overflowed that title—until Christ Himself fulfilled it literally.",
+        explanation: "Both the Greek Septuagint and Hebrews 1:8 render ʾĔlōhîm vocatively—'Your throne, O God, is forever'—fulfilled fully in Christ."
       },
       {
         prompt: "What remarkable phrase in Psalm 45:7 echoes Father–Son relationship centuries before the NT?",
-        options: ["'King of Egypt'", "'Therefore **God, *Your God***, has anointed You with the oil of joy.'", "'Two thrones'", "'Silver scepter'"],
+        options: ["'Mighty monarch towering above Egypt'", "'Therefore God, Your God, anointed You'", "'Two golden thrones set side by side'", "'A silver scepter ruling distant coasts'"],
         correctIndex: 1,
-        explanation: "One verse addresses the King as *God*, then speaks of *His God* anointing Him.",
+        explanation: "Psalm 45:7 remarkably calls the King 'God' in v. 6 and then speaks of 'Your God' anointing Him with joy—foreshadowing Father and Son."
       },
     ],
     reflectionPrompt: "How does picturing Jesus anointed with *'the oil of joy above His companions'* warm your prayer life today?",
@@ -246,15 +246,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What ancient Jewish source confirms Paul's rendering 'He *gave* gifts' (Eph 4:8) wasn't an accidental misquote of Ps 68:18?",
-        options: ["A Greek play", "The ancient **Aramaic Targum** on Psalm 68:18 (plus the conqueror-spoil & Sinai-Moses traditions.)", "Roman tax rolls", "Herod's letters"],
+        options: ["A Hellenistic play preserving royal victory speeches", "The Aramaic Targum plus conqueror-spoil traditions", "Roman imperial census scrolls from Ephesus harbor", "Diplomatic correspondence recovered from Herod's court"],
         correctIndex: 1,
-        explanation: "A victorious king receives tribute specifically to distribute gifts back to his people.",
+        explanation: "The Aramaic Targum on Psalm 68:18 and Sinai-Moses traditions confirm Paul's 'gave gifts' (Eph 4:8) wasn't an accidental misquote."
       },
       {
         prompt: "Which festival traditionally paired Psalm 68 with Sinai's gift of the Law—explaining Paul's Ascension parallel?",
-        options: ["Purim", "**Shavuot / Pentecost**.", "Hanukkah", "Fast of Esther"],
+        options: ["Purim", "Shavuot, Pentecost", "Hanukkah", "Fast of Esther"],
         correctIndex: 1,
-        explanation: "Jesus fulfills *both* Moses ascending Sinai AND David's victorious King ascending Zion.",
+        explanation: "Jewish tradition paired Psalm 68 with Sinai's gift of the Law at Shavuot/Pentecost—illuminating Paul's Ascension parallel."
       },
     ],
     reflectionPrompt: "How does knowing Paul stands squarely inside rich Jewish interpretive tradition deepen your trust in NT citations?",
@@ -297,15 +297,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What special resonance did Hebrew *ḥēleq* ('portion', Ps 73:26) carry for a Levite musician like Asaph?",
-        options: ["A song tempo", "Numbers 18:20 used *ḥēleq* for tribal land—telling Levites **'God Himself is your inheritance.'**", "Gold coins", "Temple curtains"],
+        options: ["A musical tempo marking sung during morning shifts", "Tribal land inheritance—God Himself is your share", "Annual gold coins allotted to senior choir leaders", "Linen curtains maintained along courtyard colonnades"],
         correctIndex: 1,
-        explanation: "Every believer now shares that exact Levite privilege: *God Himself is our real wealth.*",
+        explanation: "Numbers 18:20 used ḥēleq ('portion') to tell landless Levites 'I am your portion'—now shared by every believer."
       },
       {
         prompt: "What subtle truth in Psalm 73:23 rescues believers scared of losing their grip during doubt?",
-        options: ["You must never slip", "Not only 'I hold God,' but **'You hold me by my right hand.'**", "Envy wins", "Wait in silence"],
+        options: ["Believers must never waver through silent seasons", "God Himself holds believers firmly by the right hand", "Envy fades only once wicked rulers lose wealth", "Doubt disappears through disciplined public silence"],
         correctIndex: 1,
-        explanation: "Our safety depends on *God's* grip on us—never our fragile mood.",
+        explanation: "Psalm 73:23 grounds assurance in God's grip on us ('You hold me'), never the wobbling strength of our own grip."
       },
     ],
     reflectionPrompt: "When envy whispers *'compromisers win faster,'* what resets your eyes inside Asaph's sanctuary?",
@@ -348,15 +348,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What dual meaning echoes inside the Hebrew consonants *b-r-k-t* in Psalm 84:6 ('covers it with pools/blessings')?",
-        options: ["Swords and shields", "**Both 'pools of water' *and* 'blessings'**—turning weeping trails into refreshment.", "East and west", "Fire and ash"],
+        options: ["Both drawn swords and sturdy bronze shields", "Both refreshing pools of water and blessings", "Both rising dawn and fading evening twilight", "Both purifying fire and scattered altar ash"],
         correctIndex: 1,
-        explanation: "Hebrew poets love letting two harmonious images shimmer inside one single word.",
+        explanation: "Hebrew consonants b-r-k-t shimmer with both 'pools' and 'blessings,' turning dry weeping valleys into refreshment."
       },
       {
         prompt: "What literal root color stands inside Hebrew *kāsap* ('yearns/longs', Ps 84:2)?",
-        options: ["Red like fire", "**Silver/pale** (*kesep*)—turning pale from intense homesick longing.", "Green like olives", "Blue like lapis"],
+        options: ["Flushed red like glowing altar coals", "Pale silver from intense homesick longing", "Deep green like thriving olive groves", "Luminous blue like royal lapis stone"],
         correctIndex: 1,
-        explanation: "Vibrant biblical worship isn't bored compliance—it is genuine longing to meet God.",
+        explanation: "Hebrew kāsap ('yearns/longs') shares the root of kesep ('silver'), picturing turning pale from eager longing to meet God."
       },
     ],
     reflectionPrompt: "Do you feel that *v. 10* preference—treasuring even five quiet minutes on God's doorstep above crowded escapes?",
@@ -399,15 +399,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What does the Hebrew phrase behind 'Hosanna!' (*hôšîʿāh nnāʾ*, Ps 118:25) literally mean?",
-        options: ["'Long live Rome.'", "'**Please, SAVE us NOW.**' (combining Hiphil imperative of *yāšaʿ* with polite entreaty *nāʾ*.)", "'Sing louder.'", "'Open the tent.'"],
+        options: ["'Long live the enduring throne of David'", "'Please save us now' combining yāšaʿ and nāʾ", "'Lift louder praise inside the outer court'", "'Open wide the guarded gates of righteousness'"],
         correctIndex: 1,
-        explanation: "Palm Sunday crowds unknowingly shouted the literal plea fulfilled five days later at the Cross.",
+        explanation: "Hosanna comes from hôšîʿāh nnāʾ ('Please, save us now')—shouted on Palm Sunday five days before Calvary fulfilled it."
       },
       {
         prompt: "What irony did Jesus and Peter both draw from Psalm 118:22?",
-        options: ["Herod built badly", "The *rejected* Messiah didn't derail God's temple—He became the **essential Cornerstone holding everything together.**", "David forgot masonry", "No stones survived"],
+        options: ["Herod's masons ignored ancient quarry guidelines", "The rejected Messiah became the essential cornerstone", "David's engineers overlooked sloped hilltop bedrock", "No original stones survived exile in Babylon"],
         correctIndex: 1,
-        explanation: "God's greatest triumph happened *through* humanity's worst rejection.",
+        explanation: "Both Jesus and Peter cite Psalm 118:22 to show humanity's rejection became the very cornerstone holding God's temple together."
       },
     ],
     reflectionPrompt: "Where do you need to pray *Hôšîʿāh nnāʾ*—'Lord, save *right now*'—honestly today?",
@@ -450,15 +450,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What vital interpretive clarification solves Psalm 121:1–2 regarding 'the hills'?",
-        options: ["Hills are angels", "v. 1 asks a question ('*From where* does my help come?'—not from risky hills/high places.), and v. 2 answers: '**from the LORD, Maker of heaven and earth.**'", "Only Hermon helps", "Hills move"],
+        options: ["The hills represent angelic sentries guarding Jerusalem", "Verse 1 asks where help comes from; v. 2 answers: the LORD", "Only northern Mount Hermon offers dependable refuge", "The hills bow aside whenever righteous pilgrims pray"],
         correctIndex: 1,
-        explanation: "Never trust created landmarks when you belong to their Creator.",
+        explanation: "Reading v. 1 as a question ('From where?') answered in v. 2 ('from the LORD, Maker of heaven and earth') avoids trusting created hills."
       },
       {
         prompt: "What subtle distinction links *nûm* and *yāšēn* in Psalm 121:4?",
-        options: ["Running vs. walking", "*Nûm* = drifting/dozing off lightly; *yāšēn* = deep sleep—God does *neither.*", "Day vs. winter", "High vs. low"],
+        options: ["Swiftly running compared with steady walking", "Light dozing off compared with deep slumber", "Bright summer daylight compared with winter dusk", "High mountain watch compared with valley camp"],
         correctIndex: 1,
-        explanation: "Zero lapse of vigilance ever touches God's care for His children.",
+        explanation: "Nûm means drifting lightly asleep and yāšēn means deep slumber—God's watch over His children never experiences either lapse."
       },
     ],
     reflectionPrompt: "What worry at bedtime can you hand off tonight knowing *Psalm 121:4* is pulling the night shift?",
@@ -501,15 +501,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What physical image lies behind Hebrew *šāʿan* ('lean' not on your own understanding, Prov 3:5)?",
-        options: ["Flying", "**Physically bracing/leaning your full body weight** on a staff or spear.", "Reading scrolls", "Building walls"],
+        options: ["Soaring freely above shifting storm clouds", "Bracing full body weight onto a sturdy staff", "Studying old scrolls beside flickering lamps", "Laying firm foundation blocks along a wall"],
         correctIndex: 1,
-        explanation: "Every decision exposes *which staff* actually carries our full weight.",
+        explanation: "Hebrew šāʿan literally means leaning your full weight on a staff or spear—every choice reveals which support carries us."
       },
       {
         prompt: "What does *yāḏaʿ* ('acknowledge/submit to Him', v. 6) literally signify across Hebrew Scripture?",
-        options: ["Quickly waving", "**Intimately knowing and relating** to God inside *every* path and choice.", "Passing an exam", "Memorizing dates"],
+        options: ["Glancing politely while traveling familiar roads", "Intimately knowing God across every daily choice", "Passing formal exams covering ancient statutes", "Memorizing royal chronologies without omission"],
         correctIndex: 1,
-        explanation: "Wisdom walks hand-in-hand with God inside ordinary work, budgets, and relationships.",
+        explanation: "Hebrew yāḏaʿ denotes deep relational knowing—bringing God personally into work, finances, and ordinary decisions."
       },
     ],
     reflectionPrompt: "Where are you currently *leaning a little too heavily* on your own fragile reed instead of whole-heart *bāṭaḥ*?",
@@ -552,15 +552,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle root-connection shines behind Hebrew *ʿōlām* ('eternity') in Ecclesiastes 3:11?",
-        options: ["Stone walls", "Its consonants *ʿ-l-m* also relate to ***hidden/veiled***—human hearts crave forever while seeing only partial time.", "Golden cups", "Rain clouds"],
+        options: ["Thick fortress stone enduring endless winters", "Hiddenness—hearts crave forever yet see partially", "Golden temple vessels guarded inside inner rooms", "Seasonal rain clouds cycling across dry plains"],
         correctIndex: 1,
-        explanation: "Finite vision paired with infinite longing trains humble reliance on God.",
+        explanation: "Consonants ʿ-l-m connect ʿōlām ('eternity') with 'hidden/veiled'—human hearts crave forever while seeing only partial time."
       },
       {
         prompt: "What practical blessing does Ecclesiastes 3:12–13 uncover right after declaring our limited view of time?",
-        options: ["Despair completely", "Rejoicing, doing good, and receiving daily *eating, drinking, and honest work* as a direct **gift from God.**", "Hoard silver", "Stop resting"],
+        options: ["Resign quietly to despair beneath unpredictable seasons", "Enjoy daily food, drink, and honest work as God's gift", "Accumulate extra silver guarding against future famine", "Withdraw from labor until final clarity emerges"],
         correctIndex: 1,
-        explanation: "Freedom from controlling tomorrow unlocks gratitude *today.*",
+        explanation: "Ecclesiastes 3:12–13 turns limited vision into freedom: letting go of tomorrow's control unlocks grateful joy today."
       },
     ],
     reflectionPrompt: "How does releasing the urge to see *from beginning to end* make space for grateful presence today?",
@@ -603,15 +603,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What unique theological syllable appears for the *very first and only time* in Song of Songs at 8:6?",
-        options: ["*ʾElohim*", "***Yāh*** (*šalhēḇeṯ-yāh* — 'a flame of **YAH/YHWH**', same ending as *Hallelu-YAH*.)", "*Adonai*", "*Shaddai*"],
+        options: ["ʾĔlōhîm", "Yāh", "ʾĂḏōnāy", "Šadday"],
         correctIndex: 1,
-        explanation: "The Song's climax traces faithful, fierce love straight back to the fire of God Himself.",
+        explanation: "Song of Songs 8:6 introduces Yāh (šalhēḇeṯ-yāh, 'flame of YAH') for the only time in the book—linking fierce love to God Himself."
       },
       {
         prompt: "Which ancient Canaanite personification gives extra punch to 'strong as death (*Māweṯ*)' in Song 8:6?",
-        options: ["Baal's cloud", "*Mot*—the dreaded Ugaritic god of Death who claimed to swallow everything unchallenged.", "Egypt's Nile", "Babylon's star"],
+        options: ["Baal's storm chariot racing across summer clouds", "Mot, the Ugaritic death god claiming endless rule", "Egypt's Nile swelling unpredictably every autumn", "Babylon's evening star guiding imperial astrologers"],
         correctIndex: 1,
-        explanation: "Biblical covenant love stands unafraid—and ultimately victorious—against death itself.",
+        explanation: "Alluding to Ugaritic Mot ('Death'), Song 8:6 proclaims covenant love stands unafraid—and victorious—against death itself."
       },
     ],
     reflectionPrompt: "Where does trusting Christ's *unquenchable flame* quiet fears that your own weak faith might flicker out?",
@@ -654,15 +654,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Which Hebrew word in Isaiah 11:1 unlocks Matthew 2:23's puzzling reference 'He will be called a Nazarene'?",
-        options: ["*Gibbôr*", "***Nēṣer*** ('shoot/branch', root *n-ṣ-r*.)—matching the exact consonants of *Nazareth*.", "*Šālôm*", "*Bārāʾ*"],
+        options: ["gibbôr", "nēṣer", "šālôm", "bārāʾ"],
         correctIndex: 1,
-        explanation: "Jesus grew up literally as the humble *Branch-town* sprout of Jesse's cut-down tree.",
+        explanation: "Isaiah 11:1's nēṣer ('shoot/branch,' root n-ṣ-r) matches the consonants of Nazareth—explaining Matthew 2:23's humble Branch-town pun."
       },
       {
         prompt: "How does the 7-fold Spirit description of Isaiah 11:2 structure itself poetically?",
-        options: ["Random list", "1 crowning title ('Spirit of YHWH') + **3 matched pairs** (wisdom/understanding, counsel/might, knowledge/fear of YHWH) = **7.**", "Only 4 gifts", "Two pairs"],
+        options: ["Seven unrelated titles listed in loose poetic rhythm", "One crowning title plus three matched pairs totaling seven", "Four cardinal virtues balanced against three royal duties", "Two symmetrical halves dividing wisdom from military might"],
         correctIndex: 1,
-        explanation: "Later Revelation echoes this exact completeness calling Him 'the seven Spirits' (Rev 1:4; 5:6).",
+        explanation: "Isaiah 11:2 structures the Spirit with 1 crowning title ('Spirit of YHWH') plus 3 pairs = 7, echoing Revelation's 'seven Spirits.'"
       },
     ],
     reflectionPrompt: "Where do you see God sprouting quiet *nēṣer* life right out of something you thought was cut down for good?",
@@ -705,15 +705,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle Hebrew verb link joins Isaiah 42:3 to Isaiah 42:4?",
-        options: ["Zero link", "The *exact same verbs* for 'bruised/crushed' and 'falter/dim' describe the fragile people (v. 3) AND what the Servant will *never* do (v. 4).", "Two different kings", "Music verbs"],
+        options: ["Contrasting weak northern kings with strong southern rulers", "Same verbs describe fragile people and unfaltering Servant", "Repeating musical commands guiding temple harp players", "Splitting justice strictly between priests and monarchs"],
         correctIndex: 1,
-        explanation: "He heals flickering hope specifically because *His own* faithfulness never dims.",
+        explanation: "Identical verbs ('bruised/crushed' and 'dim/falter') link fragile people (v. 3) to the Servant who never breaks or dims (v. 4)."
       },
       {
         prompt: "What radical phrase in Isaiah 42:6 shows the Servant isn't merely a prophet *carrying* a covenant?",
-        options: ["'Copy the scroll'", "'I will make **YOU** to be **a covenant for the people** (*bǝrîṯ ʿām*) and a light for the Gentiles.'", "'Build a chest'", "'Write on clay'"],
+        options: ["'Copy the Sinai scroll carefully for foreign kings'", "'I will make you a covenant for the people'", "'Build a gilded chest housing written treaties'", "'Inscribe lasting promises upon flat clay bricks'"],
         correctIndex: 1,
-        explanation: "In Christ, God's covenant promise arrives in living flesh and blood.",
+        explanation: "Isaiah 42:6 calls the Servant Himself bǝrîṯ ʿām ('a covenant for the people')—in Christ, God's promise arrives in living flesh."
       },
     ],
     reflectionPrompt: "How does Jesus *Himself* being God's living Covenant change how secure you feel when your own willpower feels bent?",
@@ -756,15 +756,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What subtle pronoun change makes *YHWH Ṣiḏqēnû* (Jer 23:6) even richer than Zedekiah's name (*Ṣiḏqî-yāhû*)?",
-        options: ["No change", "It shifts from singular '**my**' (*-î*) to plural '**OUR**' (*-ēnû*)—declaring the coming King provides righteousness for *His whole people.*", "Turns plural into none", "Becomes Greek"],
+        options: ["It replaces a Hebrew divine title with an Aramaic loan", "Singular 'my' shifts to plural 'our' for His whole people", "It flips masculine royal endings into feminine nouns", "It drops the covenant Name to emphasize silent humility"],
         correctIndex: 1,
-        explanation: "Every believer shares in the spotless righteousness of the true Branch.",
+        explanation: "Zedekiah's name meant 'YHWH is my righteousness'; Jeremiah 23:6 widens -î to -ēnû—the coming King is 'YHWH our righteousness.'"
       },
       {
         prompt: "Which New Testament passage directly applies Jeremiah 23:6's righteousness-title to Jesus?",
-        options: ["Philemon 1:5", "**1 Corinthians 1:30** ('Christ Jesus, who has become for us… *our righteousness*.')", "Jude 1:3", "Acts 27:10"],
+        options: ["Philemon 1:5", "1 Corinthians 1:30", "Jude 1:3", "Acts 27:10"],
         correctIndex: 1,
-        explanation: "Paul unpacks Jeremiah's prophecy as the living heart of the Gospel.",
+        explanation: "1 Corinthians 1:30 applies Jeremiah 23:6 directly to Jesus: 'Christ Jesus, who has become for us... our righteousness.'"
       },
     ],
     reflectionPrompt: "Where does resting inside *'OUR righteousness'* (plural.) cure both self-righteous pride *and* crushing self-hatred?",
@@ -807,15 +807,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What grammatical form makes *ḥasdê YHWH* (Lam 3:22) and *raḥămāyw* ('compassions') extraordinarily rich?",
-        options: ["Past tense", "**Intensive plurals**—portraying *abundant, wave-upon-wave* covenant mercies and tender compassions.", "Singular command", "Negative particle"],
+        options: ["Rare past-tense nouns recalling faded patriarch times", "Intensive plurals depicting wave-upon-wave mercies", "Singular commands urging discipline amid hardship", "Negative particles warning against impatient doubt"],
         correctIndex: 1,
-        explanation: "God never rations mercy in tiny drops—He pours fresh waves every sunrise.",
+        explanation: "Plural ḥasdê YHWH and raḥămāyw picture abundant, wave-upon-wave covenant mercies poured fresh every sunrise."
       },
       {
         prompt: "Which familiar Exodus image resonates inside 'new *every morning*' (Lam 3:23)?",
-        options: ["The bronze altar", "Fresh daily **manna** arriving every morning in the wilderness (Exod 16).", "The red sea", "Two silver trumpets"],
+        options: ["The incense rising continuously from bronze altars", "Fresh daily manna falling every wilderness morning", "The two silver trumpets calling assembly marches", "The parted waters exposing dry Red Sea bedrock"],
         correctIndex: 1,
-        explanation: "Today's mercies arrive fresh right inside today's needs.",
+        explanation: "'New every morning' echoes daily wilderness manna (Exod 16)—today's mercies arrive right inside today's needs."
       },
     ],
     reflectionPrompt: "What *yesterday's* exhaustion do you need to release tonight—expecting **Lam 3:23's fresh morning wave** tomorrow?",
@@ -858,15 +858,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "Which three English meanings fuse together inside the single Hebrew word *rûaḥ* (used 10× in Ezek 37:1–14)?",
-        options: ["Fire, rain, snow", "**Breath, wind, and Spirit**—all three uniting in Israel's resurrection vision.", "Stone, clay, iron", "King, priest, judge"],
+        options: ["Fire, rain, and winter snow together", "Breath, wind, and Spirit united", "Stone, wet clay, and hammered iron", "King, temple priest, and village judge"],
         correctIndex: 1,
-        explanation: "Every translation choice captures only one slice of *rûaḥ*'s symphony.",
+        explanation: "Repeating rûaḥ ten times in Ezekiel 37:1–14 fuses breath, wind, and Spirit into one vivid resurrection symphony."
       },
       {
         prompt: "How does Ezekiel 37:7–10 mirror Genesis 2:7's exact two-step sequence?",
-        options: ["Opposite order", "First forming lifeless physical bodies (Stage 1), *then* breathing in *rûaḥ*/life (Stage 2).", "Skipped bones", "Only rain fell"],
+        options: ["Life entered first before physical tendons appeared", "Bodies formed lifeless first, then rûaḥ breathed in life", "Only scattered dry bones prophesied without sinew", "Seasonal rain soaked the valley instead of breathing wind"],
         correctIndex: 1,
-        explanation: "Moral reform or organization without God's Spirit still leaves an army flat on the ground.",
+        explanation: "Ezekiel 37:7–10 mirrors Genesis 2:7's two-step pattern—structure without God's Spirit still lies lifeless on the ground."
       },
     ],
     reflectionPrompt: "What 'very dry' dream or relationship needs God's *Word + Breath* (never merely frantic human fixing)?",
@@ -909,15 +909,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What rich Old Testament calendar rhythm gives symbolic power to 'seventy sevens' (490 years) in Daniel 9:24?",
-        options: ["Egypt's seasons", "**Ten complete 49-year *Jubilee* cycles** (Lev 25.)—signaling ultimate cosmic debt-cancellation and freedom.", "Babylon's moons", "Roman olympiads"],
+        options: ["Seven Egyptian grain cycles balancing Nile floods", "Ten complete 49-year Jubilee cycles of release", "Seventy Babylonian lunar months marking tribute years", "Twelve Roman civic games celebrating imperial peace"],
         correctIndex: 1,
-        explanation: "Daniel asked when the 70-year exile ends; God promised the *ultimate* Jubilee erasing sin itself.",
+        explanation: "Seventy sevens (490 years) equal ten full 49-year Jubilee cycles (Lev 25)—pointing beyond exile's end to ultimate sin erasure."
       },
       {
         prompt: "Which stark Isaiah 53 echo appears in Daniel 9:26 concerning the Anointed One (*Māšîaḥ*)?",
-        options: ["He conquers Persia", "He will be **'cut off' (*kāraṯ*) and have nothing**—dying in apparent defeat to accomplish atonement.", "He hides in Egypt", "He builds walls"],
+        options: ["He conquers Persia with a gleaming bronze chariot", "He is cut off and dies accomplishing atonement", "He shelters quietly inside distant Egyptian vaults", "He fortifies Jerusalem's outer walls for peace"],
         correctIndex: 1,
-        explanation: "Jesus fulfilled Daniel 9:24's six goals decisively at the Cross.",
+        explanation: "Daniel 9:26 echoes Isaiah 53: the Messiah is 'cut off' (kāraṯ) with nothing, achieving atonement through apparent defeat."
       },
     ],
     reflectionPrompt: "When you pray small prayers like Daniel's, how does v. 24 remind you God often answers *ten times deeper* than you imagined?",
@@ -960,15 +960,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What astounding Hebrew wordplay links 'My heart is *turned/changed*' (Hos 11:8) directly to Admah and Zeboiim?",
-        options: ["Zero link", "The verb *hāpaḵ* ('overturn') is the exact word for **destroying Sodom's cities**—here God's own heart *overturns* to rescue Israel instead.", "Means 'build walls'", "Means 'run fast'"],
+        options: ["Hāpaḵ usually describes rebuilding ruined stone gates", "Hāpaḵ overturns Sodom, here overturning God's own heart", "Hāpaḵ signifies running hastily ahead of storm clouds", "Hāpaḵ marks switching covenants between rival nations"],
         correctIndex: 1,
-        explanation: "God absorbs the turning inside *His own heart* so His covenant child can live.",
+        explanation: "The verb for destroying Sodom/Admah (hāpaḵ, 'overturn') turns inward upon God's own heart so His covenant child can live."
       },
       {
         prompt: "What tender human picture sits inside the rare Hebrew verb *tirgaltî* (Hosea 11:3)?",
-        options: ["Marching soldiers", "A loving parent holding a toddler's arms, **teaching them step by step how to walk.**", "Plowing oxen", "Counting silver"],
+        options: ["Drilling young infantry soldiers along dusty roads", "Holding a toddler's arms, teaching step by step", "Guiding paired oxen across stony hillside furrows", "Counting village silver coins for harvest tribute"],
         correctIndex: 1,
-        explanation: "Every step we take forward runs on Fatherly patience bracing our knees.",
+        explanation: "Rare verb tirgaltî (Hosea 11:3) depicts a tender parent gripping a toddler's arms, coaching every wobbly step forward."
       },
     ],
     reflectionPrompt: "When you catch yourself picturing God as exasperated, what changes if you memorize *Hos 11:8–9*?",
@@ -1011,15 +1011,15 @@ export const SCHOLAR_PART_8: Lesson[] = [
     quiz: [
       {
         prompt: "What comforting conclusion does Malachi 3:6 draw from God declaring 'I the LORD do not change'?",
-        options: ["Zero mercy exists", "**'So you, descendants of Jacob, are not destroyed.'**—unchanging covenant grace rescues flawed people.", "Stop praying", "Leave Jerusalem"],
+        options: ["Unchanging decree forbids showing mercy to rebels", "Unchanging grace keeps Jacob from being destroyed", "Unchanging ritual requires abandoning daily prayers", "Unchanging borders confine worship outside Zion"],
         correctIndex: 1,
-        explanation: "God's immutability is our ultimate safety net.",
+        explanation: "Malachi 3:6 turns divine immutability into comfort: 'I do not change; so you, descendants of Jacob, are not destroyed.'"
       },
       {
         prompt: "How do the *two* images in Malachi 3:2 ('refiner's fire' and 'launderer's soap') clarify the Messiah's arrival?",
-        options: ["Destroying everything", "Both aim to *purify, scrub, and refine* precious people—never to annihilate them.", "Only baking bread", "Building walls"],
+        options: ["Both destroy flawed metal and cloth beyond repair", "Both purify and refine people rather than crush them", "Both symbolize seasonal fasting before harvest work", "Both announce rebuilding outer courtyard stone walls"],
         correctIndex: 1,
-        explanation: "Grace cleans deeply so we offer joyful, authentic worship (v. 3–4).",
+        explanation: "Refiner's fire and launderer's soap aim to scrub clean and refine precious people—preparing joyful, authentic worship."
       },
     ],
     reflectionPrompt: "Where might a hot season right now be Malachi 3:3's *refiner* skimming off slag rather than abandoning you?",

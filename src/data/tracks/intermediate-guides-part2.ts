@@ -37,10 +37,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Boaz's role as a generous 'kinsman-redeemer' (gōʾēl) for a Moabite outsider connect forward to the New Testament?",
       options: [
-        "It foreshadows Christ redeeming outsiders and welcoming them into His royal family",
-        "It replaces the need for the Law of Moses in Matthew 5",
-        "It proves only Israelites are included in Jesus' genealogy",
-        "It establishes Bethlehem as the center of sea trade",
+        "It pictures Christ redeeming outsiders into His royal family",
+        "It shows the Law accepting converts after temple vows",
+        "It affirms inheritance passes strictly through marriage",
+        "It models how elders preserved land within one tribe",
       ],
       correctIndex: 0,
       explanation:
@@ -105,10 +105,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament song directly echoes Hannah's themes of God bringing down the proud and lifting the humble?",
       options: [
-        "The song of Moses and the Lamb in Revelation 15",
-        "Mary's Magnificat praising God for reversing the proud and lowly",
-        "Paul's quotation of Greek poets on Mars Hill",
-        "The angels' hymn over Bethlehem in Luke 2:14",
+        "The song of Moses and the Lamb by the glassy sea",
+        "Mary's Magnificat celebrating God's great reversal",
+        "Zechariah's Benedictus praising the dawn from on high",
+        "Simeon's Nunc Dimittis blessing the salvation of Israel",
       ],
       correctIndex: 1,
       explanation:
@@ -149,14 +149,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Samuel's 'Stone of Help' (Ebenezer) connect with the broader biblical theme of God as Israel's helper?",
       options: [
-        "It replaces the Ten Commandments with stone pillars",
-        "It bans Israel from keeping historical memorials after Joshua",
-        "It echoes the covenant promise of God as 'our help' (ʿēzer) fulfilled in Christ our Helper",
-        "It proves military victory never requires prayer or repentance",
+        "It establishes Mizpah as the lasting site for Israel's ark",
+        "It teaches that outward monuments can replace inward faith",
+        "It echoes God as our faithful helper, fulfilled in Christ",
+        "It recalls the promise that victory comes without repentance",
       ],
       correctIndex: 2,
       explanation:
-        "The Hebrew root ʿēzer runs from the Psalms ('My help comes from the LORD') through Israel's memorials to Jesus sending the Helper and interceding for His people.",
+        "The Hebrew root ʿēzer ('help') runs from Ebenezer through the Psalms ('My help comes from the LORD') to Jesus sending the Helper and interceding for His people.",
       kind: "connection",
       connectionRef: "Psalm 121:2",
     },
@@ -193,10 +193,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Jonathan's declaration 'Nothing can hinder the LORD from saving, whether by many or by few' echoes which earlier deliverance in Scripture?",
       options: [
-        "Solomon building the Temple with cedar from Lebanon",
-        "Israel demanding a king like the surrounding nations",
-        "Noah gathering grain into the ark before the flood",
-        "Gideon's army trimmed down to 300 men so God alone gets the glory",
+        "Joshua leading Israel around Jericho with seven trumpets",
+        "Elijah calling down fire upon the altar at Mount Carmel",
+        "Moses lifting his staff beside the parted waters of Egypt",
+        "Gideon's army reduced to three hundred so God gets glory",
       ],
       correctIndex: 3,
       explanation:
@@ -237,14 +237,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does David's refusal to take vengeance on Saul in the cave prepare for New Testament teaching on enemies?",
       options: [
-        "It illustrates Romans 12:19—leaving vengeance to God instead of overcoming evil with evil",
-        "It argues that kings should never punish crime in civil courts",
-        "It shows David forgot his anointing as Israel's future king",
-        "It echoes Elijah calling down fire on Samaria in Luke 9",
+        "It models leaving vengeance to God rather than repaying evil",
+        "It suggests anointed leaders stand beyond moral accountability",
+        "It teaches that civil justice should yield to royal privilege",
+        "It echoes Jesus instructing Peter to pay the temple tribute",
       ],
       correctIndex: 0,
       explanation:
-        "David literally hands the verdict to the LORD ('May the LORD judge between you and me'), living out the principle Paul later teaches believers in Romans 12:19.",
+        "David hands the verdict to the LORD ('May the LORD judge between you and me'), living out Romans 12:19—leaving vengeance to God instead of overcoming evil with evil.",
       kind: "connection",
       connectionRef: "Romans 12:19",
     },
@@ -281,10 +281,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Abigail's brave intervention on the ravine trail connect to Jesus' vision for His followers in the Sermon on the Mount?",
       options: [
-        "She proves violence is always the fastest path to justice",
-        "She embodies 'Blessed are the peacemakers,' disarming wrath through wisdom and humility",
-        "She demonstrates that wives should never speak up in a crisis",
-        "She mirrors Peter drawing his sword in Gethsemane",
+        "She shows that swift justice should never delay for diplomacy",
+        "She models peacemaking that disarms wrath with humble wisdom",
+        "She illustrates keeping silent whenever household conflict grows",
+        "She echoes Moses arguing to spare Israel after the golden calf",
       ],
       correctIndex: 1,
       explanation:
@@ -325,10 +325,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Why did David's second attempt to bring the Ark to Jerusalem succeed joyfully where his first attempt ended in judgment?",
       options: [
-        "He replaced the wooden poles with a stronger iron wagon",
-        "He left the Ark permanently in the house of Abinadab",
-        "He returned to God's explicit Word in the Torah—reverent obedience paired with wholehearted joy",
-        "He forbade singing and instruments during the parade",
+        "He moved the ark only after consulting Philistine priests",
+        "He replaced the acacia poles with stronger bronze bearings",
+        "He paired joyful worship with obedience to God's clear Word",
+        "He halted music and celebration until the ark entered Zion",
       ],
       correctIndex: 2,
       explanation:
@@ -369,10 +369,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Mephibosheth's seat at King David's table paint a vivid preview of the Gospel's doctrine of adoption?",
       options: [
-        "It shows believers earn royal seats by bringing land and cattle",
-        "It proves old covenant promises expire once a dynasty changes",
-        "It teaches that physical weakness disqualifies someone from palace life",
-        "It mirrors God seeking out helpless former enemies and adopting them to His table purely by grace",
+        "It shows faithful heirs earn a palace seat through steady service",
+        "It implies covenant kindness ends whenever a ruling dynasty falls",
+        "It teaches that physical frailty keeps people from royal honor",
+        "It pictures God adopting former enemies to His table by grace",
       ],
       correctIndex: 3,
       explanation:
@@ -443,14 +443,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Psalm 51:10 prays 'Create (bārāʾ) in me a clean heart.' Which pair of passages frames this exact miracle of new creation?",
       options: [
-        "Genesis 1:1 (God's creating verb) and 2 Corinthians 5:17 (new creation in Christ)",
-        "Exodus 20:1 (Ten Commandments) and Jude 1:9 (Michael disputing)",
-        "Joshua 6:1 (Jericho walls) and Acts 12:7 (Peter's prison)",
-        "Judges 16:30 (Samson's pillars) and Revelation 13:1 (beast)",
+        "Genesis 1:1 and 2 Corinthians 5:17",
+        "Exodus 20:1 and Romans 3:20",
+        "Isaiah 6:1 and Revelation 4:8",
+        "Leviticus 16:1 and Hebrews 9:7",
       ],
       correctIndex: 0,
       explanation:
-        "Bārāʾ links David's plea straight back to Genesis 1:1 and forward to Ezekiel 36:26 and 2 Corinthians 5:17—only God can create a brand-new heart.",
+        "The verb bārāʾ ('create') links David's prayer straight back to Genesis 1:1's divine creation and forward to Ezekiel 36:26 and 2 Corinthians 5:17's new creation in Christ—only God can make a brand-new heart.",
       kind: "connection",
       connectionRef: "2 Corinthians 5:17",
     },
@@ -487,14 +487,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which beloved New Testament teaching on cheerful stewardship directly echoes David's closing prayer in 1 Chronicles 29:11–14?",
       options: [
-        "Selling the temple vessels to fund a revolt against Rome",
-        "The Lord's Prayer doxology and Paul's call to glad, unforced generosity (2 Cor 9:7)",
-        "Ananias and Sapphira withholding part of their pledge in Acts 5",
-        "The parable of the servant burying his talent in Matthew 25",
+        "Jesus' teaching on laying up earthly treasure for future trials",
+        "The Lord's Prayer doxology and Paul's call to cheerful giving",
+        "The apostles' decision to fund every church through temple taxes",
+        "James's warning against showing partiality to wealthy visitors",
       ],
       correctIndex: 1,
       explanation:
-        "'Yours is the kingdom, power, and glory' resonates in the church's Lord's Prayer, and joyful, willing giving mirrors 2 Corinthians 9:7.",
+        "'Yours is the kingdom, power, and glory' resonates in the church's Lord's Prayer, and David's glad, unforced generosity mirrors Paul's teaching in 2 Corinthians 9:7.",
       kind: "connection",
       connectionRef: "2 Corinthians 9:7",
     },
@@ -548,10 +548,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which prophetic passage shares Psalm 1's almost identical portrait of a tree planted by water thriving through drought?",
       options: [
-        "Daniel 4's great tree chopped down for Nebuchadnezzar's pride",
-        "Jonah's gourd vine wilting overnight beside Nineveh",
-        "Jeremiah 17:7–8 contrasting trust in the LORD with a desert bush",
-        "Isaiah 5's vineyard producing sour wild grapes",
+        "Daniel 4's great tree felled for royal pride",
+        "Ezekiel 17's cedar set on a high mountain",
+        "Jeremiah 17's rooted tree thriving beside a stream",
+        "Isaiah 5's vineyard yielding sour wild fruit",
       ],
       correctIndex: 2,
       explanation:
@@ -616,10 +616,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Paul explicitly quote Psalm 19:4 ('their voice has gone out into all the earth') in Romans 10:18?",
       options: [
-        "To prove only scholars in Jerusalem can hear about God",
-        "To show astronomy can replace the preaching of Christ",
-        "To argue that creation stopped testifying after Sinai",
-        "To show the Gospel message now echoes worldwide just as universally as the sky's witness",
+        "To show that creation's witness ended once the Torah was given",
+        "To argue that written Scripture is secondary to studying the sky",
+        "To prove that only travelers in Judea could hear God's message",
+        "To compare the global reach of the gospel to the sky's witness",
       ],
       correctIndex: 3,
       explanation:
@@ -691,14 +691,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Psalm 27 opens with 'The LORD is my light' and celebrates 'One thing I have asked.' Where do both themes meet powerfully in the Gospels?",
       options: [
-        "Jesus calling Himself the Light of the world (John 8:12) and praising Mary's 'one thing needed' (Luke 10:42)",
-        "The disciples debating who is greatest on the road to Capernaum",
-        "Pilate asking 'What is truth?' in the praetorium",
-        "The rich young ruler walking away sad over his possessions",
+        "Jesus as Light of the world and Mary's one thing needed",
+        "The transfiguration cloud and Peter's desire to build tents",
+        "The healing at Siloam and the scribe's single great command",
+        "The bright star over Bethlehem and the magi's humble gifts",
       ],
       correctIndex: 0,
       explanation:
-        "Jesus incarnates the 'light and salvation' of Psalm 27:1 and gently invites hurried Martha back to the 'one thing' of sitting in His presence.",
+        "Jesus calls Himself the Light of the world (John 8:12) and praises Mary's 'one thing needed' (Luke 10:42)—incarnating Psalm 27:1's light and gently inviting hurried Martha back to sitting in His presence.",
       kind: "connection",
       connectionRef: "Luke 10:42",
     },
@@ -773,14 +773,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which two New Testament passages directly quote Psalm 34—one on Jesus' crucifixion and one on believers' daily speech?",
       options: [
-        "Acts 17 (Mars Hill) and Revelation 20 (Millennium)",
-        "John 19:36 (unbroken bones) and 1 Peter 2:3 / 3:10–12 (tasting the Lord & seeking peace)",
-        "Matthew 2 (Magi) and Philemon 1 (Onesimus)",
-        "Hebrews 7 (Melchizedek) and Jude 1:14 (Enoch)",
+        "Acts 17 on the Creator and Romans 12 on spiritual worship",
+        "John 19 on unbroken bones and 1 Peter on tasting the Lord",
+        "Hebrews 1 on divine glory and James 3 on taming the tongue",
+        "Matthew 2 on the Magi and Luke 1 on Mary's song of praise",
       ],
       correctIndex: 1,
       explanation:
-        "John sees verse 20 fulfilled when soldiers do not break Jesus' legs on the cross, while Peter builds his pastoral encouragement on verses 8 and 12–16.",
+        "John 19:36 sees Psalm 34:20 fulfilled when soldiers leave Jesus' legs unbroken on the cross, while 1 Peter 2:3 and 3:10–12 build pastoral encouragement on tasting the Lord's goodness and seeking peace.",
       kind: "connection",
       connectionRef: "John 19:36",
     },
@@ -848,10 +848,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the psalmist's honest sorrow ('My soul despairs within me') echo forward into Jesus' own night in Gethsemane?",
       options: [
-        "Jesus rebuked His disciples for feeling tired during Passover",
-        "Jesus told Peter to hide sorrow behind cheerfulness",
-        "Jesus prayed in anguish, 'My soul is consumed with sorrow to the point of death,' mirroring lament",
-        "Jesus sang Psalm 42 while clearing the money changers",
+        "Jesus telling the Twelve to hide grief behind calm endurance",
+        "Jesus quoting the psalmist's thirst while speaking at the well",
+        "Jesus confessing His soul is consumed with sorrow unto death",
+        "Jesus lamenting over Jerusalem's rejection on Palm Sunday",
       ],
       correctIndex: 2,
       explanation:
@@ -916,14 +916,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Where does Psalm 46's startling picture of 'a river whose streams delight the city of God' reach its grand finale in Scripture?",
       options: [
-        "The floodwaters receding from Mount Ararat in Genesis 8",
-        "Naaman dipping seven times in the Jordan River in 2 Kings 5",
-        "The drying of the Euphrates River for eastern kings in Revelation 16",
-        "The river of the water of life flowing through New Jerusalem in Revelation 22:1",
+        "The healing spring beside the pool of Bethesda in John 5",
+        "The streams springing out of the desert rock in Exodus 17",
+        "The river flowing beside the temple gate in Ezekiel's vision",
+        "The river of the water of life in New Jerusalem",
       ],
       correctIndex: 3,
       explanation:
-        "From Eden's river (Gen 2) through Ezekiel's temple stream (Ezek 47) to Revelation 22:1, God's lifegiving presence gladdens His eternal city.",
+        "From Eden's river (Gen 2) through Ezekiel's temple stream (Ezek 47) to the river of life in Revelation 22:1, God's life-giving presence gladdens His eternal city.",
       kind: "connection",
       connectionRef: "Revelation 22:1",
     },
@@ -984,10 +984,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus answer the soul-thirst David cried out in the Judean wilderness ('My soul thirsts for You')?",
       options: [
-        "By promising living water welling up to eternal life so thirsting souls are satisfied forever",
-        "By commanding followers to relocate to the Judean desert permanently",
-        "By declaring fasting replaces all need for prayer at night",
-        "By limiting access to God's presence to the Jerusalem sanctuary",
+        "By offering living water that satisfies the soul forever",
+        "By calling believers to seek quiet solace in the desert",
+        "By treating night vigils as superior to temple worship",
+        "By linking thirst for God strictly to annual pilgrim feasts",
       ],
       correctIndex: 0,
       explanation:
@@ -1052,10 +1052,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Jesus tenderly reclaim the tiny 'sparrow' of Psalm 84:3 in His teaching on anxious hearts?",
       options: [
-        "He warns that sparrows destroy temple altars during festivals",
-        "He reminds disciples that the Father cares for every sparrow—so His children are far more valuable",
-        "He teaches that pilgrims must release two doves before traveling",
-        "He compares the scribes' robes to nesting swallows",
+        "He contrasts the nesting birds with wandering prophets",
+        "He reminds disciples the Father cares for every sparrow",
+        "He recalls the temple offering required from poor families",
+        "He praises the quiet humility of those who guard the door",
       ],
       correctIndex: 1,
       explanation:
@@ -1127,10 +1127,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How did Jesus answer when Satan selectively quoted Psalm 91:11–12 in the wilderness temptation?",
       options: [
-        "By saying Psalm 91 did not belong in the Hebrew Scriptures",
-        "By leaping off the pinnacle to prove angels obey Him",
-        "By quoting Deuteronomy 6:16—refusing to twist God's promise into reckless testing",
-        "By promising that His followers would never suffer danger or grief",
+        "By declaring Psalm 91 applied only to the Levitical priests",
+        "By trusting the angels to rescue Him after a bold leap",
+        "By answering with Scripture, refusing to test the Lord",
+        "By assuring His followers they would bypass earthly danger",
       ],
       correctIndex: 2,
       explanation:
@@ -1202,14 +1202,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which foundational Old Testament revelation on Mount Sinai does David weave into the heart of Psalm 103:8?",
       options: [
-        "The plague of frogs sent upon Egypt in Exodus 8",
-        "The boundary lines assigned to the tribes in Joshua 14",
-        "Solomon's prayer for wisdom in 1 Kings 3",
-        "God's self-declaration of mercy and steadfast love to Moses in Exodus 34:6–7",
+        "The covenant blessing spoken over Abraham on Mount Moriah",
+        "The blessing of peace placed upon Israel by Aaron's sons",
+        "The promise of an eternal throne announced to King David",
+        "God's self-declaration of mercy to Moses on Mount Sinai",
       ],
       correctIndex: 3,
       explanation:
-        "After the golden calf disaster, Yahweh revealed Himself to Moses as compassionate, gracious, and slow to anger—a creed echoed across Psalms, Jonah, and John 1:14.",
+        "In Exodus 34:6–7 after the golden calf disaster, Yahweh revealed Himself to Moses as compassionate, gracious, and slow to anger—a creed echoed across Psalms, Jonah, and John 1:14.",
       kind: "connection",
       connectionRef: "Exodus 34:6–7",
     },
@@ -1263,14 +1263,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the Apostle John widen Psalm 119:105's image of God's written word as a 'lamp' and 'light'?",
       options: [
-        "He reveals the living Word (Logos) made flesh—Jesus, the true Light shining in the darkness",
-        "He says clay lamps were banned inside early house churches",
-        "He replaces Psalm 119 with silent meditation on nature alone",
-        "He teaches that Old Testament Scripture holds no enduring light",
+        "He unveils the Word made flesh, the true Light in darkness",
+        "He teaches that the Mosaic Torah has lost its guiding role",
+        "He replaces written lamps with visions of the throne room",
+        "He limits divine illumination to the apostolic generation",
       ],
       correctIndex: 0,
       explanation:
-        "In John 1:1–5 and 1:14, the written Word's lamp shines brightly in the incarnate Word, Jesus Christ, illuminating every step of faith.",
+        "In John 1:1–5 and 1:14, the written Word's lamp shines brightly in the incarnate Logos, Jesus Christ—illuminating every step of faith.",
       kind: "connection",
       connectionRef: "John 1:4–5",
     },
@@ -1338,14 +1338,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Psalm 121's promise that God guards His people's 'soul' and 'coming and going' echo into the New Testament?",
       options: [
-        "By promising pilgrims sunny weather every Passover week",
-        "In Jesus the Good Shepherd keeping His sheep so none can snatch them from His hand (John 10:28)",
-        "By restricting God's watchful care to the Jerusalem city walls",
-        "By ending all need for believers to watch and pray",
+        "In the angels watching over travelers along the road to Emmaus",
+        "In the Good Shepherd keeping His sheep safe in His hand",
+        "In the promise that churches will escape civic opposition",
+        "In the peace promised solely within Jerusalem's city walls",
       ],
       correctIndex: 1,
       explanation:
-        "Both John 10:28 and Jude 24 echo Psalm 121's keeper who keeps our feet from stumbling and holds us secure forevermore.",
+        "Both John 10:28 and Jude 24 echo Psalm 121's sleepless keeper who keeps our feet from stumbling and holds us secure forevermore.",
       kind: "connection",
       connectionRef: "John 10:28",
     },
@@ -1413,14 +1413,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Paul's letter to the Ephesians mirror Psalm 139's celebration of being hand-woven and known before day one?",
       options: [
-        "By arguing that human worth depends on earthly status or lineage",
-        "By claiming God loses track of believers in dark seasons",
-        "By declaring we are God's 'handiwork' (poiēma) created in Christ Jesus for good works prepared beforehand",
-        "By teaching that the Tabernacle curtains were woven by angels alone",
+        "By emphasizing that human dignity flows from faithful works",
+        "By teaching that God's nearness returns once trials end",
+        "By calling us God's handiwork created for good works in Christ",
+        "By linking the embroidery of the tent solely to priestly craft",
       ],
       correctIndex: 2,
       explanation:
-        "Ephesians 2:10 uses poiēma—God's crafted masterpiece—carrying forward Psalm 139's wonder of being purposefully designed and known by Him.",
+        "Ephesians 2:10 calls believers God's poiēma—His crafted masterpiece—carrying forward Psalm 139's wonder of being purposefully designed and known by Him.",
       kind: "connection",
       connectionRef: "Ephesians 2:10",
     },
@@ -1488,14 +1488,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament letter quotes Proverbs 3:11–12 directly to comfort believers enduring hard seasons?",
       options: [
-        "Galatians, contrasting grace with circumcision",
-        "1 John, warning against antichrists",
-        "Philemon, appealing for a returning servant",
-        "Hebrews 12:5–6, reminding us that loving fatherly discipline shapes us for holiness",
+        "James 1, urging believers to endure trials with steadfast joy",
+        "1 Peter 4, reminding suffering saints not to feel surprised",
+        "Romans 5, explaining how suffering produces enduring character",
+        "Hebrews 12, calling hardship a loving Father's training",
       ],
       correctIndex: 3,
       explanation:
-        "Hebrews 12:5–6 quotes Proverbs 3:11–12 verbatim so suffering believers hear God's correction not as rejection, but as a loving Father's training.",
+        "Hebrews 12:5–6 quotes Proverbs 3:11–12 verbatim so suffering believers hear God's correction not as rejection, but as a loving Father's shaping discipline.",
       kind: "connection",
       connectionRef: "Hebrews 12:5–6",
     },
@@ -1563,10 +1563,10 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How do John 1 and Colossians 1 build on Proverbs 8's portrait of Wisdom present with God before creation?",
       options: [
-        "They reveal Jesus as the eternal Word and Wisdom through whom all things were created and hold together",
-        "They treat Lady Wisdom as a rival deity beside Yahweh",
-        "They state that creation happened only after human kings arose",
-        "They teach that wisdom should be hidden away from public marketplaces",
+        "They unveil Christ as the eternal Wisdom behind creation",
+        "They describe Wisdom as an angelic helper beside the Father",
+        "They locate true wisdom purely within civic court teaching",
+        "They treat Lady Wisdom as a poetic figure limited to Israel",
       ],
       correctIndex: 0,
       explanation:
@@ -1644,14 +1644,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament wisdom passage echoes Proverbs 15:1 and 18:13 by urging believers to be 'quick to listen, slow to speak, and slow to anger'?",
       options: [
-        "1 Corinthians 15 on the bodily resurrection",
-        "James 1:19 (and James 3 on taming the fiery tongue)",
-        "Romans 9 on Israel's covenant promises",
-        "Acts 2 on the tongues of fire at Pentecost",
+        "1 Peter 3 on blessing those who revile you",
+        "James 1 on listening first and taming speech",
+        "Ephesians 4 on speaking the truth in love",
+        "Colossians 4 on gracious, seasoned words",
       ],
       correctIndex: 1,
       explanation:
-        "Often called the 'Proverbs of the New Testament,' James weaves listening patiently and taming our life-or-death tongues directly into Christian maturity.",
+        "James 1:19 ('quick to listen, slow to speak, and slow to anger') and James 3 on taming the fiery tongue weave Proverbs' counsel directly into Christian maturity.",
       kind: "connection",
       connectionRef: "James 1:19",
     },
@@ -1712,14 +1712,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "In the traditional Hebrew Bible order, which book sits immediately after Proverbs 31 to embody the 'woman of valor' in real life?",
       options: [
-        "Esther, risking her life in the Persian palace",
-        "Song of Songs, celebrating covenant love in spring",
-        "Ruth—the only other person explicitly called ʾēšeṯ ḥayil (Ruth 3:11)",
-        "Nehemiah, rebuilding the broken gates of Jerusalem",
+        "Esther, who intercedes boldly inside the Persian court",
+        "Song of Songs, which celebrates steadfast covenant love",
+        "Ruth, the other figure called a woman of noble character",
+        "Lamentations, which mourns Zion as a faithful daughter",
       ],
       correctIndex: 2,
       explanation:
-        "In the Hebrew canon, Ruth follows right after Proverbs—putting flesh and blood on 'Who can find a woman of noble character?' with Boaz's exact praise in Ruth 3:11.",
+        "In the traditional Hebrew canon, Ruth follows right after Proverbs—putting flesh and blood on 'Who can find a woman of noble character?' with Boaz's exact praise (ʾēšeṯ ḥayil) in Ruth 3:11.",
       kind: "connection",
       connectionRef: "Ruth 3:11",
     },
@@ -1780,14 +1780,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does Paul resolve Ecclesiastes 3's ache of fleeting earthly seasons and 'eternity in our hearts'?",
       options: [
-        "By promising earthly wealth removes the desire for forever",
-        "By encouraging believers to avoid eating, drinking, or working",
-        "By declaring God's creation is permanently meaningless",
-        "By pointing to Christ's resurrection—making our labor meaningful in the Lord (1 Cor 15:58)",
+        "By teaching that earthly seasons will repeat without end",
+        "By urging detachment from ordinary work and daily meals",
+        "By showing that life under the sun holds no lasting value",
+        "By grounding meaningful labor in Christ's resurrection",
       ],
       correctIndex: 3,
       explanation:
-        "Romans 8:20–21 and 1 Corinthians 15:58 show Christ redeeming the futility Qoheleth felt—so eternity in Christ fulfills every season.",
+        "Romans 8:20–21 and 1 Corinthians 15:58 show Christ redeeming the futility Qoheleth felt—so eternity in Christ fulfills every season and makes our labor meaningful in the Lord.",
       kind: "connection",
       connectionRef: "1 Corinthians 15:58",
     },
@@ -1834,14 +1834,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "How does the New Testament echo Song of Songs' portrait of fierce, unbuyable, covenant-sealed love?",
       options: [
-        "In Christ's unquenchable love for His Bride, the Church (Eph 5:25), and Romans 8:38–39",
-        "In the price paid for Judas' betrayal in Matthew 26",
-        "In Ananias keeping back part of his land sale in Acts 5",
-        "In Pilate sealing Jesus' tomb with a Roman guard",
+        "In Christ's unquenchable covenant love for His Church",
+        "In the Spirit's seal securing our promised heritage",
+        "In the bond uniting the tribes inside Revelation 7",
+        "In the wedding banquet scene of the ten virgins",
       ],
       correctIndex: 0,
       explanation:
-        "Song 8:6–7 celebrates God's gift of marriage while pointing beyond it to the unbuyable, unbreakable love of Christ—nothing can quench or separate us from it.",
+        "Song 8:6–7 celebrates God's gift of marriage while pointing beyond it to the unbuyable, unbreakable love of Christ (Eph 5:25; Rom 8:38–39)—nothing can quench or separate us from it.",
       kind: "connection",
       connectionRef: "Romans 8:38–39",
     },
@@ -1878,14 +1878,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament promise offers Solomon's exact gift of humble wisdom to every believer who asks God?",
       options: [
-        "Revelation 18 warning merchants about fallen Babylon's luxury",
-        "James 1:5 promising God gives wisdom generously without finding fault to all who ask",
-        "Matthew 12:42 saying Solomon was greater than the Messiah",
-        "Acts 19 burning magical scrolls inside Ephesus",
+        "Colossians 2, noting all wisdom is hidden in Christ alone",
+        "James 1, promising God gives wisdom freely to all who ask",
+        "1 Corinthians 1, contrasting God's wisdom with Greek pride",
+        "Ephesians 1, praying for a spirit of wisdom and revelation",
       ],
       correctIndex: 1,
       explanation:
-        "God still delights in answering selfless prayers for wisdom—and in Matthew 12:42, Jesus reveals 'something greater than Solomon is here!'",
+        "James 1:5 promises God gives wisdom generously without finding fault to all who ask—and in Matthew 12:42, Jesus reveals 'something greater than Solomon is here!'",
       kind: "connection",
       connectionRef: "James 1:5",
     },
@@ -1928,14 +1928,14 @@ export const INTERMEDIATE_GUIDES_PART_2: Record<string, IntermediateStudyGuide> 
       prompt:
         "Which New Testament moments fulfill both halves of Solomon's prayer—God dwelling beyond stone walls and welcoming all nations?",
       options: [
-        "Only priests entering behind the thick veil on the Day of Atonement",
-        "Rebuilding Herod's walls exclusively for Judean citizens",
-        "Jesus calling the Temple a 'house of prayer for all nations' (Mark 11:17) and Stephen echoing v. 27 (Acts 7:48–49)",
-        "Peter refusing to visit Cornelius' household in Caesarea",
+        "Peter's confession that Christ builds His church on solid rock",
+        "Paul's prayer that believers become a growing dwelling for God",
+        "Jesus calling it a house for all nations and Stephen's speech",
+        "John's vision of the heavenly altar opened during the seventh seal",
       ],
       correctIndex: 2,
       explanation:
-        "Jesus defends the Court of the Gentiles as a house for all nations, and Acts 7:48–49 / John 2:19 reveal God's ultimate dwelling isn't stone—it's Christ and His people.",
+        "Jesus quotes Isaiah to defend the Court of the Gentiles as a 'house of prayer for all nations' (Mark 11:17), and Stephen echoes 1 Kings 8:27 in Acts 7:48–49—revealing God's ultimate dwelling is Christ and His people.",
       kind: "connection",
       connectionRef: "Mark 11:17",
     },

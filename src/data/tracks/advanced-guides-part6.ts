@@ -89,14 +89,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A speaker reads James 5:14–15 and teaches that anyone who remains physically sick must lack faith or be hiding secret sin. How does the context of James 4–5 correct that?",
       options: [
-        "James says only elders can ever possess genuine faith for healing in the church.",
-        "James forbids Christians from using oil or medicine once they pray together.",
-        "James says 'IF he has sinned' (conditional, not always), highlights compassionate endurance like Job (5:11), and centers prayer in humble dependence on the Lord's will (4:15).",
-        "James is speaking exclusively about future resurrection bodies rather than earthly suffering.",
+        "James limits effective healing prayer strictly to church elders whose personal faith stands beyond reproach.",
+        "He teaches that physical recovery signals restored favor while enduring illness marks lingering unconfessed sin.",
+        "He writes 'if he has sinned' conditionally, recalls Job's suffering, and anchors prayer in the Lord's will.",
+        "His promise addresses only future resurrection wholeness rather than compassionate care amid present sickness.",
       ],
       correctIndex: 2,
       explanation:
-        "In 5:15 the clause 'if he has sinned' is explicitly conditional—not an automatic verdict—and James just pointed to Job's suffering and God's compassion (5:11) alongside humble 'if the Lord is willing' trust (4:15).",
+        "In 5:15 'if he has sinned' is explicitly conditional—not an automatic verdict. James just highlighted Job's suffering and God's compassion (5:11) alongside humble 'if the Lord is willing' dependence (4:15).",
       kind: "hermeneutics",
       connectionRef: "Jas 5:11",
     },
@@ -162,14 +162,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Paul say Peter's behavior at Antioch violated 'the truth of the gospel' (Gal 2:14) even though Peter never preached a false sermon there?",
       options: [
-        "Separating from Gentile believers at meals implicitly pressured them to adopt Jewish boundary works to belong to God's justified family.",
-        "Peter openly denied the bodily resurrection of Jesus when visitors arrived from Jerusalem.",
-        "Paul wanted leadership control over Antioch and used dining customs as a political pretext.",
-        "Peter violated Roman banquet laws prohibiting mixed ethnic gatherings inside private homes.",
+        "Withdrawing from Gentiles at meals pressured them to adopt Jewish boundary works to belong to God's family.",
+        "Peter's retreat signaled that he revoked Gentile baptism and rejected their conversion altogether.",
+        "Paul objected mainly because Antioch's meals fell under local church order rather than Jerusalem.",
+        "Separate dining implied Gentiles remained junior covenant members rather than full fellow heirs.",
       ],
       correctIndex: 0,
       explanation:
-        "Because shared table fellowship declared who belonged to Christ's family, Peter's retreat (2:12–13) functionally taught 'faith plus law-works,' prompting Paul's triple affirmation of justification by faith (2:16).",
+        "Because shared table fellowship declared who belonged to Christ's justified family, Peter's retreat (2:12–13) functionally preached 'faith plus law-works,' prompting Paul's triple affirmation of justification by faith (2:16).",
       kind: "hermeneutics",
       connectionRef: "Gal 2:16",
     },
@@ -235,14 +235,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers claim Galatians 3:21–24 teaches that God's Law was a cruel mistake opposed to His promises. Which phrase in this passage directly refutes that reading?",
       options: [
-        "Paul says the Law was administered only by human scribes without divine authority.",
-        "Paul teaches that the Law could impart eternal life to anyone who kept half of it.",
-        "Paul insists that Gentiles were actually under the Mosaic paidagōgos from birth.",
-        "Paul answers 'Certainly not!' (v. 21) and explains the Law served as a protective guardian pointing straight to Christ (v. 24), never an enemy of the promise.",
+        "Paul depicts the Law as a flawed human supplement that unintentionally drifted away from Abraham's original promise.",
+        "He teaches that the Law remained effective for life only among Israelites who observed its moral heart without pride.",
+        "He suggests Moses' covenant served as a detour showing why God abandoned written commands.",
+        "Paul firmly rejects that charge and casts the Law as a temporary guardian designed to escort people to Christ.",
       ],
       correctIndex: 3,
       explanation:
-        "The Law isn't evil or anti-promise; it lacked power to give life (3:21) precisely because its divinely assigned role was exposing sin and escorting God's children to the coming Seed, Jesus (3:19, 24).",
+        "Paul answers 'Certainly not!' (v. 21) and explains the Law served as a protective guardian (paidagōgos, v. 24). It lacked power to give life precisely because its God-given assignment was exposing sin and leading to the coming Seed, Jesus (3:19, 24).",
       kind: "hermeneutics",
       connectionRef: "Gal 3:21",
     },
@@ -308,14 +308,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does Paul emphasize by saying the Son was 'born of a woman, born under the law' (Gal 4:4) right before describing redemption in v. 5?",
       options: [
-        "Jesus lived outside all first-century Jewish customs to model Greek philosophical detachment.",
-        "True redemption required real incarnation inside humanity and faithful submission under the Law to buy back those trapped beneath its sentence.",
-        "Only Jewish readers can be adopted as heirs, while Gentiles remain spiritual trustees.",
-        "Paul uses 'born of a woman' merely as poetry meaning Jesus appeared as a heavenly spirit.",
+        "Jesus stood aloof from Israel's covenant obligations so He could offer a universal message freed from local history.",
+        "Redemption required real incarnation and faithful submission under the Law to buy back those held beneath it.",
+        "The phrase underlines Jesus' royal lineage in David's house rather than sharing solidarity with ordinary mortals.",
+        "It functions chiefly as poetic contrast highlighting that His divine origin mattered far more than His humanity.",
       ],
       correctIndex: 1,
       explanation:
-        "Both phrases establish genuine solidarity: truly human ('born of a woman') and truly inside Israel's covenant story ('born under the law'), so Jesus could redeem captives and share His sonship with us.",
+        "Both phrases establish genuine solidarity: truly human ('born of a woman') and truly inside Israel's covenant story ('born under the law'), so Jesus could redeem captives and share His own adopted sonship with us (vv. 4–5).",
       kind: "hermeneutics",
       connectionRef: "Gal 4:4–5",
     },
@@ -390,14 +390,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A study group treats the 'fruit of the Spirit' (Gal 5:22–23) like personality traits—saying 'My gift is joy, so patience just isn't my lane.' What clue in the text exposes that error?",
       options: [
-        "Paul ranks gentleness and self-control below love as optional traits for elders only.",
-        "The passage actually calls these traits 'works of the law' rather than gifts of the Spirit.",
-        "'Fruit' (karpos) is singular, showing all nine qualities grow together as one organic harvest of Christ's character in everyone who walks in step with the Spirit.",
-        "Paul says the Spirit only produces these traits after believers eliminate every feeling of conflict.",
+        "Paul lists the nine virtues loosely as distinct spiritual gifts distributed unevenly across the wider congregation.",
+        "He treats gentleness and self-control as optional refinements pursued after believers master love, joy, and peace.",
+        "Fruit is singular, marking one integrated harvest of Christ's character grown together in every Spirit-led believer.",
+        "The passage urges believers to identify their strongest trait first so they can focus ministry energy around it.",
       ],
       correctIndex: 2,
       explanation:
-        "Unlike the plural 'acts of the flesh' (5:19), 'fruit' is singular (5:22): one Spirit grows the complete, integrated character of Jesus across all nine traits—never a pick-and-choose buffet.",
+        "Unlike the plural 'acts of the flesh' (5:19), 'fruit' (karpos, 5:22) is singular: one Spirit grows the complete, integrated character of Jesus across all nine traits—never a pick-and-choose buffet.",
       kind: "hermeneutics",
       connectionRef: "Gal 5:22–23",
     },
@@ -472,14 +472,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What was the specific pastoral purpose for which Paul revealed the imagery of believers being 'caught up... to meet the Lord' in 1 Thessalonians 4:13–18?",
       options: [
-        "To comfort grieving Christians who feared loved ones who had already died would miss Christ's return—ending with 'encourage one another with these words.'",
-        "To rebuke Christians for crying at funerals and command total emotional detachment from loss.",
-        "To provide a mathematical calendar allowing Thessalonica to predict the exact year of the Second Coming.",
-        "To teach that believers leave physical bodies permanently behind in heaven without resurrection.",
+        "To comfort grieving believers who feared loved ones who had died would miss Christ's return.",
+        "To curb mourning by teaching that earthly attachment naturally fades inside heaven.",
+        "To supply a clear prophetic sequence enabling churches to calculate when rescue came.",
+        "To emphasize that believers leave physical existence behind permanently at the return.",
       ],
       correctIndex: 0,
       explanation:
-        "Every verse answers v. 13's worry about 'those who sleep in death.' Paul explicitly promises the dead rise first (4:16) and frames the whole paragraph for comfort (4:18), not speculation.",
+        "Every verse answers v. 13's fear about 'those who sleep in death.' Paul explicitly promises the dead in Christ rise first (4:16) and closes with pastoral comfort—'encourage one another with these words' (4:18)—not speculation.",
       kind: "hermeneutics",
       connectionRef: "1Th 4:13",
     },
@@ -545,14 +545,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone teaches that 1 Thessalonians 5:2 ('like a thief in the night') proves Christians should live in constant dread of being ambushed by God's wrath. How do vv. 4–9 overturn that claim?",
       options: [
-        "Paul says believers can negotiate their exact rescue date if they fast every night.",
-        "Paul explicitly separates believers from darkness (v. 4–5) and declares 'God has not appointed us to suffer wrath, but to obtain salvation through our Lord Jesus Christ' (v. 9).",
-        "Paul argues that no sudden judgment will ever come upon anyone in the Roman Empire.",
-        "Paul explains that 'thief' refers only to human criminals burglarizing houses in Thessalonica.",
+        "Paul encourages believers to stay watchful because even faithful disciples remain exposed to sudden divine wrath.",
+        "He separates believers from darkness and affirms God appointed us not for wrath, but to obtain salvation.",
+        "He treats the thief metaphor as hyperbole meant to warn outsiders while assuming believers face no testing.",
+        "He limits the warning to those who ignore regular calendar calculations.",
       ],
       correctIndex: 1,
       explanation:
-        "The Day only surprises those dwelling in darkness; for 'sons of the light' (5:5), assurance of salvation (5:9) produces calm, sober watchfulness and mutual encouragement (5:11).",
+        "The Day only surprises those dwelling in darkness (vv. 4–5). For 'sons of the light,' v. 9 anchors calm, sober readiness: 'God has not appointed us to suffer wrath, but to obtain salvation through our Lord Jesus Christ.'",
       kind: "hermeneutics",
       connectionRef: "1Th 5:9",
     },
@@ -627,14 +627,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes 'If anyone is unwilling to work, he shall not eat' (2 Thess 3:10) to oppose helping disabled, elderly, or unemployed people who genuinely cannot find work. What nuance in the Greek and context corrects that?",
       options: [
-        "Paul says churches should stop offering financial charity to anyone outside the apostles' circle.",
-        "Paul is quoting a Roman imperial tax statute meant only for enslaved farmhands.",
-        "Verse 10 only applied during the single famine year when Timothy visited Corinth.",
-        "The verb targets those 'UNWILLING' (ataktos / undisciplined busybodies refusing available work, v. 11) while v. 13 commands the church not to grow weary in doing good.",
+        "Paul urges churches to halt material relief completely whenever local congregations face economic scarcity or unrest.",
+        "He borrows a civic rule aimed solely at protecting wealthy patrons from clients who refused agricultural labor.",
+        "He narrows mutual generosity to spiritual teachers while directing ordinary workers to rely strictly on family estates.",
+        "The warning targets those unwilling to work amid idleness, while urging believers never to tire of doing good.",
       ],
       correctIndex: 3,
       explanation:
-        "Notice the crucial word 'unwilling' (not 'unable') and the surrounding critique of 'undisciplined... busybodies' (3:11). Paul guards community generosity against freeloading, never against genuine vulnerability.",
+        "Notice the crucial word 'unwilling' (not 'unable') alongside Paul's critique of 'undisciplined... busybodies' (ataktos, 3:11) and his command not to grow weary in doing good (3:13). He guards generosity against freeloading, never genuine vulnerability.",
       kind: "hermeneutics",
       connectionRef: "2Th 3:11",
     },
@@ -709,14 +709,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What was the main emotional danger Paul wrote 2 Thessalonians 2:1–17 to prevent among believers?",
       options: [
-        "Believers were ignoring Old Testament prophecy completely and refusing to mention Christ's return.",
-        "Believers were overly confident that no rebellion or deception could ever occur in history.",
-        "Rumors and an apparently forged letter (v. 2) had panicked them into believing the Day of the Lord had already arrived—so Paul anchors them in calm endurance (vv. 15–17).",
-        "Believers needed exact identification of a future empire so they could organize military resistance.",
+        "Believers were dismissing Christ's return altogether and treating apostolic promises as distant poetic hope.",
+        "The church had grown complacent, assuming final opposition could never touch congregations inside the Roman Empire.",
+        "Rumors and a forged letter panicked them into thinking the Day had already come, so Paul restores calm endurance.",
+        "Paul sought to supply a decoded timetable identifying exact rulers so believers could prepare civic resistance.",
       ],
       correctIndex: 2,
       explanation:
-        "Far from feeding frantic date-setting, Paul explicitly asks them 'not to be easily disconcerted or alarmed' (2:2) and closes by anchoring their hearts in gratitude, sound teaching, and good hope (2:13–17).",
+        "Far from fanning frantic date-setting, Paul explicitly urges them 'not to be easily disconcerted or alarmed' by a supposedly apostolic letter (v. 2) and closes by anchoring their hearts in eternal comfort and good hope (vv. 15–17).",
       kind: "hermeneutics",
       connectionRef: "2Th 2:2",
     },
@@ -791,14 +791,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A reader cites 1 Corinthians 1:19–25 to argue Christians should reject learning, history, science, or careful Bible study as 'worldly wisdom.' How does Paul's actual argument refute anti-intellectualism?",
       options: [
-        "Paul critiques proud, self-sufficient human status systems that reject the cross—not disciplined thinking—and uses tightly reasoned Scripture citations (vv. 19, 31) to proclaim Christ as God's true wisdom.",
-        "Paul tells believers that God intentionally forbids reading books after baptism.",
-        "Paul says 'philosopher' exclusively refers to Corinthian tentmakers who opposed taxation.",
-        "Paul argues that non-Christian thinkers are incapable of understanding basic math or logic.",
+        "He confronts proud self-sufficiency that rejects the cross, not disciplined thought, using reasoned Scripture himself.",
+        "He draws a sharp boundary between sacred revelation and ordinary learning, urging believers to avoid secular study.",
+        "He critiques rhetorical polish only when practiced by outsiders, while encouraging eloquent persuasion inside the church.",
+        "He argues that careful biblical reasoning undermines childlike trust in the simple message of Christ crucified.",
       ],
       correctIndex: 0,
       explanation:
-        "In context, 'wisdom of the world' means arrogant self-salvation and Corinthian rhetoric that replaces the cross (1:17, 29). Paul himself writes with sharp logic and calls Christ 'the wisdom of God' (1:24, 30).",
+        "In context, 'wisdom of the world' means arrogant self-salvation and Corinthian status rhetoric that replaces the cross (1:17, 29). Paul himself deploys tightly reasoned Scripture citations (vv. 19, 31) to proclaim Christ as God's true wisdom.",
       kind: "hermeneutics",
       connectionRef: "1Co 1:30",
     },
@@ -864,14 +864,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What crucial shift in Greek grammar separates 'you are God's temple' in 1 Corinthians 3:16 from 'your body is a temple' in 1 Corinthians 6:19?",
       options: [
-        "3:16 refers only to the Temple in Jerusalem while 6:19 refers to pagan shrines in Corinth.",
-        "3:16 uses PLURAL 'you' for the entire gathered church as one living sanctuary (guarding unity), while 6:19 applies temple holiness individually to each believer's physical body.",
-        "3:16 speaks only of angels while 6:19 speaks exclusively to ordained church leaders.",
-        "Both verses are purely metaphorical commands about physical architecture and church buildings.",
+        "The first describes Jerusalem's sanctuary while the second redefines language for Gentile homes.",
+        "The first uses plural you for the gathered church as God's dwelling; the second applies temple holiness to each body.",
+        "Both use singular grammar, reminding individual believers to guard private spiritual discipline.",
+        "The first addresses appointed elders specifically, while the second widens it to every member.",
       ],
       correctIndex: 1,
       explanation:
-        "Modern English hides the plural in 3:16 ('y'all together are God's temple'). Reading 3:16 alongside 3:3–15 shows factional church-splitting destroys God's corporate dwelling, while 6:19 protects bodily honor.",
+        "Modern English hides the plural in 1 Cor 3:16 ('y'all together are God's temple'). Reading 3:16 alongside 3:3–15 exposes factional splitting as tearing down God's corporate dwelling, while 6:19 protects each believer's physical body.",
       kind: "hermeneutics",
       connectionRef: "1Co 6:19–20",
     },
@@ -955,14 +955,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes 'Everything is permissible' (1 Cor 10:23) as Paul's own blank-check endorsement of doing whatever feels right. How does the punctuation and flow of 10:23–24 disprove that?",
       options: [
-        "Paul wrote the slogan specifically to abolish the Ten Commandments for Corinthian Gentiles.",
-        "Paul limits the slogan only to private prayers and forbids eating any meat bought in markets.",
-        "Paul proves that a believer's personal preference always overrides a neighbor's conscience.",
-        "Paul is quoting—and immediately correcting—a Corinthian slogan with 'but not everything is beneficial... edifying,' then flipping focus to 'the good of others' (v. 24).",
+        "Paul affirms the slogan as his core ethical principle before allowing voluntary exceptions for especially timid listeners.",
+        "He restricts the motto to private meal choices while forbidding believers from questioning market meat origins.",
+        "He treats personal conscience as the highest rule, encouraging mature believers to model fearless autonomy openly.",
+        "He quotes and corrects a Corinthian slogan, subordinating freedom to what builds up and seeks the good of others.",
       ],
       correctIndex: 3,
       explanation:
-        "That's why modern translations put 'Everything is permissible' in quotation marks. Paul dismantles autonomous sloganeering by subordinating liberty to love, edification, and God's glory (10:31).",
+        "That is why modern translations put 'Everything is permissible' in quotation marks. Paul immediately qualifies it—'but not everything is beneficial... edifying'—and redirects focus toward 'the good of others' (v. 24).",
       kind: "hermeneutics",
       connectionRef: "1Co 10:23–24",
     },
@@ -1037,14 +1037,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many readers think 'examining himself' and 'recognizing the body' (1 Cor 11:28–29) only means quietly reviewing private mistakes in your own head before taking bread. What crucial communal sin was Paul actually confronting?",
       options: [
-        "Believers forgetting to use unleavened bread during afternoon synagogue services.",
-        "Believers praying too quietly to be heard across the courtyard during worship.",
-        "Wealthy members feasting ahead and humiliating poorer brothers and sisters—failing to honor the gathered community as Christ's living body.",
-        "Church elders neglecting to charge banquet admission fees to cover villa rent.",
+        "Disregarding strict Sabbath timing and failing to follow traditional Passover meal order when gathering together.",
+        "Offering hasty spoken prayers before distributing bread without first reciting the historic words of institution.",
+        "Wealthy members feasting ahead and shaming the poor, failing to honor the church as Christ's body.",
+        "Treating the meal as a formal liturgical rite rather than an ordinary neighborhood banquet welcoming curious guests.",
       ],
       correctIndex: 2,
       explanation:
-        "Read 11:21–22 and 11:33 as bookends around v. 29: 'unworthy manner' specifically indicts class-based contempt that starves the poor. Discerning Christ's body includes honoring the brothers and sisters seated beside you.",
+        "Verses 21–22 and 33 bookend v. 29: 'unworthy manner' specifically indicts class-based contempt that leaves poorer members hungry. Discerning Christ's body includes honoring the brothers and sisters seated beside you.",
       kind: "hermeneutics",
       connectionRef: "1Co 11:33",
     },
@@ -1128,14 +1128,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Paul place his famous love chapter (1 Cor 13) directly between chapter 12 (the body) and chapter 14 (prophecy and tongues)?",
       options: [
-        "A copyist accidentally inserted a wedding poem into the middle of Paul's manuscript.",
-        "Love isn't a standalone sentiment—it is the operating rule proving spiritual gifts exist strictly to build up the whole church (14:1, 12, 19), never to spotlight individuals.",
-        "Paul wanted Corinthians to abandon every spiritual gift once they memorized chapter 13.",
-        "Paul was changing subjects from church gatherings to household marriage customs.",
+        "It offers a poetic interlude inviting Corinthian readers to pause tense debates before returning to practical rules.",
+        "Love acts as the operating rule proving spiritual gifts exist to build up the whole church, not spotlight individuals.",
+        "Paul sets love against charismatic gifts, hinting that mature congregations eventually outgrow prophecy and tongues.",
+        "He places it centrally to pivot from public worship assemblies toward household conduct and family harmony.",
       ],
       correctIndex: 1,
       explanation:
-        "The command 'Earnestly pursue love' (14:1) binds chs. 12–14 into one seamless argument: diversity without love breeds arrogance, and flashy speech without clarity leaves outsiders unedified (14:16–19).",
+        "The command 'Earnestly pursue love' (14:1) binds chapters 12–14 into one seamless argument: diversity without love breeds arrogance, and flashy speech without clarity leaves others unedified (14:12, 16–19).",
       kind: "hermeneutics",
       connectionRef: "1Co 14:12",
     },
@@ -1210,14 +1210,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does Paul stake on the literal historical fact of Christ's bodily resurrection in 1 Corinthians 15:14–19?",
       options: [
-        "Everything—if Christ wasn't bodily raised, preaching is empty, apostles are false witnesses, believers remain in their sins, and Christians are to be pitied most.",
-        "Almost nothing—he says Jesus' teachings remain equally saving even if His body stayed in the tomb.",
-        "Only future ethics—he argues bodily resurrection matters solely as a metaphor for courage.",
-        "Only Jewish hope—he teaches Gentiles can be saved without believing in bodily resurrection.",
+        "Everything: if Christ was not bodily raised, preaching is empty, faith is futile, and believers remain in sin.",
+        "His ethical legacy survives intact, even though Paul considers literal empty-tomb history secondary to hope.",
+        "Only future bodily renewal matters for apostles, whereas ordinary converts rely chiefly on present inner peace.",
+        "Resurrection functions primarily as a bold metaphor capturing how Christ's teachings endure beyond execution.",
       ],
       correctIndex: 0,
       explanation:
-        "Paul intentionally makes Christianity historically falsifiable. By anchoring the Gospel in 'received... passed on' eyewitness testimony (15:3–8), he refuses any 'spiritualized' resurrection that leaves the tomb occupied.",
+        "Paul intentionally makes Christianity historically falsifiable (15:14–19). Anchoring the Gospel in 'received... passed on' eyewitness testimony (15:3–8), he refuses any 'spiritualized' resurrection that leaves the tomb occupied.",
       kind: "hermeneutics",
       connectionRef: "1Co 15:17",
     },
@@ -1283,14 +1283,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A preacher insists that if a Christian truly prays in faith three times for healing, God always removes chronic illness immediately. What does 2 Corinthians 12:7–9 reveal?",
       options: [
-        "Paul failed to pray sincerely enough because he kept doubting God's revelations.",
-        "God only answered Paul's thorn prayer positively after Paul wrote 1 Corinthians.",
-        "The thorn was strictly a temporary cold that cleared up before Paul reached Asia.",
-        "Even the apostle Paul pleaded three times and received not removal, but sustaining grace ('My grace is sufficient for you') so Christ's power could rest on his weakness.",
+        "Paul recognizes that lingering hardship always reflects either hidden sin or insufficient persistence in prayer.",
+        "He hints that healing remained withheld only temporarily until his ministry in Corinth reached full maturity.",
+        "He distinguishes apostolic thorns from ordinary illness, implying that modern believers should expect quick relief.",
+        "Paul pleaded three times and received sustaining grace instead of removal so Christ's power might rest in weakness.",
       ],
       correctIndex: 3,
       explanation:
-        "Note the intentional echo of Gethsemane's threefold prayer: sometimes God's loving 'no' to removal unlocks a deeper 'yes' of sufficient grace, guarding humility and recycling comfort to others (1:4).",
+        "Echoing Gethsemane's threefold prayer, God answered Paul's plea not with removal but with 'My grace is sufficient for you' (12:9). Sometimes God's loving 'no' deepens humble reliance and equips us to comfort others (1:4).",
       kind: "hermeneutics",
       connectionRef: "2Co 1:4",
     },
@@ -1356,14 +1356,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes 'where the Spirit of the Lord is, there is freedom' (2 Cor 3:17) to justify doing anything they personally want without accountability. What freedom does the surrounding paragraph actually describe?",
       options: [
-        "Total exemption from moral obedience, church elders, and civic taxes.",
-        "Political independence from Rome for first-century Jewish synagogues in Achaia.",
-        "Unveiled, Spirit-enabled access to behold Christ and be transformed into His image—freed from condemnation, blindness, and fading old-covenant veils.",
-        "A guarantee that Christians will instantly lose every sinful temptation at conversion.",
+        "Unrestricted personal autonomy freeing believers from fixed moral boundaries and communal accountability.",
+        "Complete release from every external command so the conscience governs behavior without Scripture's guidance.",
+        "Unveiled, Spirit-enabled access to behold Christ and become like Him, freed from old-covenant blindness.",
+        "Immediate deliverance from all inner struggle, ensuring mature believers experience effortless obedience right away.",
       ],
       correctIndex: 2,
       explanation:
-        "In vv. 13–18 the opposite of freedom is the closed, veiled heart unable to see God's glory in Christ. Spirit-given freedom is liberation to gaze unveiled at Jesus and gradually become like Him.",
+        "In vv. 13–18 the opposite of freedom is the closed, veiled heart unable to see God's glory in Christ. Spirit-given freedom is liberation from condemnation and spiritual blindness to gaze unveiled at Jesus and be transformed into His image.",
       kind: "hermeneutics",
       connectionRef: "2Co 3:18",
     },
@@ -1438,14 +1438,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: When Paul writes 'our light and momentary affliction is producing for us an eternal weight of glory' (2 Cor 4:17), is he minimizing real human pain as unimportant?",
       options: [
-        "Yes—he teaches believers should pretend persecution and grief do not actually hurt.",
-        "Yes—he argues only emotional pain counts while physical suffering is illusory.",
-        "No—he means Christians suffer less than non-Christians in every ancient city.",
-        "No—he literally just listed being hard pressed, perplexed, struck down, and near death (vv. 8–11); pain feels 'light' strictly on the cosmic scale beside resurrection glory (v. 14).",
+        "Yes—he urges believers to view present suffering as illusory compared with inner spiritual detachment from the body.",
+        "Yes—he frames hardship strictly as minor inconvenience meant to prove believers endure pain without genuine grief.",
+        "No—he argues that faithful churches receive gentler trials than surrounding non-believers across the Roman Empire.",
+        "No—he just cataloged severe suffering; pain is light strictly on the scale of coming resurrection glory.",
       ],
       correctIndex: 3,
       explanation:
-        "Paul uses a dramatic scale contrast echoing Hebrew kāḇôḏ ('heavy glory'): authentic agony is brutally real in the present, yet feather-light beside the infinite, eternal glory being forged for resurrection.",
+        "Paul just listed being hard pressed, perplexed, struck down, and near death (vv. 8–11). Echoing Hebrew kāḇôḏ ('heavy glory'), he uses a cosmic scale contrast: real agony feels light only beside infinite resurrection glory (v. 14).",
       kind: "hermeneutics",
       connectionRef: "Rom 8:18",
     },
@@ -1520,14 +1520,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some prosperity preachers read 2 Corinthians 8:9 ('that you through His poverty might become rich') as a promise of guaranteed bank-account wealth for generous donors. What in vv. 2–15 dismantles that reading?",
       options: [
-        "Paul praises the Macedonians specifically for giving out of 'deep poverty' (v. 2), quotes manna equality (v. 15), and frames 'rich' as overflowing spiritual grace in Christ—not getting rich quick.",
-        "Paul forbids believers from giving any money if they are experiencing financial hardship.",
-        "Verse 9 says Jesus became poor exclusively in order to lower Roman tax rates on merchants.",
-        "Paul promises Corinth that Titus will return double their silver coins within thirty days.",
+        "He praises Macedonian generosity amid deep poverty and frames richness as overflowing spiritual grace, not profit.",
+        "He urges wealthy believers to withhold gifts temporarily so needy congregations can build independent resources first.",
+        "He implies financial poverty will soon vanish across Achaia once every household completes the Jerusalem collection.",
+        "He treats generosity primarily as a reciprocal business contract guaranteeing proportional material return to donors.",
       ],
       correctIndex: 0,
       explanation:
-        "If v. 9 guaranteed material wealth, the Macedonian church's 'deep poverty' would be a theological contradiction! Instead, Christ's self-impoverishing grace enriches hearts with salvation and fuels reciprocal care (8:13–14).",
+        "If 2 Cor 8:9 guaranteed bank-account wealth, the Macedonian church's 'deep poverty' (v. 2) would be a contradiction. Quoting manna equality (v. 15), Paul points to Christ's self-impoverishing grace enriching hearts and fueling mutual care (8:13–14).",
       kind: "hermeneutics",
       connectionRef: "2Co 8:13–14",
     },
@@ -1611,14 +1611,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why does Paul transition straight from Romans 1:18–32 into 'You, therefore, have no excuse, you who pass judgment on another' (Rom 2:1)?",
       options: [
-        "To apologize for sounding too strict in chapter 1 and retract his diagnosis of idolatry.",
-        "To spring a deliberate rhetorical trap—exposing religious and moral insiders who applaud condemning 'those people' while ignoring their own need for repentance and God's kindness (2:4).",
-        "To announce that moral standards apply only to Gentiles and never to covenant Israel.",
-        "To start a completely unrelated letter that a later editor stitched onto Romans 1.",
+        "To soften the sharp indictment of chapter 1 so Gentile listeners do not feel singled out before the wider church.",
+        "To expose moral insiders who applaud condemning others while ignoring their own need for repentance and grace.",
+        "To pivot toward a separate moral essay contrasting Israel's written wisdom with pagan philosophical confusion.",
+        "To suggest that God evaluates outward religious heritage more favorably than genuine inner obedience to truth.",
       ],
       correctIndex: 1,
       explanation:
-        "Romans 1:18–3:20 builds a single watertight courtroom case: whether outwardly rebellious (ch. 1) or outwardly respectable and judgmental (ch. 2), God shows zero favoritism (2:11) and all need the Gospel.",
+        "Romans 1:18–3:20 builds one watertight courtroom case: whether outwardly rebellious (ch. 1) or outwardly respectable and judgmental (ch. 2), God shows zero favoritism (2:11) and calls everyone to repentance through His kindness (2:4).",
       kind: "hermeneutics",
       connectionRef: "Rom 2:4",
     },
@@ -1684,14 +1684,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some caricatures portray the cross in Romans 3:25 as an angry Father forcing an unwilling Son to appease Him. Which phrase in vv. 24–26 directly overturns that caricature?",
       options: [
-        "Verse 25 says the crowds of Rome designed the sacrifice without God's knowledge.",
-        "Verse 24 says believers buy their own redemption once they stop sinning.",
-        "Verse 26 says God temporarily suspended justice forever so sin no longer matters.",
-        "'God presented Him' (v. 25) and 'justified freely by His grace' (v. 24)—the cross is God's own loving initiative upholding righteousness while rescuing sinners.",
+        "Verse 25 portrays the cross mainly as humanity's tragic failure that God later redeemed through resurrection victory.",
+        "Verse 24 implies believers cooperate with grace by offering sincere moral effort to complete their own pardon.",
+        "Verse 26 suggests God sets aside righteous justice altogether so mercy can prevail without addressing sin's cost.",
+        "God presented Him and justifies freely by grace, revealing the cross as His own loving, righteous initiative.",
       ],
       correctIndex: 3,
       explanation:
-        "The Father isn't reluctant to forgive—He publicly initiates the atoning sacrifice (hilastērion, echoing the LXX mercy seat) specifically to harmonize holiness and mercy ('just and to justify,' v. 26).",
+        "The Father is not reluctant to forgive—He publicly initiates the atoning sacrifice (hilastērion, echoing the LXX mercy seat) specifically to harmonize holiness and mercy: 'to be just and to justify' (vv. 24–26).",
       kind: "hermeneutics",
       connectionRef: "Rom 3:24–25",
     },
@@ -1766,14 +1766,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What specific canonical detail does Paul use in Romans 4:9–12 to settle whether righteousness belongs only to the circumcised?",
       options: [
-        "He claims Moses later revoked circumcision during the wilderness wandering.",
-        "He argues Abraham secretly practiced Greek philosophy before entering Canaan.",
-        "He points to Genesis' own timeline: Abraham was credited righteous in Genesis 15 BEFORE receiving circumcision in Genesis 17—proving ritual sealed faith rather than earning it.",
-        "He contends that David's psalm in vv. 6–8 was actually written for Gentiles alone.",
+        "He says circumcision belonged strictly to Sinai's code rather than Abraham's earlier covenant.",
+        "He suggests Abraham practiced faith privately for years before dropping outward covenant signs.",
+        "Genesis credits Abraham righteous in chapter 15 before circumcision in chapter 17, showing ritual seals faith.",
+        "He cites David's psalm mainly to prove that ceremonial signs ended once Israel's monarchy began.",
       ],
       correctIndex: 2,
       explanation:
-        "Genesis sequence is Paul's trump card: 'not after, but before' (4:10). Because faith stood first, Abraham became father of both uncircumcised and circumcised believers who share his trust (4:11–12, 16).",
+        "Genesis sequence is Paul's decisive argument: 'not after, but before' (4:10). Because faith stood first, Abraham became father of both uncircumcised and circumcised believers sharing his trust (4:11–12, 16).",
       kind: "hermeneutics",
       connectionRef: "Gen 15:6",
     },
@@ -1839,14 +1839,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone insists Romans 5:12–21 teaches that Adam's sin and Christ's gift are evenly matched forces locked in a 50/50 tie. How does Paul's own refrain explode that symmetry?",
       options: [
-        "Twice he explicitly states 'the gift is not like the trespass' (vv. 15–16) and repeats 'how much more'—showing grace super-abounds (v. 20) and triumphs decisively over death.",
-        "He says Adam's disobedience actually affected more generations than Christ's obedience.",
-        "He claims the Law arrived in v. 20 specifically to make sin stronger than grace.",
-        "He concludes that believers merely return to neutral Eden rather than reigning in life.",
+        "Twice he states the gift is not like the trespass and repeats how much more, showing grace decisively triumphs.",
+        "He treats Adam's reign and Christ's reign as matching eras that hold equal weight across human covenant history.",
+        "He argues that the Law entered primarily to balance sin and grace evenly until the final judgment settles accounts.",
+        "He pictures redemption chiefly as restoring humanity to neutral innocence rather than overflowing life in Christ.",
       ],
       correctIndex: 0,
       explanation:
-        "Paul refuses dualism: Adam is a 'pattern' by contrast, not equality. One trespass brought condemnation, yet grace overflows 'after many trespasses' into justification and eternal life (5:16–17, 21).",
+        "Paul refuses dualism: Adam is a 'pattern' by contrast, not symmetry. Twice he insists 'the gift is not like the trespass' (vv. 15–16), showing grace super-abounds (v. 20) over death into justification and eternal life.",
       kind: "hermeneutics",
       connectionRef: "Rom 5:20",
     },
@@ -1921,14 +1921,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A believer tries to conquer sin strictly by willpower—hoping that after enough months of obeying, they will finally belong to Christ. How does Paul's indicative-to-imperative order in Romans 6:6–14 reverse that?",
       options: [
-        "Paul says you must offer your body first (v. 13) before God will consider you crucified with Christ.",
-        "Paul teaches that baptized Christians will never feel temptation again after immersion.",
-        "Paul advises sinning more occasionally so grace stays visible to onlookers.",
-        "Paul roots obedience in finished identity: KNOW you died with Christ (vv. 6, 9) → COUNT it true (v. 11) → OFFER your body (v. 13) because grace breaks sin's mastery (v. 14).",
+        "Paul places offering the body first so steady obedience gradually establishes a believer's shared death with Christ.",
+        "He teaches that water baptism automatically removes every lingering inclination toward temptation in daily life.",
+        "He advises resting passively in forgiveness while leaving deliberate ethical change for a later stage of growth.",
+        "He anchors obedience in finished identity: know you died, count it true, and offer your body under grace's mastery.",
       ],
       correctIndex: 3,
       explanation:
-        "Romans 6 doesn't issue a single command until verse 11—after ten verses declaring what Christ already accomplished! You fight sin FROM union with the risen Jesus, not to earn it.",
+        "Romans 6 issues no command until verse 11—after ten verses declaring what Christ already accomplished. The order runs: know (vv. 6, 9), count it true (v. 11), offer your body (v. 13), because grace breaks sin's mastery (v. 14).",
       kind: "hermeneutics",
       connectionRef: "Rom 6:11",
     },
@@ -2004,14 +2004,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What dramatic clue shows readers that Romans 7:14–25 and Romans 8:1–4 belong together as one single problem-and-rescue movement?",
       options: [
-        "Romans 7 deletes every mention of sin while Romans 8 introduces sin for the first time.",
-        "Romans 7 mentions 'I/me' relentlessly with almost no mention of the Spirit, ending in 'Who will rescue me?'—and Romans 8 immediately erupts with 'Therefore... no condemnation' and the Spirit setting us free (8:2–4).",
-        "Romans 8:1 reverses Romans 7:16 by declaring that God's Law was actually evil all along.",
-        "Paul switches audiences from Roman Jews in chapter 7 to Corinthian philosophers in chapter 8.",
+        "Chapter 7 portrays Old Testament faith as hopelessly bleak while chapter 8 replaces God's Law with spiritual intuition.",
+        "Chapter 7 cries out in self-reliance with almost no Spirit, and chapter 8 answers with no condemnation and Spirit-life.",
+        "Paul addresses struggling new converts in chapter 7 before outlining a higher plane of effortless victory in chapter 8.",
+        "The transition pivots away from personal moral conflict toward an unrelated discussion of future cosmic renewal.",
       ],
       correctIndex: 1,
       explanation:
-        "Chapter breaks obscure the thunderous 'Therefore' of 8:1! The Law was holy yet 'weakened by the flesh' (8:3); the rescue 7:24 begs for arrives through the Son's offering and the Spirit's indwelling life.",
+        "Chapter breaks obscure the thunderous 'Therefore' of 8:1! Romans 7 repeats 'I/me' relentlessly and ends with 'Who will rescue me?' (7:24), answered immediately in 8:1–4 by Christ's offering and the Spirit setting believers free.",
       kind: "hermeneutics",
       connectionRef: "Rom 8:3–4",
     },
@@ -2086,14 +2086,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many use Romans 8:28 ('God works all things together for the good') to promise that every setback will soon turn into financial promotion or painless comfort. How does v. 29 immediately define that 'good'?",
       options: [
-        "Instant deliverance from persecution, sword, and famine so believers never suffer loss.",
-        "Guaranteed material prosperity matching the promises of the Roman Senate.",
-        "Being conformed to the image of God's Son—shaping even real hardship (vv. 35–36) toward Christlike glory.",
-        "Forgotten pain where believers simply ignore tragedy rather than lamenting.",
+        "Reliable protection from acute hardship so faithful believers avoid severe loss and opposition.",
+        "Timely restoration of earthly plans so every setback yields visible comfort or personal status.",
+        "Being conformed to the image of God's Son, weaving even real suffering toward lasting Christlike glory.",
+        "Inner detachment helping believers stay untouched by grief whenever tragedy disrupts ordinary life.",
       ],
       correctIndex: 2,
       explanation:
-        "Never rip v. 28 from v. 29 or vv. 35–36! God doesn't call evil 'nice'—He weaves even brutal affliction toward the supreme good of making His adopted children resemble Jesus forever.",
+        "Never rip v. 28 from v. 29 or vv. 35–36. God does not call affliction comfortable—He weaves real hardship toward the supreme good of conforming His adopted children to the image of Jesus.",
       kind: "hermeneutics",
       connectionRef: "Rom 8:29",
     },
@@ -2168,14 +2168,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What startling claim about Jesus' identity does Paul make by quoting Joel 2:32 ('Everyone who calls on the name of the Lord will be saved') inside Romans 10:9–13?",
       options: [
-        "Confessing 'Jesus is Lord' identifies the risen Jesus directly with YHWH—the one saving Lord of Joel 2—who richly saves Jew and Greek alike without distinction.",
-        "Joel 2:32 originally spoke of Roman emperors granting citizenship to Galilean fishermen.",
-        "Paul distinguishes between two separate Lords—one for Israel and a lesser one for Gentiles.",
-        "Calling on the Lord replaces any need to believe in the heart or send preachers.",
+        "Confessing Jesus as Lord identifies Him directly with YHWH, saving Jew and Greek alike without distinction.",
+        "Paul treats Joel's promise as a secondary echo, keeping Jesus' lordship distinct from Israel's covenant God.",
+        "He borrows prophetic language loosely to describe imperial amnesty rather than making a strict divine claim.",
+        "He implies that verbal confession alone replaces inward trust and removes the need to proclaim the message.",
       ],
       correctIndex: 0,
       explanation:
-        "In Hebrew, Joel 2:32 uses the covenant name YHWH. Applying it seamlessly to 'Jesus is Lord' (10:9, 12–13) demonstrates breathtaking apostolic Christology—and directly sparks the mission urgency of 10:14–15.",
+        "In Hebrew, Joel 2:32 uses the covenant name YHWH. Applying it seamlessly to 'Jesus is Lord' (10:9, 12–13) showcases breathtaking apostolic Christology—and directly fuels the urgent mission call of 10:14–15.",
       kind: "hermeneutics",
       connectionRef: "Rom 10:13",
     },
@@ -2250,14 +2250,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone claims Romans 11 teaches that God permanently replaced Israel with Gentile Christians and revoked His ancient promises. Which exact statements in vv. 18–29 refute that?",
       options: [
-        "Paul says the root withered completely once the wild olive shoots took over the grove.",
-        "Paul argues that Gentiles naturally grew from the original cultivated olive trunk.",
-        "Paul encourages Gentile house churches to sever ties with returning Jewish believers.",
-        "Paul warns Gentiles not to boast (v. 18), states natural branches can be grafted back in (v. 23), and declares 'God's gifts and His call are irrevocable' (v. 29).",
+        "He implies the original olive root was replaced entirely so Gentile churches form a separate tree.",
+        "He warns that natural branches lost the promise permanently once the first generation resisted truth.",
+        "He presents wild shoots as earning their grafting through greater humility than earlier Israel.",
+        "He warns Gentiles not to boast, affirms natural branches can return, and calls God's gifts and calling irrevocable.",
       ],
       correctIndex: 3,
       explanation:
-        "Everything in Romans 11 pushes against arrogance and supersessionist contempt: Gentiles share Israel's nourishing root purely by grace, and God keeps His covenant faithfulness down to the soaring doxology (vv. 33–36).",
+        "Paul dismantles supersessionist pride: Gentiles share Israel's nourishing root purely by grace (v. 18), natural branches can be grafted back in (v. 23), and 'God's gifts and His call are irrevocable' (v. 29).",
       kind: "hermeneutics",
       connectionRef: "Rom 11:29",
     },
@@ -2341,14 +2341,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What crucial theological mistake happens if someone reads Romans 12:1–21 as a checklist for earning God's favor rather than reading the opening word 'Therefore'?",
       options: [
-        "They miss that Paul requires animal sacrifices inside Jerusalem before accepting Gentiles.",
-        "They invert the entire letter—turning mercy-powered gratitude (flowing out of eleven chapters of finished grace) back into self-salvation.",
-        "They mistakenly assume Christians should refuse hospitality to traveling missionaries.",
-        "They miss that Romans 15:9–12 only cites Greek philosophers to defend ethnic unity.",
+        "They overlook Paul's expectation that believers satisfy key ritual obligations before receiving full covenant welcome.",
+        "They invert the letter's structure, turning mercy-fueled gratitude after finished grace back into self-salvation.",
+        "They mistake general wisdom maxims for binding church commands meant solely for the original Roman congregations.",
+        "They miss that Romans 15 addresses cross-cultural hospitality separately from the core theology of earlier chapters.",
       ],
       correctIndex: 1,
       explanation:
-        "'Therefore... on account of God's mercy' (12:1) is the structural hinge of Romans: doctrine powers ethics, never the reverse. Even enemy love (12:20) and cross-cultural welcome (15:7) flow from grace already received.",
+        "'Therefore... on account of God's mercy' (12:1) is the hinge of Romans: eleven chapters of finished grace power obedient gratitude, never the reverse—including enemy love (12:20) and cross-cultural welcome (15:7).",
       kind: "hermeneutics",
       connectionRef: "Rom 15:7",
     },
@@ -2432,14 +2432,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone quotes Romans 13:1–4 in isolation to claim Christians must blindly obey any government order—even commands to commit injustice or worship idols. Reading the whole canon alongside Romans 13–14, what sets the limit?",
       options: [
-        "Romans 13:6 teaches that paying taxes excuses believers from keeping the Ten Commandments.",
-        "Paul actually thought Roman governors were sinless angels who never abused authority.",
-        "Scripture frames civil authority as delegated under God ('servant for your good,' 13:4)—so when rulers contradict God's explicit will, ultimate allegiance remains Christ's (Acts 5:29; Rom 14:10–12).",
-        "Romans 14 permits believers to disobey civil courts whenever they dislike food regulations.",
+        "Paul assumes civil rulers always reflect divine justice, leaving no legitimate place for conscientious dissent.",
+        "He counsels absolute compliance on every public decree so Christian witness avoids friction with imperial courts.",
+        "Civil authority is delegated under God; when rulers defy God's explicit will, ultimate allegiance stays with Christ.",
+        "Romans 14 frees individual conscience to disregard civil law whenever civic policies restrict personal preference.",
       ],
       correctIndex: 2,
       explanation:
-        "Notice how Paul links 13:1–7 directly to love fulfilling the Law (13:8–10) and every knee bowing to God's judgment seat (14:11). Delegated human authority never outranks the God who delegates it.",
+        "Paul frames civil authority as God's servant 'for your good' (13:4), links it directly to love fulfilling the Law (13:8–10), and reminds every knee it will bow to God's judgment seat (14:10–12; cf. Acts 5:29). Delegated authority never outranks God.",
       kind: "hermeneutics",
       connectionRef: "Rom 14:11–12",
     },
@@ -2514,14 +2514,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What grand endgame does Ephesians 1:10 reveal for God's plan 'in the fullness of time'—warning us against reducing the Gospel to a purely private ticket out of earth?",
       options: [
-        "To bring all things in heaven and on earth together under Christ (cosmic reconciliation), guaranteeing our inheritance until full redemption (v. 14).",
-        "To discard physical creation forever so souls float eternally away from earth.",
-        "To limit spiritual blessings strictly to the first generation of Jewish believers in v. 12.",
-        "To replace the Father's adoption and Son's redemption with earthly political kingdoms.",
+        "To unite all things in heaven and on earth under Christ, securing our inheritance until full redemption.",
+        "To gather redeemed souls permanently out of the material cosmos into an immaterial heavenly existence.",
+        "To confine the promised spiritual blessings to the opening generation of witnesses who first trusted Messiah.",
+        "To establish a temporary earthly institution that gradually evolves into a perfected political order.",
       ],
       correctIndex: 0,
       explanation:
-        "Threefold Trinitarian praise ('to the praise of His glory,' vv. 6, 12, 14) frames a sweeping cosmic vision: not escaping creation, but healing and uniting heaven and earth under the risen King.",
+        "Threefold Trinitarian praise ('to the praise of His glory,' vv. 6, 12, 14) frames a sweeping cosmic endgame: not escaping creation, but uniting and renewing all things in heaven and on earth under King Jesus (v. 10).",
       kind: "hermeneutics",
       connectionRef: "Eph 1:10",
     },
@@ -2596,14 +2596,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Someone claims Ephesians 2:14–16 is solely about inner peace between an anxious individual and God, with nothing to say about ethnic or social division inside the church. What corrects that?",
       options: [
-        "Verse 11 says Paul is speaking strictly to angels who lack physical bodies.",
-        "The 'two' in v. 14 refers solely to the human mind and physical stomach at war.",
-        "Paul instructs Gentile Christians in v. 19 to build their own separate temple across the street.",
-        "Verses 11–19 explicitly address 'Gentiles... alienated from Israel' and celebrate Christ making 'the two one'—creating one reconciled household and temple together (vv. 19–22).",
+        "Paul focuses primarily on harmonizing competing factions inside Jerusalem before addressing distant Gentile towns.",
+        "The dividing wall symbolizes human pride in general, with little bearing on historic Jew-Gentile table fellowship.",
+        "He encourages distinct ethnic congregations to maintain separate spaces while affirming shared inner peace in Christ.",
+        "Verses 11–19 address alienated Gentiles directly, celebrating Christ making both groups one reconciled household.",
       ],
       correctIndex: 3,
       explanation:
-        "Notice the vertical AND horizontal crosswork in 2:16: reconciling 'both of them to God in one body.' That's why Paul prays in 3:18 that believers grasp Christ's vast love 'together with all the saints.'",
+        "Notice both the vertical and horizontal dimensions of the cross (2:16): reconciling 'both of them to God in one body,' building one household and temple (vv. 19–22). That is why 3:18 prays we grasp Christ's love 'together with all the saints.'",
       kind: "hermeneutics",
       connectionRef: "Eph 3:18",
     },
@@ -2678,14 +2678,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Many churches read Ephesians 4:11–12 as listing three separate tasks: leaders (1) equip saints, (2) do the ministry, and (3) build up the body—leaving regular members as spectators. What does v. 12 and v. 16 actually teach?",
       options: [
-        "Only apostles and evangelists possess gifts useful for serving inside local congregations.",
-        "Leaders exist to equip (katartismos—mend/prepare) ALL the saints so every individual part carries out works of ministry and builds the body up in love (vv. 12, 16).",
-        "Church unity requires every believer to develop the exact same teaching gift and voice.",
-        "Speaking the truth in love (v. 15) means avoiding any correction that might feel uncomfortable.",
+        "He assigns core ministry work to gifted officers while calling ordinary members to offer steady prayer and support.",
+        "Leaders equip all the saints so every individual part serves in ministry and builds the body up in love.",
+        "Unity demands that gifted teachers align diverse members toward identical roles and uniform ministry styles.",
+        "Mature churches eventually outgrow leadership offices once every congregation learns to speak the truth gently.",
       ],
       correctIndex: 1,
       explanation:
-        "Reading v. 12 together with v. 16 ('through the work of each individual part') eliminates the spectator model completely: pastors are player-coaches equipping the whole family to grow up into Christ.",
+        "Reading v. 12 ('equip' = katartismos, mend/prepare) alongside v. 16 ('through the work of each individual part') rules out spectator Christianity: leaders are player-coaches preparing every believer to build the body in love.",
       kind: "hermeneutics",
       connectionRef: "Eph 4:16",
     },
@@ -2760,14 +2760,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: Why would first-century Roman readers have been stunned by verses 25–29 of Ephesians 5?",
       options: [
-        "Roman law already required husbands to wash their wives' feet and give up civic honor.",
-        "Paul tells husbands to avoid Genesis 2:24 because marriage was only a temporary Greek custom.",
-        "Unlike Roman household codes demanding submission without reciprocal sacrifice, Paul frames the home under mutual reverence (v. 21) and commands husbands to love with Christ's self-giving death.",
-        "Paul uses 'Christ loved the church' to grant husbands absolute authority over every household decision.",
+        "Roman household codes already promoted equal self-sacrifice, so Paul merely adds Christian vocabulary to familiar norms.",
+        "Paul echoes creation's one-flesh design while keeping the husband's authority unchanged from Roman legal tradition.",
+        "He frames marriage under mutual reverence and commands husbands to love with Christ's self-giving sacrifice.",
+        "He highlights Christ's love for the church mainly as an allegory that downplays ordinary daily affection at home.",
       ],
       correctIndex: 2,
       explanation:
-        "Compare standard ancient household codes with Eph 5:25: commanding a Roman paterfamilias to imitate a *crucified* Lord who lays down His life to cherish His bride completely inverted ancient power structures.",
+        "Unlike ancient household codes demanding submission without reciprocal sacrifice, Eph 5:21–29 sets the home under mutual reverence and commands a Roman paterfamilias to imitate a crucified Lord who lays down His life for His bride.",
       kind: "hermeneutics",
       connectionRef: "Eph 5:25",
     },
@@ -2833,14 +2833,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: A group treats Ephesians 6:10–18 as a call to launch aggressive culture-war attacks against hostile neighbors and political rivals. Which exact verse destroys that reading?",
       options: [
-        "Verse 10 says Christians are commanded to recruit armed militias whenever persecuted.",
-        "Verse 17 proves the 'sword' is a literal bronze blade carried alongside Roman troops.",
-        "Verse 18 restricts prayer exclusively to private silence without interceding for saints.",
-        "Verse 12 explicitly states 'our struggle is NOT against flesh and blood'—and v. 15 fits our feet with the gospel of PEACE, while repeating 'stand' rather than attacking people.",
+        "Paul pictures believers taking an offensive campaign to silence hostile civic rivals through assertive persuasion.",
+        "The sword of the Spirit refers to bold debate tactics used to overcome opposing political factions in public life.",
+        "He frames armor imagery chiefly around private inner defense, setting aside shared intercession for the wider church.",
+        "Our struggle is not against flesh and blood; feet wear the gospel of peace, emphasizing steadfast stand over attack.",
       ],
       correctIndex: 3,
       explanation:
-        "Human beings are never the enemy in Ephesians 6. Putting on Yahweh's armor (Isaiah 59:17) equips believers to resist spiritual darkness with truth, peace-readiness, faith, Scripture, and constant prayer (v. 18).",
+        "Verse 12 settles who the real enemy is: never human beings. Wearing Yahweh's armor (Isa 59:17), believers resist spiritual darkness through truth, peace-readiness (v. 15), faith, Scripture, and constant prayer (v. 18)—standing firm rather than attacking neighbors.",
       kind: "hermeneutics",
       connectionRef: "Isa 59:17",
     },
@@ -2915,14 +2915,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Context Check: What does Paul reveal about his view of rival teachers preaching Christ out of 'envy and selfish ambition' in Philippians 1:15–18?",
       options: [
-        "Because they still proclaim Christ accurately (unlike the false gospel in Galatians), Paul rejoices that Christ is preached—refusing to let wounded ego steal his joy.",
-        "He accepts false teaching about salvation by works as harmless as long as speakers sound earnest.",
-        "He tells Philippi to split into competing house churches loyal strictly to his own name.",
-        "He concludes that motives never matter to God in Christian leadership or service.",
+        "Because they proclaim the true Christ, Paul rejoices despite their envy, refusing to let ego steal his joy.",
+        "He welcomes even distorted gospels whenever speakers show sincere energy and draw crowds inside Roman prisons.",
+        "He regards personal ambition in ministry as harmless so long as the preacher maintains respectable public conduct.",
+        "He counsels Philippi to overlook doctrinal error entirely to preserve outward harmony while he remains imprisoned.",
       ],
       correctIndex: 0,
       explanation:
-        "Compare Gal 1:8 (condemning a *false* gospel) with Php 1:18 (rejoicing amid *impure motives*). Where the true Christ is preached, Paul refuses petty rivalry because Jesus' fame outranks his own comfort.",
+        "Compare Gal 1:8 (condemning a false gospel) with Php 1:18 (rejoicing amid impure motives). Because these rivals still proclaim Christ accurately, Paul refuses wounded ego—Jesus' fame outranks his comfort (1:21).",
       kind: "hermeneutics",
       connectionRef: "Php 1:21",
     },
@@ -3006,14 +3006,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Some readers assume 'emptied Himself' (kenosis, Php 2:7) means Jesus ceased to be truly God while living on earth. What do the verbs and grammar of vv. 6–8 actually describe?",
       options: [
-        "Jesus abandoned His divine nature completely and became a temporary angel until Easter.",
-        "He emptied Himself NOT by subtracting deity, but by ADDING humanity and a servant's role ('taking the form of a servant'), waiving privilege all the way to the cross.",
-        "Paul teaches that Jesus was originally a human prophet elevated to deity after dying.",
-        "The hymn was written strictly to explain Greek philosophy rather than cure church rivalry (v. 5).",
+        "Jesus laid aside divine attributes temporarily, resuming full equality only after His faithful endurance was vindicated.",
+        "He emptied Himself not by losing deity, but by adding humanity and a servant's role all the way to the cross.",
+        "The hymn describes an exalted human prophet whose radical humility earned a place beside God in heavenly glory.",
+        "Paul uses emptying chiefly as poetic exaggeration encouraging believers to surrender personal ambition during disputes.",
       ],
       correctIndex: 1,
       explanation:
-        "Notice the participles explaining *how* He emptied Himself: 'taking the form of a servant, being made in human likeness' (2:7). His self-emptying didn't cancel deity—it revealed what divine love looks like in action.",
+        "Notice the participles explaining how He emptied Himself: 'taking the form of a servant, being made in human likeness' (2:7). Kenosis did not subtract deity—it revealed divine love waiving privilege in service and death, modeling humility for Philippi (v. 5).",
       kind: "hermeneutics",
       connectionRef: "Isa 45:23",
     },
@@ -3088,14 +3088,14 @@ export const ADVANCED_GUIDES_PART_6: Record<string, AdvancedStudyGuide> = {
       prompt:
         "Spot the Misread: Athletes and students routinely quote Philippians 4:13 ('I can do all things through Christ who gives me strength') as a promise to win any game, exam, or promotion. What does the verse mean in its actual paragraph?",
       options: [
-        "It promises guaranteed outward victory in every competition attempted by faithful believers.",
-        "It teaches Christians to ignore friends' financial gifts and practice Stoic isolation.",
-        "Read with vv. 11–12, it promises supernatural resilience from Christ to stay joyful and content through BOTH abundance and hungry, empty cupboards.",
-        "It proves that spiritual contentment comes effortlessly overnight without learning or practice.",
+        "It assures faithful believers of outward success whenever they pursue honorable goals with confident prayer.",
+        "It calls Christians to practice rugged self-reliance, needing neither friendship nor material aid during hard seasons.",
+        "In context, it promises Christ's strength to remain joyful and content through both plenty and hungry need.",
+        "It teaches that steady contentment arrives effortlessly at conversion rather than developing through lived trials.",
       ],
       correctIndex: 2,
       explanation:
-        "Verse 13 wraps straight around 'being filled and being hungry, of having plenty and having need' (4:12). Reading it in context swaps a flimsy sports slogan for an unshakeable anchor in real trials and blessings.",
+        "Read directly after 'being filled and being hungry, of having plenty and having need' (vv. 11–12), v. 13 swaps a flimsy performance slogan for an unshakeable promise: Christ supplies durable contentment across every circumstance.",
       kind: "hermeneutics",
       connectionRef: "Php 4:11–12",
     },
